@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-04｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語はレイトチェックアウト、債券価格、ノイズキャンセリング、航空会社のオーバーブッキング、プリンシパル・エージェント問題、日本語はのれん、データリーケージ、道の駅の地域振興を扱う正式版。",
+  "parts": [
+    "2026-12-04-en-1.json",
+    "2026-12-04-en-2.json",
+    "2026-12-04-en-3.json",
+    "2026-12-04-en-4.json",
+    "2026-12-04-en-5.json",
+    "2026-12-04-ja-1.json",
+    "2026-12-04-ja-2.json",
+    "2026-12-04-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 322,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 625,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 575,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 585,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 939,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1074,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1102,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1109,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
