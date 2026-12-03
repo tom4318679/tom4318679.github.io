@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-03｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は遺失物、流動性、凍結膨張、海底通信ケーブル、選択のパラドックス、日本語は引当金と偶発債務、多重共線性、地下街の発展を扱う正式版。",
+  "parts": [
+    "2026-12-03-en-1.json",
+    "2026-12-03-en-2.json",
+    "2026-12-03-en-3.json",
+    "2026-12-03-en-4.json",
+    "2026-12-03-en-5.json",
+    "2026-12-03-ja-1.json",
+    "2026-12-03-ja-2.json",
+    "2026-12-03-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 309,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 612,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 592,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 570,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 943,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1173,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1185,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1130,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
