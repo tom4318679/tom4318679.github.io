@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-05｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は返品・返金、混雑課金、ヒートポンプ、サブスクリプション疲れ、ルーカス批判、日本語は自社株買い、アップリフトモデリング、ふるさと納税を扱う正式版。",
+  "parts": [
+    "2026-12-05-en-1.json",
+    "2026-12-05-en-2.json",
+    "2026-12-05-en-3.json",
+    "2026-12-05-en-4.json",
+    "2026-12-05-en-5.json",
+    "2026-12-05-ja-1.json",
+    "2026-12-05-ja-2.json",
+    "2026-12-05-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 303,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 565,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 560,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 576,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 927,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1030,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1066,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1083,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
