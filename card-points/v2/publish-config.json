@@ -35,5 +35,7 @@
     "publicData": "stable public card IDs only; never persist individual ownership in GitHub",
     "tableContract": "cardFilter:true; rows.cardId references cards.json; tierLabel retained for historical fallback; ppEligible true/false/null",
     "future": "Offer and change records may add cardIds[] for opt-in matching; unknown coverage must not be inferred."
-  }
+  },
+  "requirementsMap": "requirements-map.json",
+  "handoverMap": "REQUIREMENTS_MAP.md"
 }

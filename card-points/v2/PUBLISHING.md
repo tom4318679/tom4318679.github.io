@@ -17,3 +17,6 @@
 - PP comparisons include gold, platinum, top-tier and other premium cards, including cards with confirmed no PP access. ppEligible boolean true/false or null (unchecked). Never infer eligibility from tier. Distinguish zero visits, unlimited, and unknown. Preserve the cardId even when a card changes name.
 - For table blocks with cardFilter:true, rows.cardId joins cards.json. Browser-only localStorage stores selected IDs; preferences.js is optional and independent of issue loading. No account or external service. Offer cardIds[] can be added later after eligibility mapping is verified; do not auto-match via names.
 - Preview 0.2 expands the existing preview-only PP seed in place; formal published snapshots remain immutable. No production task change.
+
+## Handover / architecture map
+- Read `REQUIREMENTS_MAP.md` and `requirements-map.json` before implementation or migration. Map IDs connect requirements, modules, dependencies, acceptance and tasks. They are design tracking only; `pages.json` and `publish-config.json` remain live runtime/publishing contracts. Update map status and evidence with each functional change; never interpret planned rows as implemented. Preserve V1 and do not switch the current automation before approval.

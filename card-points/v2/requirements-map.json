@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "project": "card-points/v2",
+  "asOf": "2026-12-06",
+  "baselineCommit": "ed751f30d3cb0b83e42d7a2c311aa84f12a6618f",
+  "mode": "preview",
+  "statusDefinitions": {
+    "prototype": "基礎程式已寫入；完整 UAT 未通過",
+    "scaffold": "有資料或畫面框架，內容未完整核實",
+    "planned": "尚未實作",
+    "contract-only": "契約初版，未正式執行驗證"
+  },
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "title": "本期重點",
+      "target": "overview",
+      "current": "overview",
+      "status": "prototype",
+      "responsibility": "摘要本期高價值新增及變動，引用原始情報 ID；不複製優惠條款。",
+      "renderer": "notes; 未來跨分類引用",
+      "acceptance": "摘要可追溯原始情報；未核實分類清楚標記"
+    },
+    {
+      "id": "REQ-02",
+      "title": "信用卡優惠",
+      "target": "offers",
+      "current": "offers",
+      "status": "prototype",
+      "responsibility": "發卡行及個別卡片活動；記錄資格、期限、回饋、官方活動網址。",
+      "renderer": "offers",
+      "acceptance": "持卡篩選使用已核實 cardIds；不得因卡名相似推斷"
+    },
+    {
+      "id": "REQ-03",
+      "title": "新卡入會考察",
+      "target": "signup",
+      "current": "signup",
+      "status": "scaffold",
+      "responsibility": "目前入會獎勵及近一年、近兩年已確認最高；年費、消費門檻、期限、渠道、點數種類及歷史證據。",
+      "renderer": "table, notes",
+      "acceptance": "同口徑比較；樣本不足標明已確認最高及涵蓋範圍"
+    },
+    {
+      "id": "REQ-04",
+      "title": "國際卡組織",
+      "target": "networks",
+      "current": null,
+      "status": "planned",
+      "responsibility": "Visa、Mastercard、JCB、AMEX、Diners Club 跨發卡行活動；區分卡組織共通與發卡行專屬。",
+      "renderer": "offers, notes",
+      "acceptance": "品牌、等級、發卡地及指定發卡行限制有來源；不得以品牌推斷適用"
+    },
+    {
+      "id": "REQ-05",
+      "title": "飯店會員",
+      "target": "hotels",
+      "current": "travel",
+      "status": "planned",
+      "responsibility": "住宿加碼、免費住宿、會員資格、促銷、訂房平台活動。",
+      "renderer": "offers, notes",
+      "acceptance": "原 travel 中飯店情報歸入此處；原歷史仍能讀取"
+    },
+    {
+      "id": "REQ-06",
+      "title": "航空與哩程",
+      "target": "airlines",
+      "current": "travel",
+      "status": "planned",
+      "responsibility": "特典票、燃油費、轉點、機票促銷、哩程累積。",
+      "renderer": "offers, notes",
+      "acceptance": "訂票和搭乘期限、幣別、轉點比率及來源可追溯"
+    },
+    {
+      "id": "REQ-07",
+      "title": "Status Match",
+      "target": "status-match",
+      "current": null,
+      "status": "planned",
+      "responsibility": "航空、飯店、租車會籍匹配及挑戰。",
+      "renderer": "offers, table, notes",
+      "acceptance": "來源會籍、目標會籍、申請及挑戰期限、限制明確"
+    },
+    {
+      "id": "REQ-08",
+      "title": "電子支付",
+      "target": "payment",
+      "current": "payment",
+      "status": "scaffold",
+      "responsibility": "ANA Pay、Revolut、Suica 等儲值、支付回饋及重疊限制；其他支付產品可擴充。",
+      "renderer": "offers, table, notes",
+      "acceptance": "區分儲值可用與是否回饋；逐段驗證，不保證未核實疊加"
+    },
+    {
+      "id": "REQ-09",
+      "title": "權益改惡與改善",
+      "target": "benefit-changes",
+      "current": null,
+      "status": "planned",
+      "responsibility": "PP、年費、保險、回饋排除及轉點比例等前後變化。",
+      "renderer": "notes, table",
+      "acceptance": "變更前後、生效日、受影響卡片與官方來源；共用 change ID"
+    },
+    {
+      "id": "REQ-10",
+      "title": "即將截止",
+      "target": "derived:expiring",
+      "current": null,
+      "status": "planned",
+      "responsibility": "跨分類由 Reader 依 JST 計算未來 14 天內（含當日）截止的重要活動。",
+      "renderer": "derived offers",
+      "acceptance": "不另寫重複 JSON；過期、未知日期及未核實分開；按活動 ID 去重"
+    },
+    {
+      "id": "REQ-11",
+      "title": "Priority Pass 比較",
+      "target": "pp",
+      "current": "pp",
+      "status": "scaffold",
+      "responsibility": "金卡、白金、頂級及其他高階卡；年費、PP 資格、免費次數、日本/海外餐廳、家族卡、免費同伴及備註；文字改惡/改善。",
+      "renderer": "table, notes",
+      "acceptance": "現有 24 卡 ID 關聯；true/false/null 明確；區分零次、不限、未知；權益來源與核實日"
+    },
+    {
+      "id": "REQ-12",
+      "title": "歷史快報",
+      "target": "manifest.json",
+      "current": "history",
+      "status": "prototype",
+      "responsibility": "Manifest 驅動期別查詢；歷史快照不因分類改版而失效。",
+      "renderer": "derived history",
+      "acceptance": "每期唯一；讀取舊 descriptor、舊分類；正式快照不可覆寫"
+    },
+    {
+      "id": "REQ-13",
+      "title": "我的信用卡",
+      "target": "cards.json",
+      "current": "global",
+      "status": "prototype",
+      "responsibility": "共通卡片選擇器、搜尋、等級及持有篩選；目前只連動 PP；其他頁面待接入。",
+      "renderer": "preferences.js",
+      "acceptance": "LocalStorage 持久化、清除、儲存失敗降級；公開 JSON 不存個人持卡"
+    },
+    {
+      "id": "REQ-14",
+      "title": "情報來源管理",
+      "target": "sources.json",
+      "current": null,
+      "status": "planned",
+      "responsibility": "按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。",
+      "renderer": "task configuration",
+      "acceptance": "來源網址可定位詳細資訊；明確區分已查無變動、未查及失敗"
+    },
+    {
+      "id": "REQ-15",
+      "title": "TASK 發布及恢復",
+      "target": "publish-config.json",
+      "current": "publish-config.json",
+      "status": "contract-only",
+      "responsibility": "每兩天調查、沿用有效活動、分檔寫入、驗證、manifest 最後更新、失敗續跑、公開驗證及私人摘要。",
+      "renderer": "publishing contract",
+      "acceptance": "同日重跑不重複；部分失敗不切換；無固定資訊上限；正式切換需批准"
+    }
+  ],
+  "modules": [
+    {
+      "id": "MOD-01",
+      "path": "index.html",
+      "status": "existing",
+      "responsibility": "固定 HTML shell、全站入口、導航容器、我的信用卡入口",
+      "boundary": "不承載每日內容"
+    },
+    {
+      "id": "MOD-02",
+      "path": "assets/app.js",
+      "status": "existing",
+      "responsibility": "目前合併 Reader、導航、渲染器與歷史頁",
+      "boundary": "保持無卡種或優惠硬編碼；未來依責任拆分"
+    },
+    {
+      "id": "MOD-03",
+      "path": "assets/preferences.js",
+      "status": "existing",
+      "responsibility": "本機持卡選擇、儲存、通知",
+      "boundary": "只依 cards.json；不依 issue；不寫遠端"
+    },
+    {
+      "id": "MOD-04",
+      "path": "assets/style.css",
+      "status": "existing",
+      "responsibility": "共通響應式樣式及深色模式",
+      "boundary": "不寫入優惠或資料規則"
+    },
+    {
+      "id": "MOD-05",
+      "path": "pages.json",
+      "status": "existing",
+      "responsibility": "頁面 Registry；現有六分類",
+      "boundary": "目標可配置群組及分類；新增既有元件頁不改 Reader"
+    },
+    {
+      "id": "MOD-06",
+      "path": "cards.json",
+      "status": "existing",
+      "responsibility": "公共信用卡主檔；24 卡穩定 ID、名稱、等級",
+      "boundary": "目標增 issuer/network/networkTier；必要時多發卡版本分 ID"
+    },
+    {
+      "id": "MOD-07",
+      "path": "manifest.json",
+      "status": "existing",
+      "responsibility": "唯一正式期別指標（目前 preview）",
+      "boundary": "不指向未完成檔；不混入 V1；不得因重跑重複"
+    },
+    {
+      "id": "MOD-08",
+      "path": "data/YYYY-MM-DD.json",
+      "status": "existing",
+      "responsibility": "descriptor：每期 section path、status、checkedAt",
+      "boundary": "每個已啟用資料分類都有有效引用；舊期不受新 registry 破壞"
+    },
+    {
+      "id": "MOD-09",
+      "path": "data/YYYY-MM-DD-SECTION.json",
+      "status": "existing",
+      "responsibility": "分類內容：schemaVersion, section, title, blocks",
+      "boundary": "只寫該類權威資料；其他頁引用，不複製"
+    },
+    {
+      "id": "MOD-10",
+      "path": "sources.json",
+      "status": "planned",
+      "responsibility": "來源註冊及調查範圍配置",
+      "boundary": "與每日內容分開；不硬編碼到 Reader"
+    },
+    {
+      "id": "MOD-11",
+      "path": "publish-config.json",
+      "status": "existing",
+      "responsibility": "機器可讀發布流程、路徑、狀態、禁止事項",
+      "boundary": "不是頁面內容；正式排程未切換"
+    },
+    {
+      "id": "MOD-12",
+      "path": "PUBLISHING.md",
+      "status": "existing",
+      "responsibility": "發布與恢復操作手冊",
+      "boundary": "以 live config 為發布契約"
+    },
+    {
+      "id": "MOD-13",
+      "path": "REQUIREMENTS_MAP.md",
+      "status": "new",
+      "responsibility": "人類交接、責任矩陣、依賴、任務與驗收",
+      "boundary": "每次功能改動同步"
+    },
+    {
+      "id": "MOD-14",
+      "path": "requirements-map.json",
+      "status": "new",
+      "responsibility": "機器可讀需求 ID、模組、目標與狀態",
+      "boundary": "不作 runtime registry；避免雙重執行配置"
+    },
+    {
+      "id": "MOD-15",
+      "path": "通用衍生／引用 Reader（位置未定）",
+      "status": "planned",
+      "responsibility": "跨頁情報索引、到期與權益引用解析",
+      "boundary": "唯一 canonical item/change ID；不生成重複內容"
+    },
+    {
+      "id": "MOD-16",
+      "path": "驗證工具（位置未定）",
+      "status": "planned",
+      "responsibility": "schema、引用、穩定 ID、來源、發布回歸驗證",
+      "boundary": "失敗阻止正式 manifest 前進"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "V2-05",
+      "title": "公開網頁及 LocalStorage 驗收",
+      "status": "pending",
+      "requirements": [
+        "REQ-11",
+        "REQ-12",
+        "REQ-13"
+      ]
+    },
+    {
+      "id": "V2-06",
+      "title": "按完整需求恢復 Registry 分類及 travel 歷史相容",
+      "status": "pending",
+      "requirements": [
+        "REQ-04",
+        "REQ-05",
+        "REQ-06",
+        "REQ-07",
+        "REQ-09"
+      ]
+    },
+    {
+      "id": "V2-07",
+      "title": "共通引用、跨分類到期、持卡適用條件及來源管理",
+      "status": "pending",
+      "requirements": [
+        "REQ-01",
+        "REQ-02",
+        "REQ-04",
+        "REQ-09",
+        "REQ-10",
+        "REQ-13",
+        "REQ-14"
+      ]
+    },
+    {
+      "id": "V2-08",
+      "title": "PP 全表、入會歷史及各分類正式資料調查",
+      "status": "pending",
+      "requirements": [
+        "REQ-03",
+        "REQ-05",
+        "REQ-06",
+        "REQ-07",
+        "REQ-08",
+        "REQ-11"
+      ]
+    },
+    {
+      "id": "V2-09",
+      "title": "驗證工具、重跑、中斷恢復及部署回歸",
+      "status": "pending",
+      "requirements": [
+        "REQ-12",
+        "REQ-15"
+      ]
+    },
+    {
+      "id": "V2-10",
+      "title": "正式排程遷移（須批准）",
+      "status": "blocked-until-approval",
+      "requirements": [
+        "REQ-15"
+      ]
+    }
+  ],
+  "guardrails": [
+    "V1 正式網站與現行排程不動",
+    "靜態 GitHub JSON；不新增 DB、API、伺服器或付費服務",
+    "共通 Reader；頁面獨立，分類可增減；不將商業內容寫入 HTML/JS",
+    "卡片 ID 永久；不公開持卡及私人旅遊資料",
+    "正式期別不可覆寫；manifest last；允許引用舊資料並明確標示狀態",
+    "不以節省成本為由刪除有價值的情報；每項優先官方詳細 URL",
+    "跨分類使用權威來源及引用，不複製資料",
+    "每次功能變更同步 MAP、publish-config（若契約改動）、PUBLISHING（若流程改動）及驗收證據"
+  ],
+  "proposedNotImplemented": [
+    "群組導航、registry 驅動新分類",
+    "跨分類 canonical ID/引用解析、截止衍生",
+    "network/issuer metadata 及持卡適用性",
+    "sources.json 及自動驗證工具",
+    "正式發布修訂路徑（目前 reader 僅支援日期與分類檔名）"
+  ],
+  "knownLimitations": [
+    "公開部署及瀏覽器 UAT 未驗證",
+    "PP 24 張皆未核實權益；入會歷史未填",
+    "目前 travel 合併；四項 V1 優惠僅沿用未重新核實",
+    "目前 app.js 合併 Reader/renderer；偏好只連動 PP",
+    "現有 reader 尚不支援歷史 registry 快照或修訂檔名；正式前需解決",
+    "現行排程完整 prompt 尚未讀回；不可聲稱已切換"
+  ]
+}
