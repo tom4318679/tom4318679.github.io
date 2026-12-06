@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-06-overview.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "offers": {
+      "path": "data/2026-12-06-offers.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.r4.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "pp": {
+      "path": "data/2026-12-06-pp.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "payment": {
+      "path": "data/2026-12-06-payment.r3.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "hotels": {
+      "path": "data/2026-12-06-hotels.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "networks": {
+      "path": "data/2026-12-06-networks.r3.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "airlines": {
+      "path": "data/2026-12-06-airlines.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "status-match": {
+      "path": "data/2026-12-06-status-match.r3.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-06-benefit-changes.r5.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "12/06 增補版。新核對 EPOS、ANA FESTA 與三井住友 Platinum 同伴費，複核楽天兩張卡的餐廳限制及 ANA 兩項訂房活動。其餘項目沿用同日先前版本，兩項 Amex 活動未能重核。PP 資格有官方依據者為 16/24 張。",
+    "sourceFailures": [
+      "Amex 搭車及優惠總覽無可讀正文"
+    ]
+  }
+}
