@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "section": "signup",
+  "title": "入會優惠比較",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "入會優惠觀測",
+      "columns": [
+        {
+          "key": "name",
+          "label": "卡片"
+        },
+        {
+          "key": "current",
+          "label": "目前優惠"
+        },
+        {
+          "key": "max1y",
+          "label": "近一年已確認最高"
+        },
+        {
+          "key": "max2y",
+          "label": "近兩年已確認最高"
+        },
+        {
+          "key": "requirement",
+          "label": "消費門檻"
+        },
+        {
+          "key": "source",
+          "label": "官方來源",
+          "format": "link"
+        }
+      ],
+      "rows": []
+    },
+    {
+      "type": "notes",
+      "title": "比較規則",
+      "items": [
+        {
+          "text": "點數種類、年費、申辦資格與消費門檻不同時不可直接比較。歷史缺漏標記為未確認。"
+        }
+      ]
+    }
+  ]
+}

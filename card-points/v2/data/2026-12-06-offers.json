@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "section": "offers",
+  "title": "信用卡優惠",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "信用卡活動",
+      "items": [
+        {
+          "id": "amex-transit",
+          "category": "信用卡",
+          "provider": "American Express",
+          "icon": "train",
+          "title": "感應搭車抽獎",
+          "reward": "抽 2,000 點",
+          "summary": "共 10,000 個名額。使用指定 Amex 感應進出站一次即可參加，免事前登錄。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "搭車",
+          "eligibility": "日本 Amex 直接發行的合資格個人卡及商務卡，包括 Platinum、Gold Preferred。聯名卡、企業卡及其他發卡機構的卡片除外。",
+          "rules": [
+            "進出站須用同一卡號及相同感應方式。實體卡與手機不可交替。Suica、PASMO 儲值、QUICPay、特急券及指定席券都不能取代感應搭車。",
+            "完成一次合資格乘車後，12 月整月每筆含稅滿 ¥100 的合資格交易計 1 次抽獎機會。小額付款不能合併，年費等不計。",
+            "適用東京 Metro、都營地下鐵、京王、小田急、京急、相鐵、東急、橫濱高速，以及西武和小田急箱根指定車站。東京 Metro 中野站進站及京王臨時閘口不支援。",
+            "搭車交易須在 2027/01/15 前送達 Amex。合資格家族卡或附加卡也可觸發參加資格。"
+          ],
+          "tip": "原本就要搭車時再用。抽獎沒有保證回饋，無須為了增加次數多花錢。",
+          "url": "https://www.americanexpress.com/ja-jp/campaigns/benefits/transit-touch-offer/"
+        },
+        {
+          "id": "amex-rakuten",
+          "category": "信用卡",
+          "provider": "Amex Offers",
+          "icon": "card",
+          "title": "楽天 Travel",
+          "reward": "2% 現金回饋",
+          "summary": "先登錄，再用同一張卡於日本楽天トラベル線上付款。限前 50 萬名登錄者。",
+          "end": "2026-12-31",
+          "deadline": "消費",
+          "requirement": "須事前登錄",
+          "eligibility": "限 Amex 帳戶中顯示這項 Offer 且成功登錄的卡片。即使持有相同卡種，每個帳戶收到的優惠也可能不同。",
+          "rules": [
+            "付款前在 Amex App 或官網確認指定卡片已完成登錄。登錄前消費、改刷另一張卡或到店付款，均不應預期取得回饋。",
+            "公開頁標示上限為 300 萬日圓。上限計算方式、適用商品及交易認列日期，請以個人帳戶內的活動條款為準。"
+          ],
+          "tip": "先看含稅總價和取消條件。若原本就要線上付款，再確認帳戶是否有這項優惠。",
+          "url": "https://www.americanexpress.com/ja-jp/campaigns/amex-offers/"
+        }
+      ]
+    }
+  ]
+}

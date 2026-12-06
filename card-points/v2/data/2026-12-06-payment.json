@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "section": "payment",
+  "title": "電子支付",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "儲值、支付及回饋路徑",
+      "items": [
+        {
+          "text": "本期尚未建立獨立調查資料。不代表沒有優惠或變動。"
+        }
+      ]
+    }
+  ]
+}

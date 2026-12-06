@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "section": "pp",
+  "title": "Priority Pass 比較",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "信用卡權益一覽",
+      "columns": [
+        {
+          "key": "name",
+          "label": "信用卡"
+        },
+        {
+          "key": "annualFee",
+          "label": "年費（JPY）",
+          "format": "yen"
+        },
+        {
+          "key": "visits",
+          "label": "PP 免費次數"
+        },
+        {
+          "key": "domesticDining",
+          "label": "日本餐廳",
+          "format": "yesno"
+        },
+        {
+          "key": "overseasDining",
+          "label": "海外餐廳",
+          "format": "yesno"
+        },
+        {
+          "key": "family",
+          "label": "家族卡 PP"
+        },
+        {
+          "key": "guests",
+          "label": "免費同伴"
+        },
+        {
+          "key": "note",
+          "label": "備註"
+        },
+        {
+          "key": "source",
+          "label": "官方來源",
+          "format": "link"
+        }
+      ],
+      "rows": [
+        {
+          "id": "pp-1",
+          "name": "楽天プレミアムカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-2",
+          "name": "UCプラチナカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-3",
+          "name": "JCBゴールド ザ・プレミア",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-4",
+          "name": "エポスプラチナカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-5",
+          "name": "三菱UFJカード・プラチナ・アメリカン・エキスプレス・カード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-6",
+          "name": "楽天ブラックカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-7",
+          "name": "ANAダイナースクラブカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-8",
+          "name": "JAL JCBプラチナ",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-9",
+          "name": "三井住友カード Visa Infinite",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-10",
+          "name": "アメリカン・エキスプレス・プラチナ・カード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        },
+        {
+          "id": "pp-11",
+          "name": "ダイナースクラブ プレミアムカード",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "權益改惡／改善",
+      "items": [
+        {
+          "text": "目前尚未調查或核實個別變更；此處日後記錄變更前後、生效日及來源。"
+        }
+      ]
+    }
+  ]
+}

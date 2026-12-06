@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "mode": "preview",
+  "repository": "tom4318679/tom4318679.github.io",
+  "branch": "main",
+  "root": "card-points/v2",
+  "registry": "pages.json",
+  "manifest": "manifest.json",
+  "descriptorPattern": "data/YYYY-MM-DD.json",
+  "sectionPattern": "data/YYYY-MM-DD-SECTION.json",
+  "timezone": "Asia/Tokyo",
+  "allowedSectionStatuses": [
+    "verified",
+    "unchanged",
+    "not-checked",
+    "imported"
+  ],
+  "blockTypes": [
+    "notes",
+    "offers",
+    "table"
+  ],
+  "publication": {
+    "regularTaskEnabled": false,
+    "manifestLast": true,
+    "immutablePublishedParts": true,
+    "sourcePolicy": "Official detailed URL preferred; explicitly distinguish unknown, expired and unchecked. Do not publish personal data.",
+    "required": "All enabled registry IDs have descriptor entries with valid section data. Reuse prior immutable part references if unchanged or unchecked, preserving status and original verification timestamp.",
+    "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview."
+  }
+}

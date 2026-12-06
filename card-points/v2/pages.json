@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "pages": [
+    {
+      "id": "overview",
+      "label": "最新情報",
+      "enabled": true
+    },
+    {
+      "id": "offers",
+      "label": "信用卡優惠",
+      "enabled": true
+    },
+    {
+      "id": "signup",
+      "label": "入會優惠",
+      "enabled": true
+    },
+    {
+      "id": "pp",
+      "label": "Priority Pass",
+      "enabled": true
+    },
+    {
+      "id": "travel",
+      "label": "飯店與航空",
+      "enabled": true
+    },
+    {
+      "id": "payment",
+      "label": "電子支付",
+      "enabled": true
+    }
+  ]
+}

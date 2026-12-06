@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "最新情報",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "ANA 訂房最高 5 倍哩程，Amex 推出搭車抽獎與旅遊回饋",
+      "items": [
+        {
+          "text": "明年 6 月底前退房，Booking.com 的哩程較高。下半年才出發，Hotels.com 的優惠可用到 2028 年初。"
+        },
+        {
+          "text": "本期未確認到會籍匹配、信用卡積立、電子錢包儲值或 Visa、Mastercard 共通權益有需要另行提醒的變動。"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "資料狀態",
+      "items": [
+        {
+          "text": "信用卡及訂房優惠沿用第一版 2026/12/06 已發布資料；本次沒有重新核實活動。其餘分類仍待正式調查。"
+        }
+      ]
+    }
+  ]
+}

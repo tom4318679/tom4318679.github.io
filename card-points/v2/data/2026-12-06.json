@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-06-overview.json",
+      "status": "imported"
+    },
+    "offers": {
+      "path": "data/2026-12-06-offers.json",
+      "status": "imported"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.json",
+      "status": "not-checked"
+    },
+    "pp": {
+      "path": "data/2026-12-06-pp.json",
+      "status": "not-checked"
+    },
+    "travel": {
+      "path": "data/2026-12-06-travel.json",
+      "status": "imported"
+    },
+    "payment": {
+      "path": "data/2026-12-06-payment.json",
+      "status": "not-checked"
+    }
+  }
+}
