@@ -33,3 +33,6 @@
 - Initial research and historical backfill are incremental and never a prerequisite for regular publication. Unchecked sections retain prior references and checkedAt with not-checked status; do not label as unchanged unless actually checked. Research gaps do not block valid partial-coverage releases.
 - Reserve capacity for JSON writes, read-back and manifest-last commit; no fixed item cap, no HTML/JS/MAP edits in routine runs. Only structural/publishing failures block release. Validate sources, terms/dates and minimal JSON/ref integrity. Avoid a rules engine or extra services; manual lightweight checks suffice unless failures justify tooling. Report unverified public deployment honestly.
 - V2 is still preview; existing automation is unchanged. Test workload before formal migration.
+
+## Card selector UI 0.4
+- Persistent inline settings panel and header entry; stable localStorage key unchanged. Public catalog can include standard cards without adding them to PP table. Keep alias search and IDs stable. No daily task UI changes.

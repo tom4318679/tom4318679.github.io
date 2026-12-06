@@ -4,7 +4,8 @@
     "gold": "金卡",
     "platinum": "白金卡",
     "black": "頂級卡",
-    "premium": "其他高階卡"
+    "premium": "其他高階卡",
+    "standard": "一般卡"
   },
   "cards": [
     {
@@ -13,7 +14,11 @@
       "tier": "premium",
       "network": null,
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "Rakuten Premium",
+        "樂天 Premium"
+      ]
     },
     {
       "id": "uc-platinum",
@@ -29,7 +34,10 @@
       "tier": "gold",
       "network": "jcb",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "JCB Gold The Premier"
+      ]
     },
     {
       "id": "epos-platinum",
@@ -37,7 +45,11 @@
       "tier": "platinum",
       "network": null,
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "EPOS Platinum",
+        "エポス プラチナ"
+      ]
     },
     {
       "id": "mufg-amex-platinum",
@@ -53,7 +65,11 @@
       "tier": "black",
       "network": null,
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "Rakuten Black",
+        "樂天 Black"
+      ]
     },
     {
       "id": "ana-diners",
@@ -85,7 +101,12 @@
       "tier": "platinum",
       "network": "amex",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "AMEX Platinum",
+        "アメックス プラチナ",
+        "白金"
+      ]
     },
     {
       "id": "diners-premium",
@@ -101,7 +122,11 @@
       "tier": "gold",
       "network": "amex",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "AMEX Gold Preferred",
+        "アメックス ゴールド"
+      ]
     },
     {
       "id": "epos-gold",
@@ -109,7 +134,11 @@
       "tier": "gold",
       "network": null,
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "EPOS Gold",
+        "エポス ゴールド"
+      ]
     },
     {
       "id": "ana-wide-gold-master",
@@ -117,7 +146,11 @@
       "tier": "gold",
       "network": "mastercard",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "ANA Wide Gold Mastercard",
+        "ANA ワイドゴールド マスター"
+      ]
     },
     {
       "id": "ana-wide-gold-visa",
@@ -125,7 +158,10 @@
       "tier": "gold",
       "network": "visa",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "ANA Wide Gold Visa"
+      ]
     },
     {
       "id": "ana-jcb-wide-gold",
@@ -141,7 +177,10 @@
       "tier": "gold",
       "network": "jcb",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "JCB Gold"
+      ]
     },
     {
       "id": "smbc-gold-nl",
@@ -189,13 +228,137 @@
       "tier": "platinum",
       "network": "jcb",
       "issuer": null,
-      "networkTier": null
+      "networkTier": null,
+      "aliases": [
+        "JCB Platinum"
+      ]
     },
     {
       "id": "jal-platinum-amex",
       "name": "JAL アメリカン・エキスプレス・カード プラチナ",
       "tier": "platinum",
       "network": "amex",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "rakuten-visa",
+      "name": "楽天カード Visa",
+      "tier": "standard",
+      "network": "visa",
+      "issuer": null,
+      "networkTier": null,
+      "aliases": [
+        "Rakuten Visa",
+        "楽天 VISA",
+        "樂天 Visa"
+      ]
+    },
+    {
+      "id": "rakuten-mastercard",
+      "name": "楽天カード Mastercard",
+      "tier": "standard",
+      "network": "mastercard",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "rakuten-jcb",
+      "name": "楽天カード JCB",
+      "tier": "standard",
+      "network": "jcb",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "epos-visa",
+      "name": "エポスカード Visa",
+      "tier": "standard",
+      "network": "visa",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "amex-green",
+      "name": "アメリカン・エキスプレス・グリーン・カード",
+      "tier": "standard",
+      "network": "amex",
+      "issuer": null,
+      "networkTier": null,
+      "aliases": [
+        "AMEX Green",
+        "アメックス グリーン"
+      ]
+    },
+    {
+      "id": "jcb-card-w",
+      "name": "JCB CARD W",
+      "tier": "standard",
+      "network": "jcb",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "smbc-nl-visa",
+      "name": "三井住友カード（NL）Visa",
+      "tier": "standard",
+      "network": "visa",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "smbc-nl-mastercard",
+      "name": "三井住友カード（NL）Mastercard",
+      "tier": "standard",
+      "network": "mastercard",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "ana-visa",
+      "name": "ANA VISA 一般カード",
+      "tier": "standard",
+      "network": "visa",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "ana-mastercard",
+      "name": "ANA Mastercard 一般カード",
+      "tier": "standard",
+      "network": "mastercard",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "ana-jcb",
+      "name": "ANA JCB 一般カード",
+      "tier": "standard",
+      "network": "jcb",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "jal-jcb",
+      "name": "JALカード 普通カード JCB",
+      "tier": "standard",
+      "network": "jcb",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "jal-visa",
+      "name": "JALカード 普通カード Visa",
+      "tier": "standard",
+      "network": "visa",
+      "issuer": null,
+      "networkTier": null
+    },
+    {
+      "id": "jal-mastercard",
+      "name": "JALカード 普通カード Mastercard",
+      "tier": "standard",
+      "network": "mastercard",
       "issuer": null,
       "networkTier": null
     }

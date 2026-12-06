@@ -39,7 +39,7 @@
 | REQ-10 | 即將截止 | derived:expiring | expiring | prototype | 跨分類由 Reader 依 JST 計算未來 14 天內（含當日）截止的重要活動。 |
 | REQ-11 | Priority Pass 比較 | pp | pp | scaffold | 金卡、白金、頂級及其他高階卡；年費、PP 資格、免費次數、日本/海外餐廳、家族卡、免費同伴及備註；文字改惡/改善。 |
 | REQ-12 | 歷史快報 | manifest.json | history | prototype | Manifest 驅動期別查詢；歷史快照不因分類改版而失效。 |
-| REQ-13 | 我的信用卡 | cards.json | global | prototype | 本機持卡選擇、PP 篩選及明確 cardIds[] 優惠篩選；其他適用條件尚待核實及接入。 |
+| REQ-13 | 我的信用卡 | cards.json | global | prototype | 固定可見的全站持卡入口及內嵌設定區；支援一般卡、金卡以上、別名搜尋、LocalStorage；PP 與明確 cardIds 的優惠篩選。 |
 | REQ-14 | 情報來源管理 | sources.json | sources.json | scaffold | 按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。 |
 | REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 每兩天輕量增量調查；慢變動分類輪替或事件觸發；來源確認、JSON 分檔、manifest 最後更新、短摘要。 |
 
@@ -103,7 +103,7 @@
 | REQ-10 | derived offers | 不另寫重複 JSON；過期、未知日期及未核實分開；按活動 ID 去重 |
 | REQ-11 | table, notes | 現有 24 卡 ID 關聯；true/false/null 明確；區分零次、不限、未知；權益來源與核實日 |
 | REQ-12 | derived history | 每期唯一；讀取舊 descriptor、舊分類；正式快照不可覆寫 |
-| REQ-13 | preferences.js | LocalStorage 持久化、清除、儲存失敗降級；公開 JSON 不存個人持卡 |
+| REQ-13 | preferences.js | 入口始終可見；選擇、清除、重載保存、PP 即時篩選；儲存失敗明示；不傳輸私人持卡。 |
 | REQ-14 | task configuration | 來源網址可定位詳細資訊；明確區分已查無變動、未查及失敗 |
 | REQ-15 | publishing contract | 單次排程可完成；未查明示並可沿用舊資料；結構或寫入失敗不切換；不設固定情報上限；正式切換需批准。 |
 
@@ -149,3 +149,8 @@
 | 即將截止、歷史 | Reader 衍生，不重複生成 |
 
 最低驗收：來源、日期與條件、JSON、引用、讀回及 manifest 最後更新。未查分類沿用舊資料與原核實日期並標示未查，並非發布失敗；結構、寫入或讀回失敗才阻止切換。無固定情報項目上限，但預留發布資源，避免為低價值工程工作而中斷整期。網站與 MAP 只在功能變動時更新。先試跑完整流程，再決定是否需要額外工程。
+
+## Preview 0.4 — 持卡設定入口
+- V2 全站固定顯示「我的信用卡」及可展開設定區，不依賴 dialog 或 hidden 按鈕；PP/優惠篩選可直接跳至設定區。
+- 卡片主檔擴充一般卡與別名搜尋；一般卡不自動加入 PP 比較表，權益不推斷。沿用 LocalStorage key，保留既有選擇。
+- 不改 V1 或正式排程；公開部署與真實瀏覽器驗收尚待確認。

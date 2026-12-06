@@ -137,9 +137,9 @@
       "target": "cards.json",
       "current": "global",
       "status": "prototype",
-      "responsibility": "本機持卡選擇、PP 篩選及明確 cardIds[] 優惠篩選；其他適用條件尚待核實及接入。",
+      "responsibility": "固定可見的全站持卡入口及內嵌設定區；支援一般卡、金卡以上、別名搜尋、LocalStorage；PP 與明確 cardIds 的優惠篩選。",
       "renderer": "preferences.js",
-      "acceptance": "LocalStorage 持久化、清除、儲存失敗降級；公開 JSON 不存個人持卡"
+      "acceptance": "入口始終可見；選擇、清除、重載保存、PP 即時篩選；儲存失敗明示；不傳輸私人持卡。"
     },
     {
       "id": "REQ-14",
@@ -362,12 +362,12 @@
     "公開瀏覽器驗收、PP 與入會歷史研究"
   ],
   "knownLimitations": [
-    "公開部署及瀏覽器 UAT 未驗證",
     "PP 24 張皆未核實；入會歷史未填",
     "四項既有活動沿用未重新核實；新增分類為空框架",
     "sources.json 只含待調查目標及沿用網址；非官方來源驗證完成",
     "其他優惠持卡適用性需逐項核實 cardIds；目前未填",
-    "正式排程完整 prompt 尚未讀回；不可聲稱已切換"
+    "正式排程完整 prompt 尚未讀回；不可聲稱已切換",
+    "公開部署及實際瀏覽器 UAT 尚未核實；原選卡入口只在 V2 且等候載入，現改為固定可見設定區。"
   ],
   "validation": {
     "coreChecks": {
@@ -386,5 +386,6 @@
     "priority": "schedule-feasibility-and-source-quality",
     "contract": "publish-config.json#operatingPolicy",
     "status": "approved-direction; schedule workload not yet tested"
-  }
+  },
+  "uiRevision": "0.4-card-settings"
 }

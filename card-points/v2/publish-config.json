@@ -36,7 +36,8 @@
     "key": "points-jp:v2:owned-card-ids:v1",
     "publicData": "stable public card IDs only; never persist individual ownership in GitHub",
     "tableContract": "cardFilter:true; rows.cardId references cards.json; tierLabel retained for historical fallback; ppEligible true/false/null",
-    "future": "Network/issuer eligibility rules and signup filters remain planned; explicit verified offer cardIds[] matching now supported."
+    "future": "Network/issuer eligibility rules and signup filters remain planned; explicit verified offer cardIds[] matching now supported.",
+    "ui": "Persistent inline details panel + header link; same localStorage key; basic cards catalog separate from PP table."
   },
   "requirementsMap": "requirements-map.json",
   "handoverMap": "REQUIREMENTS_MAP.md",
