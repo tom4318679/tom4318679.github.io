@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "headline": "ANA 訂房最高 5 倍哩程，Amex 推出搭車抽獎與旅遊回饋",
+  "intro": "明年 6 月底前退房，Booking.com 的哩程較高。下半年才出發，Hotels.com 的優惠可用到 2028 年初。",
+  "note": "本期未確認到會籍匹配、信用卡積立、電子錢包儲值或 Visa、Mastercard 共通權益有需要另行提醒的變動。",
+  "items": [
+    {
+      "id": "hotels-ana",
+      "category": "訂房哩程",
+      "provider": "ANA Mileage Mall",
+      "icon": "hotel",
+      "title": "Hotels.com",
+      "reward": "4 倍哩程",
+      "summary": "每 ¥200 累積 4 哩，可預訂日本國內及海外住宿。",
+      "start": "2026-12-03",
+      "end": "2026-12-16",
+      "deadline": "預訂",
+      "checkout": "2028-01-04",
+      "eligibility": "ANA Mileage Club 會員。每筆訂單都要重新從 ANA Mileage Mall 進入 Hotels.com，網站地區及幣別維持「日本・JPY」。",
+      "rules": [
+        "請在瀏覽器完成預訂。手機跳轉到 App 後下單、使用折扣碼或獎勵、修改訂單、取消或未入住，均無法累積。",
+        "限合資格住宿，不含機加酒、租車及團體訂房。按實付房價扣除稅費後計算。",
+        "預付訂單約在退房後 2～3 個月入帳，現場付款約需 5～6 個月。請保留確認編號。"
+      ],
+      "tip": "適合 2027 年下半年才退房的行程。訂連鎖飯店前，先比較官網房價、會員待遇與房晚累積。",
+      "url": "https://mileagemall.ana.co.jp/features/20261203hotels"
+    },
+    {
+      "id": "booking-ana",
+      "category": "訂房哩程",
+      "provider": "ANA Mileage Mall",
+      "icon": "hotel",
+      "title": "Booking.com",
+      "reward": "5 倍哩程",
+      "summary": "每 ¥200 累積 5 哩，適用日本國內及海外飯店、旅館。",
+      "start": "2026-11-12",
+      "end": "2026-12-23",
+      "deadline": "預訂",
+      "checkout": "2027-06-30",
+      "eligibility": "ANA Mileage Club 會員。每次預訂都要先從 ANA Mileage Mall 進入 Booking.com，再完成訂房。",
+      "rules": [
+        "從書籤直接開啟訂房頁、取消或未實際入住都不計哩。部分 Booking.com 自有優惠可能無法併用。",
+        "稅金及手續費等不列入計算。約在退房後 2～3 個月入帳，換算以累積哩程時的匯率為準。"
+      ],
+      "tip": "若房價和取消條件相同，合資格房費每 ¥20,000 可比 Hotels.com 多拿 100 哩。請先核對退房日。",
+      "url": "https://mileagemall.ana.co.jp/features/20261112booking"
+    },
+    {
+      "id": "amex-transit",
+      "category": "信用卡",
+      "provider": "American Express",
+      "icon": "train",
+      "title": "感應搭車抽獎",
+      "reward": "抽 2,000 點",
+      "summary": "共 10,000 個名額。使用指定 Amex 感應進出站一次即可參加，免事前登錄。",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "deadline": "搭車",
+      "eligibility": "日本 Amex 直接發行的合資格個人卡及商務卡，包括 Platinum、Gold Preferred。聯名卡、企業卡及其他發卡機構的卡片除外。",
+      "rules": [
+        "進出站須用同一卡號及相同感應方式。實體卡與手機不可交替。Suica、PASMO 儲值、QUICPay、特急券及指定席券都不能取代感應搭車。",
+        "完成一次合資格乘車後，12 月整月每筆含稅滿 ¥100 的合資格交易計 1 次抽獎機會。小額付款不能合併，年費等不計。",
+        "適用東京 Metro、都營地下鐵、京王、小田急、京急、相鐵、東急、橫濱高速，以及西武和小田急箱根指定車站。東京 Metro 中野站進站及京王臨時閘口不支援。",
+        "搭車交易須在 2027/01/15 前送達 Amex。合資格家族卡或附加卡也可觸發參加資格。"
+      ],
+      "tip": "原本就要搭車時再用。抽獎沒有保證回饋，無須為了增加次數多花錢。",
+      "url": "https://www.americanexpress.com/ja-jp/campaigns/benefits/transit-touch-offer/"
+    },
+    {
+      "id": "amex-rakuten",
+      "category": "信用卡",
+      "provider": "Amex Offers",
+      "icon": "card",
+      "title": "楽天 Travel",
+      "reward": "2% 現金回饋",
+      "summary": "先登錄，再用同一張卡於日本楽天トラベル線上付款。限前 50 萬名登錄者。",
+      "end": "2026-12-31",
+      "deadline": "消費",
+      "requirement": "須事前登錄",
+      "eligibility": "限 Amex 帳戶中顯示這項 Offer 且成功登錄的卡片。即使持有相同卡種，每個帳戶收到的優惠也可能不同。",
+      "rules": [
+        "付款前在 Amex App 或官網確認指定卡片已完成登錄。登錄前消費、改刷另一張卡或到店付款，均不應預期取得回饋。",
+        "公開頁標示上限為 300 萬日圓。上限計算方式、適用商品及交易認列日期，請以個人帳戶內的活動條款為準。"
+      ],
+      "tip": "先看含稅總價和取消條件。若原本就要線上付款，再確認帳戶是否有這項優惠。",
+      "url": "https://www.americanexpress.com/ja-jp/campaigns/amex-offers/"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>信用卡與點數快報</title>
+<meta name="description" content="日本信用卡、點數、飯店與航空哩程優惠。依截止日排序，附適用資格、注意事項與官方連結。">
+<link rel="stylesheet" href="./assets/style.css">
+<script defer src="./assets/app.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="./"><span class="mark"></span>POINTS <b>JP</b></a><a href="./archive/">歷史存檔 <span aria-hidden="true">↗</span></a></nav></header>
+<main class="wrap">
+<section class="hero">
+  <div class="copy">
+    <div class="eyebrow" id="issue">JAPAN &nbsp; / &nbsp; REWARDS</div>
+    <h1>信用卡與點數快報</h1>
+    <p id="intro"></p>
+  </div>
+  <svg class="art" viewBox="0 0 346 214" fill="none" aria-hidden="true">
+    <circle cx="190" cy="109" r="97" stroke="#649aa8" opacity=".35"/>
+    <circle cx="190" cy="109" r="79" stroke="#649aa8" opacity=".25"/>
+    <g transform="rotate(13 202 106)">
+      <rect x="125" y="40" width="168" height="105" rx="12" fill="#568af0"/>
+      <path d="M125 65H293" stroke="#203d79" stroke-width="17"/>
+      <path d="M270 91H281M270 99H281" stroke="white" opacity=".8" stroke-width="3"/>
+    </g>
+    <g transform="rotate(-12 154 123)">
+      <rect x="70" y="70" width="169" height="106" rx="12" fill="#78e2cb"/>
+      <path d="M135 176Q160 92 239 90M148 176Q170 106 239 102M162 176Q179 122 239 114M176 176Q190 135 239 126" stroke="#239d91" opacity=".55"/>
+      <rect x="89" y="96" width="29" height="21" rx="4" fill="#ffe6a9"/>
+      <path d="M99 96V117M108 96V117M89 106H99M108 106H118" stroke="#c7a360"/>
+      <path d="M90 147H109M119 147H138M148 147H167M177 147H196" stroke="#165364" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="202" cy="96" r="10" fill="#173754"/><circle cx="214" cy="96" r="10" fill="#fff" opacity=".85"/>
+    </g>
+    <path d="M18 132C-1 201 109 220 246 168Q328 137 325 76" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 6"/>
+    <path d="M316 61L298 55L300 51L317 52L323 37Q327 30 329 38L327 53L341 62L340 66L325 62L320 74L325 79L324 82L315 78L307 78L308 75L313 72Z" fill="#ffcd76"/>
+    <path d="M41 49V73M29 61H53M280 163V181M271 172H289" stroke="#ffcd76" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+</section>
+<div id="msg" role="status">載入本期優惠中…</div>
+<section id="feed" hidden>
+  <div class="controls"><div id="filters" role="group" aria-label="優惠分類"></div>
+  <label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="搜尋優惠" placeholder="搜尋平台、卡別或優惠"></label></div>
+  <div class="listhead"><h2 id="count" aria-live="polite"></h2><span>依截止日排序 ↓</span></div>
+  <div id="cards"></div>
+  <p class="note" id="note"></p>
+</section>
+<noscript>請開啟 JavaScript 以載入快報。</noscript>
+</main>
+<footer class="wrap">日期以日本時間為準。優惠資格、名額與最終回饋依各主辦單位公告及帳戶條款為準。</footer>
+</body></html>
