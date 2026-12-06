@@ -39,3 +39,8 @@
 
 ## 0.5 personalization
 - signup comparison table uses cardFilterMode=unowned. Imported eligibility mappings remain visibly unverified; accountSpecific offers must be marked and never guaranteed. PP feeSource optional for distinct fee evidence.
+
+## Production cutover — approved 2026-12-06 (overrides preview-only instructions above)
+- The existing every-other-day 10:00 JST task is authorized to automatically publish public V2 information; no per-issue confirmation. Expected first scheduled run 2026-12-08, not yet verified. No new automation. Only card-points/v2/ is writable by routine publication. V1 remains intact and read-only for rollback; do not switch back automatically.
+- Live publish-config.json is authoritative. Read configuration, registry, manifest, prior descriptor and relevant parts; use source-backed incremental updates and weekly/monthly rotation. Reuse unchanged or unchecked immutable parts with honest status and original verification dates. Do not confuse research incompleteness with structural failure. Do not copy expired items as active. Read back changed parts and descriptor before manifest-last; do not advance on structural/write/read-back failure. Report actual GitHub and public Pages outcomes separately.
+- Public publication authority is limited to anonymized information files; no applications, account linking, registrations, payments, transfers or other actions. No private holdings, personal plans, or account details in GitHub. Observe the first three scheduled runs; do not edit UI, MAP, or unrelated folders in routine runs.

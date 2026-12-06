@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "mode": "preview",
+  "mode": "production",
   "repository": "tom4318679/tom4318679.github.io",
   "branch": "main",
   "root": "card-points/v2",
@@ -22,13 +22,23 @@
     "references"
   ],
   "publication": {
-    "regularTaskEnabled": false,
+    "regularTaskEnabled": true,
     "manifestLast": true,
     "immutablePublishedParts": true,
     "sourcePolicy": "Official detailed URL preferred; explicitly distinguish unknown, expired and unchecked. Do not publish personal data.",
     "required": "All enabled section-kind pages have valid descriptor refs; unchanged or unchecked sections may reuse prior immutable parts. Research incompleteness is not a publication failure if status and checkedAt are honest. Structural/write/read-back failures block manifest.",
-    "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview.",
-    "revision": "Use a new .rN part/descriptor path for a repair; update manifest pointer only after validation. Preview revision retains prior files."
+    "failure": "Leave manifest unchanged on structural/write/read-back failure; report blocker and resume valid staged files. Never fall back to writing V1 without explicit user approval. Report Pages verification separately from GitHub publication.",
+    "revision": "Use a new .rN part/descriptor path for a repair; update manifest pointer only after validation. Retain previous files.",
+    "automaticPublication": true,
+    "migration": {
+      "approvedOn": "2026-12-06",
+      "firstExpectedRun": "2026-12-08",
+      "monitorFirstRuns": 3,
+      "legacyRoot": "card-points",
+      "legacyWritePolicy": "read-only fallback for viewing; no scheduled writes",
+      "scope": "V2 public information only; no applications, registrations, account operations or transactions",
+      "verification": "first scheduled run and public deployment not yet verified"
+    }
   },
   "cardCatalog": "cards.json",
   "personalization": {
@@ -49,8 +59,8 @@
     "eligibility": "cardIds[] explicit verified applicability; unknown excluded from owned-only filter; account-specific restrictions remain visible."
   },
   "operatingPolicy": {
-    "goal": "每次排程在單次執行中完成可核實的增量調查、JSON 發布與簡短摘要；不是窮舉全市場或完整重查所有靜態權益。",
-    "cadence": "每兩天（沿用原排程；目前不切換）",
+    "goal": "同次排程完成可核實的增量調查、V2 自動發布與私人短摘要，不等待逐期確認；不是窮舉全市場。",
+    "cadence": "每兩天 10:00 JST，沿用既有排程，自動調查與發布",
     "everyRun": {
       "sections": [
         "offers",
@@ -89,7 +99,8 @@
       "JSON 可解析，必要欄位與引用路徑正確",
       "沿用未變動資料，去除已確認重複，不重寫已發布快照",
       "讀回新增/修改資料及 descriptor，manifest 最後更新並讀回；未完成有效發布則維持原指標",
-      "公開頁檢查及簡短報告；部署未驗證不得稱成功"
+      "公開頁檢查及簡短報告；部署未驗證不得稱成功",
+      "已確認過期的活動不列入當期有效數；移除或明確標示已截止，歷史快照保留。"
     ],
     "avoid": [
       "每兩天重查整張 PP 表或全部歷史入會優惠",

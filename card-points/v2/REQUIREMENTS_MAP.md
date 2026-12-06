@@ -41,7 +41,7 @@
 | REQ-12 | 歷史快報 | manifest.json | history | prototype | Manifest 驅動期別查詢；歷史快照不因分類改版而失效。 |
 | REQ-13 | 我的信用卡 | cards.json | global | prototype | 固定可見的全站持卡入口及內嵌設定區；支援一般卡、金卡以上、別名搜尋、LocalStorage；PP 與明確 cardIds 的優惠篩選。 |
 | REQ-14 | 情報來源管理 | sources.json | sources.json | scaffold | 按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。 |
-| REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 每兩天輕量增量調查；慢變動分類輪替或事件觸發；來源確認、JSON 分檔、manifest 最後更新、短摘要。 |
+| REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 既有每兩天 10:00 JST 排程自動發布 V2，增量調查、來源確認、JSON 分檔、manifest 最後更新及私人短摘要。 |
 
 狀態：prototype=基礎程式已寫入、未完整 UAT；scaffold=框架、內容待補；planned=尚未實作；contract-only=契約初版、未正式執行。
 
@@ -105,7 +105,7 @@
 | REQ-12 | derived history | 每期唯一；讀取舊 descriptor、舊分類；正式快照不可覆寫 |
 | REQ-13 | preferences.js | 入口始終可見；選擇、清除、重載保存、PP 即時篩選；儲存失敗明示；不傳輸私人持卡。 |
 | REQ-14 | task configuration | 來源網址可定位詳細資訊；明確區分已查無變動、未查及失敗 |
-| REQ-15 | publishing contract | 單次排程可完成；未查明示並可沿用舊資料；結構或寫入失敗不切換；不設固定情報上限；正式切換需批准。 |
+| REQ-15 | publishing contract | 單次排程可完成；未查明示；結構或寫入失敗不切換；不設固定情報上限；前三期觀察。 |
 
 ## 6. TASK MAP（執行順序）
 
@@ -117,7 +117,7 @@
 | V2-07 | 共通引用、跨分類到期、持卡適用條件及來源管理 | REQ-01, REQ-02, REQ-04, REQ-09, REQ-10, REQ-13, REQ-14 | partial |
 | V2-08 | 分批建立 PP、入會歷史及官方來源；不阻擋每期增量更新 | REQ-03, REQ-05, REQ-06, REQ-07, REQ-08, REQ-11 | pending |
 | V2-09 | 最小來源/JSON/引用/發布檢查與單次排程可負荷試跑 | REQ-12, REQ-15 | pending |
-| V2-10 | 正式排程遷移（須批准） | REQ-15 | blocked-until-approval |
+| V2-10 | V2 自動發布遷移及前三期觀察 | REQ-15 | approved-migration-first-run-pending |
 
 後續任務以可以一次完成多項驗收為目標；每次調查不重寫 HTML/JS。日常發布只改有變動的 JSON 與必要索引。正式切換前確認現行排程完整指令及遷移策略（每兩天、資訊覆蓋及私人摘要不減少）。
 已發布快照不可覆寫；若需要修訂版，先完善 Reader 路徑及索引契約；不可因現有正則不支援而直接覆寫正式資料。歷史頁應依期別可用分類讀取，不因新增頁面而讓舊期失效。
@@ -129,7 +129,7 @@
 - 四項既有活動沿用未重新核實；新增分類為空框架
 - sources.json 只含待調查目標及沿用網址；非官方來源驗證完成
 - 其他優惠持卡適用性需逐項核實 cardIds；目前未填
-- 正式排程完整 prompt 尚未讀回；不可聲稱已切換
+- 正式遷移已批准；首期排程與公開頁面驗證仍待執行。
 
 ## 8. Preview 0.3 實作紀錄（優先於舊架構示意）
 - 12 頁群組導航，10 個獨立 JSON 分類、2 個衍生頁 history/expiring；原 travel JSON/descriptor 保留以供舊期相容。
@@ -159,3 +159,8 @@
 - PP 資格已有官方依據 16/24 張，細項未知保留 null；MUFG 2026/12/02 權益變更已入 benefit-changes，PP 引用。
 - 入會比較可篩選未持有卡；舊 AMEX 感應活動按原條款映射持卡（未重核），帳戶限定活動不得宣稱適用。
 - 只修補必要功能；例行 TASK 不增加工程負荷，正式排程不動。
+
+## 正式遷移決議（2026-12-06，優先於舊版預覽限制）
+- 使用者已批准 V2 自動發布；保留原每兩天 10:00 JST 的 TASK，不增設排程。首期預計 2026/12/08。
+- V2 是唯一排程寫入目標；V1 保留唯讀及回滾用途，既有歷史 JSON 不改。例行發布不需再次確認，僅公開資訊發布已授權，其他外部操作不授權。
+- 先觀察前三期；GitHub 讀回、Pages 部署及排程執行分別報告，不把預期視為實際成功。前述預覽時期紀錄為歷史，不再作為執行限制。

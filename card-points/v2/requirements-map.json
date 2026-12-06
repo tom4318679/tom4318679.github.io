@@ -3,7 +3,7 @@
   "project": "card-points/v2",
   "asOf": "2026-12-06",
   "baselineCommit": "34dab6e8fa76bd7a7074d4b94402d165c7dd5336",
-  "mode": "preview-0.3",
+  "mode": "production",
   "statusDefinitions": {
     "prototype": "基礎程式已寫入；完整 UAT 未通過",
     "scaffold": "有資料或畫面框架，內容未完整核實",
@@ -157,9 +157,9 @@
       "target": "publish-config.json",
       "current": "publish-config.json",
       "status": "contract-only",
-      "responsibility": "每兩天輕量增量調查；慢變動分類輪替或事件觸發；來源確認、JSON 分檔、manifest 最後更新、短摘要。",
+      "responsibility": "既有每兩天 10:00 JST 排程自動發布 V2，增量調查、來源確認、JSON 分檔、manifest 最後更新及私人短摘要。",
       "renderer": "publishing contract",
-      "acceptance": "單次排程可完成；未查明示並可沿用舊資料；結構或寫入失敗不切換；不設固定情報上限；正式切換需批准。"
+      "acceptance": "單次排程可完成；未查明示；結構或寫入失敗不切換；不設固定情報上限；前三期觀察。"
     }
   ],
   "modules": [
@@ -337,15 +337,15 @@
     },
     {
       "id": "V2-10",
-      "title": "正式排程遷移（須批准）",
-      "status": "blocked-until-approval",
+      "title": "V2 自動發布遷移及前三期觀察",
+      "status": "approved-migration-first-run-pending",
       "requirements": [
         "REQ-15"
       ]
     }
   ],
   "guardrails": [
-    "V1 正式網站與現行排程不動",
+    "V1 保留唯讀回滾；既有排程改為 V2 自動發布，不新增排程",
     "靜態 GitHub JSON；不新增 DB、API、伺服器或付費服務",
     "共通 Reader；頁面獨立，分類可增減；不將商業內容寫入 HTML/JS",
     "卡片 ID 永久；不公開持卡及私人旅遊資料",
@@ -365,9 +365,9 @@
     "四項既有活動沿用未重新核實；新增分類為空框架",
     "sources.json 只含待調查目標及沿用網址；非官方來源驗證完成",
     "其他優惠持卡適用性需逐項核實 cardIds；目前未填",
-    "正式排程完整 prompt 尚未讀回；不可聲稱已切換",
     "公開部署及實際瀏覽器 UAT 尚未核實；原選卡入口只在 V2 且等候載入，現改為固定可見設定區。",
-    "PP 16/24 張資格已有官方依據；其餘及部分欄位仍待核實。入會歷史待補。"
+    "PP 16/24 張資格已有官方依據；其餘及部分欄位仍待核實。入會歷史待補。",
+    "已批准正式遷移；預計 2026/12/08 首次正式排程，實際排程及 Pages 驗收仍待確認。"
   ],
   "validation": {
     "coreChecks": {
@@ -385,7 +385,7 @@
   "operatingPolicy": {
     "priority": "schedule-feasibility-and-source-quality",
     "contract": "publish-config.json#operatingPolicy",
-    "status": "approved-direction; schedule workload not yet tested"
+    "status": "migration-approved; first scheduled run pending"
   },
   "uiRevision": "0.5-personalization"
 }
