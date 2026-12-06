@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "section": "pp",
+  "title": "Priority Pass 比較",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "金卡・白金卡以上 PP 權益一覽",
+      "columns": [
+        {
+          "key": "name",
+          "label": "信用卡"
+        },
+        {
+          "key": "tierLabel",
+          "label": "卡片等級"
+        },
+        {
+          "key": "ppEligible",
+          "label": "附帶 PP",
+          "format": "yesno"
+        },
+        {
+          "key": "annualFee",
+          "label": "年費（JPY）",
+          "format": "yen"
+        },
+        {
+          "key": "visits",
+          "label": "PP 免費次數"
+        },
+        {
+          "key": "domesticDining",
+          "label": "日本餐廳",
+          "format": "yesno"
+        },
+        {
+          "key": "overseasDining",
+          "label": "海外餐廳",
+          "format": "yesno"
+        },
+        {
+          "key": "family",
+          "label": "家族卡 PP",
+          "format": "yesno"
+        },
+        {
+          "key": "guests",
+          "label": "免費同伴"
+        },
+        {
+          "key": "note",
+          "label": "備註"
+        },
+        {
+          "key": "source",
+          "label": "官方來源",
+          "format": "link"
+        },
+        {
+          "key": "checkedAt",
+          "label": "最後核實"
+        },
+        {
+          "key": "feeSource",
+          "label": "年費來源",
+          "format": "link"
+        }
+      ],
+      "rows": [
+        {
+          "id": "pp-1",
+          "name": "楽天プレミアムカード",
+          "annualFee": 11000,
+          "visits": "每年5次",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": null,
+          "guests": "0",
+          "note": "超額及同伴 US$35；2027/01/06 起 US$38。",
+          "source": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+          "cardId": "rakuten-premium",
+          "tierLabel": "其他高階卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06",
+          "feeSource": "https://www.rakuten-card.co.jp/card/rakuten-premium-card/?l-id=corp_oo_cchoice_detail_pre_pc"
+        },
+        {
+          "id": "pp-2",
+          "name": "UCプラチナカード",
+          "annualFee": 16500,
+          "visits": "每年6次",
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": true,
+          "guests": "0",
+          "note": "第7次起及同伴收費；家族卡年費 ¥3,300；餐廳待確認。",
+          "source": "https://www2.uccard.co.jp/uc/services/lounge/?company_cd=000001&webview=0",
+          "cardId": "uc-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "feeSource": "https://www2.uccard.co.jp/uc/platinum/?company_cd=000002&sc_i=shp_pc_search_MBArticle",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-3",
+          "name": "JCBゴールド ザ・プレミア",
+          "annualFee": null,
+          "visits": "本人免費",
+          "domesticDining": false,
+          "overseasDining": null,
+          "family": false,
+          "guests": "0",
+          "note": "同伴 ¥2,200；不支援數位會員證；海外餐廳本輪未核實。",
+          "source": "https://www.jcb.co.jp/premium/service/detail/priority-pass.html",
+          "cardId": "jcb-gold-premier",
+          "tierLabel": "金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-4",
+          "name": "エポスプラチナカード",
+          "annualFee": 30000,
+          "visits": "不限",
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "一般年費 ¥30,000；符合條件可減免；PP 有效期1年，需重新申請。餐廳及同伴細則待核。",
+          "source": "https://faq.eposcard.co.jp/faq/show/1767?site_domain=default",
+          "cardId": "epos-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06",
+          "feeSource": "https://faq.eposcard.co.jp/faq/show/47?site_domain=default"
+        },
+        {
+          "id": "pp-5",
+          "name": "三菱UFJカード・プラチナ・アメリカン・エキスプレス・カード",
+          "annualFee": 22000,
+          "visits": "每年10次",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": true,
+          "guests": null,
+          "note": "2026/12/02 起每位會員年10次；第11次起 US$35。",
+          "source": "https://www.cr.mufg.jp/amex/platinum/lounge_ab/index.html",
+          "cardId": "mufg-amex-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "feeSource": "https://www.cr.mufg.jp/mycard/knowledge/21011/index.html",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-6",
+          "name": "楽天ブラックカード",
+          "annualFee": 33000,
+          "visits": "本人免費",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": null,
+          "guests": "2人",
+          "note": "第3位起 US$35；2027/01/06 起 US$38。",
+          "source": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+          "cardId": "rakuten-black",
+          "tierLabel": "頂級卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06",
+          "feeSource": "https://www.rakuten-card.co.jp/card/black_card/"
+        },
+        {
+          "id": "pp-7",
+          "name": "ANAダイナースクラブカード",
+          "annualFee": null,
+          "visits": "不限（海外）",
+          "domesticDining": false,
+          "overseasDining": null,
+          "family": true,
+          "guests": "0",
+          "note": "Diners Program 海外 PP；日本僅限休息室，海外設施依清單。",
+          "source": "https://www.diners.co.jp/ja/travel/airport/lounge.html",
+          "cardId": "ana-diners",
+          "tierLabel": "其他高階卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-8",
+          "name": "JAL JCBプラチナ",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": false,
+          "guests": null,
+          "note": "JAL 官方確認主卡可免費申辦 PP；免費使用次數、餐廳及同伴條款另核。",
+          "source": "https://jalcardfaq.jal.co.jp/--68fb5e94ee330548da6f64b6",
+          "cardId": "jal-jcb-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-9",
+          "name": "三井住友カード Visa Infinite",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "官方產品頁列有 PP；免費次數、餐廳及家族卡條款待核。",
+          "source": "https://www.smbc-card.com/brand/infinite/index.html",
+          "cardId": "smbc-visa-infinite",
+          "tierLabel": "頂級卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-10",
+          "name": "アメリカン・エキスプレス・プラチナ・カード",
+          "annualFee": 165000,
+          "visits": "不限",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": true,
+          "guests": "1人",
+          "note": "第二位同伴起每人 US$35；家族卡需各自登錄。PP 不包含餐廳及 SPA。",
+          "source": "https://www.americanexpress.com/ja-jp/benefits/travel/airpoint-service/priority-pass/",
+          "cardId": "amex-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "feeSource": "https://www.americanexpress.com/ja-jp/credit-cards/compare-cards/?cardList=gold-preferred-card%2Cplatinum-card%2Cgreen-card&linknav=JP-shop-Consumer-hub-shop-Prospect-CompareCards-BestCard",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-11",
+          "name": "ダイナースクラブ プレミアムカード",
+          "annualFee": null,
+          "visits": "不限（海外）",
+          "domesticDining": false,
+          "overseasDining": null,
+          "family": true,
+          "guests": "1人",
+          "note": "Diners Program 海外 PP；日本僅限休息室，海外設施依清單。",
+          "source": "https://www.diners.co.jp/ja/travel/airport/lounge.html",
+          "cardId": "diners-premium",
+          "tierLabel": "頂級卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-amex-gold-preferred",
+          "annualFee": 39600,
+          "visits": "每年2次",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": true,
+          "guests": "0",
+          "note": "第3次起及同伴每次 US$35；家族卡亦適用。",
+          "source": "https://www.americanexpress.com/ja-jp/benefits/travel/airpoint-service/priority-pass/",
+          "cardId": "amex-gold-preferred",
+          "name": "アメリカン・エキスプレス・ゴールド・プリファード・カード",
+          "tierLabel": "金卡",
+          "ppEligible": true,
+          "feeSource": "https://www.americanexpress.com/ja-jp/credit-cards/compare-cards/?cardList=gold-preferred-card%2Cplatinum-card%2Cgreen-card&linknav=JP-shop-Consumer-hub-shop-Prospect-CompareCards-BestCard",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-epos-gold",
+          "annualFee": null,
+          "visits": "不附帶",
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "官方金卡／白金比較表確認無 PP；其他機場休息室另計。",
+          "source": "https://www.eposcard.co.jp/platinum/main.html",
+          "cardId": "epos-gold",
+          "name": "エポスゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": false,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-ana-wide-gold-master",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-wide-gold-master",
+          "name": "ANA ワイドゴールド Mastercard",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-ana-wide-gold-visa",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-wide-gold-visa",
+          "name": "ANA ワイドゴールド Visa",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-ana-jcb-wide-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-jcb-wide-gold",
+          "name": "ANA JCB ワイドゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jcb-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jcb-gold",
+          "name": "JCBゴールド",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-smbc-gold-nl",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "smbc-gold-nl",
+          "name": "三井住友カード ゴールド（NL）",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-rakuten-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "rakuten-gold",
+          "name": "楽天ゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jal-club-a-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jal-club-a-gold",
+          "name": "JAL CLUB-Aゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-mufg-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "mufg-gold",
+          "name": "三菱UFJカード ゴールド",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-smbc-platinum",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": false,
+          "overseasDining": null,
+          "family": null,
+          "guests": "0",
+          "note": "日本限機場貴賓室。同伴每人 US$35，2027/1/6 起 US$38。",
+          "source": "https://www.smbc-card.com/nyukai/platinum/brand/service/priority_pass.jsp",
+          "cardId": "smbc-platinum",
+          "name": "三井住友カード プラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-jcb-platinum",
+          "annualFee": null,
+          "visits": "本人免費",
+          "domesticDining": false,
+          "overseasDining": null,
+          "family": false,
+          "guests": "0",
+          "note": "同伴 ¥2,200；不支援數位會員證；海外餐廳本輪未核實。",
+          "source": "https://www.jcb.co.jp/premium/service/detail/priority-pass.html",
+          "cardId": "jcb-platinum",
+          "name": "JCBプラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "pp-jal-platinum-amex",
+          "annualFee": null,
+          "visits": "不限",
+          "domesticDining": false,
+          "overseasDining": false,
+          "family": true,
+          "guests": null,
+          "note": "不受 MUFG 2026/12/02 年10次限制；主卡及家族卡可申辦。",
+          "source": "https://www.cr.mufg.jp/amex/platinum/lounge_ab/index.html",
+          "cardId": "jal-platinum-amex",
+          "name": "JAL アメリカン・エキスプレス・カード プラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": true,
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "cardFilter": true
+    },
+    {
+      "type": "references",
+      "title": "PP 權益改惡與改善",
+      "select": {
+        "section": "benefit-changes",
+        "topic": "pp"
+      }
+    },
+    {
+      "type": "notes",
+      "title": "核實範圍",
+      "items": [
+        {
+          "text": "24 張卡中，15 張確認附帶 PP，1 張確認未附帶，8 張待核。— 代表尚未核實。楽天 Premium 與 Black 在日本及海外均限貴賓室。Diners Program 與一般 PP 的適用範圍有差異。"
+        }
+      ]
+    }
+  ]
+}

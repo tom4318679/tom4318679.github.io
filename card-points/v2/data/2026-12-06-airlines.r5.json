@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "section": "airlines",
+  "title": "航空與哩程",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "本期哩程與航空活動",
+      "items": [
+        {
+          "id": "ana-festa-202612",
+          "category": "哩程",
+          "provider": "ANA",
+          "title": "ANA FESTA 機場購物抽獎",
+          "reward": "1,000 人各得 500 哩",
+          "summary": "在 ANA FESTA 單筆消費滿含稅 ¥1,000，結帳時登記 ANA 會員號碼，並在活動期間用相同的 10 位號碼填表抽獎。",
+          "start": "2026-12-01",
+          "end": "2027-01-17",
+          "deadline": "購物及報名",
+          "eligibility": "ANA Mileage Club 會員。入帳時須維持適用會員資格。",
+          "rules": [
+            "門市取貨限現場付款。預付取貨、宅配、羽田 T2 PIER 內的 ISHIYA CAFÉ AIRPORT 和むぎとオリーブ，以及 ANA FESTA 營運的 Starbucks 和鳥取機場きんさい屋均不適用。",
+            "羽田 53 號登機口餐飲店請用人工櫃台。不可合併多筆消費湊足門檻。",
+            "不得與同期 ANA 集團其他活動重複中獎。預計 2027 年 2 月下旬入帳，哩程有效至 2030/2/28。"
+          ],
+          "tip": "本來就有機場購物需求時再參加。可從官方活動頁的「応募はこちら」填表。",
+          "url": "https://www.ana.co.jp/ja/jp/mycampaign/anafesta-2026-12/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "jal-amex-transfer-202612",
+          "category": "點數轉換",
+          "provider": "JAL",
+          "title": "AMEX MR 轉 JAL 哩程",
+          "reward": "加碼 10%",
+          "summary": "MR Plus 2,500 點換 1,100 哩；未加入 Plus 為 3,000 點換 1,100 哩。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "登錄及完成轉點",
+          "eligibility": "符合 AMEX MR 轉 JAL 條件的 JMB 會員。",
+          "rules": [
+            "須在期限內登錄及完成轉點；順序不限。",
+            "加碼預定 2027 年 2 月入帳。",
+            "單次轉點達 30,000 哩另有抽獎。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/amex_winter/",
+          "checkedAt": "2026-12-06",
+          "cardIds": [
+            "amex-platinum",
+            "amex-gold-preferred"
+          ],
+          "tip": "先確認有實際兌換需求及原本的轉點成本。"
+        },
+        {
+          "id": "jal-saison-transfer-202612",
+          "category": "點數轉換",
+          "provider": "JAL / Saison・UC",
+          "title": "永久不滅點數轉 JAL",
+          "reward": "加碼 20%",
+          "summary": "200 點換 600 哩，通常為 500 哩。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "登錄及轉點",
+          "eligibility": "持有可轉 JAL 的永久不滅點數及 JMB 帳戶。",
+          "rules": [
+            "須登錄；登錄與轉點順序不限。",
+            "一般哩程約 3–4 週入帳；加碼預定 2027 年 3 月底。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/credit-saison/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "ana-gourmet-202612",
+          "category": "餐飲哩程",
+          "provider": "ANA グルメマイル",
+          "title": "網路訂餐到店",
+          "reward": "3 倍哩程",
+          "summary": "透過 ANA Gourmet Mile 網路訂位並於 12 月到店，累積通常哩程的三倍。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "到店",
+          "eligibility": "ANA 會員，指定支援網路訂位的餐廳。",
+          "rules": [
+            "活動期間可多次使用；每人加碼哩程上限 2,500。",
+            "活動前已訂位、活動期間到店亦適用。"
+          ],
+          "url": "https://www.grm.ana.co.jp/campaign/mileup/2026-12",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "jal-korea-share-202612",
+          "category": "機票哩程",
+          "provider": "JAL",
+          "title": "韓國航線哩程均分",
+          "reward": "共 550,000 哩",
+          "summary": "2026 年 12 月登錄並新訂購機票，2027 年 1–3 月搭乘合資格日韓航線。",
+          "start": "2026-12-03",
+          "end": "2026-12-31",
+          "deadline": "登錄及購票",
+          "eligibility": "JMB 會員；日本與首爾、釜山、濟州間 JL 航班號的 JAL 或大韓航空共掛航班。",
+          "rules": [
+            "須於 2027/01/01–03/31 搭乘；單程可。",
+            "每人最多 5,000 哩；特典票、套裝旅行等不適用。",
+            "預計 2027 年 4 月下旬入帳。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/sel-mile/",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "範圍",
+      "items": [
+        {
+          "text": "本輪增補 ANA FESTA，其餘沿用。"
+        }
+      ]
+    }
+  ]
+}

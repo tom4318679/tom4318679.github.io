@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 6 日更新",
+      "items": [
+        {
+          "text": "新增兩項活動和一項權益變更。EPOS 指定餐廳限週一至週四，ANA FESTA 購物後還要填表。三井住友 Platinum 的 PP 同伴費將於 2027/1/6 調漲。"
+        },
+        {
+          "text": "共收錄 17 項未截止優惠，其中 2 項 Amex 活動暫時無法重核。近期先留意 12/16 截止的 Hotels.com 訂房加碼。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "offers",
+          "id": "epos-monte-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-festa-202612"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "smbc-pp-guest-20270106"
+        },
+        {
+          "section": "hotels",
+          "id": "hotels-ana"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-amex-transfer-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-saison-transfer-202612"
+        },
+        {
+          "section": "networks",
+          "id": "jcb-premium-overseas-202609"
+        },
+        {
+          "section": "payment",
+          "id": "jal-pay-fx-202612"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "rakuten-pp-paid-fee-20270106"
+        },
+        {
+          "section": "status-match",
+          "id": "hilton-status-match"
+        }
+      ]
+    }
+  ]
+}

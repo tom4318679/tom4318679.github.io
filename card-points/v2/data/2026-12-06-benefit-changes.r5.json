@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "section": "benefit-changes",
+  "title": "權益改惡與改善",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "已核實權益變更",
+      "items": [
+        {
+          "id": "smbc-pp-guest-20270106",
+          "topic": "pp",
+          "kind": "negative",
+          "title": "三井住友 Platinum 的 PP 同伴費調整",
+          "date": "2027-01-06",
+          "text": "2027/1/6 起，三井住友卡 Platinum 的 Priority Pass 同伴費由每人 US$35 調至 US$38。同行者若有自己的 PP 會員證，請先確認能否各自入場。此公告適用範圍限該卡。",
+          "url": "https://www.smbc-card.com/nyukai/platinum/brand/service/priority_pass.jsp",
+          "cardIds": [
+            "smbc-platinum"
+          ],
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "rakuten-pp-paid-fee-20270106",
+          "topic": "pp",
+          "kind": "negative",
+          "title": "楽天 PP 付費使用調漲",
+          "date": "2027-01-06",
+          "text": "楽天 Premium／Black 的 PP 付費使用由每次 US$35 調至 US$38，2027/01/06 生效；原免費權益不變。Premium 年度 5 次免費，Black 本人免費且同伴 2 人免費；超出免費權益時留意新費率。",
+          "url": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+          "cardIds": [
+            "rakuten-premium",
+            "rakuten-black"
+          ],
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "mufg-pp-limit-20261202",
+          "topic": "pp",
+          "kind": "negative",
+          "title": "MUFG 白金 AMEX 免費 PP 改為每年10次",
+          "date": "2026-12-02",
+          "text": "自 2026/12/02 起，每位會員每年免費10次，第11次起 US$35。JAL AMEX 白金不適用此次限制，仍不限免費次數。",
+          "url": "https://www.cr.mufg.jp/amex/platinum/lounge_ab/index.html",
+          "cardIds": [
+            "mufg-amex-platinum"
+          ],
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "範圍",
+      "items": [
+        {
+          "text": "本次新增三井住友 Platinum 的公告，保留楽天及 MUFG 既有紀錄。未核實的卡種不套用相同費率。"
+        }
+      ]
+    }
+  ]
+}
