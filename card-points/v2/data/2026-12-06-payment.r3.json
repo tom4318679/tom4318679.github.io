@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "section": "payment",
+  "title": "電子支付",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "支付活動",
+      "items": [
+        {
+          "id": "jal-pay-fx-202612",
+          "category": "電子支付",
+          "provider": "JAL Pay",
+          "title": "海外外幣支付",
+          "reward": "最高 3% 哩程（含原回饋）",
+          "summary": "外幣支付累計 ¥100,000 至未滿 ¥300,000 加 500 哩；達 ¥300,000 加 3,000 哩。",
+          "start": "2026-12-01",
+          "end": "2027-01-15",
+          "deadline": "登錄及消費",
+          "eligibility": "日本地區會員，須登錄；需設定購物專用或購物＋ATM 方案。",
+          "rules": [
+            "最高 3% 以 ¥300,000 消費且原回饋達 2% 為前提。",
+            "Android 海外不能使用 Google Pay，須準備實體卡。",
+            "加碼預定 2027 年 3 月底。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/jmb/jalpay/pay/campaign/2612-abroad/",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "範圍",
+      "items": [
+        {
+          "text": "本輪新增 JAL Pay；ANA Pay、Revolut、Suica 等未全面重查。"
+        }
+      ]
+    }
+  ]
+}

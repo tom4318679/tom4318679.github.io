@@ -70,6 +70,13 @@
         "name": "發卡行官方入會活動頁",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "signup-confirmed-2",
+        "name": "JCB",
+        "url": "https://www.jcb.co.jp/campaign/gold2612/index.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "networks": [
@@ -102,6 +109,13 @@
         "name": "Diners Club",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "networks-confirmed-6",
+        "name": "JCB",
+        "url": "https://www.jcb.co.jp/campaign/overseas2609/index.html?tk_id=cojp_edmp_overseas2609_2",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "hotels": [
@@ -146,6 +160,13 @@
         "name": "ANA Mileage Mall · Booking.com",
         "url": "https://mileagemall.ana.co.jp/features/20261112booking",
         "status": "imported-url"
+      },
+      {
+        "id": "hotels-confirmed-8",
+        "name": "Hilton",
+        "url": "https://www.hilton.com/en/p/hilton-sale/?cid=OH%2CWW%2CHiltonSaleMainSale%2CMULTIPR%2CheroMedia%2CHome%2CBrand-Portfolio",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "airlines": [
@@ -166,6 +187,34 @@
         "name": "航空公司及點數轉換官方網站",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "airlines-confirmed-4",
+        "name": "JAL",
+        "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/amex_winter/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "airlines-confirmed-5",
+        "name": "JAL / Saison・UC",
+        "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/credit-saison/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "airlines-confirmed-6",
+        "name": "ANA グルメマイル",
+        "url": "https://www.grm.ana.co.jp/campaign/mileup/2026-12",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "airlines-confirmed-7",
+        "name": "JAL",
+        "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/sel-mile/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "status-match": [
@@ -174,6 +223,13 @@
         "name": "航空／飯店／租車官方會籍匹配頁",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "status-match-confirmed-2",
+        "name": "Hilton 會籍挑戰",
+        "url": "https://www.hilton.com/en-gb/help-center/hilton-honors-benefits/hilton-honors-status-match-benefit/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "payment": [
@@ -200,6 +256,13 @@
         "name": "PayPay",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "payment-confirmed-5",
+        "name": "JAL Pay",
+        "url": "https://www.jal.co.jp/jp/ja/jmb/jalpay/pay/campaign/2612-abroad/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "pp": [
@@ -214,6 +277,34 @@
         "name": "Priority Pass",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "pp-confirmed-3",
+        "name": "楽天プレミアムカード",
+        "url": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-4",
+        "name": "JCBゴールド ザ・プレミア",
+        "url": "https://www.jcb.co.jp/premium/service/detail/priority-pass.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-5",
+        "name": "エポスプラチナカード",
+        "url": "https://faq.eposcard.co.jp/faq/show/1767?site_domain=default",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-6",
+        "name": "エポスゴールドカード",
+        "url": "https://www.eposcard.co.jp/platinum/main.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "benefit-changes": [
@@ -222,6 +313,13 @@
         "name": "各發卡行及卡組織官方公告",
         "url": null,
         "status": "target"
+      },
+      {
+        "id": "benefit-changes-confirmed-2",
+        "name": "楽天 PP 付費使用調漲",
+        "url": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ]
   }

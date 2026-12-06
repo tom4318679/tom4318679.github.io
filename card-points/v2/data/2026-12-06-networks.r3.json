@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "section": "networks",
+  "title": "國際卡組織",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "JCB 高階卡共通活動",
+      "items": [
+        {
+          "id": "jcb-premium-overseas-202609",
+          "category": "卡組織優惠",
+          "provider": "JCB",
+          "title": "高階卡海外指定店家",
+          "reward": "10% 現金回饋",
+          "summary": "美國本土、澳洲、加拿大、英國、法國指定實體店合計消費滿 ¥25,000；回饋上限 ¥5,000。",
+          "start": "2026-09-19",
+          "end": "2027-01-18",
+          "deadline": "消費",
+          "eligibility": "JCB 集團發行的指定高階卡主卡及家族卡；合作發卡行與部分卡片除外。",
+          "rules": [
+            "需參加登錄；指定實體店限定。",
+            "網購、電子錢包及 QR 支付不計；JCB 感應支付可。",
+            "預計 2027 年 4 月後回饋。"
+          ],
+          "url": "https://www.jcb.co.jp/campaign/overseas2609/index.html?tk_id=cojp_edmp_overseas2609_2",
+          "checkedAt": "2026-12-06",
+          "cardIds": [
+            "jcb-gold",
+            "jcb-gold-premier",
+            "jcb-platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "範圍",
+      "items": [
+        {
+          "text": "本輪確認 JCB 活動；Visa、Mastercard 搜尋未取得可完整核實的詳細活動；AMEX、Diners 共通活動未全面核實。"
+        }
+      ]
+    }
+  ]
+}

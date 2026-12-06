@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "section": "hotels",
+  "title": "飯店會員",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "住宿與訂房活動",
+      "items": [
+        {
+          "id": "hotels-ana",
+          "category": "訂房哩程",
+          "provider": "ANA Mileage Mall",
+          "icon": "hotel",
+          "title": "Hotels.com",
+          "reward": "4 倍哩程",
+          "summary": "每 ¥200 累積 4 哩，可預訂日本國內及海外住宿。",
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "deadline": "預訂",
+          "checkout": "2028-01-04",
+          "eligibility": "ANA Mileage Club 會員。每筆訂單都要重新從 ANA Mileage Mall 進入 Hotels.com，網站地區及幣別維持「日本・JPY」。",
+          "rules": [
+            "請在瀏覽器完成預訂。手機跳轉到 App 後下單、使用折扣碼或獎勵、修改訂單、取消或未入住，均無法累積。",
+            "限合資格住宿，不含機加酒、租車及團體訂房。按實付房價扣除稅費後計算。",
+            "預付訂單約在退房後 2～3 個月入帳，現場付款約需 5～6 個月。請保留確認編號。"
+          ],
+          "tip": "適合 2027 年下半年才退房的行程。訂連鎖飯店前，先比較官網房價、會員待遇與房晚累積。",
+          "url": "https://mileagemall.ana.co.jp/features/20261203hotels"
+        },
+        {
+          "id": "booking-ana",
+          "category": "訂房哩程",
+          "provider": "ANA Mileage Mall",
+          "icon": "hotel",
+          "title": "Booking.com",
+          "reward": "5 倍哩程",
+          "summary": "每 ¥200 累積 5 哩，適用日本國內及海外飯店、旅館。",
+          "start": "2026-11-12",
+          "end": "2026-12-23",
+          "deadline": "預訂",
+          "checkout": "2027-06-30",
+          "eligibility": "ANA Mileage Club 會員。每次預訂都要先從 ANA Mileage Mall 進入 Booking.com，再完成訂房。",
+          "rules": [
+            "從書籤直接開啟訂房頁、取消或未實際入住都不計哩。部分 Booking.com 自有優惠可能無法併用。",
+            "稅金及手續費等不列入計算。約在退房後 2～3 個月入帳，換算以累積哩程時的匯率為準。"
+          ],
+          "tip": "若房價和取消條件相同，合資格房費每 ¥20,000 可比 Hotels.com 多拿 100 哩。請先核對退房日。",
+          "url": "https://mileagemall.ana.co.jp/features/20261112booking"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Hilton 地區住宿促銷",
+      "items": [
+        {
+          "id": "hilton-sale-2026-us-ca",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜美國及加拿大",
+          "reward": "20%",
+          "summary": "官網列出該地區促銷及訂房期限。",
+          "end": "2026-12-22",
+          "deadline": "訂房",
+          "eligibility": "Hilton Honors 會員；參與飯店及指定房價。",
+          "rules": [
+            "實際可入住日期、取消條件及房價以地區活動條款及訂房畫面為準。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/?cid=OH%2CWW%2CHiltonSaleMainSale%2CMULTIPR%2CheroMedia%2CHome%2CBrand-Portfolio",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "hilton-sale-2026-emea",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜歐洲、中東及非洲",
+          "reward": "最高 20%",
+          "summary": "官網列出該地區促銷及訂房期限。",
+          "end": "2027-01-26",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "實際可入住日期、取消條件及房價以地區活動條款及訂房畫面為準。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/?cid=OH%2CWW%2CHiltonSaleMainSale%2CMULTIPR%2CheroMedia%2CHome%2CBrand-Portfolio",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "hilton-sale-2026-latam",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜拉丁美洲、加勒比海、法屬玻里尼西亞等",
+          "reward": "最高 30%",
+          "summary": "官網列出該地區促銷及訂房期限。",
+          "end": "2026-12-22",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "實際可入住日期、取消條件及房價以地區活動條款及訂房畫面為準。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/?cid=OH%2CWW%2CHiltonSaleMainSale%2CMULTIPR%2CheroMedia%2CHome%2CBrand-Portfolio",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "hilton-sale-2026-apac",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜亞太地區",
+          "reward": "最高 25%",
+          "summary": "官網列出該地區促銷及訂房期限。",
+          "end": "2027-01-12",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "實際可入住日期、取消條件及房價以地區活動條款及訂房畫面為準。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/?cid=OH%2CWW%2CHiltonSaleMainSale%2CMULTIPR%2CheroMedia%2CHome%2CBrand-Portfolio",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "核實範圍",
+      "items": [
+        {
+          "text": "本期新增 Hilton 官網地區優惠；原 ANA 訂房活動沿用，官方頁仍可讀取，但本輪未逐項重核全部條款。"
+        }
+      ]
+    }
+  ]
+}

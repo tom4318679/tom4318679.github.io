@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "2026/12/06 試跑",
+      "items": [
+        {
+          "text": "新增官方可核實的優惠及權益變動，沿用前版有效情報。各分類僅代表本次確認的範圍，未查不等於沒有活動。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-amex-transfer-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-saison-transfer-202612"
+        },
+        {
+          "section": "networks",
+          "id": "jcb-premium-overseas-202609"
+        },
+        {
+          "section": "payment",
+          "id": "jal-pay-fx-202612"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "rakuten-pp-paid-fee-20270106"
+        },
+        {
+          "section": "status-match",
+          "id": "hilton-status-match"
+        }
+      ]
+    }
+  ]
+}

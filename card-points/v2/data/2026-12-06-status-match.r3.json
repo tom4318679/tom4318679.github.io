@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "section": "status-match",
+  "title": "Status Match",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "Hilton 會籍挑戰",
+      "items": [
+        {
+          "id": "hilton-status-match",
+          "text": "Hilton Honors Base／Silver 且未曾參加者，可提交其他飯店會員計畫及過去 24 個月住宿證明。核准後試用 Gold 90 天；90 天內住 6 晚保 Gold，12 晚升 Diamond。每人僅一次；既有 Gold／Diamond 不適用。未確認公開截止日，資格及續期效期以申請頁為準。",
+          "url": "https://www.hilton.com/en-gb/help-center/hilton-honors-benefits/hilton-honors-status-match-benefit/",
+          "date": "2026-12-06",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}

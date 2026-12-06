@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "section": "benefit-changes",
+  "title": "權益改惡與改善",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "已核實權益變更",
+      "items": [
+        {
+          "id": "rakuten-pp-paid-fee-20270106",
+          "topic": "pp",
+          "kind": "negative",
+          "title": "楽天 PP 付費使用調漲",
+          "date": "2027-01-06",
+          "text": "楽天 Premium／Black 的 PP 付費使用由每次 US$35 調至 US$38，2027/01/06 生效；原免費權益不變。Premium 年度 5 次免費，Black 本人免費且同伴 2 人免費；超出免費權益時留意新費率。",
+          "url": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+          "cardIds": [
+            "rakuten-premium",
+            "rakuten-black"
+          ],
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "範圍",
+      "items": [
+        {
+          "text": "AMEX 官方公告部分頁面無法讀取正文，本期不據搜尋摘要填入未核實變更。"
+        }
+      ]
+    }
+  ]
+}
