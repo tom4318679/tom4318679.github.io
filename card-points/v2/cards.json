@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "tiers": {
+    "gold": "金卡",
+    "platinum": "白金卡",
+    "black": "頂級卡",
+    "premium": "其他高階卡"
+  },
+  "cards": [
+    {
+      "id": "rakuten-premium",
+      "name": "楽天プレミアムカード",
+      "tier": "premium"
+    },
+    {
+      "id": "uc-platinum",
+      "name": "UCプラチナカード",
+      "tier": "platinum"
+    },
+    {
+      "id": "jcb-gold-premier",
+      "name": "JCBゴールド ザ・プレミア",
+      "tier": "gold"
+    },
+    {
+      "id": "epos-platinum",
+      "name": "エポスプラチナカード",
+      "tier": "platinum"
+    },
+    {
+      "id": "mufg-amex-platinum",
+      "name": "三菱UFJカード・プラチナ・アメリカン・エキスプレス・カード",
+      "tier": "platinum"
+    },
+    {
+      "id": "rakuten-black",
+      "name": "楽天ブラックカード",
+      "tier": "black"
+    },
+    {
+      "id": "ana-diners",
+      "name": "ANAダイナースクラブカード",
+      "tier": "premium"
+    },
+    {
+      "id": "jal-jcb-platinum",
+      "name": "JAL JCBプラチナ",
+      "tier": "platinum"
+    },
+    {
+      "id": "smbc-visa-infinite",
+      "name": "三井住友カード Visa Infinite",
+      "tier": "black"
+    },
+    {
+      "id": "amex-platinum",
+      "name": "アメリカン・エキスプレス・プラチナ・カード",
+      "tier": "platinum"
+    },
+    {
+      "id": "diners-premium",
+      "name": "ダイナースクラブ プレミアムカード",
+      "tier": "black"
+    },
+    {
+      "id": "amex-gold-preferred",
+      "name": "アメリカン・エキスプレス・ゴールド・プリファード・カード",
+      "tier": "gold"
+    },
+    {
+      "id": "epos-gold",
+      "name": "エポスゴールドカード",
+      "tier": "gold"
+    },
+    {
+      "id": "ana-wide-gold-master",
+      "name": "ANA ワイドゴールド Mastercard",
+      "tier": "gold"
+    },
+    {
+      "id": "ana-wide-gold-visa",
+      "name": "ANA ワイドゴールド Visa",
+      "tier": "gold"
+    },
+    {
+      "id": "ana-jcb-wide-gold",
+      "name": "ANA JCB ワイドゴールドカード",
+      "tier": "gold"
+    },
+    {
+      "id": "jcb-gold",
+      "name": "JCBゴールド",
+      "tier": "gold"
+    },
+    {
+      "id": "smbc-gold-nl",
+      "name": "三井住友カード ゴールド（NL）",
+      "tier": "gold"
+    },
+    {
+      "id": "rakuten-gold",
+      "name": "楽天ゴールドカード",
+      "tier": "gold"
+    },
+    {
+      "id": "jal-club-a-gold",
+      "name": "JAL CLUB-Aゴールドカード",
+      "tier": "gold"
+    },
+    {
+      "id": "mufg-gold",
+      "name": "三菱UFJカード ゴールド",
+      "tier": "gold"
+    },
+    {
+      "id": "smbc-platinum",
+      "name": "三井住友カード プラチナ",
+      "tier": "platinum"
+    },
+    {
+      "id": "jcb-platinum",
+      "name": "JCBプラチナ",
+      "tier": "platinum"
+    },
+    {
+      "id": "jal-platinum-amex",
+      "name": "JAL アメリカン・エキスプレス・カード プラチナ",
+      "tier": "platinum"
+    }
+  ]
+}

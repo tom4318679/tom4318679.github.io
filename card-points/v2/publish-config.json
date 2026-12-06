@@ -27,5 +27,13 @@
     "sourcePolicy": "Official detailed URL preferred; explicitly distinguish unknown, expired and unchecked. Do not publish personal data.",
     "required": "All enabled registry IDs have descriptor entries with valid section data. Reuse prior immutable part references if unchanged or unchecked, preserving status and original verification timestamp.",
     "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview."
+  },
+  "cardCatalog": "cards.json",
+  "personalization": {
+    "storage": "localStorage",
+    "key": "points-jp:v2:owned-card-ids:v1",
+    "publicData": "stable public card IDs only; never persist individual ownership in GitHub",
+    "tableContract": "cardFilter:true; rows.cardId references cards.json; tierLabel retained for historical fallback; ppEligible true/false/null",
+    "future": "Offer and change records may add cardIds[] for opt-in matching; unknown coverage must not be inferred."
   }
 }

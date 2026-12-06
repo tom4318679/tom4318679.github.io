@@ -5,11 +5,20 @@
   "blocks": [
     {
       "type": "table",
-      "title": "信用卡權益一覽",
+      "title": "金卡・白金卡以上 PP 權益一覽",
       "columns": [
         {
           "key": "name",
           "label": "信用卡"
+        },
+        {
+          "key": "tierLabel",
+          "label": "卡片等級"
+        },
+        {
+          "key": "ppEligible",
+          "label": "附帶 PP",
+          "format": "yesno"
         },
         {
           "key": "annualFee",
@@ -59,7 +68,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "rakuten-premium",
+          "tierLabel": "其他高階卡",
+          "ppEligible": null
         },
         {
           "id": "pp-2",
@@ -71,7 +83,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "uc-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-3",
@@ -83,7 +98,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "jcb-gold-premier",
+          "tierLabel": "金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-4",
@@ -95,7 +113,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "epos-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-5",
@@ -107,7 +128,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "mufg-amex-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-6",
@@ -119,7 +143,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "rakuten-black",
+          "tierLabel": "頂級卡",
+          "ppEligible": null
         },
         {
           "id": "pp-7",
@@ -131,7 +158,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "ana-diners",
+          "tierLabel": "其他高階卡",
+          "ppEligible": null
         },
         {
           "id": "pp-8",
@@ -143,7 +173,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "jal-jcb-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-9",
@@ -155,7 +188,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "smbc-visa-infinite",
+          "tierLabel": "頂級卡",
+          "ppEligible": null
         },
         {
           "id": "pp-10",
@@ -167,7 +203,10 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "amex-platinum",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         },
         {
           "id": "pp-11",
@@ -179,9 +218,208 @@
           "family": null,
           "guests": null,
           "note": "待官方核實",
-          "source": null
+          "source": null,
+          "cardId": "diners-premium",
+          "tierLabel": "頂級卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-amex-gold-preferred",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "amex-gold-preferred",
+          "name": "アメリカン・エキスプレス・ゴールド・プリファード・カード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-epos-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "epos-gold",
+          "name": "エポスゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-ana-wide-gold-master",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-wide-gold-master",
+          "name": "ANA ワイドゴールド Mastercard",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-ana-wide-gold-visa",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-wide-gold-visa",
+          "name": "ANA ワイドゴールド Visa",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-ana-jcb-wide-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "ana-jcb-wide-gold",
+          "name": "ANA JCB ワイドゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jcb-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jcb-gold",
+          "name": "JCBゴールド",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-smbc-gold-nl",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "smbc-gold-nl",
+          "name": "三井住友カード ゴールド（NL）",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-rakuten-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "rakuten-gold",
+          "name": "楽天ゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jal-club-a-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jal-club-a-gold",
+          "name": "JAL CLUB-Aゴールドカード",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-mufg-gold",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "mufg-gold",
+          "name": "三菱UFJカード ゴールド",
+          "tierLabel": "金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-smbc-platinum",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "smbc-platinum",
+          "name": "三井住友カード プラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jcb-platinum",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jcb-platinum",
+          "name": "JCBプラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": null
+        },
+        {
+          "id": "pp-jal-platinum-amex",
+          "annualFee": null,
+          "visits": null,
+          "domesticDining": null,
+          "overseasDining": null,
+          "family": null,
+          "guests": null,
+          "note": "待官方核實",
+          "source": null,
+          "cardId": "jal-platinum-amex",
+          "name": "JAL アメリカン・エキスプレス・カード プラチナ",
+          "tierLabel": "白金卡",
+          "ppEligible": null
         }
-      ]
+      ],
+      "cardFilter": true
     },
     {
       "type": "notes",
