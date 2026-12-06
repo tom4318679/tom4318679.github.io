@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "section": "signup",
+  "title": "入會優惠比較",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "入會優惠觀測",
+      "columns": [
+        {
+          "key": "name",
+          "label": "卡片"
+        },
+        {
+          "key": "current",
+          "label": "目前優惠"
+        },
+        {
+          "key": "max1y",
+          "label": "近一年已確認最高"
+        },
+        {
+          "key": "max2y",
+          "label": "近兩年已確認最高"
+        },
+        {
+          "key": "requirement",
+          "label": "消費門檻"
+        },
+        {
+          "key": "source",
+          "label": "官方來源",
+          "format": "link"
+        }
+      ],
+      "rows": [
+        {
+          "id": "jcb-gold",
+          "cardId": "jcb-gold",
+          "name": "JCB Gold",
+          "current": "最高 ¥40,000 等值 J-POINT",
+          "max1y": null,
+          "max2y": null,
+          "requirement": "70萬／150萬日圓兩階段；入會至 2027/01/14",
+          "source": "https://www.jcb.co.jp/campaign/gold2612/index.html",
+          "checkedAt": "2026-12-06"
+        }
+      ],
+      "cardFilter": true,
+      "cardFilterMode": "unowned"
+    },
+    {
+      "type": "notes",
+      "title": "比較規則",
+      "items": [
+        {
+          "text": "點數種類、年費、申辦資格與消費門檻不同時不可直接比較。歷史缺漏標記為未確認。"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "本期入會活動",
+      "items": [
+        {
+          "id": "jcb-gold-202612-signup",
+          "category": "入會優惠",
+          "provider": "JCB",
+          "title": "JCB Gold 新入會",
+          "reward": "最高 ¥40,000 等值 J-POINT",
+          "summary": "入會後第二個月後的 15 日前合資格消費 ¥700,000 得 ¥20,000 等值；入會月起計第六個月後的 15 日前累計 ¥1,500,000 再得 ¥20,000 等值。",
+          "start": "2026-12-03",
+          "end": "2027-01-14",
+          "deadline": "入會",
+          "eligibility": "JCB 直接發行 Gold；現持卡或過去一年持有者原則不適用；指定升級例外。",
+          "rules": [
+            "兩階段均須按期限登入 MyJCB App 並登錄；可只參加第二階段。",
+            "年費、電子錢包儲值、禮品卡及信用卡積立等不計。"
+          ],
+          "url": "https://www.jcb.co.jp/campaign/gold2612/index.html",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    }
+  ]
+}

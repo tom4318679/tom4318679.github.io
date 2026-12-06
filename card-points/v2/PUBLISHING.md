@@ -36,3 +36,6 @@
 
 ## Card selector UI 0.4
 - Persistent inline settings panel and header entry; stable localStorage key unchanged. Public catalog can include standard cards without adding them to PP table. Keep alias search and IDs stable. No daily task UI changes.
+
+## 0.5 personalization
+- signup comparison table uses cardFilterMode=unowned. Imported eligibility mappings remain visibly unverified; accountSpecific offers must be marked and never guaranteed. PP feeSource optional for distinct fee evidence.

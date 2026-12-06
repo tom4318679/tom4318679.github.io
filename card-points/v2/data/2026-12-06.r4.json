@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-06-overview.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "offers": {
+      "path": "data/2026-12-06-offers.r4.json",
+      "status": "not-checked"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.r4.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "pp": {
+      "path": "data/2026-12-06-pp.r4.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "payment": {
+      "path": "data/2026-12-06-payment.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "hotels": {
+      "path": "data/2026-12-06-hotels.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "networks": {
+      "path": "data/2026-12-06-networks.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "airlines": {
+      "path": "data/2026-12-06-airlines.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "status-match": {
+      "path": "data/2026-12-06-status-match.r3.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-06-benefit-changes.r4.json",
+      "status": "verified",
+      "checkedAt": "2026-12-06"
+    }
+  },
+  "coverage": {
+    "mode": "trial",
+    "note": "各 verified 分類僅核實本次列出項目，不代表全市場；PP 16/24 張資格有官方依據，細項仍有缺漏。offers 沿用，卡片映射據原已登錄資格，未重新核實。",
+    "sourceFailures": [
+      "AMEX 部分活動及權益公告正文無法讀取",
+      "Visa 詳細頁無可讀正文",
+      "Mastercard 未取得合適詳細來源"
+    ]
+  }
+}

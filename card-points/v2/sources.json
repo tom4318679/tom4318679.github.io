@@ -305,6 +305,97 @@
         "url": "https://www.eposcard.co.jp/platinum/main.html",
         "status": "verified",
         "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-7",
+        "name": "楽天プレミアムカード",
+        "url": "https://www.rakuten-card.co.jp/card/rakuten-premium-card/?l-id=corp_oo_cchoice_detail_pre_pc",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-8",
+        "name": "UCプラチナカード",
+        "url": "https://www2.uccard.co.jp/uc/services/lounge/?company_cd=000001&webview=0",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-9",
+        "name": "UCプラチナカード",
+        "url": "https://www2.uccard.co.jp/uc/platinum/?company_cd=000002&sc_i=shp_pc_search_MBArticle",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-10",
+        "name": "エポスプラチナカード",
+        "url": "https://faq.eposcard.co.jp/faq/show/47?site_domain=default",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-11",
+        "name": "三菱UFJカード・プラチナ・アメリカン・エキスプレス・カード",
+        "url": "https://www.cr.mufg.jp/amex/platinum/lounge_ab/index.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-12",
+        "name": "三菱UFJカード・プラチナ・アメリカン・エキスプレス・カード",
+        "url": "https://www.cr.mufg.jp/mycard/knowledge/21011/index.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-13",
+        "name": "楽天ブラックカード",
+        "url": "https://www.rakuten-card.co.jp/card/black_card/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-14",
+        "name": "ANAダイナースクラブカード",
+        "url": "https://www.diners.co.jp/ja/travel/airport/lounge.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-15",
+        "name": "JAL JCBプラチナ",
+        "url": "https://jalcardfaq.jal.co.jp/--68fb5e94ee330548da6f64b6",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-16",
+        "name": "三井住友カード Visa Infinite",
+        "url": "https://www.smbc-card.com/brand/infinite/index.html",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-17",
+        "name": "アメリカン・エキスプレス・プラチナ・カード",
+        "url": "https://www.americanexpress.com/ja-jp/benefits/travel/airpoint-service/priority-pass/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-18",
+        "name": "アメリカン・エキスプレス・プラチナ・カード",
+        "url": "https://www.americanexpress.com/ja-jp/credit-cards/compare-cards/?cardList=gold-preferred-card%2Cplatinum-card%2Cgreen-card&linknav=JP-shop-Consumer-hub-shop-Prospect-CompareCards-BestCard",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "pp-confirmed-19",
+        "name": "三井住友カード プラチナ",
+        "url": "https://www.smbc-card.com/nyukai/platinum/brand/service/priority_pass.jsp",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
       }
     ],
     "benefit-changes": [
@@ -318,6 +409,13 @@
         "id": "benefit-changes-confirmed-2",
         "name": "楽天 PP 付費使用調漲",
         "url": "https://www.rakuten-card.co.jp/overseas/privilege/lounge/overseas/",
+        "status": "verified",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "benefit-changes-confirmed-3",
+        "name": "MUFG 白金 AMEX 免費 PP 改為每年10次",
+        "url": "https://www.cr.mufg.jp/amex/platinum/lounge_ab/index.html",
         "status": "verified",
         "checkedAt": "2026-12-06"
       }

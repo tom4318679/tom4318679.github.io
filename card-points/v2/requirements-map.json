@@ -137,7 +137,7 @@
       "target": "cards.json",
       "current": "global",
       "status": "prototype",
-      "responsibility": "固定可見的全站持卡入口及內嵌設定區；支援一般卡、金卡以上、別名搜尋、LocalStorage；PP 與明確 cardIds 的優惠篩選。",
+      "responsibility": "固定持卡設定、PP 持有篩選、入會比較未持有篩選、優惠明確 cardIds 關聯；帳戶限定另示。",
       "renderer": "preferences.js",
       "acceptance": "入口始終可見；選擇、清除、重載保存、PP 即時篩選；儲存失敗明示；不傳輸私人持卡。"
     },
@@ -362,12 +362,12 @@
     "公開瀏覽器驗收、PP 與入會歷史研究"
   ],
   "knownLimitations": [
-    "PP 24 張皆未核實；入會歷史未填",
     "四項既有活動沿用未重新核實；新增分類為空框架",
     "sources.json 只含待調查目標及沿用網址；非官方來源驗證完成",
     "其他優惠持卡適用性需逐項核實 cardIds；目前未填",
     "正式排程完整 prompt 尚未讀回；不可聲稱已切換",
-    "公開部署及實際瀏覽器 UAT 尚未核實；原選卡入口只在 V2 且等候載入，現改為固定可見設定區。"
+    "公開部署及實際瀏覽器 UAT 尚未核實；原選卡入口只在 V2 且等候載入，現改為固定可見設定區。",
+    "PP 16/24 張資格已有官方依據；其餘及部分欄位仍待核實。入會歷史待補。"
   ],
   "validation": {
     "coreChecks": {
@@ -387,5 +387,5 @@
     "contract": "publish-config.json#operatingPolicy",
     "status": "approved-direction; schedule workload not yet tested"
   },
-  "uiRevision": "0.4-card-settings"
+  "uiRevision": "0.5-personalization"
 }
