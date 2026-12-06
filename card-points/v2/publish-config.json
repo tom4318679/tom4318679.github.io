@@ -26,7 +26,7 @@
     "manifestLast": true,
     "immutablePublishedParts": true,
     "sourcePolicy": "Official detailed URL preferred; explicitly distinguish unknown, expired and unchecked. Do not publish personal data.",
-    "required": "All enabled section-kind registry IDs have valid descriptor refs; derived pages need no section. Historical descriptors may lack later categories. Reuse immutable unchanged/unchecked parts with explicit status.",
+    "required": "All enabled section-kind pages have valid descriptor refs; unchanged or unchecked sections may reuse prior immutable parts. Research incompleteness is not a publication failure if status and checkedAt are honest. Structural/write/read-back failures block manifest.",
     "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview.",
     "revision": "Use a new .rN part/descriptor path for a repair; update manifest pointer only after validation. Preview revision retains prior files."
   },
@@ -46,5 +46,56 @@
     "explicit": "references.refs[{section,id}]",
     "selector": "references.select{section,topic?}; only ID-bearing notes",
     "eligibility": "cardIds[] explicit verified applicability; unknown excluded from owned-only filter; account-specific restrictions remain visible."
+  },
+  "operatingPolicy": {
+    "goal": "每次排程在單次執行中完成可核實的增量調查、JSON 發布與簡短摘要；不是窮舉全市場或完整重查所有靜態權益。",
+    "cadence": "每兩天（沿用原排程；目前不切換）",
+    "everyRun": {
+      "sections": [
+        "offers",
+        "networks",
+        "hotels",
+        "airlines",
+        "status-match",
+        "benefit-changes"
+      ],
+      "method": "優先官方新公告、活動列表、重大權益改惡、即將到期活動及已知重要來源；只新增或修改有證據的項目。此為輕量掃描範圍，不強制逐一重查所有品牌。"
+    },
+    "periodic": [
+      {
+        "sections": [
+          "signup",
+          "payment"
+        ],
+        "target": "每週輪替深入檢查；重大新消息立即更新"
+      },
+      {
+        "sections": [
+          "pp"
+        ],
+        "target": "每月輪替核對表格；有權益變動立即更新"
+      }
+    ],
+    "derived": [
+      "expiring",
+      "history"
+    ],
+    "bootstrap": "初始 PP 全表、入會歷史與官方來源清單分批建立，不作為每期發布的前置條件。歷史資料不足標明已確認範圍。",
+    "budget": "優先高價值情報及官方證據，提早保留寫入、讀回、manifest 和部署檢查資源；若調查範圍無法完成，先發布已核實變動，未查分類沿用原資料及 checkedAt，status=not-checked。不可假稱已查無變動。無固定情報項數上限。",
+    "minimumEvidence": "活動或權益名稱、主要回饋/變化、適用資格、有效期限或生效日（未知明示）、可直接定位資訊的官方 URL 優先；官方不足才用可信來源並標示。未能核實不新增為確認情報。",
+    "minimumValidation": [
+      "確認新增或修改項目的來源、條件及日期",
+      "JSON 可解析，必要欄位與引用路徑正確",
+      "沿用未變動資料，去除已確認重複，不重寫已發布快照",
+      "讀回新增/修改資料及 descriptor，manifest 最後更新並讀回；未完成有效發布則維持原指標",
+      "公開頁檢查及簡短報告；部署未驗證不得稱成功"
+    ],
+    "avoid": [
+      "每兩天重查整張 PP 表或全部歷史入會優惠",
+      "每期重寫 HTML、JS、CSS、MAP 或大量相同 JSON",
+      "強制完整卡片適用性推導、複雜規則引擎、資料庫或付費服務",
+      "為低價值工程檢查消耗情報調查及發布資源"
+    ],
+    "taskOutput": "新增、重大改惡/改善、即將截止及未查範圍；短摘要附網站連結。"
   }
 }

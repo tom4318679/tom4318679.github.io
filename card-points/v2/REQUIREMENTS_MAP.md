@@ -41,7 +41,7 @@
 | REQ-12 | 歷史快報 | manifest.json | history | prototype | Manifest 驅動期別查詢；歷史快照不因分類改版而失效。 |
 | REQ-13 | 我的信用卡 | cards.json | global | prototype | 本機持卡選擇、PP 篩選及明確 cardIds[] 優惠篩選；其他適用條件尚待核實及接入。 |
 | REQ-14 | 情報來源管理 | sources.json | sources.json | scaffold | 按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。 |
-| REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 每兩天調查、沿用有效活動、分檔寫入、驗證、manifest 最後更新、失敗續跑、公開驗證及私人摘要。 |
+| REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 每兩天輕量增量調查；慢變動分類輪替或事件觸發；來源確認、JSON 分檔、manifest 最後更新、短摘要。 |
 
 狀態：prototype=基礎程式已寫入、未完整 UAT；scaffold=框架、內容待補；planned=尚未實作；contract-only=契約初版、未正式執行。
 
@@ -105,7 +105,7 @@
 | REQ-12 | derived history | 每期唯一；讀取舊 descriptor、舊分類；正式快照不可覆寫 |
 | REQ-13 | preferences.js | LocalStorage 持久化、清除、儲存失敗降級；公開 JSON 不存個人持卡 |
 | REQ-14 | task configuration | 來源網址可定位詳細資訊；明確區分已查無變動、未查及失敗 |
-| REQ-15 | publishing contract | 同日重跑不重複；部分失敗不切換；無固定資訊上限；正式切換需批准 |
+| REQ-15 | publishing contract | 單次排程可完成；未查明示並可沿用舊資料；結構或寫入失敗不切換；不設固定情報上限；正式切換需批准。 |
 
 ## 6. TASK MAP（執行順序）
 
@@ -115,8 +115,8 @@
 | V2-05 | 公開網頁及 LocalStorage 驗收 | REQ-11, REQ-12, REQ-13 | pending |
 | V2-06 | 按完整需求恢復 Registry 分類及 travel 歷史相容 | REQ-04, REQ-05, REQ-06, REQ-07, REQ-09 | implemented-awaiting-uat |
 | V2-07 | 共通引用、跨分類到期、持卡適用條件及來源管理 | REQ-01, REQ-02, REQ-04, REQ-09, REQ-10, REQ-13, REQ-14 | partial |
-| V2-08 | PP 全表、入會歷史及各分類正式資料調查 | REQ-03, REQ-05, REQ-06, REQ-07, REQ-08, REQ-11 | pending |
-| V2-09 | 驗證工具、重跑、中斷恢復及部署回歸 | REQ-12, REQ-15 | pending |
+| V2-08 | 分批建立 PP、入會歷史及官方來源；不阻擋每期增量更新 | REQ-03, REQ-05, REQ-06, REQ-07, REQ-08, REQ-11 | pending |
+| V2-09 | 最小來源/JSON/引用/發布檢查與單次排程可負荷試跑 | REQ-12, REQ-15 | pending |
 | V2-10 | 正式排程遷移（須批准） | REQ-15 | blocked-until-approval |
 
 後續任務以可以一次完成多項驗收為目標；每次調查不重寫 HTML/JS。日常發布只改有變動的 JSON 與必要索引。正式切換前確認現行排程完整指令及遷移策略（每兩天、資訊覆蓋及私人摘要不減少）。
@@ -135,3 +135,17 @@
 - 12 頁群組導航，10 個獨立 JSON 分類、2 個衍生頁 history/expiring；原 travel JSON/descriptor 保留以供舊期相容。
 - 修訂檔 `.rN.json`、canonical 引用、共通索引、到期判斷、明確 cardIds 篩選已建立；來源註冊表為待核實初版。
 - 純函式檢查：revision=PASS, date=PASS, navigation=PASS, uniqueOffers=PASS, references=PASS, expiry=PASS, unknownEligibility=PASS, explicitEligibility=PASS。實際瀏覽器及正式排程未驗收。
+
+## 9. 營運優先方針（2026-12-06，優先於先前過度完整的規劃）
+
+本網站本質是資訊收集與呈現，不是金融交易系統。現行架構足夠，先停止增加不必要的工程複雜度。以 `publish-config.json#operatingPolicy` 為執行契約。
+
+| 調查項目 | 頻率與責任 |
+|---|---|
+| 信用卡、國際卡組織、飯店、航空、Status Match、權益變動 | 每兩天輕量掃描主要官方新公告及活動，不強制全品牌窮舉 |
+| 入會優惠、電子支付 | 每週輪替深入檢查，有重要新消息即更新 |
+| PP 比較總表 | 每月輪替核對，有權益改惡或改善即更新 |
+| 初始完整資料與歷史 | 分批補建，不作為例行發布的前置條件 |
+| 即將截止、歷史 | Reader 衍生，不重複生成 |
+
+最低驗收：來源、日期與條件、JSON、引用、讀回及 manifest 最後更新。未查分類沿用舊資料與原核實日期並標示未查，並非發布失敗；結構、寫入或讀回失敗才阻止切換。無固定情報項目上限，但預留發布資源，避免為低價值工程工作而中斷整期。網站與 MAP 只在功能變動時更新。先試跑完整流程，再決定是否需要額外工程。

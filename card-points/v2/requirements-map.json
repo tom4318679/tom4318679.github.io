@@ -157,9 +157,9 @@
       "target": "publish-config.json",
       "current": "publish-config.json",
       "status": "contract-only",
-      "responsibility": "每兩天調查、沿用有效活動、分檔寫入、驗證、manifest 最後更新、失敗續跑、公開驗證及私人摘要。",
+      "responsibility": "每兩天輕量增量調查；慢變動分類輪替或事件觸發；來源確認、JSON 分檔、manifest 最後更新、短摘要。",
       "renderer": "publishing contract",
-      "acceptance": "同日重跑不重複；部分失敗不切換；無固定資訊上限；正式切換需批准"
+      "acceptance": "單次排程可完成；未查明示並可沿用舊資料；結構或寫入失敗不切換；不設固定情報上限；正式切換需批准。"
     }
   ],
   "modules": [
@@ -315,7 +315,7 @@
     },
     {
       "id": "V2-08",
-      "title": "PP 全表、入會歷史及各分類正式資料調查",
+      "title": "分批建立 PP、入會歷史及官方來源；不阻擋每期增量更新",
       "status": "pending",
       "requirements": [
         "REQ-03",
@@ -328,7 +328,7 @@
     },
     {
       "id": "V2-09",
-      "title": "驗證工具、重跑、中斷恢復及部署回歸",
+      "title": "最小來源/JSON/引用/發布檢查與單次排程可負荷試跑",
       "status": "pending",
       "requirements": [
         "REQ-12",
@@ -352,7 +352,8 @@
     "正式期別不可覆寫；manifest last；允許引用舊資料並明確標示狀態",
     "不以節省成本為由刪除有價值的情報；每項優先官方詳細 URL",
     "跨分類使用權威來源及引用，不複製資料",
-    "每次功能變更同步 MAP、publish-config（若契約改動）、PUBLISHING（若流程改動）及驗收證據"
+    "每次功能變更同步 MAP、publish-config（若契約改動）、PUBLISHING（若流程改動）及驗收證據",
+    "排程可負荷優先；靜態權益按變動及輪替檢查，未查沿用並明示；不要求每次全面重查或完整重建歷史。"
   ],
   "proposedNotImplemented": [
     "完整 network/issuer metadata 與實際資格規則",
@@ -380,5 +381,10 @@
       "explicitEligibility": true
     },
     "scope": "Pure core functions executed before GitHub write; browser and network source checks pending."
+  },
+  "operatingPolicy": {
+    "priority": "schedule-feasibility-and-source-quality",
+    "contract": "publish-config.json#operatingPolicy",
+    "status": "approved-direction; schedule workload not yet tested"
   }
 }
