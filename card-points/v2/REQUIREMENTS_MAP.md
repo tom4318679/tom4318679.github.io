@@ -1,6 +1,6 @@
 # 信用卡與點數情報中心 V2 — 需求與模組 MAP
 
-更新：2026-12-06（JST）｜基準：Preview 0.2，`ed751f30d3cb0b83e42d7a2c311aa84f12a6618f`
+更新：2026-12-06（JST）｜基準：Preview 0.3（父提交 34dab6e），`ed751f30d3cb0b83e42d7a2c311aa84f12a6618f`
 機器可讀索引：`requirements-map.json`。發布執行契約：`publish-config.json`；操作手冊：`PUBLISHING.md`。
 本 MAP 是設計／交接索引，不是 Reader 的 runtime 設定；實際啟用頁面以 `pages.json` 為準。
 正式入口 `card-points/` 與每兩天既有排程仍維持原狀；V2 在 `card-points/v2/` 隔離預覽。
@@ -30,17 +30,17 @@
 | REQ-01 | 本期重點 | overview | overview | prototype | 摘要本期高價值新增及變動，引用原始情報 ID；不複製優惠條款。 |
 | REQ-02 | 信用卡優惠 | offers | offers | prototype | 發卡行及個別卡片活動；記錄資格、期限、回饋、官方活動網址。 |
 | REQ-03 | 新卡入會考察 | signup | signup | scaffold | 目前入會獎勵及近一年、近兩年已確認最高；年費、消費門檻、期限、渠道、點數種類及歷史證據。 |
-| REQ-04 | 國際卡組織 | networks | — | planned | Visa、Mastercard、JCB、AMEX、Diners Club 跨發卡行活動；區分卡組織共通與發卡行專屬。 |
-| REQ-05 | 飯店會員 | hotels | travel | planned | 住宿加碼、免費住宿、會員資格、促銷、訂房平台活動。 |
-| REQ-06 | 航空與哩程 | airlines | travel | planned | 特典票、燃油費、轉點、機票促銷、哩程累積。 |
-| REQ-07 | Status Match | status-match | — | planned | 航空、飯店、租車會籍匹配及挑戰。 |
+| REQ-04 | 國際卡組織 | networks | networks | scaffold | Visa、Mastercard、JCB、AMEX、Diners Club 跨發卡行活動；區分卡組織共通與發卡行專屬。 |
+| REQ-05 | 飯店會員 | hotels | hotels | scaffold | 住宿加碼、免費住宿、會員資格、促銷、訂房平台活動。 |
+| REQ-06 | 航空與哩程 | airlines | airlines | scaffold | 特典票、燃油費、轉點、機票促銷、哩程累積。 |
+| REQ-07 | Status Match | status-match | status-match | scaffold | 航空、飯店、租車會籍匹配及挑戰。 |
 | REQ-08 | 電子支付 | payment | payment | scaffold | ANA Pay、Revolut、Suica 等儲值、支付回饋及重疊限制；其他支付產品可擴充。 |
-| REQ-09 | 權益改惡與改善 | benefit-changes | — | planned | PP、年費、保險、回饋排除及轉點比例等前後變化。 |
-| REQ-10 | 即將截止 | derived:expiring | — | planned | 跨分類由 Reader 依 JST 計算未來 14 天內（含當日）截止的重要活動。 |
+| REQ-09 | 權益改惡與改善 | benefit-changes | benefit-changes | scaffold | PP、年費、保險、回饋排除及轉點比例等前後變化。 |
+| REQ-10 | 即將截止 | derived:expiring | expiring | prototype | 跨分類由 Reader 依 JST 計算未來 14 天內（含當日）截止的重要活動。 |
 | REQ-11 | Priority Pass 比較 | pp | pp | scaffold | 金卡、白金、頂級及其他高階卡；年費、PP 資格、免費次數、日本/海外餐廳、家族卡、免費同伴及備註；文字改惡/改善。 |
 | REQ-12 | 歷史快報 | manifest.json | history | prototype | Manifest 驅動期別查詢；歷史快照不因分類改版而失效。 |
-| REQ-13 | 我的信用卡 | cards.json | global | prototype | 共通卡片選擇器、搜尋、等級及持有篩選；目前只連動 PP；其他頁面待接入。 |
-| REQ-14 | 情報來源管理 | sources.json | — | planned | 按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。 |
+| REQ-13 | 我的信用卡 | cards.json | global | prototype | 本機持卡選擇、PP 篩選及明確 cardIds[] 優惠篩選；其他適用條件尚待核實及接入。 |
+| REQ-14 | 情報來源管理 | sources.json | sources.json | scaffold | 按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。 |
 | REQ-15 | TASK 發布及恢復 | publish-config.json | publish-config.json | contract-only | 每兩天調查、沿用有效活動、分檔寫入、驗證、manifest 最後更新、失敗續跑、公開驗證及私人摘要。 |
 
 狀態：prototype=基礎程式已寫入、未完整 UAT；scaffold=框架、內容待補；planned=尚未實作；contract-only=契約初版、未正式執行。
@@ -50,7 +50,7 @@
 | ID | 路徑/模組（相對 V2） | 狀態 | 責任 | 邊界 |
 |---|---|---|---|---|
 | MOD-01 | `index.html` | existing | 固定 HTML shell、全站入口、導航容器、我的信用卡入口 | 不承載每日內容 |
-| MOD-02 | `assets/app.js` | existing | 目前合併 Reader、導航、渲染器與歷史頁 | 保持無卡種或優惠硬編碼；未來依責任拆分 |
+| MOD-02 | `assets/app.js` | existing | Reader、群組導航、渲染、跨分類讀取與狀態呈現；純邏輯由 core.js 負責 | 保持無卡種或優惠硬編碼；未來依責任拆分 |
 | MOD-03 | `assets/preferences.js` | existing | 本機持卡選擇、儲存、通知 | 只依 cards.json；不依 issue；不寫遠端 |
 | MOD-04 | `assets/style.css` | existing | 共通響應式樣式及深色模式 | 不寫入優惠或資料規則 |
 | MOD-05 | `pages.json` | existing | 頁面 Registry；現有六分類 | 目標可配置群組及分類；新增既有元件頁不改 Reader |
@@ -58,12 +58,12 @@
 | MOD-07 | `manifest.json` | existing | 唯一正式期別指標（目前 preview） | 不指向未完成檔；不混入 V1；不得因重跑重複 |
 | MOD-08 | `data/YYYY-MM-DD.json` | existing | descriptor：每期 section path、status、checkedAt | 每個已啟用資料分類都有有效引用；舊期不受新 registry 破壞 |
 | MOD-09 | `data/YYYY-MM-DD-SECTION.json` | existing | 分類內容：schemaVersion, section, title, blocks | 只寫該類權威資料；其他頁引用，不複製 |
-| MOD-10 | `sources.json` | planned | 來源註冊及調查範圍配置 | 與每日內容分開；不硬編碼到 Reader |
+| MOD-10 | `sources.json` | existing | 來源註冊初版；尚待核實官方來源與覆蓋。 | 與每日內容分開；不硬編碼到 Reader |
 | MOD-11 | `publish-config.json` | existing | 機器可讀發布流程、路徑、狀態、禁止事項 | 不是頁面內容；正式排程未切換 |
 | MOD-12 | `PUBLISHING.md` | existing | 發布與恢復操作手冊 | 以 live config 為發布契約 |
 | MOD-13 | `REQUIREMENTS_MAP.md` | new | 人類交接、責任矩陣、依賴、任務與驗收 | 每次功能改動同步 |
 | MOD-14 | `requirements-map.json` | new | 機器可讀需求 ID、模組、目標與狀態 | 不作 runtime registry；避免雙重執行配置 |
-| MOD-15 | `通用衍生／引用 Reader（位置未定）` | planned | 跨頁情報索引、到期與權益引用解析 | 唯一 canonical item/change ID；不生成重複內容 |
+| MOD-15 | `assets/core.js` | existing | 純函式路徑驗證、歷史導航、canonical ID 索引、引用、期限、明確持卡適用性 | 唯一 canonical item/change ID；不生成重複內容 |
 | MOD-16 | `驗證工具（位置未定）` | planned | schema、引用、穩定 ID、來源、發布回歸驗證 | 失敗阻止正式 manifest 前進 |
 
 ## 4. 依賴 MAP
@@ -113,8 +113,8 @@
 | 任務 | 內容 | 需求關聯 | 狀態 |
 |---|---|---|---|
 | V2-05 | 公開網頁及 LocalStorage 驗收 | REQ-11, REQ-12, REQ-13 | pending |
-| V2-06 | 按完整需求恢復 Registry 分類及 travel 歷史相容 | REQ-04, REQ-05, REQ-06, REQ-07, REQ-09 | pending |
-| V2-07 | 共通引用、跨分類到期、持卡適用條件及來源管理 | REQ-01, REQ-02, REQ-04, REQ-09, REQ-10, REQ-13, REQ-14 | pending |
+| V2-06 | 按完整需求恢復 Registry 分類及 travel 歷史相容 | REQ-04, REQ-05, REQ-06, REQ-07, REQ-09 | implemented-awaiting-uat |
+| V2-07 | 共通引用、跨分類到期、持卡適用條件及來源管理 | REQ-01, REQ-02, REQ-04, REQ-09, REQ-10, REQ-13, REQ-14 | partial |
 | V2-08 | PP 全表、入會歷史及各分類正式資料調查 | REQ-03, REQ-05, REQ-06, REQ-07, REQ-08, REQ-11 | pending |
 | V2-09 | 驗證工具、重跑、中斷恢復及部署回歸 | REQ-12, REQ-15 | pending |
 | V2-10 | 正式排程遷移（須批准） | REQ-15 | blocked-until-approval |
@@ -125,10 +125,13 @@
 ## 7. 已知缺口／本次未實作
 
 - 公開部署及瀏覽器 UAT 未驗證
-- PP 24 張皆未核實權益；入會歷史未填
-- 目前 travel 合併；四項 V1 優惠僅沿用未重新核實
-- 目前 app.js 合併 Reader/renderer；偏好只連動 PP
-- 現有 reader 尚不支援歷史 registry 快照或修訂檔名；正式前需解決
-- 現行排程完整 prompt 尚未讀回；不可聲稱已切換
+- PP 24 張皆未核實；入會歷史未填
+- 四項既有活動沿用未重新核實；新增分類為空框架
+- sources.json 只含待調查目標及沿用網址；非官方來源驗證完成
+- 其他優惠持卡適用性需逐項核實 cardIds；目前未填
+- 正式排程完整 prompt 尚未讀回；不可聲稱已切換
 
-本次 MAP 是文件與契約索引更新，沒有新增頁面、修改渲染器、填入權益數值、更新正式排程或驗證公開部署。下一輪優先 V2-05/06，再完成跨分類依賴及資料調查。
+## 8. Preview 0.3 實作紀錄（優先於舊架構示意）
+- 12 頁群組導航，10 個獨立 JSON 分類、2 個衍生頁 history/expiring；原 travel JSON/descriptor 保留以供舊期相容。
+- 修訂檔 `.rN.json`、canonical 引用、共通索引、到期判斷、明確 cardIds 篩選已建立；來源註冊表為待核實初版。
+- 純函式檢查：revision=PASS, date=PASS, navigation=PASS, uniqueOffers=PASS, references=PASS, expiry=PASS, unknownEligibility=PASS, explicitEligibility=PASS。實際瀏覽器及正式排程未驗收。

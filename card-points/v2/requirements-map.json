@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "project": "card-points/v2",
   "asOf": "2026-12-06",
-  "baselineCommit": "ed751f30d3cb0b83e42d7a2c311aa84f12a6618f",
-  "mode": "preview",
+  "baselineCommit": "34dab6e8fa76bd7a7074d4b94402d165c7dd5336",
+  "mode": "preview-0.3",
   "statusDefinitions": {
     "prototype": "基礎程式已寫入；完整 UAT 未通過",
     "scaffold": "有資料或畫面框架，內容未完整核實",
@@ -45,8 +45,8 @@
       "id": "REQ-04",
       "title": "國際卡組織",
       "target": "networks",
-      "current": null,
-      "status": "planned",
+      "current": "networks",
+      "status": "scaffold",
       "responsibility": "Visa、Mastercard、JCB、AMEX、Diners Club 跨發卡行活動；區分卡組織共通與發卡行專屬。",
       "renderer": "offers, notes",
       "acceptance": "品牌、等級、發卡地及指定發卡行限制有來源；不得以品牌推斷適用"
@@ -55,8 +55,8 @@
       "id": "REQ-05",
       "title": "飯店會員",
       "target": "hotels",
-      "current": "travel",
-      "status": "planned",
+      "current": "hotels",
+      "status": "scaffold",
       "responsibility": "住宿加碼、免費住宿、會員資格、促銷、訂房平台活動。",
       "renderer": "offers, notes",
       "acceptance": "原 travel 中飯店情報歸入此處；原歷史仍能讀取"
@@ -65,8 +65,8 @@
       "id": "REQ-06",
       "title": "航空與哩程",
       "target": "airlines",
-      "current": "travel",
-      "status": "planned",
+      "current": "airlines",
+      "status": "scaffold",
       "responsibility": "特典票、燃油費、轉點、機票促銷、哩程累積。",
       "renderer": "offers, notes",
       "acceptance": "訂票和搭乘期限、幣別、轉點比率及來源可追溯"
@@ -75,8 +75,8 @@
       "id": "REQ-07",
       "title": "Status Match",
       "target": "status-match",
-      "current": null,
-      "status": "planned",
+      "current": "status-match",
+      "status": "scaffold",
       "responsibility": "航空、飯店、租車會籍匹配及挑戰。",
       "renderer": "offers, table, notes",
       "acceptance": "來源會籍、目標會籍、申請及挑戰期限、限制明確"
@@ -95,8 +95,8 @@
       "id": "REQ-09",
       "title": "權益改惡與改善",
       "target": "benefit-changes",
-      "current": null,
-      "status": "planned",
+      "current": "benefit-changes",
+      "status": "scaffold",
       "responsibility": "PP、年費、保險、回饋排除及轉點比例等前後變化。",
       "renderer": "notes, table",
       "acceptance": "變更前後、生效日、受影響卡片與官方來源；共用 change ID"
@@ -105,8 +105,8 @@
       "id": "REQ-10",
       "title": "即將截止",
       "target": "derived:expiring",
-      "current": null,
-      "status": "planned",
+      "current": "expiring",
+      "status": "prototype",
       "responsibility": "跨分類由 Reader 依 JST 計算未來 14 天內（含當日）截止的重要活動。",
       "renderer": "derived offers",
       "acceptance": "不另寫重複 JSON；過期、未知日期及未核實分開；按活動 ID 去重"
@@ -137,7 +137,7 @@
       "target": "cards.json",
       "current": "global",
       "status": "prototype",
-      "responsibility": "共通卡片選擇器、搜尋、等級及持有篩選；目前只連動 PP；其他頁面待接入。",
+      "responsibility": "本機持卡選擇、PP 篩選及明確 cardIds[] 優惠篩選；其他適用條件尚待核實及接入。",
       "renderer": "preferences.js",
       "acceptance": "LocalStorage 持久化、清除、儲存失敗降級；公開 JSON 不存個人持卡"
     },
@@ -145,8 +145,8 @@
       "id": "REQ-14",
       "title": "情報來源管理",
       "target": "sources.json",
-      "current": null,
-      "status": "planned",
+      "current": "sources.json",
+      "status": "scaffold",
       "responsibility": "按分類、發卡行、品牌、飯店、航空建立官方來源清單和調查覆蓋記錄。",
       "renderer": "task configuration",
       "acceptance": "來源網址可定位詳細資訊；明確區分已查無變動、未查及失敗"
@@ -174,7 +174,7 @@
       "id": "MOD-02",
       "path": "assets/app.js",
       "status": "existing",
-      "responsibility": "目前合併 Reader、導航、渲染器與歷史頁",
+      "responsibility": "Reader、群組導航、渲染、跨分類讀取與狀態呈現；純邏輯由 core.js 負責",
       "boundary": "保持無卡種或優惠硬編碼；未來依責任拆分"
     },
     {
@@ -229,8 +229,8 @@
     {
       "id": "MOD-10",
       "path": "sources.json",
-      "status": "planned",
-      "responsibility": "來源註冊及調查範圍配置",
+      "status": "existing",
+      "responsibility": "來源註冊初版；尚待核實官方來源與覆蓋。",
       "boundary": "與每日內容分開；不硬編碼到 Reader"
     },
     {
@@ -263,9 +263,9 @@
     },
     {
       "id": "MOD-15",
-      "path": "通用衍生／引用 Reader（位置未定）",
-      "status": "planned",
-      "responsibility": "跨頁情報索引、到期與權益引用解析",
+      "path": "assets/core.js",
+      "status": "existing",
+      "responsibility": "純函式路徑驗證、歷史導航、canonical ID 索引、引用、期限、明確持卡適用性",
       "boundary": "唯一 canonical item/change ID；不生成重複內容"
     },
     {
@@ -290,7 +290,7 @@
     {
       "id": "V2-06",
       "title": "按完整需求恢復 Registry 分類及 travel 歷史相容",
-      "status": "pending",
+      "status": "implemented-awaiting-uat",
       "requirements": [
         "REQ-04",
         "REQ-05",
@@ -302,7 +302,7 @@
     {
       "id": "V2-07",
       "title": "共通引用、跨分類到期、持卡適用條件及來源管理",
-      "status": "pending",
+      "status": "partial",
       "requirements": [
         "REQ-01",
         "REQ-02",
@@ -355,18 +355,30 @@
     "每次功能變更同步 MAP、publish-config（若契約改動）、PUBLISHING（若流程改動）及驗收證據"
   ],
   "proposedNotImplemented": [
-    "群組導航、registry 驅動新分類",
-    "跨分類 canonical ID/引用解析、截止衍生",
-    "network/issuer metadata 及持卡適用性",
-    "sources.json 及自動驗證工具",
-    "正式發布修訂路徑（目前 reader 僅支援日期與分類檔名）"
+    "完整 network/issuer metadata 與實際資格規則",
+    "官方來源 URL 及覆蓋率完整核實",
+    "正式發布驗證工具與中斷恢復 UAT",
+    "公開瀏覽器驗收、PP 與入會歷史研究"
   ],
   "knownLimitations": [
     "公開部署及瀏覽器 UAT 未驗證",
-    "PP 24 張皆未核實權益；入會歷史未填",
-    "目前 travel 合併；四項 V1 優惠僅沿用未重新核實",
-    "目前 app.js 合併 Reader/renderer；偏好只連動 PP",
-    "現有 reader 尚不支援歷史 registry 快照或修訂檔名；正式前需解決",
-    "現行排程完整 prompt 尚未讀回；不可聲稱已切換"
-  ]
+    "PP 24 張皆未核實；入會歷史未填",
+    "四項既有活動沿用未重新核實；新增分類為空框架",
+    "sources.json 只含待調查目標及沿用網址；非官方來源驗證完成",
+    "其他優惠持卡適用性需逐項核實 cardIds；目前未填",
+    "正式排程完整 prompt 尚未讀回；不可聲稱已切換"
+  ],
+  "validation": {
+    "coreChecks": {
+      "revision": true,
+      "date": true,
+      "navigation": true,
+      "uniqueOffers": true,
+      "references": true,
+      "expiry": true,
+      "unknownEligibility": true,
+      "explicitEligibility": true
+    },
+    "scope": "Pure core functions executed before GitHub write; browser and network source checks pending."
+  }
 }

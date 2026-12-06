@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "section": "benefit-changes",
+  "title": "權益改惡與改善",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "調查範圍",
+      "items": [
+        {
+          "text": "PP、年費、保險、回饋排除及轉點等；正式變更須包含前後差異、生效日、受影響對象與官方來源。"
+        },
+        {
+          "text": "尚未完成本分類調查；不代表沒有活動或權益變動。"
+        }
+      ]
+    }
+  ]
+}

@@ -3,33 +3,115 @@
   "pages": [
     {
       "id": "overview",
-      "label": "最新情報",
+      "label": "本期重點",
+      "group": "news",
+      "kind": "section",
+      "enabled": true
+    },
+    {
+      "id": "expiring",
+      "label": "即將截止",
+      "group": "news",
+      "kind": "derived",
+      "enabled": true
+    },
+    {
+      "id": "history",
+      "label": "歷史快報",
+      "group": "news",
+      "kind": "derived",
       "enabled": true
     },
     {
       "id": "offers",
       "label": "信用卡優惠",
+      "group": "cards",
+      "kind": "section",
       "enabled": true
     },
     {
       "id": "signup",
-      "label": "入會優惠",
+      "label": "新卡入會考察",
+      "group": "cards",
+      "kind": "section",
       "enabled": true
     },
     {
-      "id": "pp",
-      "label": "Priority Pass",
-      "enabled": true
-    },
-    {
-      "id": "travel",
-      "label": "飯店與航空",
+      "id": "networks",
+      "label": "國際卡組織",
+      "group": "cards",
+      "kind": "section",
       "enabled": true
     },
     {
       "id": "payment",
       "label": "電子支付",
+      "group": "cards",
+      "kind": "section",
       "enabled": true
+    },
+    {
+      "id": "hotels",
+      "label": "飯店會員",
+      "group": "travel",
+      "kind": "section",
+      "enabled": true
+    },
+    {
+      "id": "airlines",
+      "label": "航空與哩程",
+      "group": "travel",
+      "kind": "section",
+      "enabled": true
+    },
+    {
+      "id": "status-match",
+      "label": "Status Match",
+      "group": "travel",
+      "kind": "section",
+      "enabled": true
+    },
+    {
+      "id": "pp",
+      "label": "Priority Pass",
+      "group": "benefits",
+      "kind": "section",
+      "enabled": true
+    },
+    {
+      "id": "benefit-changes",
+      "label": "權益改惡與改善",
+      "group": "benefits",
+      "kind": "section",
+      "enabled": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "news",
+      "label": "情報總覽"
+    },
+    {
+      "id": "cards",
+      "label": "信用卡情報"
+    },
+    {
+      "id": "travel",
+      "label": "旅遊與會員"
+    },
+    {
+      "id": "benefits",
+      "label": "長期權益觀測"
+    }
+  ],
+  "legacyPages": [
+    {
+      "id": "travel",
+      "label": "飯店與航空（舊版）",
+      "group": "travel",
+      "kind": "section",
+      "enabled": true,
+      "redirectTo": "hotels"
     }
   ]
 }

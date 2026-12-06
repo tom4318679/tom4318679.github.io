@@ -6,8 +6,8 @@
   "root": "card-points/v2",
   "registry": "pages.json",
   "manifest": "manifest.json",
-  "descriptorPattern": "data/YYYY-MM-DD.json",
-  "sectionPattern": "data/YYYY-MM-DD-SECTION.json",
+  "descriptorPattern": "data/YYYY-MM-DD[.rN].json",
+  "sectionPattern": "data/YYYY-MM-DD-SECTION[.rN].json",
   "timezone": "Asia/Tokyo",
   "allowedSectionStatuses": [
     "verified",
@@ -18,15 +18,17 @@
   "blockTypes": [
     "notes",
     "offers",
-    "table"
+    "table",
+    "references"
   ],
   "publication": {
     "regularTaskEnabled": false,
     "manifestLast": true,
     "immutablePublishedParts": true,
     "sourcePolicy": "Official detailed URL preferred; explicitly distinguish unknown, expired and unchecked. Do not publish personal data.",
-    "required": "All enabled registry IDs have descriptor entries with valid section data. Reuse prior immutable part references if unchanged or unchecked, preserving status and original verification timestamp.",
-    "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview."
+    "required": "All enabled section-kind registry IDs have valid descriptor refs; derived pages need no section. Historical descriptors may lack later categories. Reuse immutable unchanged/unchecked parts with explicit status.",
+    "failure": "Leave manifest unchanged; report blocker. Reuse existing valid staged files. Never change the v1 task during preview.",
+    "revision": "Use a new .rN part/descriptor path for a repair; update manifest pointer only after validation. Preview revision retains prior files."
   },
   "cardCatalog": "cards.json",
   "personalization": {
@@ -34,8 +36,15 @@
     "key": "points-jp:v2:owned-card-ids:v1",
     "publicData": "stable public card IDs only; never persist individual ownership in GitHub",
     "tableContract": "cardFilter:true; rows.cardId references cards.json; tierLabel retained for historical fallback; ppEligible true/false/null",
-    "future": "Offer and change records may add cardIds[] for opt-in matching; unknown coverage must not be inferred."
+    "future": "Network/issuer eligibility rules and signup filters remain planned; explicit verified offer cardIds[] matching now supported."
   },
   "requirementsMap": "requirements-map.json",
-  "handoverMap": "REQUIREMENTS_MAP.md"
+  "handoverMap": "REQUIREMENTS_MAP.md",
+  "sourceRegistry": "sources.json",
+  "referenceContract": {
+    "canonical": "Offer/change ID globally unique within descriptor; no duplicate records across sections.",
+    "explicit": "references.refs[{section,id}]",
+    "selector": "references.select{section,topic?}; only ID-bearing notes",
+    "eligibility": "cardIds[] explicit verified applicability; unknown excluded from owned-only filter; account-specific restrictions remain visible."
+  }
 }

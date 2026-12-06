@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "description": "來源調查註冊表初版。target 代表待建立／確認官方來源，imported-url 只表示沿用既有快報網址，並非本次已核實。",
+  "sections": {
+    "offers": [
+      {
+        "id": "offers-1",
+        "name": "American Express Japan",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-2",
+        "name": "EPOS",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-3",
+        "name": "三井住友カード",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-4",
+        "name": "JCB",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-5",
+        "name": "楽天カード",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-6",
+        "name": "三菱UFJカード",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-7",
+        "name": "UC",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "offers-8",
+        "name": "Diners Club",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "legacy-amex-transit",
+        "name": "American Express · 感應搭車抽獎",
+        "url": "https://www.americanexpress.com/ja-jp/campaigns/benefits/transit-touch-offer/",
+        "status": "imported-url"
+      },
+      {
+        "id": "legacy-amex-rakuten",
+        "name": "Amex Offers · 楽天 Travel",
+        "url": "https://www.americanexpress.com/ja-jp/campaigns/amex-offers/",
+        "status": "imported-url"
+      }
+    ],
+    "signup": [
+      {
+        "id": "signup-1",
+        "name": "發卡行官方入會活動頁",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "networks": [
+      {
+        "id": "networks-1",
+        "name": "Visa",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "networks-2",
+        "name": "Mastercard",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "networks-3",
+        "name": "JCB",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "networks-4",
+        "name": "American Express",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "networks-5",
+        "name": "Diners Club",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "hotels": [
+      {
+        "id": "hotels-1",
+        "name": "Hilton Honors",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "hotels-2",
+        "name": "Marriott Bonvoy",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "hotels-3",
+        "name": "IHG One Rewards",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "hotels-4",
+        "name": "World of Hyatt",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "hotels-5",
+        "name": "ANA Mileage Mall",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "legacy-hotels-ana",
+        "name": "ANA Mileage Mall · Hotels.com",
+        "url": "https://mileagemall.ana.co.jp/features/20261203hotels",
+        "status": "imported-url"
+      },
+      {
+        "id": "legacy-booking-ana",
+        "name": "ANA Mileage Mall · Booking.com",
+        "url": "https://mileagemall.ana.co.jp/features/20261112booking",
+        "status": "imported-url"
+      }
+    ],
+    "airlines": [
+      {
+        "id": "airlines-1",
+        "name": "ANA",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "airlines-2",
+        "name": "JAL",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "airlines-3",
+        "name": "航空公司及點數轉換官方網站",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "status-match": [
+      {
+        "id": "status-match-1",
+        "name": "航空／飯店／租車官方會籍匹配頁",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "payment": [
+      {
+        "id": "payment-1",
+        "name": "ANA Pay",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "payment-2",
+        "name": "Revolut",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "payment-3",
+        "name": "Suica",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "payment-4",
+        "name": "PayPay",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "pp": [
+      {
+        "id": "pp-1",
+        "name": "各發卡行 Priority Pass 條款",
+        "url": null,
+        "status": "target"
+      },
+      {
+        "id": "pp-2",
+        "name": "Priority Pass",
+        "url": null,
+        "status": "target"
+      }
+    ],
+    "benefit-changes": [
+      {
+        "id": "benefit-changes-1",
+        "name": "各發卡行及卡組織官方公告",
+        "url": null,
+        "status": "target"
+      }
+    ]
+  }
+}

@@ -20,3 +20,10 @@
 
 ## Handover / architecture map
 - Read `REQUIREMENTS_MAP.md` and `requirements-map.json` before implementation or migration. Map IDs connect requirements, modules, dependencies, acceptance and tasks. They are design tracking only; `pages.json` and `publish-config.json` remain live runtime/publishing contracts. Update map status and evidence with each functional change; never interpret planned rows as implemented. Preserve V1 and do not switch the current automation before approval.
+
+## Preview 0.3 — expanded registry and references
+- Registry groups and kind=section/derived; history and expiring are derived, not descriptor parts. Legacy travel is available for older descriptors, and redirects to hotels only when the current issue has hotels but no travel. For new issue data, hotels/airlines/status-match/networks/benefit-changes are separate.
+- Part and descriptor path may end in .rN.json (N >= 1); repairs write new files rather than overwrite. Preview 2026-12-06 revision r2 retains original parts and descriptor.
+- references block: refs[{section,id}] for explicit canonical items, or select:{section,topic} for ID-bearing notes. No duplicate full content in derived sections. PP references benefit-changes topic pp. Notes representing verified changes require stable id, topic, text, date/effective date, official URL. The 14-day view uses current JST, deduplicates IDs, excludes unknown dates, displays source status; partial failures are visible.
+- sources.json is a seed source registry: target=null URL and imported-url are not verified. Fill official source URLs and coverage only with evidence. cards.json network values derive only from explicitly named products; issuer/networkTier are null pending verification. Explicit cardIds[] matching is supported; never infer applicability from names or network alone.
+- Use the live requirements map and config; V2 remains preview, no routine task switch. Browser UAT and source research pending.

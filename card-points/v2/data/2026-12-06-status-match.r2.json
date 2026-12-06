@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "section": "status-match",
+  "title": "Status Match",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "調查範圍",
+      "items": [
+        {
+          "text": "航空、飯店及租車會籍匹配／挑戰，包含申請及達成期限。"
+        },
+        {
+          "text": "尚未完成本分類調查；不代表沒有活動或權益變動。"
+        }
+      ]
+    }
+  ]
+}

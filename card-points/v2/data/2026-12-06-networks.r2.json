@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "section": "networks",
+  "title": "國際卡組織",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "調查範圍",
+      "items": [
+        {
+          "text": "Visa、Mastercard、JCB、American Express、Diners Club 的跨發卡行優惠；發卡地、卡組織等級與資格逐項核實。"
+        },
+        {
+          "text": "尚未完成本分類調查；不代表沒有活動或權益變動。"
+        }
+      ]
+    }
+  ]
+}

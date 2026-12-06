@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "section": "airlines",
+  "title": "航空與哩程",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "調查範圍",
+      "items": [
+        {
+          "text": "特典機票、燃油費、哩程累積、轉點與機票促銷。"
+        },
+        {
+          "text": "尚未完成本分類調查；不代表沒有活動或權益變動。"
+        }
+      ]
+    }
+  ]
+}

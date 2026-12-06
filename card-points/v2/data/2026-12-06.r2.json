@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-06-overview.r2.json",
+      "status": "imported"
+    },
+    "offers": {
+      "path": "data/2026-12-06-offers.json",
+      "status": "imported"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.json",
+      "status": "not-checked"
+    },
+    "pp": {
+      "path": "data/2026-12-06-pp.r2.json",
+      "status": "not-checked"
+    },
+    "payment": {
+      "path": "data/2026-12-06-payment.json",
+      "status": "not-checked"
+    },
+    "hotels": {
+      "path": "data/2026-12-06-hotels.r2.json",
+      "status": "imported"
+    },
+    "networks": {
+      "path": "data/2026-12-06-networks.r2.json",
+      "status": "not-checked"
+    },
+    "airlines": {
+      "path": "data/2026-12-06-airlines.r2.json",
+      "status": "not-checked"
+    },
+    "status-match": {
+      "path": "data/2026-12-06-status-match.r2.json",
+      "status": "not-checked"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-06-benefit-changes.r2.json",
+      "status": "not-checked"
+    }
+  }
+}
