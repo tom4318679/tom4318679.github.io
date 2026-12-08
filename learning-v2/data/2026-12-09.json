@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-09｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は食事の注文、利益と資金繰り、衛星観測、ブルウィップ効果、限定合理性、日本語は退職給付債務、データドリフト、出版文化の歴史を扱う正式版。",
+  "parts": [
+    "2026-12-09-en-1.json",
+    "2026-12-09-en-2.json",
+    "2026-12-09-en-3.json",
+    "2026-12-09-en-4.json",
+    "2026-12-09-en-5.json",
+    "2026-12-09-ja-1.json",
+    "2026-12-09-ja-2.json",
+    "2026-12-09-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 309,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 621,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 553,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 602,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 968,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1063,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1075,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1083,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
