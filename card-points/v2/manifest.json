@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-06",
+  "latest": "2026-12-08",
   "issues": [
+    {
+      "id": "2026-12-08",
+      "headline": "JAL Mall 12/9 截止、Hilton 夏威夷最高折 30%、Ponta 轉 JAL 加碼 25%",
+      "descriptor": "data/2026-12-08.json"
+    },
     {
       "id": "2026-12-06",
       "headline": "EPOS 指定餐廳 15 倍、ANA FESTA 抽 500 哩、三井住友 Platinum 同伴費調漲",
