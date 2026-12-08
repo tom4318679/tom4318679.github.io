@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "section": "status-match",
+  "title": "Status Match",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "Marriott Bonvoy × JAL｜常設合作",
+      "items": [
+        {
+          "id": "bonvoy-jal-fop",
+          "title": "Gold Elite 每年 10,000 FLY ON 點數",
+          "text": "日本居民可參與，須有本人兩個有效帳戶，未列申請費或固定截止日。按登錄當日等級，Gold 無需另住或飛即可獲資格點，不能直接取得 JAL 會籍、聯盟貴賓室或兌票哩程。FOP 年底歸零，升保級另依 JAL 規則。信用卡附帶或臨時等級須已生效，是否認可以審核為準。每人只可連結一次，解除後無法重連。",
+          "url": "https://travel-partner.marriott.com/japan-airlines/ja-jp",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "text": "反向挑戰：JMB 一般會員每年可在登錄後 6 個月內以合資格房價實住 6 晚取得 Silver，生效起至少 12 個月。點數、免房、點數加現金及促銷房晚不計。已有更高會籍無須追逐。",
+          "url": "https://travel-partner.marriott.com/japan-airlines/ja-jp/faqs"
+        },
+        {
+          "text": "合作條款與帳戶限制",
+          "url": "https://travel-partner.marriott.com/japan-airlines/en-gb/terms"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "Hilton 會籍挑戰",
+      "items": [
+        {
+          "id": "hilton-status-match",
+          "text": "Hilton Honors Base／Silver 且未曾參加者，可提交其他飯店會員計畫及過去 24 個月住宿證明。核准後試用 Gold 90 天；90 天內住 6 晚保 Gold，12 晚升 Diamond。每人僅一次；既有 Gold／Diamond 不適用。未確認公開截止日，資格及續期效期以申請頁為準。",
+          "url": "https://www.hilton.com/en-gb/help-center/hilton-honors-benefits/hilton-honors-status-match-benefit/",
+          "date": "2026-12-06",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "尚不能確認可申請｜不計入優惠",
+      "items": [
+        {
+          "text": "Air Astana 目前只開放候補。舊對照表列 Hilton Gold、Bonvoy Gold Elite、ALL Gold 對應 Nomad Gold，Radisson Premium 對應 Silver。下次費用、資格及期限仍待公告，不建議據舊條款付款。",
+          "url": "https://airastana.statusmatch.com/"
+        },
+        {
+          "text": "Air Astana 官方資格對照表",
+          "url": "https://airastana.statusmatch.com/faq/"
+        },
+        {
+          "text": "National Emerald Club 列有 Hilton Honors，須提供姓名、等級及到期日證明。日本居住資格、信用卡附帶等級及對應級別未能確認。",
+          "url": "https://status.emeraldclub.com/"
+        }
+      ]
+    }
+  ]
+}
