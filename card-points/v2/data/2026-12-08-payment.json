@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "section": "payment",
+  "title": "電子支付",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "支付活動",
+      "items": [
+        {
+          "id": "jal-pay-fx-202612",
+          "category": "電子支付",
+          "provider": "JAL Pay",
+          "title": "海外外幣支付",
+          "reward": "最高 3% 哩程（含原回饋）",
+          "summary": "外幣支付累計 ¥100,000 至未滿 ¥300,000 加 500 哩；達 ¥300,000 加 3,000 哩。",
+          "start": "2026-12-01",
+          "end": "2027-01-15",
+          "deadline": "登錄及消費",
+          "eligibility": "日本地區會員，須登錄；需設定購物專用或購物＋ATM 方案。",
+          "rules": [
+            "最高 3% 以 ¥300,000 消費且原回饋達 2% 為前提。",
+            "Android 海外不能使用 Google Pay，須準備實體卡。",
+            "加碼預定 2027 年 3 月底。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/jmb/jalpay/pay/campaign/2612-abroad/",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "日本發行卡的儲值與積立規則",
+      "items": [
+        {
+          "id": "ana-pay-gold-charge",
+          "title": "ANA Pay｜ANA Gold 儲值",
+          "text": "合資格 ANA Gold 每次儲值每滿 ¥1,000 得 6 哩，尾數捨去，約 1～2 個月入帳。家族卡歸主卡，海外卡、指定法人卡與官網列明的提攜卡除外。先核對卡別。",
+          "url": "https://www.ana.co.jp/ja/jp/amc/ana-pay/usage/charge/",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "revolut-jp-topup",
+          "title": "Revolut 日本｜卡片儲值",
+          "text": "首次卡片儲值免手續費。其後日本個人 Mastercard 信用卡或簽帳金融卡、Visa 簽帳金融卡屬免收範圍，Visa 信用卡、商務卡與海外卡須注意費用。Apple Pay 等同規則，發卡行另計。卡片入金限購物，每 24 小時最多 10 次，轉帳或提款請用銀行入金。",
+          "url": "https://help.revolut.com/ja-JP/help/adding-money/card-deposit-limits-and-fees/",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "rakuten-gold-fund",
+          "title": "楽天證券｜Gold 投信積立",
+          "text": "基金代行手續費年率含稅未滿 0.4% 時，Gold 回饋 0.75%，達 0.4% 時為 1%。2027/1 起最高 3.2% 僅限符合年消費條件的 Black。請查當月基金清單。",
+          "url": "https://www.rakuten-sec.co.jp/smartphone/rfund/guide/creditcard/list.html",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "text": "每月合計 ¥100～¥100,000，欲變更次月訂單須在當月 12 日前完成設定（含當日）。家族卡、商務卡、ETC、簽帳金融卡、未成年與法人帳戶、楽ラップ及 iDeCo 不適用。",
+          "url": "https://www.rakuten-sec.co.jp/web/rfund/guide/creditcard.html"
+        }
+      ]
+    }
+  ]
+}
