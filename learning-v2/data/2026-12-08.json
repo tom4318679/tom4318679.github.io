@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-08｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は駅での案内、資本配分、航空機の巡航高度、保険のリスク分散、経路依存性、日本語は減損会計、SHAP、鉄道沿線開発を扱う正式版。",
+  "parts": [
+    "2026-12-08-en-1.json",
+    "2026-12-08-en-2.json",
+    "2026-12-08-en-3.json",
+    "2026-12-08-en-4.json",
+    "2026-12-08-en-5.json",
+    "2026-12-08-ja-1.json",
+    "2026-12-08-ja-2.json",
+    "2026-12-08-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 303,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 556,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 564,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 614,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 993,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1177,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1124,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1045,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
