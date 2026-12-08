@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "section": "hotels",
+  "title": "飯店會員",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "住宿與訂房活動",
+      "items": [
+        {
+          "id": "hotels-ana",
+          "category": "訂房哩程",
+          "provider": "ANA Mileage Mall",
+          "icon": "hotel",
+          "title": "Hotels.com",
+          "reward": "4 倍哩程",
+          "summary": "每 ¥200 累積 4 哩，可預訂日本國內及海外住宿。",
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "deadline": "預訂",
+          "checkout": "2028-01-04",
+          "eligibility": "ANA Mileage Club 會員。每筆訂單都要重新從 ANA Mileage Mall 進入 Hotels.com，網站地區及幣別維持「日本・JPY」。",
+          "rules": [
+            "請在瀏覽器完成預訂。手機跳轉到 App 後下單、使用折扣碼或獎勵、修改訂單、取消或未入住，均無法累積。",
+            "限合資格住宿，不含機加酒、租車及團體訂房。按實付房價扣除稅費後計算。",
+            "預付訂單約在退房後 2～3 個月入帳，現場付款約需 5～6 個月。請保留確認編號。",
+            "不可改用海外站點或透過客服訂房，事後無法補登。非日圓付款依 Hotels.com 的月末匯率換算。"
+          ],
+          "tip": "適合 2027 年下半年才退房的行程。訂連鎖飯店前，先比較官網房價、會員待遇與房晚累積。",
+          "url": "https://mileagemall.ana.co.jp/features/20261203hotels",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "booking-ana",
+          "category": "訂房哩程",
+          "provider": "ANA Mileage Mall",
+          "icon": "hotel",
+          "title": "Booking.com",
+          "reward": "5 倍哩程",
+          "summary": "每 ¥200 累積 5 哩，適用日本國內及海外飯店、旅館。",
+          "start": "2026-11-12",
+          "end": "2026-12-23",
+          "deadline": "預訂",
+          "checkout": "2027-06-30",
+          "eligibility": "ANA Mileage Club 會員。每次預訂都要先從 ANA Mileage Mall 進入 Booking.com，再完成訂房。",
+          "rules": [
+            "從書籤直接開啟訂房頁、取消或未實際入住都不計哩。部分 Booking.com 自有優惠可能無法併用。",
+            "稅金及手續費等不列入計算。約在退房後 2～3 個月入帳，換算以累積哩程時的匯率為準。",
+            "每筆都需重新經由 ANA Mileage Mall 進入，保留訂單確認信至入帳。"
+          ],
+          "tip": "若房價和取消條件相同，合資格房費每 ¥20,000 可比 Hotels.com 多拿 100 哩。請先核對退房日。",
+          "url": "https://mileagemall.ana.co.jp/features/20261112booking",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Hilton 地區住宿促銷",
+      "items": [
+        {
+          "id": "hilton-sale-2026-us-ca",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜美國及加拿大",
+          "reward": "會員最高 20% 折扣",
+          "summary": "一般檔期須至少提前 7 天預訂，2026/11/18～2027/4/2 完成住宿。",
+          "end": "2026-12-22",
+          "deadline": "訂房",
+          "eligibility": "Hilton Honors 會員；參與飯店及指定房價。",
+          "rules": [
+            "以最佳彈性房價為基準。Apartment、Homewood、Home2、LivSmart 須住 3～13 晚。",
+            "取消期限從預訂時起算 14 天，逾期收首晚全額。既有訂單及團體不適用，部分優惠不可合併。"
+          ],
+          "url": "https://www.hilton.com/en/offers/the-hilton-sale-honors-exclusive-2000001733/",
+          "checkedAt": "2026-12-08",
+          "start": "2026-11-18",
+          "checkout": "2027-04-02",
+          "tip": "先確認取消日，夏威夷另有地區條款。"
+        },
+        {
+          "id": "hilton-sale-2026-emea",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜歐洲、中東及非洲",
+          "reward": "最高 20%",
+          "summary": "2026/11/20～2027/4/11 的週五至週日住宿為主。部分飯店另開平日或只提供高階房。",
+          "end": "2027-01-26",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "會員優惠須訂房時具會籍並透過官方直訂。提前天數依飯店，團體及其他促銷不可併用。",
+            "英法等地須全額預付，不可更改或退款。部分中東地區及土耳其等另有信用卡擔保例外，德國法適用時另有退款規定。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/",
+          "checkedAt": "2026-12-08",
+          "start": "2026-11-11",
+          "checkout": "2027-04-11",
+          "tip": "先核對週末與退房日，4 月中旬以後不適用。"
+        },
+        {
+          "id": "hilton-sale-2026-latam",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜夏威夷、拉美、加勒比海及法屬玻里尼西亞",
+          "reward": "最高 30%",
+          "summary": "一般檔期會員最高折 30%，非會員最高折 25%。住宿須在 2026/11/14～2027/10/31 完成。",
+          "end": "2026-12-22",
+          "deadline": "訂房",
+          "eligibility": "參與飯店指定房價，Hilton Honors 會員享較高折扣。",
+          "rules": [
+            "依飯店與日期須提前 3 或 7 天，最低住宿 1～3 晚。訂房起 14 天內可取消，逾期收首晚全額。",
+            "限新訂單，團體除外。早餐須房價明列，另核對度假費及稅費。部分促銷不可併用。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/",
+          "checkedAt": "2026-12-08",
+          "start": "2026-11-18",
+          "checkout": "2027-10-31",
+          "tip": "在活動條款找 Hawaii，再確認飯店顯示的專案與總價。"
+        },
+        {
+          "id": "hilton-sale-2026-apac",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜亞太地區",
+          "reward": "最高 25%",
+          "summary": "一般檔期 2026/11/25～2027/6/30 完成住宿，提前至少 7 天，連住至少 2 晚。",
+          "end": "2027-01-12",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "指定彈性或含早餐房價折 20%，預訂時已加入 Hilton Honors 並直接向 Hilton 訂房可折 25%。",
+            "訂房時全額扣款，原則上不可修改、取消退款或抵用。日本、韓國及關島的提前預售已結束。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/",
+          "checkedAt": "2026-12-08",
+          "start": "2026-11-18",
+          "checkout": "2027-06-30",
+          "tip": "日期確定後再比較預付價和彈性價。"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Hilton Honors 住宿加碼",
+      "items": [
+        {
+          "id": "hilton-more-points-to-play-2026",
+          "category": "住宿點數",
+          "provider": "Hilton Honors",
+          "title": "More Points to Play",
+          "reward": "每次住宿加 1,000 或 3,000 點",
+          "summary": "指定 Luxury、Lifestyle 及 Resort 每次住宿加 3,000 點，其他合資格飯店 1,000 點，總獎勵無上限。",
+          "start": "2026-10-15",
+          "end": "2026-12-31",
+          "deadline": "完成住宿",
+          "eligibility": "Hilton Honors 會員須在完成住宿前登錄。",
+          "rules": [
+            "在活動頁找 More Points to Play 及 Register now，登錄頁本次無法獨立讀取。",
+            "同飯店連住算一次，分單亦同。團體不適用，部分活動不能併用。約 6～8 週入帳，加碼不計會籍。"
+          ],
+          "tip": "有年底住宿才值得確認登錄，跨年退房不適用。",
+          "url": "https://www.hilton.com/en/p/hilton-sale/",
+          "checkedAt": "2026-12-08",
+          "checkout": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
