@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "section": "networks",
+  "title": "國際卡組織",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "JCB 高階卡共通活動",
+      "items": [
+        {
+          "id": "jcb-premium-overseas-202609",
+          "category": "卡組織優惠",
+          "provider": "JCB",
+          "title": "高階卡海外指定店家",
+          "reward": "10% 現金回饋",
+          "summary": "美國本土、澳洲、加拿大、英國、法國指定實體店合計消費滿 ¥25,000；回饋上限 ¥5,000。",
+          "start": "2026-09-19",
+          "end": "2027-01-18",
+          "deadline": "消費",
+          "eligibility": "JCB 集團發行的指定高階卡主卡及家族卡；合作發卡行與部分卡片除外。",
+          "rules": [
+            "需參加登錄；指定實體店限定。",
+            "網購、電子錢包及 QR 支付不計；JCB 感應支付可。",
+            "預計 2027 年 4 月後回饋。"
+          ],
+          "url": "https://www.jcb.co.jp/campaign/overseas2609/index.html?tk_id=cojp_edmp_overseas2609_2",
+          "checkedAt": "2026-12-06",
+          "cardIds": [
+            "jcb-gold",
+            "jcb-gold-premier",
+            "jcb-platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Mastercard｜須核對卡片資格",
+      "items": [
+        {
+          "id": "mc-top-jp-domestic-delivery-202703",
+          "category": "卡組織優惠",
+          "provider": "Mastercard Taste of Premium",
+          "title": "日本國內行李宅配",
+          "reward": "折 ¥300",
+          "summary": "透過指定網頁輸入優惠碼 9243，須在希望收件日前一天 17:00 前完成，限網路申請。",
+          "end": "2027-03-31",
+          "deadline": "出發日",
+          "eligibility": "限日本發行、發卡行參加且資格頁顯示此優惠的 Mastercard，須用合資格卡付款。",
+          "rules": [
+            "一般行李或紙箱三邊合計 140 cm、重量 20 kg 以內。球袋及滑雪設備另有例外。本人須交件。",
+            "不送機場、機場內飯店及成田、羽田機場附近飯店。未列統一次數上限或感應支付要求。",
+            "日本發行與發卡行委託條款 https://www.mastercard.co.jp/content/dam/tasteofpremium/top_terms_and_conditions.pdf"
+          ],
+          "tip": "卡名有 Gold 不足以判定，請先看資格頁及配送範圍。",
+          "url": "https://www.mastercard.co.jp/tasteofpremium/protected/offers/recreation-1/domestic-delivery-1.html",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
