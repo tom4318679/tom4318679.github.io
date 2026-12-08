@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 8 日更新",
+      "items": [
+        {
+          "text": "本期新增 7 項，合計 24 項未截止優惠，含 2 項 Amex 舊資料待複核。JAL Mall 指定商品 12/9 晚間截止。另整理航空燃油費、儲值、積立及會籍合作，這些規則不列入優惠數。"
+        },
+        {
+          "text": "Hilton 夏威夷與美加同於 12/22 結束訂房，最後住宿日卻不同。夏威夷指定飯店可到 2027/10/31，美加一般專案只到 4/2。兩者的取消期限都從訂房日算起。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-mall-gift-202612"
+        },
+        {
+          "section": "hotels",
+          "id": "hotels-ana"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-latam"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-us-ca"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-more-points-to-play-2026"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-ponta-202611"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-lsp-3rd-2027"
+        },
+        {
+          "section": "status-match",
+          "id": "bonvoy-jal-fop"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-fuel-jp-20261208"
+        },
+        {
+          "section": "payment",
+          "id": "rakuten-gold-fund"
+        }
+      ]
+    }
+  ]
+}
