@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-08-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "offers": {
+      "path": "data/2026-12-06-offers.r5.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.r4.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-08-payment.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "hotels": {
+      "path": "data/2026-12-08-hotels.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-08-airlines.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "status-match": {
+      "path": "data/2026-12-08-status-match.json",
+      "status": "verified",
+      "checkedAt": "2026-12-08"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-06-benefit-changes.r5.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-06"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "12/8 增量核實。核對 JAL 五項活動、ANA/JAL 燃油費、Hilton 四區及點數促銷、Mastercard 宅配、Marriott × JAL、ANA Pay、Revolut 及楽天積立。核實日只代表本次增補範圍。Visa、三井住友及 Amex 僅掃描部分公告。其他活動依各筆舊日期沿用，未重查新卡歷史、PP 全表及所有會員定向優惠。 同日補充 PP 餐廳與同伴費欄。",
+    "sourceFailures": [
+      "Amex 感應搭車、Offers 及白金改定頁未取得可讀正文。",
+      "Hilton 加碼條款可讀，獨立登錄頁未能驗證。租車匹配及個別卡號資格未確認。"
+    ]
+  }
+}
