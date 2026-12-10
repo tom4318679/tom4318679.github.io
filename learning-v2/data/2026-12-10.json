@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-10｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語はホテルでの会話、規模の経済、海洋循環、代理問題、リアルオプション、日本語はのれん、時系列データのリーケージ、百貨店文化を扱う正式版。",
+  "parts": [
+    "2026-12-10-en-1.json",
+    "2026-12-10-en-2.json",
+    "2026-12-10-en-3.json",
+    "2026-12-10-en-4.json",
+    "2026-12-10-en-5.json",
+    "2026-12-10-ja-1.json",
+    "2026-12-10-ja-2.json",
+    "2026-12-10-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 307,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 603,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 594,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 623,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 935,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1023,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1085,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1048,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
