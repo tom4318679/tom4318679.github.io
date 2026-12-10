@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-08",
+  "latest": "2026-12-10",
   "issues": [
+    {
+      "id": "2026-12-10",
+      "headline": "EPOS 固定費最高 10,000 點、ANA × IHG 會籍合作",
+      "descriptor": "data/2026-12-10.json"
+    },
     {
       "id": "2026-12-08",
       "headline": "JAL Mall 12/9 截止、Hilton 夏威夷最高折 30%、Ponta 轉 JAL 加碼 25%",
