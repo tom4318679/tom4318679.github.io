@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 10 日更新",
+      "items": [
+        {
+          "text": "本期 24 項未截止優惠，其中 2 項 Amex 舊情報待複核。新增 EPOS 固定費活動，移除已截止的 JAL Mall。ANA × IHG 新合作尚未開放登錄。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "status-match",
+          "id": "ana-ihg-2027"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "ana-ihg-legacy-202703"
+        },
+        {
+          "section": "offers",
+          "id": "epos-fixed-202611"
+        },
+        {
+          "section": "hotels",
+          "id": "hotels-ana"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-latam"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-us-ca"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-more-points-to-play-2026"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-ponta-202611"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-lsp-3rd-2027"
+        },
+        {
+          "section": "status-match",
+          "id": "bonvoy-jal-fop"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-fuel-jp-20261208"
+        },
+        {
+          "section": "payment",
+          "id": "rakuten-gold-fund"
+        }
+      ]
+    }
+  ]
+}
