@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-10",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-10-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-10"
+    },
+    "offers": {
+      "path": "data/2026-12-10-offers.json",
+      "status": "verified",
+      "checkedAt": "2026-12-10"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.r4.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-08-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "hotels": {
+      "path": "data/2026-12-08-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-10-airlines.json",
+      "status": "verified",
+      "checkedAt": "2026-12-10"
+    },
+    "status-match": {
+      "path": "data/2026-12-10-status-match.json",
+      "status": "verified",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-10-benefit-changes.json",
+      "status": "verified",
+      "checkedAt": "2026-12-10"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "新增 EPOS 固定費、ANA × IHG 合作及舊權益截止，移除一項已截止活動。輕量查閱 ANA、JAL、Hilton、Marriott、Visa／Mastercard 與 Amex 公開資訊；未全面重查各分類。沿用 PP 餐廳及同伴費表；JCB 入會現行頁可讀，歷史高點未核定。",
+    "sourceFailures": [
+      "Amex 改定及 EPOS Family Gold 未取得可讀條款；JAL 部分主題頁未能讀取完整優惠條款。"
+    ]
+  }
+}
