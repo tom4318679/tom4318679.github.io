@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-11｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は商品の返品、世帯別インフレ、睡眠と記憶、統計的有意性、探索費用と価格分散、日本語は自己資本比率、不均衡データの適合率と再現率、銭湯文化を扱う正式版。",
+  "parts": [
+    "2026-12-11-en-1.json",
+    "2026-12-11-en-2.json",
+    "2026-12-11-en-3.json",
+    "2026-12-11-en-4.json",
+    "2026-12-11-en-5.json",
+    "2026-12-11-ja-1.json",
+    "2026-12-11-ja-2.json",
+    "2026-12-11-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 306,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 608,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 595,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 608,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 938,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1086,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1059,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1079,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
