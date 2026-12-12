@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 12 日更新",
+      "items": [
+        {
+          "text": "本期 34 項未截止優惠，其中 2 項 Amex 待複核。新增收錄 10 項，含 JAL Mall 年末食品、ANA 冬季購物加碼及 JAL 哩程換 d POINT。另追蹤 PayPay 海外刮刮樂規則與即將開始的首送禮物回饋。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-mall-food-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-mall-shiseido-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-dpoint-202611"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-first-gift-202612"
+        },
+        {
+          "section": "status-match",
+          "id": "ana-ihg-2027"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "ana-ihg-legacy-202703"
+        },
+        {
+          "section": "offers",
+          "id": "epos-fixed-202611"
+        },
+        {
+          "section": "hotels",
+          "id": "hotels-ana"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-latam"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-us-ca"
+        }
+      ]
+    }
+  ]
+}
