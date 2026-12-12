@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-12",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-12-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-12"
+    },
+    "offers": {
+      "path": "data/2026-12-10-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "signup": {
+      "path": "data/2026-12-06-signup.r4.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-06"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-12-payment.json",
+      "status": "verified",
+      "checkedAt": "2026-12-12"
+    },
+    "hotels": {
+      "path": "data/2026-12-08-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-12-airlines.json",
+      "status": "verified",
+      "checkedAt": "2026-12-12"
+    },
+    "status-match": {
+      "path": "data/2026-12-10-status-match.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "verified",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "輕量掃描主要卡片、航空、卡組織、會籍合作及飯店公告。實際補查 JAL、ANA Mileage Mall 與 PayPay 指定活動，其他項目沿用，未全面重查各分類、入會歷史及 PP。",
+    "sourceFailures": [
+      "Amex 白金改定、ANA Pay 部分官方頁及部分 Marriott 優惠未取得完整條款；Visa 個別卡號及租車會籍資格未核定。"
+    ]
+  }
+}
