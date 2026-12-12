@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-12｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は散髪、債券価格と金利、緊急地震速報、シンプソンのパラドックス、集積の経済、日本語は有価証券の含み損益、特徴量ストア、地下街の都市空間を扱う正式版。",
+  "parts": [
+    "2026-12-12-en-1.json",
+    "2026-12-12-en-2.json",
+    "2026-12-12-en-3.json",
+    "2026-12-12-en-4.json",
+    "2026-12-12-en-5.json",
+    "2026-12-12-ja-1.json",
+    "2026-12-12-ja-2.json",
+    "2026-12-12-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 312,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 581,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 564,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 580,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 973,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1113,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1145,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1128,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
