@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "section": "airlines",
+  "title": "航空與哩程",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "新增收錄｜購物、搭機及點數兌換",
+      "items": [
+        {
+          "id": "jal-mall-food-202612",
+          "title": "JAL Mall 年末食品與飲品",
+          "reward": "指定商品最高 10 倍哩程",
+          "summary": "12/8 11:00 起，購買有加碼標誌的指定商品。",
+          "start": "2026-12-08",
+          "end": "2026-12-17",
+          "deadline": "下單（日本時間 23:59）",
+          "eligibility": "居住日本的 JMB 日本地區會員。",
+          "rules": [
+            "稅、運費、便利商店預付費、優惠券與 JAL 購物點數折抵不計。取消、退貨不計，出貨後約 1～2 個月入哩。",
+            "活動頁未列另行登錄或統一上限。"
+          ],
+          "tip": "原本要採買年末食品可比含運價。",
+          "provider": "JAL Mall",
+          "category": "購物哩程",
+          "url": "https://ec.jal.co.jp/shop/e/efoodcp/?mileage_campaign=",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "jal-oka-islands-202612",
+          "title": "那霸往返宮古／石垣",
+          "reward": "飛行哩程 2 倍",
+          "summary": "合資格票價實際搭乘後，每航段另給等同一般飛行哩程的獎勵。",
+          "start": "2026-12-01",
+          "end": "2027-01-31",
+          "deadline": "搭乘",
+          "eligibility": "居住日本的 JMB 會員，須在搭乘前於活動頁登錄並完成問卷。",
+          "rules": [
+            "排除 12/25～1/4。適用 Flex、Business Flex、Saver、Special Saver、來回 Saver。離島折扣與 RAC 營運航班亦可。",
+            "與一般飛行哩程同期入帳，獎勵不計 FLY ON 點數。官網未列總上限，其他 JAL 活動可能互斥。"
+          ],
+          "tip": "原已安排這段交通才需要登錄。",
+          "provider": "JAL",
+          "category": "哩程",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/oka-bonusmile/",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "jal-oka-fuk-202612",
+          "title": "福岡往返那霸",
+          "reward": "飛行哩程 2 倍",
+          "summary": "合資格票價實際搭乘後，每航段另給等同一般飛行哩程的獎勵。",
+          "start": "2026-12-01",
+          "end": "2027-01-31",
+          "deadline": "搭乘",
+          "eligibility": "居住日本的 JMB 會員，須在搭乘前於活動頁登錄並完成問卷。",
+          "rules": [
+            "排除 12/25～1/4。適用 Flex、Business Flex、Saver、Special Saver、來回 Saver。",
+            "與一般飛行哩程同期入帳，獎勵不計 FLY ON 點數。官網未列總上限，其他 JAL 活動可能互斥。"
+          ],
+          "tip": "原已安排這段交通才需要登錄。",
+          "provider": "JAL",
+          "category": "哩程",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/oka-fuk-bonusmile/",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "jal-birthday-mile-2025",
+          "title": "JAL 日本國內線生日哩程",
+          "reward": "首次搭乘加 300 哩",
+          "summary": "個人適用期為生日月到次月，依官方對照表，每個適用期首班合資格航班加碼一次。",
+          "start": "2025-08-01",
+          "end": "2027-08-31",
+          "deadline": "搭乘及登錄，依出生月份",
+          "eligibility": "JMB 日本地區會員，須在個人適用期結束前登錄。",
+          "rules": [
+            "限可累積飛行哩程的 JAL 集團國內線票價。搭乘和登錄可任一順序，補登亦須在期間內。",
+            "符合條件後預計搭乘次月上旬入帳。"
+          ],
+          "tip": "有生日月前後的國內線行程可留意。",
+          "provider": "JAL",
+          "category": "哩程",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2025/birthday-mile/",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "jal-dpoint-202611",
+          "title": "JAL 哩程轉 d POINT",
+          "reward": "保證加 8%，另抽加 7%",
+          "summary": "每 10,000 哩換 10,000 基本點，另加 800 限期點。約十分之一機會再加 700 點。",
+          "start": "2026-11-01",
+          "end": "2027-01-05",
+          "deadline": "完成登錄及兌換（日本時間 23:59）",
+          "eligibility": "日本居住的 JMB 會員，須連結本人 d 帳戶、完成 d POINT 使用者資料登錄及活動登錄。",
+          "rules": [
+            "活動登錄自 10/13 開放，可先換後登錄。每年 4 月～翌年 3 月最多兌換 2 次、合計 20,000 哩。",
+            "加碼預計 2027 年 2 月底入帳，自入帳起有效 94 天。8% 加碼無另設上限，抽選加碼上限每帳戶 100,000 點。入帳前須維持 d POINT 資格。"
+          ],
+          "tip": "有快到期哩程且確定用得到 d POINT 才值得比較。",
+          "provider": "JAL",
+          "category": "哩程",
+          "url": "https://www.jal.co.jp/jp/ja/jalmile/use/partner/docomo/",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "jal-upgrade-mileback",
+          "title": "JAL 國際線哩程升等回贈",
+          "reward": "每合資格航段返 1,500 哩",
+          "summary": "適用經濟艙升豪華經濟／商務艙，以及豪華經濟艙升商務艙。",
+          "end": "2027-03-31",
+          "deadline": "搭乘，須事前登錄",
+          "eligibility": "搭乘時須持 JAL FLY ON 會籍、已事前登錄，且已登記飛行哩程。",
+          "rules": [
+            "限 JAL 營運國際線，不含共掛航班、國際特典票、機場當日升等及商務升頭等。返還不計 FLY ON 點數，搭乘後第二個月下旬前後入帳。",
+            "官方公告活動於本期搭乘期限後結束，未列統一哩程上限。"
+          ],
+          "tip": "只在已有符合條件的付費機票時考慮。",
+          "provider": "JAL",
+          "category": "哩程",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/ug-mileback/",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "ana-mall-drcilabo-202612",
+          "title": "Dr.Ci:Labo 官網購物",
+          "reward": "每 ¥200 得 5 哩",
+          "summary": "經 ANA Mileage Mall 商店詳頁進入指定官網下單。",
+          "start": "2026-12-10",
+          "end": "2027-01-13",
+          "deadline": "購物",
+          "eligibility": "ANA Mileage Club 會員，須經活動頁的商店導購。",
+          "rules": [
+            "訂閱只計首期，折扣券及點數抵扣、電話修改、取消或退貨均不計。",
+            "稅金、運費及手續費不計。下單前若跳到別站，須重新從 Mall 進入。官網未列統一哩程上限。"
+          ],
+          "tip": "有預定採買時再比官網與其他通路總價。",
+          "provider": "ANA Mileage Mall",
+          "category": "購物哩程",
+          "url": "https://mileagemall.ana.co.jp/shops/drcilabo",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "ana-mall-shiseido-202612",
+          "title": "資生堂 官網購物",
+          "reward": "每 ¥100 得 4 哩",
+          "summary": "經 ANA Mileage Mall 商店詳頁進入指定官網下單。",
+          "start": "2026-12-10",
+          "end": "2027-01-13",
+          "deadline": "購物",
+          "eligibility": "ANA Mileage Club 會員，須經活動頁的商店導購。",
+          "rules": [
+            "舊客試用組、每月同商品 4 件以上、逾一個月未收貨及 LINE 下單不計。",
+            "稅金、運費及手續費不計。下單前若跳到別站，須重新從 Mall 進入。官網未列統一哩程上限。"
+          ],
+          "tip": "有預定採買時再比官網與其他通路總價。",
+          "provider": "ANA Mileage Mall",
+          "category": "購物哩程",
+          "url": "https://mileagemall.ana.co.jp/shops/shiseido",
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "id": "ana-mall-keen-202612",
+          "title": "KEEN 官網購物",
+          "reward": "每 ¥100 得 3 哩",
+          "summary": "經 ANA Mileage Mall 商店詳頁進入指定官網下單。",
+          "start": "2026-12-10",
+          "end": "2027-01-20",
+          "deadline": "購物",
+          "eligibility": "ANA Mileage Club 會員，須經活動頁的商店導購。",
+          "rules": [
+            "KEENPRO 訂單、折扣券或點數折抵、取消、退貨及未付款不計。",
+            "稅金、運費及手續費不計。下單前若跳到別站，須重新從 Mall 進入。官網未列統一哩程上限。"
+          ],
+          "tip": "有預定採買時再比官網與其他通路總價。",
+          "provider": "ANA Mileage Mall",
+          "category": "購物哩程",
+          "url": "https://mileagemall.ana.co.jp/shops/keen",
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "JAL 購物、轉點與會籍點數",
+      "items": [
+        {
+          "id": "jal-ponta-202611",
+          "category": "點數轉換",
+          "provider": "JAL",
+          "title": "Ponta 轉 JAL",
+          "reward": "兌換率提高 25%",
+          "summary": "官方例示每 100 點由 50 哩提高至 62 哩，不滿 1 哩捨去。",
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "deadline": "完成兌換申請（日本時間 23:59）",
+          "eligibility": "日本地區 JMB 會員，已連結 JMB×Ponta 或持 JMB ローソン Ponta Visa。",
+          "rules": [
+            "未列額外活動登錄或加碼上限。須維持連結或卡籍至加碼入帳，預計 2027 年 1 月底。",
+            "兌換後不可修改或取消，與其他活動可能互斥。"
+          ],
+          "tip": "有明確兌換用途且不急著年底出票才考慮。",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/ponta-mile/",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "jal-lsp-3rd-2027",
+          "category": "會籍點數",
+          "provider": "JAL",
+          "title": "Life Status 三週年",
+          "reward": "指定服務另贈 LSP",
+          "summary": "登錄已開放，合資格使用從 2027 年 1 月開始。各項分別計算，加碼的是 Life Status 點數。",
+          "start": "2026-11-13",
+          "end": "2027-03-31",
+          "deadline": "登錄（日本時間 23:59）",
+          "eligibility": "JMB 會員須登入登錄，使用與登錄順序不限。",
+          "rules": [
+            "1/4～2/28 搭乘可累積哩程及 LSP 的 JAL 集團日本國內線，每航段加 5 點，上限 25 點。補登至 3/10。",
+            "1/1～2/28 個人 JAL 卡合資格購物每 ¥200,000 加 5 點，上限 25 點。家族卡併入主卡，年費及法人卡除外。",
+            "1/1～3/31 JAL Pay 日本國內每 ¥80,000、海外每 ¥40,000 各加 1 點，各上限 10 點。交通 IC 儲值可計，DCC 算國內，ATM、預先換匯及 gift 支付不計，須及時入帳。",
+            "國內線及卡片預計 4 月底、JAL Pay 5 月底入帳，須維持相應資格。登錄同時適用 JMB elite／elite plus 特典登錄，使用仍有資格要求。"
+          ],
+          "tip": "只看原有搭機和付款需求，別把 LSP 當可兌票的哩程。",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/lsp/2027/3rd-anniversary/?mileage_campaign=",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "jal-milelife-202611",
+          "category": "會籍點數",
+          "provider": "JAL",
+          "title": "生活服務組合加碼",
+          "reward": "每月另贈 2 或 5 LSP",
+          "summary": "2027 年 4～7 月逐月認列，當月有 3～4 種指定服務入哩得 2 點，5 種以上得 5 點。",
+          "start": "2026-11-20",
+          "end": "2027-01-31",
+          "deadline": "活動登錄",
+          "eligibility": "已登錄活動且使用指定服務的 JMB 會員，既有合約可。",
+          "rules": [
+            "限 JAL Wellness & Travel、でんき、光、でkariteco、モバイル、ウォーター、ガス。相同服務多份合約只計一次，以哩程明細日期為準。",
+            "各服務另有認列條件，例如 Wellness 只計步數及挑戰，活動贈哩不計。判定月後第 3 個月底入帳，須保有會籍。"
+          ],
+          "tip": "既有服務達門檻才值得留意，無需另簽合約。",
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/11-milelife-teaser/",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "jal-neobank-winter-202612",
+          "category": "存款哩程",
+          "provider": "JAL NEOBANK",
+          "title": "冬季一年期日圓定存",
+          "reward": "每筆滿 ¥1,000,000 起得 6,000 哩",
+          "summary": "12/7 起，指定一年期年利率僅 0.001%（稅前）。每筆依本金分級，¥3,000,000 得 20,000 哩，符合扣款條件再加 5,000 哩。",
+          "start": "2026-12-07",
+          "end": "2027-03-07",
+          "deadline": "完成存入（日本時間 23:59）",
+          "eligibility": "持有 JAL NEOBANK 的 JMB 會員，限 JAL 分行。",
+          "rules": [
+            "須選「1年」並持有至到期，指定到期日或中途解約不計。逐筆計，最高級距單筆 ¥50,000,000 起得 490,000 哩，扣款加碼另 10,000 哩。未見另行登錄要求。",
+            "加碼須在到期前設為 JAL 卡扣款戶並保留至入哩，既已設定可，家族卡與 JAL 卡 Suica 除外。",
+            "依到期月份於 2028 年 2 月底或 4 月底入哩，須維持 JMB 及銀行帳戶。"
+          ],
+          "tip": "先比較一般定存利息及資金可用性，短期要用的錢不宜鎖定。",
+          "url": "https://www.jal.co.jp/jp/ja/jmb/jalneobank/campaign/2612-yenteiki/",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "本期哩程與航空活動",
+      "items": [
+        {
+          "id": "ana-festa-202612",
+          "category": "哩程",
+          "provider": "ANA",
+          "title": "ANA FESTA 機場購物抽獎",
+          "reward": "1,000 人各得 500 哩",
+          "summary": "在 ANA FESTA 單筆消費滿含稅 ¥1,000，結帳時登記 ANA 會員號碼，並在活動期間用相同的 10 位號碼填表抽獎。",
+          "start": "2026-12-01",
+          "end": "2027-01-17",
+          "deadline": "購物及報名",
+          "eligibility": "ANA Mileage Club 會員。入帳時須維持適用會員資格。",
+          "rules": [
+            "門市取貨限現場付款。預付取貨、宅配、羽田 T2 PIER 內的 ISHIYA CAFÉ AIRPORT 和むぎとオリーブ，以及 ANA FESTA 營運的 Starbucks 和鳥取機場きんさい屋均不適用。",
+            "羽田 53 號登機口餐飲店請用人工櫃台。不可合併多筆消費湊足門檻。",
+            "不得與同期 ANA 集團其他活動重複中獎。預計 2027 年 2 月下旬入帳，哩程有效至 2030/2/28。"
+          ],
+          "tip": "本來就有機場購物需求時再參加。可從官方活動頁的「応募はこちら」填表。",
+          "url": "https://www.ana.co.jp/ja/jp/mycampaign/anafesta-2026-12/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "jal-amex-transfer-202612",
+          "category": "點數轉換",
+          "provider": "JAL",
+          "title": "AMEX MR 轉 JAL 哩程",
+          "reward": "加碼 10%",
+          "summary": "MR Plus 2,500 點換 1,100 哩；未加入 Plus 為 3,000 點換 1,100 哩。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "登錄及完成轉點",
+          "eligibility": "符合 AMEX MR 轉 JAL 條件的 JMB 會員。",
+          "rules": [
+            "須在期限內登錄及完成轉點；順序不限。",
+            "加碼預定 2027 年 2 月入帳。",
+            "單次轉點達 30,000 哩另有抽獎。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/amex_winter/",
+          "checkedAt": "2026-12-06",
+          "cardIds": [
+            "amex-platinum",
+            "amex-gold-preferred"
+          ],
+          "tip": "先確認有實際兌換需求及原本的轉點成本。"
+        },
+        {
+          "id": "jal-saison-transfer-202612",
+          "category": "點數轉換",
+          "provider": "JAL / Saison・UC",
+          "title": "永久不滅點數轉 JAL",
+          "reward": "加碼 20%",
+          "summary": "200 點換 600 哩，通常為 500 哩。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "登錄及轉點",
+          "eligibility": "持有可轉 JAL 的永久不滅點數及 JMB 帳戶。",
+          "rules": [
+            "須登錄；登錄與轉點順序不限。",
+            "一般哩程約 3–4 週入帳；加碼預定 2027 年 3 月底。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/credit-saison/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "ana-gourmet-202612",
+          "category": "餐飲哩程",
+          "provider": "ANA グルメマイル",
+          "title": "網路訂餐到店",
+          "reward": "3 倍哩程",
+          "summary": "透過 ANA Gourmet Mile 網路訂位並於 12 月到店，累積通常哩程的三倍。",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "到店",
+          "eligibility": "ANA 會員，指定支援網路訂位的餐廳。",
+          "rules": [
+            "活動期間可多次使用；每人加碼哩程上限 2,500。",
+            "活動前已訂位、活動期間到店亦適用。"
+          ],
+          "url": "https://www.grm.ana.co.jp/campaign/mileup/2026-12",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "jal-korea-share-202612",
+          "category": "機票哩程",
+          "provider": "JAL",
+          "title": "韓國航線哩程均分",
+          "reward": "共 550,000 哩",
+          "summary": "2026 年 12 月登錄並新訂購機票，2027 年 1–3 月搭乘合資格日韓航線。",
+          "start": "2026-12-03",
+          "end": "2026-12-31",
+          "deadline": "登錄及購票",
+          "eligibility": "JMB 會員；日本與首爾、釜山、濟州間 JL 航班號的 JAL 或大韓航空共掛航班。",
+          "rules": [
+            "須於 2027/01/01–03/31 搭乘；單程可。",
+            "每人最多 5,000 哩；特典票、套裝旅行等不適用。",
+            "預計 2027 年 4 月下旬入帳。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/121campaign/2026/sel-mile/",
+          "checkedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "日本出發的燃油附加費｜每人單程每航段",
+      "items": [
+        {
+          "id": "jal-fuel-jp-20261208",
+          "title": "JAL｜12/8～12/31 開票",
+          "text": "夏威夷 ¥38,500，北美本土、歐洲及中東 ¥62,000，與前一段相同。JMB 國際線特典票同額，歐洲境內指定共掛另計。先確認旅程起點。",
+          "url": "https://www.jal.co.jp/jp/ja/inter/fare/fuel/detail.html",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "ana-fuel-jp-202611",
+          "title": "ANA｜11/1～12/31 購票",
+          "text": "夏威夷 ¥38,500，北美本土、歐洲及中東 ¥62,000。只適用日本起程表，境外出發請另查原出發地。",
+          "url": "https://www.ana.co.jp/ja/jp/guide/plan/charge/fuelsurcharge/",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
