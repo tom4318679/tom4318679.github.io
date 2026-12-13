@@ -1,0 +1,197 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-14-4",
+    "date": "2026-12-14",
+    "title": "Why Probability Calibration Matters",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A bank builds a model to predict whether customers will accept an offer. The model assigns a probability to each eligible customer, and the marketing team uses these numbers to estimate the number of applications it might receive. Suppose one thousand customers each receive a predicted probability close to twenty percent. If the model is well calibrated for this group under the relevant campaign conditions, roughly two hundred applications should occur on average. Calibration concerns the agreement between predicted probabilities and observed event frequencies, rather than simply the order of customers.",
+        "zh": "銀行建立模型預測顧客是否接受優惠。模型為每位合格顧客指定機率，行銷團隊利用這些數字估計可能收到的申請數。假設一千位顧客的預測機率都接近20%。若模型在相關活動條件下對此群體校準良好，平均應出現約兩百筆申請。校準關注預測機率與觀測事件頻率是否一致，而非僅關注顧客排序。",
+        "ja": "銀行が顧客のオファー受諾を予測するモデルを構築します。モデルは対象顧客ごとに確率を付与し、マーケティング部門はそれを使って申し込み件数を見積もります。千人の顧客の予測確率がいずれも20％に近いとします。関連するキャンペーン条件の下で、この集団に対するモデルの校正が良好なら、平均して約200件の申し込みが発生するはずです。確率校正は顧客の順位だけではなく、予測確率と観測された事象の頻度が一致するかに関わります。"
+      },
+      {
+        "en": "Discrimination and calibration are different properties. A model with strong discrimination tends to assign higher scores to customers who respond than to customers who do not. The area under the receiver operating characteristic curve, usually called AUC, measures an aspect of this ranking ability. However, multiplying every predicted probability by one half preserves the ranking while changing the numerical probabilities. AUC would remain unchanged under this strictly increasing transformation, but the resulting probabilities could underestimate actual response rates considerably. Good discrimination alone does not guarantee reliable numerical forecasts.",
+        "zh": "辨別能力與校準是不同特性。辨別能力強的模型傾向給予有回應者比無回應者更高的分數。ROC 曲線下面積（AUC）衡量此排序能力的一個面向。然而將每個預測機率乘以二分之一會保留排序但改變機率數值。此嚴格遞增轉換不會改變 AUC，但所得機率可能大幅低估實際回應率。良好辨別能力本身不保證可靠數值預測。",
+        "ja": "識別性能と確率校正は異なる性質です。識別性能の高いモデルは、反応しない顧客よりも反応する顧客に高いスコアを付ける傾向があります。ROC曲線下面積、すなわちAUCは、この順位付け能力の一側面を測ります。しかし、すべての予測確率を半分にしても順位は保たれ、確率の数値だけが変わります。この狭義単調増加変換ではAUCは変わりませんが、得られる確率は実際の反応率を大幅に過小評価する可能性があります。識別性能が高いだけでは、数値予測の信頼性は保証されません。"
+      },
+      {
+        "en": "A reliability diagram, also known as a calibration curve, provides a useful visual diagnostic. Analysts divide predictions into groups, calculate the mean predicted probability within each group and compare it with the observed proportion of positive outcomes. A point near the diagonal indicates agreement for that group. A point below the diagonal indicates that the observed frequency is lower than the prediction. The diagram depends on how groups are defined, and a group with very few positive events can produce an unstable estimate. Reporting sample sizes and uncertainty is therefore essential.",
+        "zh": "可靠度圖又稱校準曲線，提供實用的視覺診斷。分析師將預測分組，計算每組平均預測機率，再與觀測到的正例比例比較。接近對角線的點表示該組一致。低於對角線的點表示觀測頻率低於預測。圖形取決於分組方式，正例極少的群組可能產生不穩定估計，因此報告樣本數及不確定性非常重要。",
+        "ja": "信頼度図、またはキャリブレーション曲線は、有用な視覚的診断手段です。予測値をグループに分け、各グループ内の平均予測確率を計算し、観測された陽性事例の割合と比較します。対角線に近い点は、そのグループで両者が一致していることを示します。対角線より下の点は、観測頻度が予測値より低いことを示します。図はグループの定義に依存し、陽性事例が極めて少ないグループでは推定値が不安定になり得ます。そのため標本数と不確実性の報告が不可欠です。"
+      },
+      {
+        "en": "The Brier score is another useful measure. For a binary outcome, it is the mean squared difference between each predicted probability and the actual outcome, represented by zero or one. Lower values are better when comparing forecasts on the same evaluation population. However, the score reflects more than calibration alone: the ability to distinguish different levels of risk also matters. A model that assigns the same overall event rate to everyone may be calibrated in aggregate while offering no useful ranking. Analysts should therefore examine multiple diagnostics instead of interpreting a single score as a complete assessment.",
+        "zh": "Brier 分數是另一項實用指標。對二元結果而言，它是每個預測機率與實際結果（以0或1表示）的差平方平均值。在相同評估母體比較預測時，越低越好。但此分數不只反映校準，區分不同風險層級的能力也重要。對所有人指定相同整體事件率的模型可能整體校準良好，卻無有用排序。因此分析師應檢視多項診斷，而非將單一分數視為完整評估。",
+        "ja": "ブライアスコアも有用な指標です。二値の結果では、各予測確率と0または1で表した実際の結果との差の二乗平均です。同じ評価母集団で予測を比較する場合、値が小さいほど良いとされます。ただし、このスコアは校正だけでなく、異なるリスク水準を区別する能力も反映します。全員に同じ全体発生率を割り当てるモデルは、全体として校正されていても、有用な順位付けができない場合があります。したがって単一のスコアを完全な評価とみなさず、複数の診断指標を確認すべきです。"
+      },
+      {
+        "en": "When probabilities are systematically distorted, a separate calibration model may help. Platt scaling fits a sigmoid function to model scores using calibration data, while isotonic regression fits a flexible nondecreasing relationship between scores and outcomes. The latter can adapt to more complicated patterns but may overfit when the sample is small. Calibration data must be kept separate from the data used to train the underlying model, or generated through appropriate cross-validation. A further independent test set is valuable for assessing the calibrated system without optimistic bias.",
+        "zh": "機率存在系統性扭曲時，獨立校準模型可能有幫助。Platt scaling 使用校準資料對模型分數擬合 sigmoid 函數，而等張迴歸擬合分數與結果之間靈活的非遞減關係。後者可適應較複雜模式，但樣本小時可能過度擬合。校準資料須與底層模型訓練資料分離，或透過適當交叉驗證產生。額外獨立測試集有助避免樂觀偏誤地評估校準後系統。",
+        "ja": "確率が体系的にゆがんでいる場合は、別の校正モデルが役立つことがあります。Platt scalingは校正用データを使ってモデルのスコアにシグモイド関数を当てはめ、アイソトニック回帰はスコアと結果の間の柔軟な単調非減少関係を当てはめます。後者は複雑なパターンに対応できますが、標本が少ないと過学習する可能性があります。校正用データは元のモデルの学習データと分離するか、適切な交差検証によって生成する必要があります。さらに独立したテストセットがあれば、楽観的なバイアスなしに校正後のシステムを評価できます。"
+      },
+      {
+        "en": "Rare events deserve particular attention. If a training dataset deliberately contains more positive cases than the deployment population, the predicted probabilities may reflect the sampling scheme rather than the real population rate. Under appropriate assumptions, prior probability correction or calibration using representative data can address this discrepancy. But a change in customer behavior, eligibility rules or campaign design may require more than a simple adjustment. A time-based validation split helps reveal whether probabilities estimated from historical data remain reliable for future decisions.",
+        "zh": "稀有事件值得特別注意。若訓練資料刻意含有比部署母體更多的正例，預測機率可能反映抽樣設計而非真實母體事件率。在適當假設下，可用先驗機率修正或具代表性資料校準處理差異。但顧客行為、資格規則或活動設計改變時，可能需要超過簡單調整的方法。依時間切分的驗證有助揭露歷史資料估計的機率是否仍能可靠支援未來決策。",
+        "ja": "まれな事象には特に注意が必要です。学習データに実運用の母集団よりも意図的に多くの陽性事例を含めると、予測確率が実際の母集団の発生率ではなく、抽出設計を反映する場合があります。適切な仮定の下では、事前確率の補正や代表性のあるデータによる校正でこの差を解消できます。しかし顧客行動、適格性の条件、キャンペーン設計が変化すれば、単純な補正以上の対応が必要になることがあります。時系列に沿った検証分割は、過去のデータから推定した確率が将来の意思決定でも信頼できるかを明らかにするのに役立ちます。"
+      },
+      {
+        "en": "Ultimately, calibration should be evaluated in relation to the intended decision. A team that selects the top ten percent of customers may care mainly about ranking, while a team that forecasts total applications or calculates expected profit needs meaningful probabilities. Even a calibrated response probability is not necessarily a causal estimate of incremental campaign impact. Monitoring calibration by period and relevant customer segment, alongside ranking performance and business outcomes, helps prevent a technically impressive model from becoming a misleading planning tool.",
+        "zh": "最終，校準應依預定決策評估。選擇前10%顧客的團隊可能主要關注排序，而預測總申請數或計算預期利潤的團隊需要有意義的機率。即使校準良好的回應機率，也不一定是活動增量影響的因果估計。依期間及相關顧客群監測校準，同時追蹤排序表現與業務成果，有助避免技術表現出色的模型成為誤導性的規劃工具。",
+        "ja": "最終的には、校正は想定する意思決定との関係で評価すべきです。上位10％の顧客を選ぶチームは主に順位を重視するかもしれませんが、申し込み総数を予測したり期待利益を計算したりするチームには意味のある確率が必要です。校正された反応確率であっても、キャンペーンの増分効果の因果推定値とは限りません。期間別、関連顧客層別の校正を順位付け性能や事業成果と併せて監視すれば、技術的に優れたモデルが誤解を招く計画ツールになることを防ぎやすくなります。"
+      }
+    ],
+    "wordCount": 616,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "區分排序、機率校準與因果效果。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkælɪˈbreɪʃən/",
+        "zh": "校準",
+        "ja": "校正",
+        "usage": "Calibration concerns"
+      },
+      {
+        "term": "discrimination",
+        "pos": "noun",
+        "ipa": "/dɪˌskrɪməˈneɪʃən/",
+        "zh": "辨別能力",
+        "ja": "識別性能",
+        "usage": "strong discrimination"
+      },
+      {
+        "term": "frequency",
+        "pos": "noun",
+        "ipa": "/ˈfrikwənsi/",
+        "zh": "頻率",
+        "ja": "頻度",
+        "usage": "observed event frequencies"
+      },
+      {
+        "term": "transformation",
+        "pos": "noun",
+        "ipa": "/ˌtrænsfərˈmeɪʃən/",
+        "zh": "轉換",
+        "ja": "変換",
+        "usage": "increasing transformation"
+      },
+      {
+        "term": "diagonal",
+        "pos": "noun",
+        "ipa": "/daɪˈæɡənəl/",
+        "zh": "對角線",
+        "ja": "対角線",
+        "usage": "near the diagonal"
+      },
+      {
+        "term": "proportion",
+        "pos": "noun",
+        "ipa": "/prəˈpɔrʃən/",
+        "zh": "比例",
+        "ja": "割合",
+        "usage": "observed proportion"
+      },
+      {
+        "term": "aggregate",
+        "pos": "noun",
+        "ipa": "/ˈæɡrɪɡət/",
+        "zh": "整體",
+        "ja": "全体",
+        "usage": "calibrated in aggregate"
+      },
+      {
+        "term": "sigmoid",
+        "pos": "noun",
+        "ipa": "/ˈsɪɡmɔɪd/",
+        "zh": "S形函數",
+        "ja": "シグモイド関数",
+        "usage": "a sigmoid function"
+      },
+      {
+        "term": "overfit",
+        "pos": "verb",
+        "ipa": "/ˌoʊvərˈfɪt/",
+        "zh": "過度擬合",
+        "ja": "過学習する",
+        "usage": "may overfit"
+      },
+      {
+        "term": "representative",
+        "pos": "adjective",
+        "ipa": "/ˌrɛprɪˈzɛntətɪv/",
+        "zh": "具代表性的",
+        "ja": "代表性のある",
+        "usage": "representative data"
+      },
+      {
+        "term": "discrepancy",
+        "pos": "noun",
+        "ipa": "/dɪˈskrɛpənsi/",
+        "zh": "差異",
+        "ja": "不一致",
+        "usage": "address this discrepancy"
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmɛntəl/",
+        "zh": "增量的",
+        "ja": "増分の",
+        "usage": "incremental campaign impact"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "preserve the ranking",
+        "explanation": "保留排序。"
+      },
+      {
+        "term": "under appropriate assumptions",
+        "explanation": "在適當假設下。"
+      },
+      {
+        "term": "in relation to the intended decision",
+        "explanation": "依預定決策用途考量。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while + contrast",
+        "body": "A team ... may care mainly about ranking, while a team ... needs meaningful probabilities. 對照不同用途。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Can we validate the probabilities on a representative out-of-time sample?",
+        "explanation": "能否在具代表性的跨期樣本上驗證機率？"
+      },
+      {
+        "term": "AUC is not a substitute for calibration.",
+        "explanation": "AUC 不能替代校準。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Can AUC remain unchanged while calibration worsens?",
+        "answer": "Yes. A strictly increasing transformation preserves ranking but can distort probabilities."
+      }
+    ],
+    "sources": [
+      {
+        "label": "scikit-learn — Probability calibration",
+        "url": "https://scikit-learn.org/stable/modules/calibration.html",
+        "note": "可靠度圖、校準方法與 Brier 分數的技術說明。"
+      }
+    ],
+    "quality": "原創教學，案例為假設，校準須使用適當的獨立資料。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
