@@ -1,0 +1,165 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-13-2",
+    "date": "2026-12-13",
+    "title": "How Exchange Rates Affect Corporate Earnings",
+    "level": "B2",
+    "contentType": "Business & Finance",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "Imagine a Japanese manufacturer that sells equipment in the United States and reports its financial results in yen. Its American customers pay in dollars, while its headquarters pays many employees and suppliers in yen. Even if the company sells exactly the same number of machines at the same dollar price as last year, the revenue shown in its Japanese financial statements can change. This happens because the exchange rate determines how many yen each dollar represents.",
+        "zh": "想像一家在美國銷售設備、以日圓公布財務成果的日本製造商。美國顧客以美元付款，而總公司以日圓支付許多員工與供應商。即使銷售機器的數量與美元價格和去年完全相同，日本財報顯示的營收仍可能改變，因為匯率決定每一美元代表多少日圓。",
+        "ja": "米国で設備を販売し、円で決算を発表する日本のメーカーを考えましょう。米国の顧客はドルで支払い、本社は多くの従業員や取引先に円で支払います。販売台数もドル建て価格も前年と全く同じでも、日本の財務諸表に表示される売上高は変わり得ます。為替レートによって一ドルが何円に相当するかが決まるからです。"
+      },
+      {
+        "en": "Suppose the American operation generates ten million dollars in annual revenue. At an illustrative rate of 140 yen per dollar, that is 1.4 billion yen. At 150 yen per dollar, it becomes 1.5 billion yen. The difference of 100 million yen does not necessarily indicate stronger demand or better sales performance. It simply shows how a change in the value of money can affect the figures that investors see. In actual accounting, the appropriate exchange rate depends on the type and timing of the item.",
+        "zh": "假設美國事業每年創造一千萬美元營收。以示意匯率一美元兌140日圓計算，相當於14億日圓；若為150日圓，則變成15億日圓。一億日圓的差額不一定表示需求增加或銷售表現改善，只顯示貨幣價值變動如何影響投資人看到的數字。實際會計上適用匯率取決於項目的類型及時間。",
+        "ja": "米国事業が年間一千万ドルの売上高を生むと仮定します。説明用のレートが一ドル140円なら14億円、150円なら15億円です。一億円の差は必ずしも需要の拡大や営業成績の改善を示しません。貨幣価値の変動が投資家の目にする数値に影響することを示しているだけです。実際の会計処理では、項目の種類や時期によって適用すべき為替レートが異なります。"
+      },
+      {
+        "en": "Revenue alone, however, tells only half the story. If the manufacturer buys electronic components in dollars, a weaker yen can also increase its costs. A company that earns dollars and spends dollars may have a partial natural hedge because some of its foreign income offsets its foreign expenses. By contrast, an importer that buys products in dollars and sells them in yen may face pressure on its profit margin when the yen weakens, unless it can raise prices or negotiate better terms.",
+        "zh": "然而單看營收只掌握了一半情況。若製造商以美元購買電子零件，日圓貶值也可能提高成本。以美元收款也以美元支出的公司，可能具備部分自然避險效果，因為部分外幣收入可以抵銷外幣支出。相反地，以美元進貨、以日圓銷售的進口商在日圓貶值時可能面臨利潤率壓力，除非能提高售價或協商更好的條件。",
+        "ja": "しかし、売上高だけでは全体像の半分しか分かりません。メーカーが電子部品をドルで購入していれば、円安はコストも増加させ得ます。ドルで収入を得てドルで支出する企業では、外貨収入の一部が外貨支出を相殺するため、自然ヘッジが部分的に働きます。一方、ドルで商品を仕入れ、円で販売する輸入企業は、値上げや条件交渉ができなければ、円安時に利益率が圧迫される可能性があります。"
+      },
+      {
+        "en": "Analysts distinguish transaction exposure from translation exposure. Transaction exposure arises when a company has a payment or receipt in a foreign currency. For example, the yen value of a dollar invoice may change between the date of sale and the date of settlement. Translation exposure arises when the accounts of a foreign subsidiary are converted into the presentation currency of the parent company. The two are related, but their effects on cash and reported financial results are not identical.",
+        "zh": "分析師會區分交易風險與換算風險。當企業有外幣付款或收款時，就會產生交易風險。例如美元發票從銷售日到結算日期間，其日圓價值可能改變。換算風險則產生於海外子公司的帳目轉換為母公司的表達貨幣時。兩者相關，但對現金及報告財務成果的影響並不相同。",
+        "ja": "アナリストは取引エクスポージャーと換算エクスポージャーを区別します。取引エクスポージャーは、企業に外貨建ての支払いや受け取りがあるときに生じます。例えばドル建て請求書の円換算額は、販売日から決済日までの間に変わる可能性があります。換算エクスポージャーは海外子会社の帳簿を親会社の表示通貨に換算するときに生じます。両者は関連していますが、現金と報告される財務成績への影響は同じではありません。"
+      },
+      {
+        "en": "To reduce uncertainty, a treasury team may use a forward contract to agree today on an exchange rate for a future payment. Such a hedge can make planning more reliable, but it does not guarantee that the company will benefit from every currency movement. If the market later moves in a favorable direction, a locked rate may prevent the company from enjoying that advantage. Hedging is therefore primarily a way to manage risk rather than a method of producing extra profit.",
+        "zh": "為降低不確定性，財務資金團隊可能利用遠期契約，今天就約定未來付款的匯率。這類避險可讓規劃更可靠，但並不保證企業能從每次匯率變化獲利。若市場日後朝有利方向變動，鎖定的匯率可能讓企業無法享受該優勢。因此避險主要是管理風險的方法，而非創造額外利潤的手段。",
+        "ja": "不確実性を減らすため、財務部門は為替予約を利用して将来の支払いに適用するレートを今日の時点で決めることがあります。このようなヘッジは計画の確実性を高めますが、あらゆる為替変動から利益を得られるわけではありません。後に相場が有利な方向に動けば、固定したレートによってその恩恵を受けられないこともあります。したがってヘッジは追加利益を生む手段というより、リスクを管理する手段です。"
+      },
+      {
+        "en": "When companies announce quarterly earnings, they sometimes provide constant currency growth figures alongside their reported results. These figures attempt to remove the effect of exchange rate changes so that readers can compare underlying business activity across periods. They are useful for understanding trends, although calculation methods may differ between companies. An investor should examine how the measure was defined and reconcile it with the reported figures instead of treating it as a complete replacement for the official accounts.",
+        "zh": "企業公布季度財報時，有時會在報告成果旁提供固定匯率成長數字。這些數字試圖排除匯率變動，使讀者比較不同期間的基礎業務活動。它們有助理解趨勢，但各公司計算方法可能不同。投資人應查看指標定義並與報告數字核對，而不是把它當成正式帳目的完整替代品。",
+        "ja": "企業は四半期決算を発表するとき、報告値とともに為替影響を除いた成長率を示すことがあります。これは為替変動の影響を取り除き、期間をまたいで基礎的な事業活動を比較できるようにするものです。傾向を理解するのに役立ちますが、計算方法は企業によって異なる場合があります。投資家は指標の定義を確認し、報告値と照合すべきであり、正式な財務諸表の完全な代替として扱うべきではありません。"
+      },
+      {
+        "en": "Finally, a currency movement can change competitive conditions over a longer period. An exporter may gain room to offer lower prices abroad, while a rival with production facilities in another country may experience a different cost structure. Managers need to consider contracts, supply chains, local demand and the timing of price changes together. The useful question is not whether a weak currency is always good or bad, but which parts of a particular business gain or lose under a clearly stated exchange rate scenario.",
+        "zh": "最後，貨幣變動也會在較長期間改變競爭條件。出口商可能有空間在海外提供較低價格，而在其他國家擁有生產設施的競爭對手可能面臨不同的成本結構。管理者需要一併考慮契約、供應鏈、當地需求與調價時點。有用的問題並非貨幣貶值永遠是好是壞，而是在明確的匯率情境下，特定企業的哪些部分受益或受損。",
+        "ja": "最後に、通貨の変動は長期的に競争条件を変えることもあります。輸出企業は海外で価格を引き下げる余地が生まれるかもしれませんが、他国に生産拠点を持つ競合企業では異なるコスト構造になります。経営者は契約、供給網、現地需要、価格改定の時期を一体として考える必要があります。重要なのは通貨安が常に良いか悪いかではなく、明示された為替シナリオの下で、その企業のどの部分が利益を得て、どの部分が損失を被るかです。"
+      }
+    ],
+    "wordCount": 565,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解匯率與營收、利潤及現金流之間的關係。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "exchange rate",
+        "pos": "noun",
+        "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+        "zh": "匯率",
+        "ja": "為替レート",
+        "usage": "the exchange rate determines"
+      },
+      {
+        "term": "revenue",
+        "pos": "noun",
+        "ipa": "/ˈrɛvəˌnu/",
+        "zh": "營收",
+        "ja": "売上高",
+        "usage": "annual revenue"
+      },
+      {
+        "term": "offset",
+        "pos": "verb",
+        "ipa": "/ˌɔfˈsɛt/",
+        "zh": "抵銷",
+        "ja": "相殺する",
+        "usage": "offsets its foreign expenses"
+      },
+      {
+        "term": "profit margin",
+        "pos": "noun",
+        "ipa": "/ˈprɑfɪt ˌmɑrdʒɪn/",
+        "zh": "利潤率",
+        "ja": "利益率",
+        "usage": "pressure on its profit margin"
+      },
+      {
+        "term": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "zh": "風險曝險",
+        "ja": "エクスポージャー",
+        "usage": "transaction exposure"
+      },
+      {
+        "term": "settlement",
+        "pos": "noun",
+        "ipa": "/ˈsɛtəlmənt/",
+        "zh": "結算",
+        "ja": "決済",
+        "usage": "date of settlement"
+      },
+      {
+        "term": "hedge",
+        "pos": "noun",
+        "ipa": "/hɛdʒ/",
+        "zh": "避險",
+        "ja": "ヘッジ",
+        "usage": "a partial natural hedge"
+      },
+      {
+        "term": "reconcile",
+        "pos": "verb",
+        "ipa": "/ˈrɛkənˌsaɪl/",
+        "zh": "核對調節",
+        "ja": "照合する",
+        "usage": "reconcile it with the reported figures"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "on a constant currency basis",
+        "explanation": "以固定匯率基準，排除換算因素。"
+      },
+      {
+        "term": "face pressure on profit margins",
+        "explanation": "面臨利潤率壓力。"
+      },
+      {
+        "term": "lock in an exchange rate",
+        "explanation": "鎖定匯率。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Even if + clause",
+        "body": "Even if the company sells exactly the same number of machines ... revenue can change. 即使條件不變，結果仍可能變化。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How much of the increase came from currency movements?",
+        "explanation": "有多少增幅來自匯率變動？"
+      },
+      {
+        "term": "Can we separate operational growth from the currency effect?",
+        "explanation": "能否將本業成長與匯率影響分開？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why might a weaker yen hurt an importer?",
+        "answer": "It can increase the yen cost of dollar-denominated purchases."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IFRS Foundation — IAS 21",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/",
+        "note": "外幣交易及外幣財報換算的會計背景。"
+      }
+    ],
+    "quality": "原創解說；數字為假設示例，非即時匯率或實際財報。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
