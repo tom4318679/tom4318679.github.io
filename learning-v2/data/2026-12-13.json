@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-13｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は薬局、為替と企業収益、海水淡水化、アップリフトモデリング、規制の虜、日本語は運転資本、データリネージ、正月文化を扱う正式版。",
+  "parts": [
+    "2026-12-13-en-1.json",
+    "2026-12-13-en-2.json",
+    "2026-12-13-en-3.json",
+    "2026-12-13-en-4.json",
+    "2026-12-13-en-5.json",
+    "2026-12-13-ja-1.json",
+    "2026-12-13-ja-2.json",
+    "2026-12-13-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 302,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 565,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 570,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 585,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 944,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1187,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1184,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1156,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
