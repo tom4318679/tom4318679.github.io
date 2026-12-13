@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-13-3",
+    "date": "2026-12-13",
+    "title": "How Desalination Turns Seawater into Drinking Water",
+    "level": "B2",
+    "contentType": "Science & Environment",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "A coastal city may be surrounded by water and still struggle to provide enough drinking water for its residents. Seawater contains dissolved salts that make it unsuitable for ordinary consumption. Desalination removes much of this salt and other unwanted material, making the water available for further treatment and use. For regions with limited rainfall, the process can reduce dependence on rivers and groundwater. However, its value depends on the local climate, available energy, infrastructure and environmental conditions.",
+        "zh": "沿海城市即使四周都是水，仍可能難以提供居民足夠的飲用水。海水含有溶解鹽分，不適合一般飲用。海水淡化去除大部分鹽分及其他不需要的物質，使水可以進一步處理及使用。對降雨有限的地區，此過程可降低對河流及地下水的依賴。然而其價值取決於當地氣候、可用能源、基礎設施與環境條件。",
+        "ja": "沿岸都市は周囲に水があっても、住民に十分な飲料水を供給するのに苦労する場合があります。海水には溶解した塩分が含まれ、通常の飲用には適しません。淡水化は塩分の大部分や不要な物質を除去し、さらに処理して利用できる水を作る工程です。降水量が少ない地域では河川や地下水への依存を減らせます。ただし、その価値は現地の気候、利用可能なエネルギー、インフラ、環境条件によって異なります。"
+      },
+      {
+        "en": "One traditional technique is thermal desalination. When seawater is heated, some of the water evaporates, leaving most of the salt behind. The vapor is cooled and collected as liquid water. This is similar to the natural water cycle, in which water evaporates from the ocean and eventually falls as rain. Industrial facilities can reuse heat in several stages to improve efficiency. Nevertheless, heating large quantities of water requires energy, and equipment must withstand corrosion and the accumulation of salt deposits.",
+        "zh": "傳統技術之一是熱法淡化。加熱海水時，部分水會蒸發，留下大部分鹽分。水蒸氣經冷卻後以液態水收集。這類似自然水循環：水從海洋蒸發，最終以雨水降下。工業設施可在多個階段重複利用熱能，提高效率。然而加熱大量水需要能源，設備也必須承受腐蝕及鹽分沉積。",
+        "ja": "従来の技術の一つが熱による淡水化です。海水を加熱すると水の一部が蒸発し、塩分の大部分が残ります。蒸気を冷却し、液体の水として回収します。海から水が蒸発してやがて雨となる自然の水循環に似ています。工業施設では複数の段階で熱を再利用して効率を高められます。それでも大量の水を加熱するにはエネルギーが必要で、設備は腐食や塩分の堆積に耐えなければなりません。"
+      },
+      {
+        "en": "Many modern facilities use reverse osmosis instead. In ordinary osmosis, water tends to move through a selectively permeable membrane toward a solution with a higher concentration of dissolved substances. Reverse osmosis applies pressure to the more concentrated side, forcing water in the opposite direction. The membrane lets much of the water pass while rejecting most dissolved salts. A pump supplies sufficient pressure to overcome the natural osmotic pressure and other losses within the system. This separation does not require boiling the water.",
+        "zh": "許多現代設施改用逆滲透。一般滲透中，水傾向穿過選擇性透過膜，移向溶解物質濃度較高的溶液。逆滲透則對濃度較高的一側施壓，使水往反方向移動。膜讓大量水通過，同時阻擋大部分溶解鹽分。幫浦提供足夠壓力，以克服自然滲透壓及系統中的其他損失。這種分離不需要將水煮沸。",
+        "ja": "現代の多くの施設では代わりに逆浸透法を使います。通常の浸透では、水は選択透過性の膜を通り、溶解物質の濃度が高い溶液の側へ移動する傾向があります。逆浸透では濃度の高い側に圧力を加え、水を反対方向に移動させます。膜は多くの水を通しながら、溶解した塩分の大部分を除去します。ポンプは自然の浸透圧とシステム内のその他の損失を上回る圧力を供給します。この分離では水を沸騰させる必要はありません。"
+      },
+      {
+        "en": "Before the water reaches the membranes, it usually undergoes pretreatment. Sand, suspended particles and microorganisms can damage equipment or block the membrane surface. Depending on local water quality, pretreatment may involve screening, filtration and controlled chemical treatment. After reverse osmosis, the product water may need minerals added back to it, as well as further treatment and disinfection to meet drinking water standards. Safe drinking water is therefore the result of an entire treatment system, rather than just one separation step.",
+        "zh": "水抵達膜之前通常須經預處理。沙粒、懸浮顆粒及微生物可能損傷設備或堵塞膜表面。依當地水質，預處理可能涉及篩分、過濾及受控化學處理。逆滲透後，產出的水可能需重新添加礦物質，並進一步處理與消毒，以符合飲用水標準。因此安全飲用水是完整處理系統的成果，而非單一分離步驟。",
+        "ja": "水が膜に達する前には通常、前処理が行われます。砂や浮遊粒子、微生物は設備を損傷させたり、膜表面を詰まらせたりする可能性があります。現地の水質に応じて、前処理にはスクリーンによる除去、ろ過、管理された薬品処理が含まれます。逆浸透後の生成水には、飲料水基準を満たすためにミネラルの再添加、追加処理や消毒が必要な場合があります。安全な飲料水は一つの分離工程ではなく、処理システム全体の成果なのです。"
+      },
+      {
+        "en": "A major challenge is electricity consumption. High pressure pumps require substantial amounts of power, but energy recovery devices can transfer some of the pressure energy from the outgoing concentrated stream to the incoming seawater. Improved membranes and efficient pumps can reduce operating costs, although they cannot eliminate energy demand. The environmental impact also depends on the source of electricity. A plant using low carbon power may have a different emissions profile from a facility that relies heavily on fossil fuels.",
+        "zh": "主要挑戰是耗電量。高壓幫浦需要大量電力，但能量回收裝置可將流出濃縮水的部分壓力能轉移給流入的海水。改良膜與高效率幫浦可減少營運成本，但無法消除能源需求。環境影響也取決於電力來源。採用低碳電力的設施，其排放特徵可能不同於高度依賴化石燃料的設施。",
+        "ja": "大きな課題は電力消費です。高圧ポンプは相当量の電力を必要としますが、エネルギー回収装置は排出される濃縮水の圧力エネルギーの一部を流入海水に移せます。改良された膜や効率的なポンプは運転費用を抑えられますが、エネルギー需要をなくすことはできません。環境への影響は電力源にも左右されます。低炭素電力を使う施設の排出特性は、化石燃料に大きく依存する施設と異なる場合があります。"
+      },
+      {
+        "en": "Another concern is brine, the concentrated salty water remaining after fresh water has been separated. If discharged into the ocean without appropriate management, it can increase local salinity and affect marine organisms. The actual impact depends on currents, temperature, discharge design and the chemicals present. Engineers and environmental authorities must assess these conditions when deciding how to manage the waste stream. Recovering useful minerals from brine is being investigated, but it is not a practical solution for every facility under every economic condition.",
+        "zh": "另一項疑慮是濃鹽水，即分離淡水後剩餘的高鹽度水。若未妥善管理便排入海洋，可能增加局部鹽度並影響海洋生物。實際影響取決於海流、水溫、排放設計及所含化學物質。工程師與環境主管機關在決定如何管理廢水時必須評估這些條件。從濃鹽水回收有用礦物質的技術正受到研究，但並非每座設施在任何經濟條件下都可行。",
+        "ja": "もう一つの懸念は、淡水を分離した後に残る高濃度の塩水、すなわち濃縮塩水です。適切に管理せず海へ排出すると、局所的な塩分濃度が上がり、海洋生物に影響を与える可能性があります。実際の影響は海流、水温、排出設備の設計、含まれる薬品に左右されます。技術者と環境当局は廃液管理の方法を決める際、これらの条件を評価する必要があります。濃縮塩水から有用な鉱物を回収する研究もありますが、あらゆる経済条件の下ですべての施設に適用できるわけではありません。"
+      },
+      {
+        "en": "Desalination can offer a reliable source of water during droughts, but it should be considered alongside other approaches. Repairing leaking pipes, reusing treated wastewater and reducing unnecessary consumption may be cheaper ways to improve water security in some places. A city should compare the full costs, environmental effects and reliability of each approach over many years. The most resilient water system is often one that combines several sources rather than relying entirely on a single technology. A new facility also needs trained staff, maintenance budgets and regular monitoring.",
+        "zh": "海水淡化能在乾旱期間提供可靠水源，但應與其他方法一起考量。在某些地區，修復漏水管線、再利用經處理的廢水及減少不必要消耗，可能是成本較低的提升水資源安全方法。城市應比較各方法多年來的完整成本、環境影響與可靠性。最具韌性的供水系統通常結合多種來源，而非完全依賴單一技術。新設施也需要受訓人員、維護預算及定期監測。",
+        "ja": "淡水化は干ばつ時に安定した水源を提供できますが、ほかの手法と併せて検討すべきです。地域によっては、漏水する配管の修理、処理済み排水の再利用、不要な消費の削減が、水の安定確保に向けてより低コストな方法となります。都市は長年にわたる各手法の総費用、環境への影響、信頼性を比較すべきです。最も強靱な水供給システムは、一つの技術に全面的に依存するのではなく、複数の水源を組み合わせるものであることが多いのです。新しい施設には訓練を受けた職員、維持管理予算、定期的な監視も必要です。"
+      }
+    ],
+    "wordCount": 570,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解逆滲透、能源回收與水資源韌性。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "desalination",
+        "pos": "noun",
+        "ipa": "/diˌsælɪˈneɪʃən/",
+        "zh": "海水淡化",
+        "ja": "淡水化",
+        "usage": "thermal desalination"
+      },
+      {
+        "term": "evaporate",
+        "pos": "verb",
+        "ipa": "/ɪˈvæpəˌreɪt/",
+        "zh": "蒸發",
+        "ja": "蒸発する",
+        "usage": "some of the water evaporates"
+      },
+      {
+        "term": "corrosion",
+        "pos": "noun",
+        "ipa": "/kəˈroʊʒən/",
+        "zh": "腐蝕",
+        "ja": "腐食",
+        "usage": "withstand corrosion"
+      },
+      {
+        "term": "membrane",
+        "pos": "noun",
+        "ipa": "/ˈmɛmˌbreɪn/",
+        "zh": "膜",
+        "ja": "膜",
+        "usage": "a selectively permeable membrane"
+      },
+      {
+        "term": "pretreatment",
+        "pos": "noun",
+        "ipa": "/priˈtritmənt/",
+        "zh": "預處理",
+        "ja": "前処理",
+        "usage": "undergoes pretreatment"
+      },
+      {
+        "term": "brine",
+        "pos": "noun",
+        "ipa": "/braɪn/",
+        "zh": "濃鹽水",
+        "ja": "濃縮塩水",
+        "usage": "minerals from brine"
+      },
+      {
+        "term": "salinity",
+        "pos": "noun",
+        "ipa": "/səˈlɪnəti/",
+        "zh": "鹽度",
+        "ja": "塩分濃度",
+        "usage": "increase local salinity"
+      },
+      {
+        "term": "resilient",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪliənt/",
+        "zh": "具韌性的",
+        "ja": "強靱な",
+        "usage": "the most resilient water system"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "meet drinking water standards",
+        "explanation": "符合飲用水標準。"
+      },
+      {
+        "term": "rely heavily on fossil fuels",
+        "explanation": "高度依賴化石燃料。"
+      },
+      {
+        "term": "consider alongside other approaches",
+        "explanation": "與其他方法並列考量。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than + gerund",
+        "body": "rather than relying entirely on a single technology：用於對比兩種做法。"
+      }
+    ],
+    "business": [
+      {
+        "term": "We need to compare the full life-cycle costs.",
+        "explanation": "我們須比較完整生命週期成本。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is pretreatment necessary?",
+        "answer": "To protect the equipment and membranes from particles and microorganisms."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS — Desalination",
+        "url": "https://www.usgs.gov/special-topics/water-science-school/science/desalination",
+        "note": "淡化技術與水資源背景。"
+      }
+    ],
+    "quality": "原創科普；未將任何單一技術描述為普遍最佳方案。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
