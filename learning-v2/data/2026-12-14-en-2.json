@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-14-2",
+    "date": "2026-12-14",
+    "title": "How Companies Use Operating Leverage",
+    "level": "B2",
+    "contentType": "Business & Finance",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "Two companies can report the same revenue and operating profit while facing very different risks. Imagine a software provider that pays a large amount each month to maintain its platform but spends very little to serve one additional customer. Compare it with a distributor that purchases goods whenever it receives an order. The software provider has relatively high fixed costs, while the distributor has relatively high variable costs. This difference affects how changes in sales translate into changes in operating profit. Economists and financial analysts call this relationship operating leverage.",
+        "zh": "兩家公司可能公布相同營收與營業利益，卻面臨截然不同的風險。想像軟體供應商每月花費大量資金維護平台，但服務多一位顧客的成本很低。比較一家每接到訂單才進貨的經銷商。軟體商固定成本相對較高，經銷商變動成本相對較高。此差異影響銷售變動如何轉化為營業利益變動。經濟學家及財務分析師稱此關係為營運槓桿。",
+        "ja": "売上高と営業利益が同じ二社でも、直面するリスクは大きく異なり得ます。毎月プラットフォームの維持に多額の費用がかかる一方、顧客が一人増えても費用がほとんど増えないソフトウェア企業を考えましょう。注文を受けるたびに商品を仕入れる流通企業と比較します。前者は固定費が、後者は変動費が相対的に高い企業です。この違いは売上の変化が営業利益の変化にどうつながるかを左右します。この関係を経済学者や財務アナリストは営業レバレッジと呼びます。"
+      },
+      {
+        "en": "Fixed costs are expenses that remain broadly unchanged when output varies within a relevant range and period. Examples may include rent, depreciation and certain salaries. Variable costs change with the volume of activity, such as the cost of materials used to make additional products. These categories are not permanent properties of an expense. A warehouse lease may be fixed for one year, but management can choose a larger or smaller building when the contract expires. Analysts must therefore state the time horizon and assumptions behind their cost estimates.",
+        "zh": "固定成本是在相關產量範圍與期間內，產出變動時大致不變的費用，例如租金、折舊及某些薪資。變動成本隨活動量變化，例如製造額外產品所用材料的成本。這些分類並不是費用永遠不變的屬性。倉庫租約可能一年內固定，但合約到期時管理層可以選擇更大或更小的建築。因此分析師必須明示成本估計的期間與假設。",
+        "ja": "固定費とは、一定の操業範囲と期間において生産量が変動してもおおむね変わらない費用です。賃料、減価償却費、一部の給与などが例です。変動費は活動量に応じて変わり、追加製品に使う材料費などが該当します。ただし、これらの分類は費用の永久的な性質ではありません。倉庫の賃貸契約は一年間固定でも、契約終了時に経営者はより大きな、あるいは小さな建物を選べます。したがって、分析者は費用見積もりの対象期間と前提を明示する必要があります。"
+      },
+      {
+        "en": "Consider a simplified business that sells a product for one hundred dollars and incurs variable costs of forty dollars per unit. Each sale contributes sixty dollars toward fixed costs and operating profit. This amount is known as the contribution margin per unit. If annual fixed costs are six hundred thousand dollars, the business needs to sell ten thousand units to break even. At that level, total contribution exactly covers fixed costs. Selling another unit generates sixty dollars of additional operating profit, assuming the price and cost structure do not change.",
+        "zh": "考慮一家簡化企業，每件產品售價100美元，單位變動成本40美元。每筆銷售貢獻60美元以支付固定成本與創造營業利益，稱為單位邊際貢獻。若年度固定成本為60萬美元，企業須銷售一萬件才能損益兩平。此時總邊際貢獻正好支付固定成本。假設價格與成本結構不變，多售一件就增加60美元營業利益。",
+        "ja": "製品を一個100ドルで販売し、一個当たり40ドルの変動費がかかる単純な事業を考えます。一個の販売によって固定費の回収と営業利益に60ドルが充てられます。これは単位当たり限界利益と呼ばれます。年間固定費が60万ドルなら、損益分岐点に達するには一万個の販売が必要です。その水準では限界利益の合計が固定費とちょうど一致します。価格と費用構造が変わらなければ、さらに一個販売するごとに営業利益が60ドル増えます。"
+      },
+      {
+        "en": "Suppose sales reach twelve thousand units. Revenue is now 1.2 million dollars and operating profit is 120,000 dollars. If sales volume increases by ten percent to 13,200 units, operating profit rises to 192,000 dollars, an increase of sixty percent. The degree of operating leverage at the original sales level is six, calculated by dividing total contribution of 720,000 dollars by operating profit of 120,000 dollars. This is a local measure under the assumed cost structure, not a permanent multiplier that applies at every sales level.",
+        "zh": "假設銷量達12,000件，營收為120萬美元，營業利益12萬美元。若銷量提高10%至13,200件，營業利益升至192,000美元，增幅60%。原銷售水準的營運槓桿程度為6，即總邊際貢獻72萬美元除以營業利益12萬美元。這是所假設成本結構下的局部指標，不是適用於所有銷售水準的永久倍數。",
+        "ja": "販売数量が12,000個に達したとします。売上高は120万ドル、営業利益は12万ドルです。販売数量が10％増えて13,200個になれば、営業利益は19万2,000ドルとなり、60％増加します。当初の販売水準における営業レバレッジ度は、限界利益72万ドルを営業利益12万ドルで割った6です。これは想定した費用構造の下での局所的な指標であり、あらゆる販売水準に適用される恒久的な倍率ではありません。"
+      },
+      {
+        "en": "The same mechanism works in the opposite direction. If demand falls by ten percent from the original level, operating profit falls by sixty percent to 48,000 dollars. Fixed costs still need to be paid even when fewer units are sold. Near the break-even point, percentage changes in profit can become extremely large because the initial profit is small. At zero operating profit the usual leverage ratio is undefined, so analysts should examine absolute profit changes and cash requirements instead of relying blindly on the ratio.",
+        "zh": "相同機制也反向運作。若需求從原水準下降10%，營業利益下降60%至48,000美元。即使售出較少產品，仍須支付固定成本。接近損益兩平點時，因初始利益很小，利益百分比變化可能非常大。營業利益為零時，通常的槓桿比率無定義，因此分析師應檢視絕對利益變化與資金需求，而非盲目依賴比率。",
+        "ja": "同じ仕組みは逆方向にも働きます。当初の水準から需要が10％減少すると、営業利益は60％減少して4万8,000ドルになります。販売数量が減っても固定費は支払わなければなりません。損益分岐点の近くでは当初の利益が小さいため、利益の変化率が極めて大きくなることがあります。営業利益がゼロの場合、通常のレバレッジ比率は定義できないので、比率を盲信せず、利益の絶対額の変化と資金需要を検討すべきです。"
+      },
+      {
+        "en": "Operating leverage differs from financial leverage, which concerns the use of debt and other financing obligations. A manufacturer can have a highly automated factory and no borrowing, or it can use substantial debt while operating with relatively flexible costs. The two forms of leverage may reinforce each other when demand weakens. Managers therefore need to assess both operating commitments and financing commitments when preparing stress scenarios. Depreciation also reminds us that an accounting expense is not always an immediate cash payment.",
+        "zh": "營運槓桿不同於涉及債務及其他融資義務的財務槓桿。製造商可能擁有高度自動化工廠而無借款，也可能在成本相對靈活的情況下大量借債。需求疲弱時，兩種槓桿可能相互強化。因此管理者準備壓力情境時須同時評估營運與融資承諾。折舊也提醒我們，會計費用不一定是即時現金支出。",
+        "ja": "営業レバレッジは、負債やその他の資金調達上の義務に関わる財務レバレッジとは異なります。製造業者が高度に自動化された工場を持ちながら無借金である場合も、比較的柔軟な費用構造で多額の借入を行う場合もあります。需要が弱まると、二種類のレバレッジが互いの影響を強める可能性があります。そのためストレスシナリオを作る際には、営業上と資金調達上の支払義務の双方を評価する必要があります。減価償却費は、会計上の費用が必ずしも直ちに現金支出を伴うわけではないことも示しています。"
+      },
+      {
+        "en": "High operating leverage is neither inherently good nor inherently bad. It can support profitable growth when demand is stable and capacity is available, but it can magnify losses during a downturn. Outsourcing, flexible contracts and staged investment may reduce fixed commitments, although these options can raise unit costs or create dependence on suppliers. A useful management discussion compares several demand scenarios and identifies the point at which additional capacity becomes necessary. The objective is to choose a cost structure that fits the uncertainty of the business, not simply to maximize the leverage ratio.",
+        "zh": "高營運槓桿並非天生好或壞。需求穩定且產能充足時可支援有利潤的成長，但景氣下行時可能放大損失。外包、彈性合約及分階段投資可能降低固定承諾，但也可能提高單位成本或產生供應商依賴。有用的管理討論會比較多個需求情境，辨識何時需要新增產能。目標是選擇符合業務不確定性的成本結構，而非單純最大化槓桿比率。",
+        "ja": "高い営業レバレッジは本質的に良いものでも悪いものでもありません。需要が安定し余剰能力がある場合には収益性の高い成長を支えますが、景気後退時には損失を拡大し得ます。外部委託、柔軟な契約、段階的な投資は固定的な負担を減らせる一方、単位費用の上昇や取引先への依存を招く可能性があります。有益な経営上の議論では複数の需要シナリオを比較し、追加能力が必要になる時点を特定します。目的はレバレッジ比率の最大化ではなく、事業の不確実性に適した費用構造を選ぶことです。"
+      }
+    ],
+    "wordCount": 612,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解固定成本與營業利益敏感度。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "fixed cost",
+        "pos": "noun",
+        "ipa": "/fɪkst kɔst/",
+        "zh": "固定成本",
+        "ja": "固定費",
+        "usage": "high fixed costs"
+      },
+      {
+        "term": "variable cost",
+        "pos": "noun",
+        "ipa": "/ˈvɛriəbəl kɔst/",
+        "zh": "變動成本",
+        "ja": "変動費",
+        "usage": "variable costs of forty dollars"
+      },
+      {
+        "term": "depreciation",
+        "pos": "noun",
+        "ipa": "/dɪˌpriʃiˈeɪʃən/",
+        "zh": "折舊",
+        "ja": "減価償却費",
+        "usage": "rent, depreciation"
+      },
+      {
+        "term": "contribution margin",
+        "pos": "noun",
+        "ipa": "/ˌkɑntrəˈbjuʃən ˈmɑrdʒɪn/",
+        "zh": "邊際貢獻",
+        "ja": "限界利益",
+        "usage": "contribution margin per unit"
+      },
+      {
+        "term": "break even",
+        "pos": "verb phrase",
+        "ipa": "/breɪk ˈivən/",
+        "zh": "損益兩平",
+        "ja": "損益分岐点に達する",
+        "usage": "to break even"
+      },
+      {
+        "term": "leverage",
+        "pos": "noun",
+        "ipa": "/ˈlɛvərɪdʒ/",
+        "zh": "槓桿",
+        "ja": "レバレッジ",
+        "usage": "degree of operating leverage"
+      },
+      {
+        "term": "downturn",
+        "pos": "noun",
+        "ipa": "/ˈdaʊnˌtɝn/",
+        "zh": "景氣下行",
+        "ja": "景気後退",
+        "usage": "during a downturn"
+      },
+      {
+        "term": "outsourcing",
+        "pos": "noun",
+        "ipa": "/ˈaʊtˌsɔrsɪŋ/",
+        "zh": "外包",
+        "ja": "外部委託",
+        "usage": "Outsourcing, flexible contracts"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "within a relevant range",
+        "explanation": "在適用範圍內。"
+      },
+      {
+        "term": "reinforce each other",
+        "explanation": "相互強化。"
+      },
+      {
+        "term": "magnify losses",
+        "explanation": "放大損失。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "neither A nor B",
+        "body": "High operating leverage is neither inherently good nor inherently bad. 同時否定兩個極端判斷。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Let's stress-test the cost structure under lower demand.",
+        "explanation": "在需求下降情境下對成本結構進行壓力測試。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the break-even volume in the example?",
+        "answer": "10,000 units."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax — Principles of Managerial Accounting",
+        "url": "https://openstax.org/details/books/principles-managerial-accounting",
+        "note": "成本行為與成本數量利潤分析教材。"
+      }
+    ],
+    "quality": "原創假設案例，固定價格及單位變動成本；非實際公司財報。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
