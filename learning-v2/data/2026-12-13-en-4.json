@@ -1,0 +1,202 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-13-4",
+    "date": "2026-12-13",
+    "title": "Uplift Modeling: Who Really Responds to Marketing?",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A marketing department wants to encourage customers to apply for a new insurance product. Its data scientists build a model using previous purchases, account activity and customer characteristics. The model predicts which customers are most likely to apply. At first, targeting the people with the highest scores seems like an obvious strategy. Yet a customer who is already planning to apply may do so without receiving any promotional message. A high probability of purchase is not necessarily evidence that marketing will change the customer's behavior.",
+        "zh": "行銷部門想鼓勵顧客申請新保險產品。資料科學家使用過往購買、帳戶活動及顧客特徵建立模型，預測哪些顧客最可能申請。乍看之下，鎖定最高分者似乎理所當然。但本來就打算申請的顧客，即使沒有收到促銷訊息，也可能採取行動。高購買機率並不必然證明行銷將改變顧客行為。",
+        "ja": "マーケティング部門が顧客に新しい保険商品の申し込みを促そうとしています。データサイエンティストは過去の購買、口座の利用状況、顧客特性を用いてモデルを構築し、申し込む可能性が高い顧客を予測します。一見すると、スコアが最も高い人を対象にするのは当然の戦略に見えます。しかし、もともと申し込む予定だった顧客は、販促メッセージを受け取らなくても行動するかもしれません。購買確率が高いことは、マーケティングが顧客の行動を変える証拠とは限りません。"
+      },
+      {
+        "en": "Uplift modeling addresses a different question: how much does an intervention change the probability of a desired outcome? In a simplified framework, the treatment is receiving a message, and the outcome is applying for the product within a specified period. For a given customer profile, the model estimates the difference between the expected outcome under treatment and the expected outcome without treatment. That difference is called the conditional average treatment effect. It describes an expected effect for similar customers, not an observable fact about one particular person.",
+        "zh": "增益模型處理不同的問題：介入措施使期望結果的機率改變多少？在簡化架構中，處置是收到訊息，結果是在指定期間內申請產品。針對特定顧客特徵，模型估計接受處置及未接受處置時期望結果的差異。這項差異稱為條件平均處置效果，描述相似顧客的預期效果，而非某一特定個人的可觀測事實。",
+        "ja": "アップリフトモデリングは別の問いを扱います。介入によって望ましい結果の確率がどの程度変わるか、という問いです。単純化した枠組みでは、処置はメッセージを受け取ることであり、結果は指定期間内の商品申し込みです。ある顧客特性について、処置を受けた場合と受けない場合の期待結果の差を推定します。この差は条件付き平均処置効果と呼ばれます。類似した顧客における期待効果を表すものであり、特定の一人について観測できる事実ではありません。"
+      },
+      {
+        "en": "Consider two hypothetical customer segments. In the first segment, the estimated application rate is ten percent with a message and nine percent without one. In the second segment, the rates are six percent and two percent respectively. A conventional response model might prefer the first group because its predicted application rate is higher. An uplift model would identify the second group as having greater incremental potential: four percentage points rather than one. With limited marketing capacity, this distinction can substantially change the selection strategy.",
+        "zh": "考慮兩個假設顧客群。第一群收到訊息時預估申請率為10%，未收到時為9%。第二群兩個數值分別為6%及2%。傳統回應模型可能偏好第一群，因其預測申請率較高。增益模型則會辨識第二群具有更大的增量潛力：4個百分點而非1個。在行銷資源有限時，這項差異可大幅改變選擇策略。",
+        "ja": "仮想的な二つの顧客層を考えます。第一の層ではメッセージありの推定申し込み率が10％、なしの場合は9％です。第二の層ではそれぞれ6％と2％です。通常の反応予測モデルは予測申し込み率が高い第一の層を好むかもしれません。一方、アップリフトモデルは第二の層により大きな増分効果があると判断します。1パーセントポイントではなく4パーセントポイントです。マーケティング資源が限られている場合、この違いは対象者の選定戦略を大きく変えます。"
+      },
+      {
+        "en": "The difficulty is that we cannot directly observe both potential outcomes for the same person at the same time. Randomized experiments help address this counterfactual problem. Eligible customers are randomly assigned to treatment and control groups, and the same outcome definition and observation window are used for both groups. Random assignment makes the groups comparable in expectation before the intervention. If treatment assignment instead depends on customer characteristics or staff decisions, observed differences may reflect selection bias rather than the effect of the message itself.",
+        "zh": "困難在於我們無法同時直接觀察同一人的兩種潛在結果。隨機實驗有助處理此反事實問題。符合資格的顧客隨機分配到處置組與對照組，兩組採用相同的結果定義與觀察窗口。隨機分配使兩組在介入前於期望上具有可比性。若處置分配反而取決於顧客特徵或人員決策，觀測差異可能反映選擇偏誤，而非訊息本身效果。",
+        "ja": "難しいのは、同じ人について二つの潜在的な結果を同時に直接観測できないことです。ランダム化実験は、この反実仮想の問題に対処する助けとなります。適格な顧客を処置群と対照群に無作為に割り付け、両群に同じ結果の定義と観測期間を適用します。無作為割付によって介入前の両群は期待値の上で比較可能になります。処置の割付が顧客特性や担当者の判断に依存すると、観測された差はメッセージ自体の効果ではなく選択バイアスを反映する可能性があります。"
+      },
+      {
+        "en": "One straightforward modeling approach trains separate prediction models for the treatment and control groups. Their predicted probabilities are subtracted for each eligible customer. Other methods estimate treatment effects more directly or use specialized causal forests. The choice of algorithm matters less than the quality of the experimental design and the availability of enough observations. When applications are rare, the difference between two small probabilities may be noisy. A complex model can easily learn random fluctuations instead of meaningful variation in treatment effects.",
+        "zh": "一種直接的建模方法是為處置組與對照組分別訓練預測模型，並針對每位符合資格的顧客將兩個預測機率相減。其他方法更直接估計處置效果，或使用專門的因果森林。演算法選擇的重要性低於實驗設計品質及是否有足夠觀測值。申請事件罕見時，兩個小機率的差異可能噪音很大。複雜模型容易學到隨機波動，而非有意義的處置效果變異。",
+        "ja": "分かりやすい手法の一つは、処置群と対照群に別々の予測モデルを学習させることです。対象となる顧客ごとに二つの予測確率の差を取ります。ほかには処置効果をより直接的に推定する方法や、専用の因果フォレストを使う方法もあります。アルゴリズムの選択以上に重要なのは、実験設計の質と十分な観測数です。申し込みがまれな場合、二つの小さな確率の差には大きなノイズが伴い得ます。複雑なモデルは意味のある処置効果の違いではなく、偶然の変動を容易に学習してしまいます。"
+      },
+      {
+        "en": "Evaluation must also match the goal. A high classification AUC does not guarantee that a model ranks customers well by incremental effect. Analysts can use a held-out randomized sample, sort customers by predicted uplift, and compare treatment and control outcomes within successive groups. Uplift curves and the Qini coefficient summarize aspects of this ranking performance. Confidence intervals are important, particularly when the outcome is uncommon. A model should ultimately be tested against a relevant alternative targeting policy, rather than judged solely by a single offline score.",
+        "zh": "評估也須符合目標。高分類 AUC 不保證模型能依增量效果有效排序顧客。分析師可使用保留的隨機實驗樣本，按預測增益排序顧客，在逐組群體內比較處置組及對照組結果。增益曲線與 Qini 係數概括此排序表現的部分特性。尤其結果罕見時，信賴區間十分重要。最終應將模型與相關替代投放策略實驗比較，而非僅憑單一離線分數判定。",
+        "ja": "評価も目的に合わせなければなりません。分類のAUCが高くても、増分効果による顧客の順位付けが優れているとは限りません。分析者は学習に使っていないランダム化サンプルを用い、予測アップリフト順に顧客を並べ、順次区切った集団内で処置群と対照群の結果を比較できます。アップリフト曲線やQini係数はこの順位付け性能の側面を要約します。特に結果がまれな場合は信頼区間が重要です。最終的には単一のオフライン指標だけで判断せず、関連する代替配信方針と比較実験を行うべきです。"
+      },
+      {
+        "en": "Finally, incremental applications are not the same as incremental profit. A campaign may involve contact costs, incentives, customer complaints or regulatory constraints. Some customers should not be contacted even if their predicted uplift is high. A practical decision rule combines estimated treatment effects with expected economic value, eligibility requirements and customer protection. The aim is to discover when an intervention creates genuine additional value, not simply to send more messages to people who already look promising.",
+        "zh": "最後，增量申請數並不等於增量利潤。活動可能涉及聯絡成本、獎勵、顧客抱怨或監管限制。即使預測增益很高，某些顧客仍不應被聯絡。實務決策規則結合估計處置效果、預期經濟價值、資格要求與顧客保護。目的是找出介入何時創造真正額外價值，而不只是向本來看似有希望的人發送更多訊息。",
+        "ja": "最後に、増分申し込み件数と増分利益は同じではありません。キャンペーンには接触費用、特典、顧客からの苦情、規制上の制約が伴うことがあります。予測アップリフトが高くても接触すべきでない顧客もいます。実務的な意思決定ルールは、推定処置効果、期待経済価値、適格性要件、顧客保護を組み合わせます。目的は、もともと有望に見える人により多くのメッセージを送ることではなく、介入が真の追加価値を生む条件を見つけることです。"
+      }
+    ],
+    "wordCount": 585,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "區分轉換機率與因果增量，理解隨機實驗與行銷投放。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvɛnʃən/",
+        "zh": "介入",
+        "ja": "介入",
+        "usage": "an intervention change"
+      },
+      {
+        "term": "outcome",
+        "pos": "noun",
+        "ipa": "/ˈaʊtˌkʌm/",
+        "zh": "結果",
+        "ja": "結果",
+        "usage": "a desired outcome"
+      },
+      {
+        "term": "treatment",
+        "pos": "noun",
+        "ipa": "/ˈtritmənt/",
+        "zh": "處置",
+        "ja": "処置",
+        "usage": "under treatment"
+      },
+      {
+        "term": "conditional",
+        "pos": "adjective",
+        "ipa": "/kənˈdɪʃənəl/",
+        "zh": "條件式的",
+        "ja": "条件付きの",
+        "usage": "conditional average treatment effect"
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmɛntəl/",
+        "zh": "增量的",
+        "ja": "増分の",
+        "usage": "incremental potential"
+      },
+      {
+        "term": "counterfactual",
+        "pos": "noun/adjective",
+        "ipa": "/ˌkaʊntərˈfæktʃuəl/",
+        "zh": "反事實",
+        "ja": "反実仮想",
+        "usage": "counterfactual problem"
+      },
+      {
+        "term": "eligible",
+        "pos": "adjective",
+        "ipa": "/ˈɛlɪdʒəbəl/",
+        "zh": "符合資格的",
+        "ja": "適格な",
+        "usage": "eligible customers"
+      },
+      {
+        "term": "randomized",
+        "pos": "adjective",
+        "ipa": "/ˈrændəˌmaɪzd/",
+        "zh": "隨機化的",
+        "ja": "ランダム化された",
+        "usage": "randomized experiments"
+      },
+      {
+        "term": "selection bias",
+        "pos": "noun",
+        "ipa": "/səˈlɛkʃən ˈbaɪəs/",
+        "zh": "選擇偏誤",
+        "ja": "選択バイアス",
+        "usage": "reflect selection bias"
+      },
+      {
+        "term": "fluctuation",
+        "pos": "noun",
+        "ipa": "/ˌflʌktʃuˈeɪʃən/",
+        "zh": "波動",
+        "ja": "変動",
+        "usage": "random fluctuations"
+      },
+      {
+        "term": "held-out",
+        "pos": "adjective",
+        "ipa": "/ˌhɛld ˈaʊt/",
+        "zh": "保留未參與訓練的",
+        "ja": "学習に使っていない",
+        "usage": "a held-out randomized sample"
+      },
+      {
+        "term": "constraint",
+        "pos": "noun",
+        "ipa": "/kənˈstreɪnt/",
+        "zh": "限制",
+        "ja": "制約",
+        "usage": "regulatory constraints"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in expectation",
+        "explanation": "在期望值意義下，非每一次實驗都完全相同。"
+      },
+      {
+        "term": "four percentage points rather than one",
+        "explanation": "四個百分點而非一個；注意百分點不同於相對百分比。"
+      },
+      {
+        "term": "judge solely by a single offline score",
+        "explanation": "僅以單一離線指標判定。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "not necessarily evidence that ...",
+        "body": "用於否定因果推論的充分性，不是否定所有關聯。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What would these customers have done without the campaign?",
+        "explanation": "沒有活動時，這些顧客原本會怎麼做？"
+      },
+      {
+        "term": "Let's compare incremental profit against the control policy.",
+        "explanation": "比較相對於對照策略的增量利潤。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Which hypothetical group has higher uplift?",
+        "answer": "The second, with six percent minus two percent, or four percentage points."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EconML — Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/project/econml/",
+        "note": "異質處置效果估計背景。"
+      },
+      {
+        "label": "Athey & Imbens — Recursive partitioning for heterogeneous causal effects",
+        "url": "https://doi.org/10.1073/pnas.1510489113",
+        "note": "因果效果異質性研究。"
+      }
+    ],
+    "quality": "原創方法解說，所有申請率為假設示例；不代表個別顧客的已知反事實。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
