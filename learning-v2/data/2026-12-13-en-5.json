@@ -1,0 +1,236 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-13-5",
+    "date": "2026-12-13",
+    "title": "The Economics of Regulatory Capture",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "Regulation is often justified by the need to correct market failures, protect consumers and prevent private decisions from imposing costs on the wider public. Yet the institutions created to perform these tasks face their own incentives and constraints. Regulatory capture describes circumstances in which a regulator persistently serves the interests of the industry it oversees, or another narrow constituency, at the expense of its public mandate. It is not synonymous with every policy favorable to business. A rule can legitimately benefit producers and consumers at the same time. The analytical challenge is to distinguish policies justified by public objectives from those whose design or implementation reflects disproportionate private influence.",
+        "zh": "監管通常以矯正市場失靈、保護消費者及避免私人決策將成本轉嫁給廣大公眾為理由。然而負責這些任務的制度本身也面臨誘因與限制。監管俘虜描述監管者持續服務受監管產業或其他狹窄利益群體、犧牲公共使命的情況。它並非所有有利企業政策的同義詞。一項規則可以正當地同時惠及生產者與消費者。分析上的挑戰是區分基於公共目標的政策，以及設計或執行反映私人利益不成比例影響的政策。",
+        "ja": "規制は、市場の失敗を是正し、消費者を保護し、民間の意思決定が社会全体に費用を転嫁するのを防ぐために正当化されることがよくあります。しかし、その役割を担う制度自体にもインセンティブや制約があります。規制の虜とは、規制当局が公共的使命を犠牲にして、監督対象の業界やその他の狭い利益集団に継続的に奉仕する状況を指します。企業に有利な政策すべてと同義ではありません。規則が生産者と消費者の双方に正当に利益をもたらすこともあります。分析上の課題は、公共目的に照らして正当化できる政策と、その設計や実施に不釣り合いな私的影響力が反映された政策を区別することです。"
+      },
+      {
+        "en": "One influential economic explanation begins with the asymmetry between concentrated benefits and dispersed costs. Imagine a licensing restriction that raises the earnings of a small number of established firms while increasing prices slightly for millions of consumers. Each firm has a substantial financial incentive to understand the proposal, employ specialists and communicate with policymakers. Each consumer, by contrast, may lose only a modest amount and have little reason to devote an afternoon to examining the legislation. Even when the aggregate consumer loss exceeds the industry gain, the beneficiaries may organize more effectively than those who bear the costs.",
+        "zh": "一種具影響力的經濟解釋從集中利益與分散成本的不對稱開始。假設某項執照限制提高少數既有企業的收益，卻使數百萬消費者支付的價格略為上升。每家企業都有強大財務誘因去理解提案、聘請專家及與政策制定者溝通。相對地，每位消費者可能只損失少量金額，沒有太多理由花整個下午研究法案。即使消費者總損失超過產業收益，受益者的組織能力仍可能高於承擔成本的人。",
+        "ja": "有力な経済学的説明の一つは、集中した便益と分散した費用の非対称性から出発します。少数の既存企業の収益を増やす一方、数百万人の消費者の価格負担をわずかに引き上げる免許規制を想像してください。各企業には提案を理解し、専門家を雇い、政策立案者と意思疎通する大きな経済的誘因があります。対照的に、消費者一人ひとりの損失は小さく、午後の時間を費やして法案を検討する理由はほとんどないかもしれません。消費者全体の損失が業界の利益を上回っていても、受益者は費用負担者より効果的に組織化できる場合があります。"
+      },
+      {
+        "en": "Information asymmetry adds another layer of complexity. Regulators are required to make decisions about technologies, financial instruments and production processes that can be exceptionally difficult to understand. The firms subject to regulation often possess the most detailed operational knowledge. Consulting them may therefore be indispensable to competent policymaking. However, if an agency relies almost exclusively on industry representatives to define the problem, identify relevant evidence and evaluate proposed remedies, its understanding of the public interest may gradually narrow. No explicit bribe or secret agreement is necessary for this mechanism to operate. Dependence on expertise can shape which questions are asked in the first place.",
+        "zh": "資訊不對稱增加另一層複雜性。監管者必須對極難理解的技術、金融工具及生產流程作決策。受監管企業通常掌握最詳細的營運知識，因此諮詢它們可能是健全政策制定不可或缺的一環。然而若機關幾乎完全依賴產業代表來界定問題、辨識相關證據及評估提議的補救方式，對公共利益的理解可能逐漸限縮。這個機制不需要明確賄賂或秘密協議即可運作。對專業知識的依賴可能從一開始就塑造所提出的問題。",
+        "ja": "情報の非対称性はさらに複雑さを加えます。規制当局は、理解するのが極めて難しい技術、金融商品、生産工程について判断を下す必要があります。規制対象企業が最も詳細な実務知識を持っている場合が多く、企業への相談は適切な政策立案に不可欠なこともあります。しかし、問題設定、関連する証拠の特定、対策案の評価をほぼ全面的に業界代表者に依存すれば、公共の利益に対する当局の理解は徐々に狭まるかもしれません。この仕組みが働くのに、明示的な賄賂や秘密の合意は必要ありません。専門知識への依存によって、そもそもどのような問いを立てるかが左右され得るのです。"
+      },
+      {
+        "en": "The revolving door between public administration and private employment illustrates a related dilemma. Experienced industry professionals can bring valuable technical skills into government, while former officials can help businesses understand complicated legal obligations. Prohibiting all movement between the two sectors could deprive agencies of qualified personnel. Nevertheless, the prospect of future employment may create conflicts of interest, particularly when an official has discretion over matters affecting a potential employer. Even without deliberate misconduct, repeated professional interaction can encourage shared assumptions and make alternative viewpoints appear less credible. Institutional safeguards must address both actual conflicts and reasonable concerns about impartiality.",
+        "zh": "公共行政與私人就業間的旋轉門顯示了相關困境。具經驗的產業專業人士可為政府帶來寶貴技術能力，而前官員可協助企業理解複雜法律義務。禁止兩部門間所有流動，可能使機關失去合格人才。然而未來受雇的可能性可能造成利益衝突，特別是官員對影響潛在雇主的事項擁有裁量權時。即使沒有故意不當行為，反覆的職業互動仍可能鼓勵共同假設，並使其他觀點顯得較不可信。制度保障須處理實際衝突與對公正性的合理疑慮。",
+        "ja": "行政機関と民間企業の間の回転ドアは、これに関連するジレンマを示します。経験豊富な業界人材は政府に貴重な技術力をもたらし、元官僚は企業が複雑な法的義務を理解するのを助けます。両部門間の移動をすべて禁止すれば、当局は有能な人材を失うかもしれません。一方、将来の雇用の可能性が利益相反を生むこともあり、特に潜在的な雇用主に影響する事項について職員が裁量を持つ場合は問題になります。意図的な不正がなくても、職業上の交流を繰り返すことで共通の前提が強まり、異なる見解の信頼性が低く見えることがあります。制度的な安全策は実際の利益相反だけでなく、公平性への合理的な懸念にも対応する必要があります。"
+      },
+      {
+        "en": "Capture can manifest itself through excessive regulation as readily as through insufficient regulation. Established firms may welcome demanding compliance requirements if the fixed costs of meeting them discourage smaller competitors from entering the market. A rule that appears strict on paper can thus protect incumbent firms without delivering proportional benefits to consumers. Conversely, weak enforcement of a well designed safety standard can allow firms to externalize risks onto workers or communities. The amount of regulation is therefore a poor proxy for its quality. What matters is the relationship between a rule's stated purpose, its practical consequences and the alternatives that were available.",
+        "zh": "監管俘虜可能透過過度監管呈現，也可能透過監管不足呈現。若滿足嚴格法遵要求的固定成本會阻礙較小競爭者進入市場，既有企業可能歡迎這類要求。因此紙面上看來嚴格的規則，可能在未提供消費者相稱利益的情況下保護既有企業。反之，設計良好的安全標準若執法薄弱，可能讓企業將風險外部化至勞工或社區。監管數量因此不是衡量品質的好代理指標。重要的是規則宣稱的目的、實際後果與可用替代方案之間的關係。",
+        "ja": "規制の虜は、規制不足だけでなく過剰な規制を通じても現れます。厳しいコンプライアンス要件を満たす固定費が小規模な競争相手の市場参入を妨げるのであれば、既存企業はその要件を歓迎するかもしれません。書面上は厳格な規則でも、消費者に見合った利益をもたらさずに既存企業を保護する可能性があります。逆に、適切に設計された安全基準であっても執行が弱ければ、企業は労働者や地域社会にリスクを外部化できてしまいます。したがって規制の量は質を測る良い代理指標ではありません。重要なのは規則の掲げる目的、実際の結果、利用可能だった代替案の関係です。"
+      },
+      {
+        "en": "Empirical identification remains difficult because favorable outcomes for an industry do not establish that capture has occurred. An agency may adopt a proposal because the evidence genuinely supports it, even if the proposal was submitted by a powerful corporation. Researchers need a credible account of what would have happened under an alternative decision process. They may examine changes in enforcement after institutional reforms, compare decisions across similar jurisdictions or study records of consultations and meetings. Each approach has limitations. Differences in local economic conditions can confound comparisons, and records of formal meetings may omit informal channels of influence. A persuasive assessment combines several types of evidence rather than inferring motives from a single controversial result.",
+        "zh": "實證辨識仍相當困難，因為有利某產業的結果並不能證明已發生俘虜。即使提案由強大企業提出，機關也可能因證據確實支持而採納。研究人員需要可信地描述替代決策程序下會發生什麼。他們可能檢視制度改革後的執法變化、比較相似司法管轄區的決策，或研究諮詢及會議紀錄。各種方法都有限制。當地經濟條件差異可能混淆比較，正式會議紀錄也可能遺漏非正式影響管道。有說服力的評估結合多種證據，而非從單一爭議結果推斷動機。",
+        "ja": "実証的な識別は依然として難しい課題です。ある業界に有利な結果が生じても、規制の虜が起きたことの証明にはなりません。有力企業の提案であっても、証拠が本当に支持しているために当局が採用することがあります。研究者には、別の意思決定過程で何が起きたかについて信頼できる説明が必要です。制度改革後の執行の変化を調べたり、似た法域間の決定を比較したり、意見聴取や会議の記録を研究したりする方法があります。それぞれに限界があります。地域の経済条件の違いは比較の交絡要因となり得ますし、公式会議の記録に非公式な影響経路が残っていない場合もあります。説得力のある評価は、一つの論争的な結果から動機を推測するのではなく、複数の種類の証拠を組み合わせます。"
+      },
+      {
+        "en": "Institutional independence is frequently proposed as a remedy, but independence and accountability must be considered together. An agency that is insulated from short term political pressures may be better able to enforce technical standards consistently. Yet if its decisions are effectively immune from scrutiny, independence may also shield poor judgment or entrenched relationships with regulated firms. Transparent explanations of decisions, meaningful avenues for appeal and independent evaluations can help preserve the benefits of autonomy while constraining its misuse. Such mechanisms should make it possible to question the evidence behind a decision without turning every technical disagreement into a political confrontation.",
+        "zh": "制度獨立性常被提出作為補救方法，但獨立性與問責必須一併考量。免受短期政治壓力的機關可能更能一致執行技術標準。然而若決策實際上不受檢視，獨立性也可能掩護不佳判斷或與受監管企業根深蒂固的關係。透明的決策說明、有意義的申訴管道及獨立評估，可保留自主性的好處並限制濫用。這類機制應允許質疑決策背後證據，而不把每項技術分歧都變成政治對抗。",
+        "ja": "制度的独立性は対策としてよく提案されますが、独立性と説明責任は一体として考える必要があります。短期的な政治圧力から切り離された当局は、技術基準を一貫して執行しやすいかもしれません。しかし、その決定が事実上検証を免れるのであれば、独立性は不適切な判断や規制対象企業との固定化した関係を守ることにもなり得ます。透明な意思決定の説明、実効性のある不服申立ての経路、独立した評価は、自律性の利点を維持しながら濫用を抑える助けになります。こうした仕組みにより、あらゆる技術的な意見の相違を政治対立に変えることなく、判断の根拠を問い直せるようにすべきです。"
+      },
+      {
+        "en": "Other safeguards seek to broaden participation and reduce dependence on a single source of expertise. Public consultation can invite consumer groups, independent researchers, smaller businesses and affected communities to contribute evidence. Disclosure requirements can make certain contacts and financial interests visible. Conflict of interest rules and proportionate cooling off periods can constrain problematic career incentives. Agencies also need adequate funding to develop their own analytical capacity. These instruments entail tradeoffs: consultation can delay urgent action, disclosure can generate overwhelming volumes of information, and restrictive employment rules can discourage recruitment. Their effectiveness depends on whether they alter substantive incentives rather than merely produce more administrative paperwork.",
+        "zh": "其他保障措施著眼於擴大參與並減少依賴單一專業來源。公開諮詢可邀請消費者團體、獨立研究者、小企業及受影響社區提供證據。揭露要求可使某些接觸與財務利益可見。利益衝突規則與相稱的冷卻期能限制有問題的職涯誘因。機關也需要充足資金發展自身分析能力。這些工具存在取捨：諮詢可能延誤緊急行動，揭露可能產生難以負荷的資訊量，限制性就業規則可能妨礙招募。其有效性取決於是否改變實質誘因，而不只是產生更多行政文書。",
+        "ja": "ほかの対策は参加の幅を広げ、単一の専門知識源への依存を減らすことを目指します。公開意見聴取では、消費者団体、独立研究者、小規模企業、影響を受ける地域社会に証拠の提供を求めることができます。情報開示要件によって、一定の接触や金銭的利害を可視化できます。利益相反規則や相応の冷却期間は問題のある職業上の誘因を抑えます。当局には独自の分析能力を育成するための十分な資金も必要です。これらの手段にはトレードオフがあります。意見聴取は緊急対応を遅らせ、開示は処理しきれない情報量を生み、厳しい就業制限は採用を妨げる可能性があります。有効性は、単に行政文書を増やすのではなく、実質的なインセンティブを変えられるかに左右されます。"
+      },
+      {
+        "en": "Ultimately, the economics of regulatory capture invites us to analyze public institutions without assuming either perfect benevolence or universal corruption. Industry expertise is valuable, organized advocacy can communicate legitimate concerns, and regulation sometimes necessarily benefits particular businesses. The danger lies in persistent distortions that are difficult for outsiders to challenge. A robust institutional design therefore asks who has access to decision makers, who supplies the evidence, who bears the costs and how errors can be corrected. The objective is not to remove all private influence from governance, which would be both unrealistic and potentially harmful, but to create a decision process in which competing claims can be tested against publicly defensible criteria.",
+        "zh": "最終，監管俘虜的經濟學促使我們分析公共制度時，不預設完美善意或普遍腐敗。產業專業知識有價值，有組織的倡議可傳達正當關切，而監管有時必然使特定企業受益。危險在於外部人士難以挑戰的持續扭曲。健全制度設計因此會追問誰能接觸決策者、誰提供證據、誰承擔成本，以及錯誤如何修正。目的並非從治理中移除所有私人影響——這既不切實際又可能有害——而是建立可以依公開可辯護標準檢驗各種競爭主張的決策程序。",
+        "ja": "最終的に、規制の虜の経済学は、完全な善意も普遍的な腐敗も前提とせずに公共制度を分析するよう促します。業界の専門知識には価値があり、組織的な政策提言は正当な懸念を伝えることができ、規制が特定企業に利益をもたらすことが避けられない場合もあります。危険なのは、外部の人が異議を唱えにくい持続的なゆがみです。強靱な制度設計は、誰が意思決定者に接触できるのか、誰が証拠を提供するのか、誰が費用を負担し、誤りをどう是正できるのかを問います。目標はガバナンスから民間の影響をすべて排除することではありません。それは非現実的で有害にもなり得ます。むしろ、競合する主張を公に正当化できる基準に照らして検証できる意思決定過程を作ることです。"
+      }
+    ],
+    "wordCount": 944,
+    "translationMode": "fullTranslation",
+    "readingTime": "9–12 min",
+    "why": "理解公共選擇、資訊不對稱與制度設計，避免以單一結果推定監管俘虜。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "mandate",
+        "pos": "noun",
+        "ipa": "/ˈmænˌdeɪt/",
+        "zh": "使命、授權",
+        "ja": "使命・権限",
+        "usage": "its public mandate"
+      },
+      {
+        "term": "constituency",
+        "pos": "noun",
+        "ipa": "/kənˈstɪtʃuənsi/",
+        "zh": "利益群體",
+        "ja": "利害集団",
+        "usage": "another narrow constituency"
+      },
+      {
+        "term": "disproportionate",
+        "pos": "adjective",
+        "ipa": "/ˌdɪsprəˈpɔrʃənət/",
+        "zh": "不成比例的",
+        "ja": "不釣り合いな",
+        "usage": "disproportionate private influence"
+      },
+      {
+        "term": "dispersed",
+        "pos": "adjective",
+        "ipa": "/dɪˈspɝst/",
+        "zh": "分散的",
+        "ja": "分散した",
+        "usage": "dispersed costs"
+      },
+      {
+        "term": "aggregate",
+        "pos": "adjective",
+        "ipa": "/ˈæɡrɪɡət/",
+        "zh": "總計的",
+        "ja": "総計の",
+        "usage": "aggregate consumer loss"
+      },
+      {
+        "term": "indispensable",
+        "pos": "adjective",
+        "ipa": "/ˌɪndɪˈspɛnsəbəl/",
+        "zh": "不可或缺的",
+        "ja": "不可欠な",
+        "usage": "indispensable to competent policymaking"
+      },
+      {
+        "term": "discretion",
+        "pos": "noun",
+        "ipa": "/dɪˈskrɛʃən/",
+        "zh": "裁量權",
+        "ja": "裁量",
+        "usage": "has discretion over matters"
+      },
+      {
+        "term": "impartiality",
+        "pos": "noun",
+        "ipa": "/ˌɪmˌpɑrʃiˈæləti/",
+        "zh": "公正性",
+        "ja": "公平性",
+        "usage": "concerns about impartiality"
+      },
+      {
+        "term": "incumbent",
+        "pos": "adjective",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "zh": "既有的",
+        "ja": "既存の",
+        "usage": "incumbent firms"
+      },
+      {
+        "term": "externalize",
+        "pos": "verb",
+        "ipa": "/ɪkˈstɝnəˌlaɪz/",
+        "zh": "外部化",
+        "ja": "外部化する",
+        "usage": "externalize risks"
+      },
+      {
+        "term": "confound",
+        "pos": "verb",
+        "ipa": "/kənˈfaʊnd/",
+        "zh": "混淆",
+        "ja": "交絡させる",
+        "usage": "confound comparisons"
+      },
+      {
+        "term": "entrenched",
+        "pos": "adjective",
+        "ipa": "/ɪnˈtrɛntʃt/",
+        "zh": "根深蒂固的",
+        "ja": "固定化した",
+        "usage": "entrenched relationships"
+      },
+      {
+        "term": "scrutiny",
+        "pos": "noun",
+        "ipa": "/ˈskrutəni/",
+        "zh": "嚴格檢視",
+        "ja": "精査",
+        "usage": "immune from scrutiny"
+      },
+      {
+        "term": "benevolence",
+        "pos": "noun",
+        "ipa": "/bəˈnɛvələns/",
+        "zh": "善意",
+        "ja": "善意",
+        "usage": "perfect benevolence"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at the expense of its public mandate",
+        "explanation": "以犧牲公共使命為代價。"
+      },
+      {
+        "term": "a poor proxy for its quality",
+        "explanation": "並非衡量品質的良好代理指標。"
+      },
+      {
+        "term": "insulated from short term political pressures",
+        "explanation": "免受短期政治壓力干擾。"
+      },
+      {
+        "term": "publicly defensible criteria",
+        "explanation": "能公開說明及辯護的標準。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "as readily as through ...",
+        "body": "Capture can manifest itself through excessive regulation as readily as through insufficient regulation. 兩種現象皆可能發生，並非宣稱實證頻率相同。"
+      },
+      {
+        "title": "without assuming either A or B",
+        "body": "避免在兩個極端假設之間二選一。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What evidence would distinguish legitimate consultation from undue influence?",
+        "explanation": "什麼證據能區分正當諮詢與不當影響？"
+      },
+      {
+        "term": "We should assess the distribution of compliance costs.",
+        "explanation": "應評估法遵成本在各群體間的分布。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can stricter regulation sometimes benefit incumbents?",
+        "answer": "Fixed compliance costs may deter entry by smaller competitors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "George J. Stigler — The Theory of Economic Regulation (1971)",
+        "url": "https://doi.org/10.2307/3003160",
+        "note": "經濟監管理論經典研究。"
+      },
+      {
+        "label": "OECD — Preventing Policy Capture: Integrity in Public Decision Making",
+        "url": "https://doi.org/10.1787/9789264065239-en",
+        "note": "政策俘虜、透明度與公共決策完整性。"
+      }
+    ],
+    "quality": "原創制度經濟學教學；假設案例不指涉特定企業或政府，政策效果須依實證判斷。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
