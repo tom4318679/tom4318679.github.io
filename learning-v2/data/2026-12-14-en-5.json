@@ -1,0 +1,228 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-14-5",
+    "date": "2026-12-14",
+    "title": "The Economics of Incomplete Contracts",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "Contracts are indispensable to economic cooperation, yet even an exceptionally detailed agreement cannot anticipate every circumstance that might arise during a long business relationship. A manufacturer and a supplier can specify prices, delivery schedules, quality standards and procedures for resolving disputes. They may nevertheless encounter an unexpected technological breakthrough, a change in demand or a production problem that neither party could reasonably describe when negotiations began. The economics of incomplete contracts examines how people organize transactions when some future decisions cannot be fully specified and enforced in advance. It shifts attention from the written promises themselves to the allocation of authority when those promises run out.",
+        "zh": "契約對經濟合作不可或缺，但即使極為詳細的協議也無法預見長期商業關係中的所有情況。製造商與供應商可規定價格、交貨時間、品質標準及爭議解決程序，卻仍可能遇到談判之初任何一方都無法合理描述的技術突破、需求變化或生產問題。不完全契約經濟學探討部分未來決策無法預先完整規範並執行時，人們如何組織交易。它將焦點從書面承諾本身轉向承諾不足時權力如何分配。",
+        "ja": "契約は経済的な協力に不可欠ですが、極めて詳細な合意であっても、長期的な取引関係で生じ得るあらゆる状況を予見できるわけではありません。メーカーと供給業者は価格、納期、品質基準、紛争解決手続きを定められます。それでも交渉開始時にはどちらも合理的に記述できなかった技術革新、需要変化、生産上の問題に直面することがあります。不完備契約の経済学は、将来の一部の意思決定を事前に完全には規定・執行できない場合に、人々が取引をどのように組織するかを研究します。焦点は書面上の約束そのものから、その約束では対応できない場合の権限配分へ移ります。"
+      },
+      {
+        "en": "Incompleteness is not necessarily a consequence of careless drafting. Negotiating an agreement covering every conceivable contingency would consume considerable time and resources. More fundamentally, the relevant facts may be observable to the parties but difficult for a court or another independent authority to verify. A client and a consultant might both recognize that a recommendation is unusually creative, for instance, without being able to establish an objective measure of creativity that a judge could apply. A promise based on an unverifiable condition may be difficult to enforce even if both parties initially understand what they intend. These limitations make some gaps economically rational rather than accidental.",
+        "zh": "不完備性不一定源自草率起草。協商涵蓋每個可想像偶發情況的協議會耗費大量時間與資源。更根本地，相關事實可能雙方都能觀察，卻難以讓法院或其他獨立機關驗證。例如客戶與顧問可能都知道某項建議極有創意，卻無法建立法官能運用的客觀創意衡量方式。即使雙方起初都理解意圖，基於不可驗證條件的承諾也可能難以執行。這些限制使部分契約缺口具有經濟合理性，而非偶然。",
+        "ja": "不完備性は必ずしも契約書の作成が不注意だった結果ではありません。考え得るあらゆる事態を網羅する合意の交渉には多大な時間と資源が必要です。さらに根本的には、関係者には観察できる事実でも、裁判所や独立した第三者には検証しにくい場合があります。例えば依頼主とコンサルタントは提案が非常に創造的だと認識していても、裁判官が適用できる客観的な創造性の尺度を設定できないかもしれません。検証不可能な条件に基づく約束は、当初の意図を双方が理解していても執行が難しいことがあります。こうした制約により、一部の契約上の空白は偶発的ではなく経済的に合理的なものとなります。"
+      },
+      {
+        "en": "The hold-up problem illustrates why these gaps can influence investment. Imagine a component supplier considering the purchase of machinery designed specifically for one automobile manufacturer. The equipment would make production more efficient, but it would have little value when used for other customers. Before the investment, both parties expect to share the gains from the new technology. After the machinery has been installed, however, their bargaining positions change. The buyer might threaten to reduce orders unless the supplier accepts a lower price. Because the supplier cannot easily redeploy the equipment, it has a weaker outside option. The prospect of such renegotiation can discourage investment before any disagreement actually occurs.",
+        "zh": "敲竹槓問題說明契約缺口何以影響投資。想像零件供應商考慮購買專為某汽車製造商設計的機器。設備可提高生產效率，但用於其他客戶時價值很低。投資前，雙方預期分享新技術收益；機器安裝後，談判地位卻改變。買方可能威脅減少訂單，除非供應商接受較低價格。因供應商難以將設備轉作他用，其外部選項較弱。即使尚未發生任何分歧，重新談判的可能性也會抑制投資。",
+        "ja": "ホールドアップ問題は、このような契約の空白が投資に影響する理由を示します。部品供給業者が、ある自動車メーカー専用の機械の購入を検討しているとします。その設備は生産効率を高めますが、他の顧客向けに使った場合の価値は低いものです。投資前には双方が新技術の利益を分け合うと期待します。しかし機械の設置後には交渉上の立場が変わります。買い手は、供給業者が値下げに応じなければ発注を減らすと通告するかもしれません。供給業者は設備を容易に転用できないため、取引が成立しない場合の選択肢が弱くなります。このような再交渉の可能性は、実際に対立が生じる前から投資を抑制し得ます。"
+      },
+      {
+        "en": "Asset specificity is central to this example. An investment is specific to a relationship when its value within that relationship substantially exceeds its value in alternative uses. Specialized machinery is an obvious case, but specificity can also arise from employees learning a customer's internal systems, facilities being located near a particular buyer, or firms developing software that works only with a partner's infrastructure. Such investments can create significant joint value while making each party vulnerable to changes in the terms of cooperation. The difference between the value of an asset in its present use and its next best use is particularly relevant to subsequent bargaining.",
+        "zh": "資產專用性是此例核心。當投資在特定關係中的價值明顯高於替代用途時，就具有關係專用性。專用機械是明顯例子，但員工學習客戶內部系統、設施設於特定買方附近，或企業開發僅相容於合作方基礎設施的軟體，也可能產生專用性。這些投資可創造大量共同價值，卻讓各方容易受合作條件變化影響。資產現行用途與次佳用途間的價值差，對後續談判尤其重要。",
+        "ja": "資産特殊性はこの例の中心的な概念です。ある投資が特定の取引関係で持つ価値が、代替用途での価値を大きく上回る場合、その投資は取引関係に特殊であると言えます。専用機械は分かりやすい例ですが、従業員が顧客の社内システムを習得すること、施設を特定の買い手の近くに設置すること、提携先のインフラでしか動作しないソフトウェアの開発などからも特殊性は生じ得ます。こうした投資は大きな共同価値を生む一方、協力条件の変化に対して各当事者を脆弱にします。資産の現在の用途での価値と次善の用途での価値との差は、その後の交渉において特に重要です。"
+      },
+      {
+        "en": "The property rights approach emphasizes residual rights of control: authority to decide how an asset will be used in circumstances not covered by the contract, subject to legal and contractual restrictions. Ownership matters because the owner can often decide whether to grant another party access to an asset, alter its use or retain it if negotiations fail. These possibilities affect the parties' expected bargaining outcomes and therefore their willingness to make investments today. Assigning ownership to the supplier might strengthen its incentive to improve the machinery, whereas assigning ownership to the manufacturer might strengthen the manufacturer's incentive to develop complementary production processes. Neither arrangement automatically maximizes joint value.",
+        "zh": "財產權理論強調剩餘控制權：在法律及契約限制下，決定契約未涵蓋情況中資產如何使用的權力。所有權很重要，因為所有者通常可決定是否讓另一方使用資產、改變用途，或在談判失敗時保留資產。這些可能性影響雙方預期談判結果，進而影響今日投資意願。將所有權分配給供應商可能強化其改良機器誘因，而分配給製造商可能強化其發展互補生產流程的誘因。兩種安排均不必然使共同價值最大化。",
+        "ja": "財産権アプローチは残余コントロール権、すなわち法的・契約上の制約の下で、契約に規定されていない状況における資産の利用方法を決める権限を重視します。所有者は他者に資産へのアクセスを認めるか、その用途を変えるか、交渉が決裂した場合に資産を保持するかを決められることが多いため、所有権が重要になります。こうした可能性は当事者が予想する交渉結果に影響し、現在の投資意欲を左右します。供給業者に所有権を与えると機械の改良意欲が高まる可能性があり、メーカーに与えると補完的な生産工程を開発する誘因が強まる可能性があります。いずれの形態も共同価値を自動的に最大化するわけではありません。"
+      },
+      {
+        "en": "This framework provides an economic explanation for vertical integration, in which activities at different stages of a supply chain are brought under common ownership. Acquiring a supplier may reduce certain disputes over access to specialized physical assets and facilitate coordination when circumstances change unexpectedly. Nevertheless, integration changes incentives rather than eliminating them. Managers within a single company may have weaker incentives to invest personal effort if they expect the returns to be captured by another department. Internal bureaucracy can also delay decisions, obscure accountability and increase administrative costs. The relevant comparison is therefore between imperfect market relationships and imperfect organizational arrangements, not between a flawed market and an idealized firm.",
+        "zh": "此架構為垂直整合提供經濟解釋，即將供應鏈不同階段的活動納入共同所有權。收購供應商可能減少專用實體資產使用權的某些爭議，並在情況意外改變時促進協調。然而整合是改變誘因而非消除誘因。若單一公司內的管理者預期收益會被其他部門取得，個人努力的投資誘因可能較弱。內部官僚制度也可能延誤決策、模糊問責及提高行政成本。因此相關比較是在不完美市場關係與不完美組織安排之間，而非有缺陷的市場與理想化企業之間。",
+        "ja": "この枠組みは、供給網の異なる段階の活動を共通の所有権の下に置く垂直統合について、経済学的な説明を与えます。供給業者の買収によって特殊な物的資産へのアクセスをめぐる一部の紛争を減らし、予想外の事態が発生した際の調整を容易にできる場合があります。しかし統合はインセンティブを変えるのであって、なくすのではありません。一つの企業内の管理者でも、成果が他部門に取り込まれると予想すれば、個人の努力を投じる誘因が弱まる可能性があります。内部の官僚主義は意思決定を遅らせ、責任の所在を曖昧にし、管理費用を増やすこともあります。比較すべきなのは、不完全な市場取引と不完全な組織形態であり、欠陥のある市場と理想化された企業ではありません。"
+      },
+      {
+        "en": "Many practical arrangements lie between a conventional purchase contract and complete integration. Long-term supply agreements, joint ventures, shared ownership of equipment and carefully designed termination clauses may help protect relationship-specific investments. A contract might reimburse part of an investment if the buyer withdraws early, or establish a procedure for adjusting prices after a major change in input costs. Such provisions can reduce particular sources of uncertainty, but they cannot make every future contingency verifiable. Repeated interaction and the prospect of future business may also discourage opportunistic conduct, especially when cooperation generates gains that neither party wants to lose.",
+        "zh": "許多實務安排介於傳統採購契約與完全整合之間。長期供應協議、合資企業、設備共同所有權及精心設計的終止條款，可能有助保護關係專用投資。契約可能規定買方提前退出時補償部分投資，或建立投入成本重大變動後調整價格的程序。此類條款能減少特定不確定性來源，卻無法使每項未來偶發情況皆可驗證。反覆互動與未來交易前景也可能抑制機會主義行為，尤其合作創造雙方都不願失去的收益時。",
+        "ja": "実務には通常の購入契約と完全な統合の中間に位置する仕組みが数多くあります。長期供給契約、合弁事業、設備の共同所有、慎重に設計された解約条項は、取引関係に特殊な投資の保護に役立つ場合があります。買い手が早期に取引から撤退すれば投資の一部を補償する条項や、投入費用が大きく変動した後に価格を調整する手続きを定めることもできます。こうした規定は特定の不確実性を減らせますが、将来のあらゆる事態を検証可能にはできません。繰り返しの取引や将来の取引機会も、特に双方が失いたくない利益を協力によって得ている場合には、機会主義的行動を抑える可能性があります。"
+      },
+      {
+        "en": "The theory also highlights an important distinction between human capital and physical assets. A firm can acquire a factory, a patent or a computer system, but it cannot own an employee's knowledge and effort in the same sense. Workers retain the capacity to leave, subject to applicable obligations, and their motivation cannot be fully dictated by asset ownership. In knowledge-intensive industries, the crucial investment may be learning, experimentation or building professional relationships rather than purchasing machinery. Organizational design must therefore consider compensation, career opportunities, access to complementary resources and the ability of teams to cooperate, not merely the legal title to physical property.",
+        "zh": "理論也強調人力資本與實體資產的重要區別。企業可收購工廠、專利或電腦系統，卻不能以相同意義擁有員工的知識與努力。員工在適用義務限制下仍可離職，而其動機無法由資產所有權完全決定。知識密集產業中的關鍵投資可能是學習、實驗或建立專業關係，而非購買機械。因此組織設計須考量報酬、職涯機會、互補資源使用權與團隊合作能力，而非僅考量實體財產的法律所有權。",
+        "ja": "この理論は人的資本と物的資産の重要な違いも明らかにします。企業は工場、特許、コンピューターシステムを取得できますが、従業員の知識や努力を同じ意味で所有することはできません。従業員は適用される義務に従いつつ退職する能力を保持し、その意欲は資産の所有権だけで完全に決まるわけではありません。知識集約型産業では、重要な投資は機械の購入ではなく、学習、実験、専門的な関係の構築かもしれません。したがって組織設計では、物的財産の法的権原だけでなく、報酬、キャリアの機会、補完的資源へのアクセス、チームの協力能力を考慮する必要があります。"
+      },
+      {
+        "en": "Ultimately, incomplete contract theory does not imply that managers should abandon detailed agreements or acquire every strategically important supplier. It suggests that they should identify which decisions are difficult to specify, which investments are vulnerable to renegotiation, and which allocation of control best supports the creation of value. A useful analysis compares the expected gains from cooperation with the costs of safeguarding those gains and the incentive distortions that different governance structures introduce. The boundary of a firm is consequently not merely an accounting or legal convention. It is also an institutional choice about how authority, risk and investment incentives are distributed when the future cannot be written into a contract.",
+        "zh": "最終，不完全契約理論並不意味管理者應放棄詳細協議或收購每個具策略重要性的供應商。它建議辨識哪些決策難以規範、哪些投資易受重新談判影響，以及何種控制權配置最能支援價值創造。有用的分析會比較合作預期收益、保障收益的成本，以及不同治理架構帶來的誘因扭曲。因此企業邊界不僅是會計或法律慣例，也是當未來無法寫進契約時，如何分配權力、風險與投資誘因的制度選擇。",
+        "ja": "最終的に、不完備契約理論は経営者が詳細な合意を放棄すべきだとか、戦略的に重要な供給業者をすべて買収すべきだと主張するものではありません。どの意思決定を規定しにくいのか、どの投資が再交渉の影響を受けやすいのか、どのようなコントロール権の配分が価値創造を最も支えるのかを特定するよう促す理論です。有益な分析では協力から得られる期待利益と、その利益を保護する費用、異なるガバナンス構造が生むインセンティブのゆがみを比較します。したがって企業の境界は単なる会計上・法律上の慣例ではありません。将来を契約に書き込めない場合に、権限、リスク、投資インセンティブをどのように配分するかという制度的な選択でもあります。"
+      }
+    ],
+    "wordCount": 956,
+    "translationMode": "fullTranslation",
+    "readingTime": "9–12 min",
+    "why": "理解契約不完備、剩餘控制權、專用投資與企業邊界。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "indispensable",
+        "pos": "adjective",
+        "ipa": "/ˌɪndɪˈspɛnsəbəl/",
+        "zh": "不可或缺的",
+        "ja": "不可欠な",
+        "usage": "indispensable to economic cooperation"
+      },
+      {
+        "term": "contingency",
+        "pos": "noun",
+        "ipa": "/kənˈtɪndʒənsi/",
+        "zh": "偶發情況",
+        "ja": "不測の事態",
+        "usage": "every conceivable contingency"
+      },
+      {
+        "term": "verifiable",
+        "pos": "adjective",
+        "ipa": "/ˈvɛrəˌfaɪəbəl/",
+        "zh": "可驗證的",
+        "ja": "検証可能な",
+        "usage": "make every future contingency verifiable"
+      },
+      {
+        "term": "enforce",
+        "pos": "verb",
+        "ipa": "/ɪnˈfɔrs/",
+        "zh": "強制履行",
+        "ja": "執行する",
+        "usage": "difficult to enforce"
+      },
+      {
+        "term": "redeploy",
+        "pos": "verb",
+        "ipa": "/ˌridiˈplɔɪ/",
+        "zh": "重新配置、轉用",
+        "ja": "転用する",
+        "usage": "redeploy the equipment"
+      },
+      {
+        "term": "renegotiation",
+        "pos": "noun",
+        "ipa": "/ˌriniˌɡoʊʃiˈeɪʃən/",
+        "zh": "重新談判",
+        "ja": "再交渉",
+        "usage": "prospect of such renegotiation"
+      },
+      {
+        "term": "specificity",
+        "pos": "noun",
+        "ipa": "/ˌspɛsəˈfɪsəti/",
+        "zh": "專用性、特定性",
+        "ja": "特殊性",
+        "usage": "Asset specificity"
+      },
+      {
+        "term": "residual",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪdʒuəl/",
+        "zh": "剩餘的",
+        "ja": "残余の",
+        "usage": "residual rights of control"
+      },
+      {
+        "term": "complementary",
+        "pos": "adjective",
+        "ipa": "/ˌkɑmpləˈmɛntəri/",
+        "zh": "互補的",
+        "ja": "補完的な",
+        "usage": "complementary production processes"
+      },
+      {
+        "term": "bureaucracy",
+        "pos": "noun",
+        "ipa": "/bjʊˈrɑkrəsi/",
+        "zh": "官僚制度",
+        "ja": "官僚主義",
+        "usage": "Internal bureaucracy"
+      },
+      {
+        "term": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "zh": "問責、責任",
+        "ja": "説明責任",
+        "usage": "obscure accountability"
+      },
+      {
+        "term": "termination",
+        "pos": "noun",
+        "ipa": "/ˌtɝməˈneɪʃən/",
+        "zh": "終止",
+        "ja": "解約・終了",
+        "usage": "termination clauses"
+      },
+      {
+        "term": "opportunistic",
+        "pos": "adjective",
+        "ipa": "/ˌɑpərtuˈnɪstɪk/",
+        "zh": "機會主義的",
+        "ja": "機会主義的な",
+        "usage": "opportunistic conduct"
+      },
+      {
+        "term": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "zh": "治理",
+        "ja": "ガバナンス",
+        "usage": "governance structures"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "subject to legal and contractual restrictions",
+        "explanation": "受到法律與契約限制。"
+      },
+      {
+        "term": "a weaker outside option",
+        "explanation": "談判破裂時較差的替代選項。"
+      },
+      {
+        "term": "under common ownership",
+        "explanation": "納入共同所有權。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "not merely A; also B",
+        "body": "The boundary of a firm is ... not merely an accounting or legal convention. It is also an institutional choice. 先否定狹義理解，再補充制度意義。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which investments would be difficult to redeploy if the agreement ended?",
+        "explanation": "協議終止時哪些投資難以轉作他用？"
+      },
+      {
+        "term": "We should compare alternative governance structures.",
+        "explanation": "我們應比較不同治理架構。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can ownership affect investment incentives?",
+        "answer": "Residual control rights affect expected bargaining outcomes when the contract does not specify a decision."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grossman and Hart (1986) — The Costs and Benefits of Ownership",
+        "url": "https://doi.org/10.1086/261404",
+        "note": "財產權與企業整合的經典理論。"
+      },
+      {
+        "label": "Nobel Prize — The 2016 Economic Sciences Prize",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+        "note": "契約理論研究背景。"
+      }
+    ],
+    "quality": "原創制度經濟學解說；假設案例不構成法律或投資建議。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
