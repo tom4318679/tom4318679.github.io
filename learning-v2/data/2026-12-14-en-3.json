@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-14-3",
+    "date": "2026-12-14",
+    "title": "Why Lithium-Ion Batteries Age",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "A rechargeable battery does not suddenly become old after a certain number of charges. Its ability to store and deliver energy gradually changes as chemical reactions occur inside it. Lithium-ion batteries are particularly useful because they can store considerable energy in a relatively small and light package. They power phones, laptops, electric vehicles and stationary energy storage systems. However, the reactions that make them useful are not perfectly reversible. Even under normal conditions, small unwanted reactions accumulate over time and eventually reduce the performance of the battery.",
+        "zh": "充電電池不會在特定充電次數後突然變老。隨著內部化學反應發生，其儲存及供應能量的能力逐漸改變。鋰離子電池特別實用，因為能在相對輕巧的體積中儲存大量能量，為手機、筆電、電動車及固定式儲能系統供電。然而，使它們有用的反應並非完全可逆。即使正常使用，少量不必要的反應也會隨時間累積，最終降低電池性能。",
+        "ja": "充電式電池は一定回数の充電後に突然劣化するわけではありません。内部で化学反応が進むにつれ、エネルギーを蓄え、供給する能力が徐々に変化します。リチウムイオン電池は比較的小さく軽い容器に多くのエネルギーを蓄えられるため、特に便利です。スマートフォン、ノートパソコン、電気自動車、定置型蓄電システムなどに使われます。しかし、その有用性を支える反応は完全には可逆的ではありません。通常の使用条件でも、わずかな副反応が時間とともに蓄積し、最終的に電池の性能を低下させます。"
+      },
+      {
+        "en": "During charging, lithium ions generally move from the positive electrode toward the negative electrode through an electrolyte. During discharge, they move in the opposite direction while electrons travel through an external circuit to power a device. The electrodes contain materials that can accommodate lithium. In an ideal system, every ion involved in one cycle would remain available for the next cycle. Real batteries are more complicated because the electrode surfaces interact with the electrolyte, and some lithium can become unavailable for subsequent charging and discharging.",
+        "zh": "充電時，鋰離子通常透過電解質從正極移向負極。放電時，離子反向移動，電子則通過外部電路為裝置供電。電極含有能容納鋰的材料。在理想系統中，每個參與一次循環的離子都能在下一次循環繼續使用。真實電池更複雜，因為電極表面會與電解質互動，部分鋰可能無法再參與後續充放電。",
+        "ja": "充電中、リチウムイオンは一般に電解質を通って正極から負極へ移動します。放電時には反対方向に移動し、電子は外部回路を通って機器に電力を供給します。電極にはリチウムを取り込める材料が含まれています。理想的なシステムでは、あるサイクルに関与したイオンはすべて次のサイクルでも利用できます。実際の電池では電極表面と電解質が相互作用するため、より複雑で、一部のリチウムがその後の充放電に使えなくなることがあります。"
+      },
+      {
+        "en": "One important process is the formation and gradual growth of a protective layer on the negative electrode, often called the solid electrolyte interphase. This layer helps limit further decomposition of the electrolyte, so its initial formation serves a useful purpose. Continued growth, however, can consume available lithium and increase resistance to ion transport. Other degradation mechanisms include changes in electrode structure and the formation of tiny cracks in active materials. Their relative importance depends on battery chemistry, manufacturing quality and the conditions under which the cell operates.",
+        "zh": "一個重要過程是在負極形成並逐漸增厚的保護層，通常稱為固態電解質介面膜。此膜有助限制電解質進一步分解，因此初始形成具有實用目的。但持續增厚可能消耗可用鋰並提高離子傳輸阻力。其他老化機制包括電極結構變化及活性材料產生微小裂縫。各機制的重要性取決於電池化學體系、製造品質及電芯運作條件。",
+        "ja": "重要な過程の一つは、負極に固体電解質界面と呼ばれる保護膜が形成され、徐々に成長することです。この膜は電解質のさらなる分解を抑えるため、初期形成には有用な役割があります。しかし成長が続くと、利用可能なリチウムを消費し、イオン輸送への抵抗を増加させることがあります。ほかの劣化機構には電極構造の変化や活物質の微小な亀裂の形成があります。それぞれの重要性は電池の化学系、製造品質、セルの動作条件によって異なります。"
+      },
+      {
+        "en": "Engineers commonly distinguish cycle aging from calendar aging. Cycle aging is associated with charging and discharging, whereas calendar aging occurs as time passes, even when a battery is not being actively used. A phone stored in a drawer for several years may therefore lose capacity without completing many charge cycles. Conversely, a frequently used electric vehicle can experience substantial cycling during a relatively short period. In practice, these two forms of aging interact, and separating their contributions requires carefully controlled experiments.",
+        "zh": "工程師通常區分循環老化與日曆老化。循環老化與充放電相關，而日曆老化即使在電池未積極使用時也會隨時間發生。因此放在抽屜數年的手機可能沒有經過很多充電循環就失去容量。相反地，經常使用的電動車可能在相對短時間內累積大量循環。實際上兩種老化互相作用，要分離其貢獻需要仔細控制的實驗。",
+        "ja": "技術者は一般にサイクル劣化とカレンダー劣化を区別します。サイクル劣化は充放電に関連する一方、カレンダー劣化は電池を積極的に使用していなくても時間の経過とともに生じます。そのため引き出しに数年間保管したスマートフォンは、充電サイクルが少なくても容量が低下することがあります。反対に、頻繁に使う電気自動車では比較的短い期間に多くのサイクルが生じ得ます。実際には両者が相互に作用するため、寄与を分離するには条件を厳密に管理した実験が必要です。"
+      },
+      {
+        "en": "Temperature and state of charge influence many degradation reactions. High temperatures can accelerate unwanted chemical reactions, especially when a cell remains at a high state of charge for extended periods. Charging at low temperatures or at high rates can, under certain conditions, lead to metallic lithium depositing on the negative electrode. Manufacturers use battery management systems to monitor temperature, voltage and current and keep operation within appropriate limits. The suitable charging strategy is not identical for every chemistry, so device-specific guidance matters more than a universal charging percentage.",
+        "zh": "溫度與荷電狀態會影響許多老化反應。高溫可能加速不必要的化學反應，尤其電芯長時間處於高荷電狀態時。在低溫或高倍率下充電，某些條件可能導致金屬鋰沉積於負極。製造商利用電池管理系統監測溫度、電壓及電流，維持適當運作範圍。不同化學體系的適合充電策略不完全相同，因此裝置專屬指引比通用充電百分比更重要。",
+        "ja": "温度と充電状態は多くの劣化反応に影響します。高温は望ましくない化学反応を促進することがあり、特にセルが長時間高い充電状態にある場合に影響します。低温または高い充電レートでの充電は、一定の条件下で負極に金属リチウムが析出する原因となり得ます。メーカーは電池管理システムで温度、電圧、電流を監視し、適切な範囲内で動作させます。適した充電方法は化学系によって異なるため、普遍的な充電割合より機器ごとの指針が重要です。"
+      },
+      {
+        "en": "Capacity loss is not the only sign of aging. Internal resistance may increase, making it harder to deliver high power efficiently. A battery can still store enough energy for ordinary tasks while struggling to supply a demanding load. Measuring state of health therefore requires a clear definition: some assessments focus on remaining capacity, while others consider power capability or resistance. The result also depends on test temperature and discharge rate. Comparing measurements taken under different conditions can produce misleading conclusions about actual deterioration.",
+        "zh": "容量損失並非唯一老化跡象。內阻可能增加，使有效供應高功率變得困難。電池仍可儲存足以應付日常任務的能量，卻難以供應高負載。因此測量健康狀態需要明確定義：有些評估著重剩餘容量，另一些考量功率能力或電阻。結果也取決於測試溫度及放電倍率。比較不同條件下的測量可能對實際劣化產生誤導性結論。",
+        "ja": "容量の低下だけが劣化の兆候ではありません。内部抵抗が増加して、大きな電力を効率よく供給しにくくなることがあります。通常の作業に十分なエネルギーを蓄えられても、負荷の大きな用途には対応しにくい場合があります。したがって健全度を測定する際には明確な定義が必要です。残存容量を重視する評価もあれば、出力性能や抵抗を考慮する評価もあります。結果は試験温度や放電レートにも依存します。異なる条件で測った値を比較すると、実際の劣化について誤解を招くことがあります。"
+      },
+      {
+        "en": "Understanding aging helps manufacturers choose better materials, design cooling systems and offer realistic warranties. It also helps users recognize that gradual capacity loss is a normal characteristic rather than automatic evidence of a defective product. Avoiding unnecessary heat and following the manufacturer's instructions are sensible general principles. The broader challenge is to balance energy density, charging speed, safety, cost and service life. Improving one property can introduce trade-offs elsewhere, which is why researchers continue to investigate new materials and operating strategies.",
+        "zh": "理解老化有助製造商選擇更佳材料、設計冷卻系統及提供合理保固。也有助使用者理解容量逐漸下降是正常特性，而非必然代表產品瑕疵。避免不必要高溫及遵循原廠指示是合理的一般原則。更廣泛的挑戰是平衡能量密度、充電速度、安全、成本與使用壽命。改善其中一項特性可能在其他方面產生取捨，因此研究者持續探索新材料及運作策略。",
+        "ja": "劣化を理解することは、メーカーがより適した材料を選び、冷却システムを設計し、現実的な保証を提供するのに役立ちます。利用者も、容量の徐々の低下が通常の特性であり、直ちに製品の欠陥を意味するわけではないと理解できます。不必要な高温を避け、メーカーの指示に従うことは妥当な一般原則です。より広い課題は、エネルギー密度、充電速度、安全性、費用、使用寿命のバランスを取ることです。一つの特性の改善が別の面でトレードオフを生むこともあるため、研究者は新しい材料や運用戦略を探究し続けています。"
+      }
+    ],
+    "wordCount": 592,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解電池容量衰退及循環與日曆老化。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "reversible",
+        "pos": "adjective",
+        "ipa": "/rɪˈvɝsəbəl/",
+        "zh": "可逆的",
+        "ja": "可逆的な",
+        "usage": "not perfectly reversible"
+      },
+      {
+        "term": "electrode",
+        "pos": "noun",
+        "ipa": "/ɪˈlɛktroʊd/",
+        "zh": "電極",
+        "ja": "電極",
+        "usage": "the negative electrode"
+      },
+      {
+        "term": "electrolyte",
+        "pos": "noun",
+        "ipa": "/ɪˈlɛktrəˌlaɪt/",
+        "zh": "電解質",
+        "ja": "電解質",
+        "usage": "through an electrolyte"
+      },
+      {
+        "term": "decomposition",
+        "pos": "noun",
+        "ipa": "/ˌdikɑmpəˈzɪʃən/",
+        "zh": "分解",
+        "ja": "分解",
+        "usage": "decomposition of the electrolyte"
+      },
+      {
+        "term": "degradation",
+        "pos": "noun",
+        "ipa": "/ˌdɛɡrəˈdeɪʃən/",
+        "zh": "劣化",
+        "ja": "劣化",
+        "usage": "degradation mechanisms"
+      },
+      {
+        "term": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "zh": "容量",
+        "ja": "容量",
+        "usage": "lose capacity"
+      },
+      {
+        "term": "resistance",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪstəns/",
+        "zh": "電阻、阻力",
+        "ja": "抵抗",
+        "usage": "Internal resistance may increase"
+      },
+      {
+        "term": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪdˌɔf/",
+        "zh": "取捨",
+        "ja": "トレードオフ",
+        "usage": "introduce trade-offs"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "accumulate over time",
+        "explanation": "隨時間累積。"
+      },
+      {
+        "term": "under certain conditions",
+        "explanation": "在特定條件下。"
+      },
+      {
+        "term": "keep operation within appropriate limits",
+        "explanation": "維持運作於適當限制內。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "whereas",
+        "body": "Cycle aging is associated with charging and discharging, whereas calendar aging occurs as time passes. 對比兩種現象。"
+      }
+    ],
+    "business": [
+      {
+        "term": "We need comparable measurements under controlled conditions.",
+        "explanation": "我們需要在受控條件下取得可比較的測量值。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Can a battery age without being used?",
+        "answer": "Yes. Calendar aging occurs as time passes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Edge et al. (2021) — Lithium ion battery degradation: what you need to know",
+        "url": "https://doi.org/10.1039/D1CP00359C",
+        "note": "電池劣化機制綜述。"
+      }
+    ],
+    "quality": "原創科普，裝置使用應遵循製造商安全指示。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
