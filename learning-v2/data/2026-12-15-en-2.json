@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-15-2",
+    "date": "2026-12-15",
+    "title": "How Insurance Companies Make Money",
+    "level": "B2",
+    "contentType": "Business & Finance",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "An insurance company receives money from many customers in exchange for a promise to cover certain losses. Unlike a retailer, which normally knows the cost of an item before selling it, an insurer may not know the final cost of its product until years after the sale. A policy covering a house, for instance, might generate a small payment for repairs or a very large payment after a fire. The insurer must set prices before it knows which customers will experience losses and how expensive those losses will be.",
+        "zh": "保險公司向許多顧客收取費用，交換承保特定損失的承諾。零售商通常在出售商品前就知道成本，但保險商可能在出售商品數年後才知道最終成本。例如房屋保單可能只產生小額修繕理賠，也可能在火災後產生巨額理賠。保險商必須在不知道哪些顧客會遭受損失及損失金額的情況下訂定價格。",
+        "ja": "保険会社は、一定の損失を補償する約束と引き換えに、多くの顧客から保険料を受け取ります。小売業者は通常、商品を販売する前に原価を把握していますが、保険会社は販売から何年も経過して初めて最終的な商品原価が分かることがあります。例えば住宅保険では、修繕に対する少額の支払いが発生する場合も、火災後に多額の支払いが発生する場合もあります。保険会社は、どの顧客が損失を被り、その金額がいくらになるか分からない段階で価格を設定します。"
+      },
+      {
+        "en": "The first source of potential profit is underwriting. Insurers estimate expected claims, administrative expenses and other costs before deciding whether to accept a risk and at what price. They also need to allow for uncertainty and the capital required to support their promises. If the premiums earned during a period exceed the related claims and underwriting expenses, the business generates an underwriting profit. If claims are unexpectedly frequent or expensive, the insurer may instead record an underwriting loss even when premium revenue is growing.",
+        "zh": "第一個潛在獲利來源是承保。保險商在決定是否承保及其價格前，估計預期理賠、行政費用及其他成本，也須考量不確定性及支持承諾所需的資本。若期間內已賺保費超過相關理賠及承保費用，就產生承保利益。若理賠頻率或金額出乎意料地高，即使保費收入成長，仍可能出現承保損失。",
+        "ja": "潜在的な利益の第一の源泉は保険引受です。保険会社はリスクを引き受けるかどうか、どの価格で引き受けるかを決める前に、予想保険金、管理費用、その他の費用を見積もります。不確実性や支払いの約束を支えるために必要な資本も考慮します。ある期間の既経過保険料が関連する保険金と引受費用を上回れば、保険引受利益が生じます。保険金請求の頻度や金額が予想以上に大きければ、保険料収入が増加していても引受損失が発生する場合があります。"
+      },
+      {
+        "en": "For property and casualty insurance, analysts frequently examine a measure called the combined ratio. In a simplified example, an insurer earns one hundred million dollars in premiums, incurs seventy million dollars in claims and related adjustment costs, and incurs twenty-five million dollars in other underwriting expenses. Using the same premium denominator for simplicity, the loss ratio is seventy percent and the expense ratio is twenty-five percent. The combined ratio is therefore ninety-five percent, implying five million dollars of underwriting profit before investment results. Actual reporting conventions may use different denominators and definitions.",
+        "zh": "分析師經常以綜合成本率分析財產及意外保險。簡化案例中，保險商已賺保費一億美元，發生七千萬美元理賠及相關處理費用，另有兩千五百萬美元承保費用。為簡化而採相同保費分母，損失率70%、費用率25%，綜合成本率即95%，代表未計投資成果前有五百萬美元承保利益。實際報告慣例可能採用不同分母與定義。",
+        "ja": "損害保険では、アナリストはコンバインド・レシオという指標をよく確認します。単純化した例として、既経過保険料が一億ドル、発生保険金と関連する損害調査費が七千万ドル、その他の引受費用が二千五百万ドルの保険会社を考えます。簡便のため同じ保険料を分母にすると、損害率は70％、事業費率は25％です。したがってコンバインド・レシオは95％となり、投資成績を考慮する前の引受利益は五百万ドルです。実際の報告では分母や定義が異なる場合があります。"
+      },
+      {
+        "en": "A second important source of earnings is investment income. Premiums often arrive before claims are paid, allowing insurers to invest assets while they hold funds to meet future obligations. Bonds may provide interest income, and other permitted assets can contribute returns. However, these funds are not simply free money. The insurer has liabilities to policyholders and must maintain sufficient liquidity to pay claims. Falling asset prices, credit losses or mismatches between the timing of assets and liabilities can create financial pressure.",
+        "zh": "第二個重要獲利來源是投資收益。保費通常在理賠支付前入帳，使保險商能在持有履行未來義務所需資金時投資資產。債券可能提供利息收益，其他允許的資產也能貢獻報酬。然而這些資金並非免費的錢。保險商對保戶負有義務，且須維持足夠流動性支付理賠。資產價格下跌、信用損失或資產與負債時間錯配，都可能造成財務壓力。",
+        "ja": "第二の重要な収益源は運用収益です。保険料は保険金の支払いより先に受け取ることが多いため、保険会社は将来の義務を履行するための資金を保有しながら資産運用を行えます。債券からは利息収入が得られ、その他の認められた資産も収益に貢献し得ます。ただし、これらの資金は単に自由に使えるお金ではありません。保険会社は契約者に対する負債を負い、保険金の支払いに十分な流動性を維持しなければなりません。資産価格の下落、信用損失、資産と負債の期間の不一致は財務上の圧力を生む可能性があります。"
+      },
+      {
+        "en": "Another challenge is estimating obligations that have already arisen but have not yet been fully settled. An accident may occur during the current year, while the final amount of compensation remains uncertain for a long time. Insurers establish reserves using available evidence and actuarial assumptions. If later information suggests that earlier estimates were too low, additional expenses may be recognized. Consequently, a favorable combined ratio in one year does not establish that every policy sold during that year will ultimately be profitable.",
+        "zh": "另一挑戰是估計已發生但尚未完全結清的義務。事故可能在本年度發生，但最終賠償金額長期不確定。保險商依可用證據與精算假設提列準備金。若後續資訊顯示早期估計過低，就可能認列額外費用。因此某年良好的綜合成本率不能證明當年出售的每張保單最終都會獲利。",
+        "ja": "もう一つの課題は、既に発生しているものの完全には決済されていない債務を見積もることです。事故が当年に発生しても、最終的な補償額が長期間にわたり不確実な場合があります。保険会社は入手可能な証拠と保険数理上の前提を用いて準備金を積み立てます。その後の情報から当初の見積もりが過小だったと判明すれば、追加費用が認識されることがあります。したがって、ある年のコンバインド・レシオが良好でも、その年に販売されたすべての契約が最終的に利益を生むとは限りません。"
+      },
+      {
+        "en": "Insurers can also purchase reinsurance to transfer part of their exposure to another insurance company. A regional insurer might use reinsurance to reduce its potential loss from a major storm. The arrangement costs money and introduces dependence on the reinsurer's ability to honor its obligations, but it can help control fluctuations in financial results and protect capital. The appropriate amount of reinsurance depends on the insurer's portfolio, financial resources and tolerance for large losses. It is a tool for managing risk, not a guarantee against failure.",
+        "zh": "保險商也可購買再保險，將部分風險移轉給另一家保險公司。區域性保險商可能利用再保險減少大型風暴的潛在損失。此安排需要費用，也產生對再保險商履約能力的依賴，但能協助控制財務成果波動及保護資本。適當的再保險規模取決於保險組合、財務資源及承受大額損失的能力。它是風險管理工具，不是避免失敗的保證。",
+        "ja": "保険会社は再保険を購入し、リスクの一部を別の保険会社に移転することもできます。地域の保険会社は、大規模な暴風雨による潜在的損失を抑えるために再保険を利用する場合があります。費用がかかり、再保険会社の債務履行能力にも依存しますが、財務成績の変動を抑え、資本を守る助けになります。適切な再保険の規模は、契約ポートフォリオ、財務資源、大きな損失に対する許容度によって異なります。再保険はリスク管理の手段であり、破綻しないことを保証するものではありません。"
+      },
+      {
+        "en": "Finally, different insurance products have different economics. Life insurance often involves long-term commitments, savings components or guarantees, whereas many property insurance policies are renewed annually. The combined ratio is not a universal measure for every type of insurer. To understand profitability, readers should examine the relevant accounting measures, the adequacy of reserves, investment exposure and capital strength together. Sustainable earnings depend on making promises that can be priced, financed and fulfilled even when actual events differ from initial expectations.",
+        "zh": "最後，不同保險產品具不同經濟特性。壽險通常涉及長期承諾、儲蓄成分或保證，許多財產保險則每年續約。綜合成本率不是所有保險商的通用指標。理解獲利能力時，應一併檢視相關會計指標、準備金充足性、投資風險及資本實力。可持續獲利取決於保險商能否合理定價、提供資金並履行承諾，即使實際事件與初始預期不同。",
+        "ja": "最後に、保険商品によって収益構造は異なります。生命保険には長期の約束、貯蓄性、保証などが含まれることが多い一方、多くの財産保険は毎年更新されます。コンバインド・レシオはすべての保険会社に共通する万能の指標ではありません。収益性を理解するには、関連する会計指標、準備金の十分性、投資リスク、資本の健全性を併せて確認するべきです。持続的な利益は、実際の事象が当初の予想と異なっても、適切に価格設定し、資金を確保し、履行できる約束をすることにかかっています。"
+      }
+    ],
+    "wordCount": 593,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解承保利益、綜合成本率、投資收益與再保險。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "premium",
+        "pos": "noun",
+        "ipa": "/ˈprimiəm/",
+        "zh": "保費",
+        "ja": "保険料",
+        "usage": "premiums earned"
+      },
+      {
+        "term": "underwriting",
+        "pos": "noun",
+        "ipa": "/ˈʌndərˌraɪtɪŋ/",
+        "zh": "承保",
+        "ja": "保険引受",
+        "usage": "underwriting profit"
+      },
+      {
+        "term": "claim",
+        "pos": "noun",
+        "ipa": "/kleɪm/",
+        "zh": "理賠請求、理賠",
+        "ja": "保険金請求",
+        "usage": "expected claims"
+      },
+      {
+        "term": "combined ratio",
+        "pos": "noun",
+        "ipa": "/kəmˈbaɪnd ˈreɪʃioʊ/",
+        "zh": "綜合成本率",
+        "ja": "コンバインド・レシオ",
+        "usage": "The combined ratio"
+      },
+      {
+        "term": "liquidity",
+        "pos": "noun",
+        "ipa": "/lɪˈkwɪdəti/",
+        "zh": "流動性",
+        "ja": "流動性",
+        "usage": "sufficient liquidity"
+      },
+      {
+        "term": "actuarial",
+        "pos": "adjective",
+        "ipa": "/ˌæktʃuˈɛriəl/",
+        "zh": "精算的",
+        "ja": "保険数理上の",
+        "usage": "actuarial assumptions"
+      },
+      {
+        "term": "reserve",
+        "pos": "noun",
+        "ipa": "/rɪˈzɝv/",
+        "zh": "準備金",
+        "ja": "準備金",
+        "usage": "establish reserves"
+      },
+      {
+        "term": "reinsurance",
+        "pos": "noun",
+        "ipa": "/ˌriɪnˈʃʊrəns/",
+        "zh": "再保險",
+        "ja": "再保険",
+        "usage": "purchase reinsurance"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in exchange for a promise",
+        "explanation": "以承諾作為交換。"
+      },
+      {
+        "term": "honor its obligations",
+        "explanation": "履行其義務。"
+      },
+      {
+        "term": "before investment results",
+        "explanation": "尚未計入投資成果。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even when + clause",
+        "body": "even when premium revenue is growing：即使保費收入正在增加，仍可能出現不利結果。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How much of earnings comes from underwriting rather than investments?",
+        "explanation": "獲利有多少來自承保而非投資？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does a combined ratio of 95% imply in the simplified example?",
+        "answer": "An underwriting profit of five million dollars before investment results."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NAIC — Glossary of Insurance Terms",
+        "url": "https://content.naic.org/glossary-insurance-terms",
+        "note": "保險用語及綜合成本率定義。"
+      }
+    ],
+    "quality": "原創教學；數值為假設案例，不同保險種類及報表定義須區分。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
