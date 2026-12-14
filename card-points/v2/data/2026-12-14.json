@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-14",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-14-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-14"
+    },
+    "offers": {
+      "path": "data/2026-12-14-offers.json",
+      "status": "verified",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-14-signup.json",
+      "status": "verified",
+      "checkedAt": "2026-12-14"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-14-payment.json",
+      "status": "verified",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-14-hotels.json",
+      "status": "verified",
+      "checkedAt": "2026-12-14"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-12-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    },
+    "status-match": {
+      "path": "data/2026-12-10-status-match.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "增量核實 EPOS、Marriott 度假住宅、PayPay 與三井住友 Gold（NL）。掃描 ANA、日本卡組織及租車會籍，沿用其餘既有資料。未全面核對 PP 或一年／兩年入會史。",
+    "sourceFailures": [
+      "ANA 國際線抽獎詳頁無法讀取。Mastercard 航空券優待僅限日本法人卡，未納入。Hertz 對特定飯店等級及日本居民適用性未核定。"
+    ]
+  }
+}
