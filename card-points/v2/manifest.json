@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-12",
+  "latest": "2026-12-14",
   "issues": [
+    {
+      "id": "2026-12-14",
+      "headline": "EPOS 丸井年末抽獎、Marriott 度假住宅加 27,000 點、資生堂 PayPay 回饋",
+      "descriptor": "data/2026-12-14.json"
+    },
     {
       "id": "2026-12-12",
       "headline": "ANA 冬季購物加碼、JAL 年末食品與哩程兌換",
