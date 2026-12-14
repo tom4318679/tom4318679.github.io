@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-15｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は歯科予約、保険会社の収益、ノイズキャンセリング、生存時間分析、両面市場、日本語は引当金、モデル監視、公共図書館を扱う正式版。",
+  "parts": [
+    "2026-12-15-en-1.json",
+    "2026-12-15-en-2.json",
+    "2026-12-15-en-3.json",
+    "2026-12-15-en-4.json",
+    "2026-12-15-en-5.json",
+    "2026-12-15-ja-1.json",
+    "2026-12-15-ja-2.json",
+    "2026-12-15-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 310,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 593,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 589,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 641,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 914,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1124,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1122,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1111,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
