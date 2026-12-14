@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 14 日更新",
+      "items": [
+        {
+          "text": "本期共有 38 項未截止優惠，新增收錄 4 項。EPOS 丸井抽獎可合計跨日消費，Marriott 度假住宅須另行登錄，資生堂 PayPay 回饋須核對指定門市及單筆門檻。兩項 Amex 舊資訊尚待複核。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "offers",
+          "id": "epos-marui-gourmet-202612"
+        },
+        {
+          "section": "hotels",
+          "id": "bonvoy-hv-27k-202611"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-shiseido-retail-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-mall-food-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-mall-shiseido-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-dpoint-202611"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-first-gift-202612"
+        },
+        {
+          "section": "status-match",
+          "id": "ana-ihg-2027"
+        }
+      ]
+    }
+  ]
+}
