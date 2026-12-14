@@ -1,0 +1,166 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-15-3",
+    "date": "2026-12-15",
+    "title": "How Noise-Cancelling Headphones Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "On a long flight, the steady sound of the engines can make it difficult to listen to music or concentrate on a book. Ordinary headphones reduce some of this noise by placing a physical barrier between the ears and the surrounding environment. Noise-cancelling headphones add an electronic system that produces sound of its own. At first this may seem strange: why would adding more sound make a place seem quieter? The answer lies in the way that sound waves interact when they reach the same location.",
+        "zh": "長途飛行時，引擎持續的聲音可能使聽音樂或專心讀書變得困難。普通耳機在耳朵與周遭環境間設置物理屏障，以降低部分噪音。降噪耳機則加入能自行產生聲音的電子系統。乍看之下這似乎很奇怪：為什麼增加聲音反而讓環境感覺更安靜？答案在於聲波抵達同一位置時如何相互作用。",
+        "ja": "長時間のフライトでは、エンジンの持続音によって音楽を聴いたり読書に集中したりすることが難しくなる場合があります。普通のヘッドホンは耳と周囲の環境の間に物理的な障壁を設け、騒音の一部を減らします。ノイズキャンセリングヘッドホンは、独自の音を発生させる電子システムを追加しています。一見すると不思議です。なぜ音を加えることで静かに感じられるのでしょうか。答えは、同じ場所に到達した音波がどのように相互作用するかにあります。"
+      },
+      {
+        "en": "Sound travels through air as variations in pressure. Imagine two simple waves with the same frequency and amplitude. If their pressure peaks reach a particular point together, the combined pressure variation becomes larger. This is constructive interference. If the peak of one wave arrives at the same time as the trough of the other, the variations can cancel each other. This is destructive interference. Perfect cancellation requires a precise match, and real environmental sounds contain many frequencies rather than just one simple wave.",
+        "zh": "聲音以壓力變化在空氣中傳播。想像兩個頻率與振幅相同的簡單波形。如果兩者壓力波峰同時抵達特定位置，合成壓力變化會變大，稱為建設性干涉。如果一個波峰與另一個波谷同時抵達，變化就可能互相抵銷，稱為破壞性干涉。完全抵銷需要精確匹配，而真實環境聲包含許多頻率，而非單一簡單波形。",
+        "ja": "音は圧力の変化として空気中を伝わります。同じ周波数と振幅を持つ二つの単純な波を想像してください。圧力の山がある地点に同時に到達すると、合成された圧力変化は大きくなります。これは強め合う干渉です。一方の波の山ともう一方の谷が同時に到達すれば、変化を打ち消し合うことができます。これは弱め合う干渉です。完全な打ち消しには正確な一致が必要で、実際の環境音には単純な一つの波ではなく、多くの周波数が含まれます。"
+      },
+      {
+        "en": "Active noise cancellation, commonly shortened to ANC, uses microphones to detect unwanted sound. A processor analyzes the microphone signal and calculates a suitable cancellation signal. The headphone speaker produces this additional sound so that it reduces the pressure variation caused by external noise near the listener's ear. Because the sound travels through the headphone structure and the space around the ear, the processor must account for the acoustic characteristics of the device. The signal cannot simply be inverted without considering these paths.",
+        "zh": "主動降噪通常簡稱 ANC，利用麥克風偵測不必要的聲音。處理器分析麥克風訊號並計算適當的抵銷訊號。耳機揚聲器產生額外聲音，以減少聆聽者耳朵附近由外部噪音造成的壓力變化。由於聲音透過耳機結構與耳周空間傳播，處理器須考量裝置的聲學特性。不能不考慮這些路徑就單純反轉訊號。",
+        "ja": "アクティブノイズキャンセリングは一般にANCと略され、マイクで不要な音を検出します。プロセッサーはマイクの信号を分析し、適切な打ち消し信号を計算します。ヘッドホンのスピーカーがこの追加音を発生させ、聴取者の耳の近くで外部騒音による圧力変化を小さくします。音はヘッドホンの構造や耳の周囲の空間を通るため、プロセッサーは機器の音響特性を考慮する必要があります。これらの経路を考えずに信号を単純に反転させればよいわけではありません。"
+      },
+      {
+        "en": "Some designs use microphones on the outside of the headphones to measure approaching noise. This approach is often called feedforward cancellation. Other designs place microphones inside the ear cups to measure sound remaining near the ears, an approach known as feedback cancellation. Hybrid systems combine both arrangements. Each design has advantages and limitations related to microphone placement, processing delays and changes in the fit of the headphones. Engineers must ensure that the system remains stable while adapting to different listening conditions.",
+        "zh": "某些設計使用耳機外側麥克風測量即將抵達的噪音，通常稱為前饋降噪。另一些設計將麥克風放在耳罩內，以測量耳朵附近的殘留聲音，稱為回饋降噪。混合式系統結合兩種配置。每種設計都有與麥克風位置、處理延遲及耳機貼合度變化相關的優缺點。工程師須確保系統在適應不同聆聽條件時保持穩定。",
+        "ja": "ヘッドホンの外側にマイクを設け、近づいてくる騒音を測定する設計があります。これは一般にフィードフォワード方式と呼ばれます。イヤーカップ内にマイクを置き、耳の近くに残る音を測定する設計はフィードバック方式と呼ばれます。ハイブリッド方式は両方を組み合わせます。それぞれの設計には、マイクの位置、処理の遅延、装着状態の変化に関する長所と制約があります。技術者はさまざまな聴取条件に適応しながら、システムの安定性を確保しなければなりません。"
+      },
+      {
+        "en": "Low frequency sounds that continue for a long time, such as the hum of a ventilation system, are often easier to reduce electronically. Higher frequency waves have shorter periods, so a small timing error can represent a large phase error. Sudden noises and changing speech can also be difficult to predict or track accurately. This is why a listener may notice a considerable reduction in engine noise while still hearing a nearby conversation. Performance differs across products, environments and individual users, rather than following one universal rule.",
+        "zh": "持續很久的低頻聲音，例如通風系統的嗡嗡聲，通常較容易透過電子方式降低。高頻波的週期較短，因此微小時間誤差可能代表很大的相位誤差。突然的噪音及變化中的語音也可能難以預測或精確追蹤。這就是為何聆聽者可能注意到引擎聲大幅降低，卻仍聽見附近談話。效果因產品、環境及個別使用者而異，並不遵循單一普遍規則。",
+        "ja": "換気装置のうなり音のように長く続く低周波音は、電子的に低減しやすいことが多いです。高周波の波は周期が短いため、わずかな時間のずれが大きな位相のずれに相当することがあります。突然の騒音や変化する話し声も、正確な予測や追跡が難しい場合があります。エンジン音が大きく減ったと感じても、近くの会話が聞こえることがあるのはこのためです。性能は製品、環境、個々の利用者によって異なり、一つの普遍的な規則で決まるわけではありません。"
+      },
+      {
+        "en": "Passive noise isolation remains important even in advanced ANC headphones. Ear cushions, ear tips and the shape of the enclosure can limit the amount of external sound reaching the ear. A poor seal may allow more noise to enter and alter the acoustic response expected by the electronic system. Active cancellation and passive isolation therefore complement each other. Manufacturers may also provide a transparency mode that uses microphones to reproduce some outside sounds, helping users hear announcements or communicate without removing their headphones.",
+        "zh": "即使在先進 ANC 耳機中，被動隔音仍很重要。耳墊、耳塞及外殼形狀能限制抵達耳朵的外部聲音量。密封不良可能讓更多噪音進入，也改變電子系統所預期的聲學響應。因此主動降噪與被動隔音相輔相成。製造商也可能提供通透模式，使用麥克風重現部分外部聲音，幫助使用者不必摘下耳機就能聽見廣播或溝通。",
+        "ja": "高度なANCヘッドホンでも受動的な遮音は重要です。イヤーパッド、イヤーチップ、筐体の形状によって耳に届く外部音の量を抑えられます。密閉性が悪いと、より多くの騒音が入り、電子システムが想定する音響応答も変化する場合があります。そのため能動的な打ち消しと受動的な遮音は互いに補完します。メーカーによっては、マイクで外部音の一部を再現し、ヘッドホンを外さずにアナウンスを聞いたり会話したりできる外音取り込みモードも提供しています。"
+      },
+      {
+        "en": "Noise cancellation is useful for comfort, but it should not be confused with certified hearing protection. A consumer headphone is not necessarily designed or tested to protect hearing in a hazardous workplace. Users should also remain aware of their surroundings when important warning sounds may occur. Understanding the technology explains both its impressive ability to reduce certain noises and the practical reasons why complete silence is not a realistic expectation. The goal is controlled reduction of unwanted sound, not the disappearance of every sound in the environment.",
+        "zh": "降噪有助舒適性，但不應與經認證的聽力防護混淆。消費型耳機不一定是為危險工作場所聽力防護而設計或測試。可能出現重要警示聲時，使用者也應留意周遭環境。理解技術能解釋它降低某些噪音的出色能力，以及完全安靜不切實際的原因。目標是受控降低不必要聲音，而非使環境中所有聲音消失。",
+        "ja": "ノイズキャンセリングは快適性に役立ちますが、認証された聴覚保護具と混同してはいけません。一般消費者向けヘッドホンは、危険な職場で聴覚を保護するために設計・試験されているとは限りません。重要な警告音が発生し得る場合には、周囲にも注意を払う必要があります。この技術を理解すれば、特定の騒音を低減する優れた能力と、完全な静寂を期待するのが現実的ではない理由の両方が分かります。目的は不要な音を制御して減らすことであり、環境内のすべての音を消すことではありません。"
+      }
+    ],
+    "wordCount": 589,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解聲波干涉、主動降噪與被動隔音。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "amplitude",
+        "pos": "noun",
+        "ipa": "/ˈæmpləˌtud/",
+        "zh": "振幅",
+        "ja": "振幅",
+        "usage": "frequency and amplitude"
+      },
+      {
+        "term": "interference",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈfɪrəns/",
+        "zh": "干涉",
+        "ja": "干渉",
+        "usage": "destructive interference"
+      },
+      {
+        "term": "trough",
+        "pos": "noun",
+        "ipa": "/trɔf/",
+        "zh": "波谷",
+        "ja": "谷",
+        "usage": "the trough of the other"
+      },
+      {
+        "term": "acoustic",
+        "pos": "adjective",
+        "ipa": "/əˈkustɪk/",
+        "zh": "聲學的",
+        "ja": "音響の",
+        "usage": "acoustic characteristics"
+      },
+      {
+        "term": "feedforward",
+        "pos": "noun/adjective",
+        "ipa": "/ˈfidˌfɔrwərd/",
+        "zh": "前饋",
+        "ja": "フィードフォワード",
+        "usage": "feedforward cancellation"
+      },
+      {
+        "term": "phase",
+        "pos": "noun",
+        "ipa": "/feɪz/",
+        "zh": "相位",
+        "ja": "位相",
+        "usage": "a large phase error"
+      },
+      {
+        "term": "seal",
+        "pos": "noun",
+        "ipa": "/sil/",
+        "zh": "密封",
+        "ja": "密閉",
+        "usage": "A poor seal"
+      },
+      {
+        "term": "enclosure",
+        "pos": "noun",
+        "ipa": "/ɪnˈkloʊʒər/",
+        "zh": "外殼",
+        "ja": "筐体",
+        "usage": "shape of the enclosure"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "cancel each other",
+        "explanation": "互相抵銷。"
+      },
+      {
+        "term": "account for the acoustic characteristics",
+        "explanation": "將聲學特性納入考量。"
+      },
+      {
+        "term": "complement each other",
+        "explanation": "相輔相成。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than + noun/gerund",
+        "body": "rather than following one universal rule：否定單一規則並強調條件差異。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Performance should be evaluated under comparable conditions.",
+        "explanation": "應在可比較條件下評估性能。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why are steady low-frequency sounds often easier to cancel?",
+        "answer": "Their longer periods and more predictable patterns make timing and phase matching easier."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sony — What is Noise-Cancellation and what can I expect?",
+        "url": "https://www.sony.com/electronics/support/articles/00203389",
+        "note": "不同噪音類型的降噪效果與限制。"
+      },
+      {
+        "label": "Philips — How do noise cancelling headphones work?",
+        "url": "https://www.philips.co.uk/c-e/sound-hub/headphones/how-do-noise-cancelling-headphones-work",
+        "note": "主動與被動降噪原理。"
+      }
+    ],
+    "quality": "原創科普；一般降噪耳機不等於經認證聽力保護具。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
