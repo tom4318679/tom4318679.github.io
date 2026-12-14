@@ -1,0 +1,223 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-15-5",
+    "date": "2026-12-15",
+    "title": "The Economics of Two-Sided Markets",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A conventional shop sells products to customers, and its pricing problem appears to involve a single relationship between a seller and a buyer. A payment network, an online marketplace or a job-search platform faces a more complicated challenge. It must attract different groups whose willingness to participate depends partly on the participation of the other group. A cardholder values a payment card more when many merchants accept it, while a merchant values acceptance more when many potential customers carry the card. The economics of two-sided markets examines how intermediaries organize these mutually dependent relationships and how the resulting feedback affects pricing, competition and welfare.",
+        "zh": "傳統商店向顧客出售商品，其定價問題看似只涉及賣方與買方之間的單一關係。支付網路、線上市集或求職平台面臨更複雜的挑戰。它們須吸引不同群體，而一方的參與意願部分取決於另一方的參與。當許多商家接受某張支付卡時，持卡人更重視該卡；當許多潛在顧客持卡時，商家更重視受理該卡。雙邊市場經濟學研究中介者如何組織這些相互依賴的關係，以及由此產生的回饋如何影響定價、競爭與福利。",
+        "ja": "従来型の店舗は顧客に商品を販売し、その価格設定は売り手と買い手の一つの関係に関わるように見えます。決済ネットワーク、オンライン市場、求人プラットフォームはより複雑な課題に直面します。異なる利用者集団を引き付ける必要があり、一方の参加意欲は他方の参加状況にも左右されます。多くの加盟店で使えるカードほど利用者にとって価値が高く、多くの見込み客がカードを持っているほど加盟店にとってそのカードを受け入れる価値が高まります。両面市場の経済学は、仲介者がこうした相互依存関係をどのように組織し、そこから生じるフィードバックが価格設定、競争、厚生にどう影響するかを研究します。"
+      },
+      {
+        "en": "These effects are commonly described as cross-group network externalities. They differ from the direct network effect that arises when a communication service becomes more useful as additional friends join the same service. In a two-sided setting, an additional participant on one side can increase the value of participation on the opposite side. The effect need not be equally strong in both directions, nor is it always positive. Additional advertisers may finance useful content for readers, for example, while excessive advertising may reduce the quality of their experience. Platform design must accommodate the direction and magnitude of these effects rather than assume that more participation is invariably beneficial.",
+        "zh": "這些效果通常稱為跨群體網路外部性。它們不同於更多朋友加入同一通訊服務時產生的直接網路效應。在雙邊環境中，一方新增參與者可提高另一方參與的價值。兩方向的效應不必同樣強，也不總是正向。例如新增廣告商可能資助讀者需要的內容，但過多廣告可能降低讀者體驗。平台設計須考量這些效應的方向與大小，而非假設更多參與必然有益。",
+        "ja": "こうした効果は一般にグループ間のネットワーク外部性と呼ばれます。友人が同じ通信サービスに参加するほど便利になるという直接的なネットワーク効果とは異なります。両面市場では、一方の参加者が増えることで反対側の参加価値が高まる場合があります。その効果は双方向で同じ強さである必要はなく、常に正であるとも限りません。例えば広告主が増えることで読者に有用なコンテンツの資金を確保できる一方、過剰な広告は利用体験の質を下げる可能性があります。プラットフォームの設計では、参加が増えれば必ず有益だと仮定せず、効果の方向と大きさを考慮しなければなりません。"
+      },
+      {
+        "en": "A particularly important implication concerns the structure of prices. Suppose a platform needs to recover ten dollars per transaction from its two groups. Charging five dollars to each group may produce a different volume of activity from charging two dollars to buyers and eight dollars to sellers, even though the total charge remains unchanged. If buyers are especially sensitive to fees and their participation attracts sellers, reducing the buyer fee may increase the number of transactions enough to justify the higher seller fee. The platform therefore needs to consider the response of both groups, including their indirect influence on each other.",
+        "zh": "特別重要的含意涉及價格結構。假設某平台需要從兩個群體每筆交易收回10美元。各收5美元可能與向買方收2美元、賣方收8美元產生不同交易量，即使總費用不變。若買方對費用尤其敏感，其參與又能吸引賣方，降低買方費用可能增加足夠的交易量，使較高的賣方費用合理化。因此平台須考量雙方的反應，包括彼此的間接影響。",
+        "ja": "特に重要な含意は価格構造に関するものです。プラットフォームが両側の利用者から取引一件当たり10ドルを回収する必要があるとします。双方に5ドルずつ課す場合と、買い手に2ドル、売り手に8ドルを課す場合では、合計料金が同じでも取引量が異なる可能性があります。買い手が料金に特に敏感で、その参加が売り手を引き付けるなら、買い手側の料金を下げることで取引が十分に増え、売り手側の料金を高くすることが合理的になるかもしれません。そのためプラットフォームは、相互の間接的な影響も含めて両集団の反応を考慮する必要があります。"
+      },
+      {
+        "en": "This reasoning helps explain why a platform may subsidize one group while earning revenue from another. A recruitment website might allow job seekers to search and apply without a direct fee while charging employers for listings or access to specialized services. The absence of a fee does not necessarily mean that serving job seekers is costless. Instead, their participation can be valuable because it makes the platform attractive to employers. Conversely, a fee charged to employers may finance services that improve the experience of both sides. Whether such arrangements are efficient or exploitative depends on the details of the market rather than on the existence of a subsidy alone.",
+        "zh": "這種推理有助解釋為何平台可能補貼一方，並從另一方取得收入。求職網站可能讓求職者免費搜尋及應徵，向雇主收取刊登職缺或使用專業服務的費用。沒有費用不必然表示服務求職者毫無成本；其參與之所以有價值，是因為能提高平台對雇主的吸引力。反過來，向雇主收取的費用也可能資助改善雙方體驗的服務。此類安排是否有效率或具有剝削性，取決於市場細節，而不只是補貼是否存在。",
+        "ja": "この考え方は、プラットフォームが一方の集団を補助しながら他方から収入を得る理由を説明するのに役立ちます。求人サイトでは求職者が直接料金を払わずに検索・応募できる一方、企業に求人掲載や専門サービスの利用料金を課す場合があります。無料だからといって、求職者へのサービス提供に費用がかからないわけではありません。求職者の参加によって企業にとっての魅力が高まるため、参加自体に価値があるのです。逆に企業からの料金が両側の利用体験を改善するサービスの財源になることもあります。こうした仕組みが効率的か搾取的かは、補助が存在することだけではなく、市場の具体的な状況によって決まります。"
+      },
+      {
+        "en": "Payment cards provide a useful illustration, although the institutions involved are more complicated than a single platform collecting two prices. In a typical four-party card system, an issuing institution serves the cardholder, an acquiring institution serves the merchant, and a network facilitates transactions between them. Interchange fees are transfers between issuing and acquiring institutions under the network's arrangements, generally from the acquiring side to the issuing side for purchases. Merchant service charges and cardholder fees or rewards are distinct from these transfers. Changes in interchange fees can influence the incentives of financial institutions and, indirectly, the prices or benefits offered to cardholders and merchants. The extent of those effects depends on competition, regulation and contractual arrangements.",
+        "zh": "支付卡是實用例子，但其制度比單一平台向雙方收費更複雜。典型四方卡片系統中，發卡機構服務持卡人，收單機構服務商家，支付網路促進雙方交易。交換費是在網路安排下發卡與收單機構間的移轉，購物交易通常由收單方支付給發卡方。商家服務費、持卡人費用或回饋與此移轉不同。交換費變化可能影響金融機構誘因，間接影響提供給持卡人及商家的價格或利益。影響程度取決於競爭、監管與契約安排。",
+        "ja": "決済カードは有用な例ですが、関係する制度は一つのプラットフォームが双方から料金を徴収するという単純な仕組みより複雑です。典型的な四者間カードシステムでは、発行会社がカード会員に、加盟店契約会社が加盟店にサービスを提供し、ネットワークが取引を仲介します。インターチェンジフィーはネットワークの取り決めに基づく発行側と加盟店契約側の間の資金移転であり、一般的な購入取引では加盟店契約側から発行側へ支払われます。加盟店手数料やカード会員の料金・特典はこれとは異なります。インターチェンジフィーの変化は金融機関のインセンティブを変え、間接的に会員や加盟店への価格や便益に影響し得ます。その程度は競争、規制、契約条件に依存します。"
+      },
+      {
+        "en": "An additional challenge is the coordination problem facing a new platform. Merchants may hesitate to accept an unfamiliar payment method until enough consumers use it, while consumers may refuse to adopt the method until enough merchants accept it. Introductory discounts, integration support and partnerships can help overcome this initial obstacle. Yet participation purchased through temporary incentives is not necessarily sustainable. If users abandon the service when the incentives expire, the platform may never reach a stable level of adoption. Managers must distinguish the expense of acquiring participants from the longer-term value created when those participants interact regularly.",
+        "zh": "新平台面臨的另一挑戰是協調問題。商家可能在有足夠消費者使用前不願受理陌生支付方式，而消費者可能在有足夠商家受理前拒絕採用。初期折扣、整合支援及合作夥伴關係有助克服這個障礙。然而靠短期誘因購買的參與不一定可持續。若誘因到期後使用者放棄服務，平台可能永遠無法達到穩定採用水準。管理者須區分取得參與者的費用與這些參與者定期互動所創造的長期價值。",
+        "ja": "新しいプラットフォームが直面するもう一つの課題は調整問題です。十分な消費者が利用するまでは加盟店が未知の決済手段の導入をためらい、十分な加盟店が対応するまでは消費者もその手段を採用しないかもしれません。導入時の割引、システム連携の支援、提携によってこの初期障壁を乗り越えやすくなります。ただし一時的な特典によって獲得した参加が持続するとは限りません。特典が終了すると利用者がサービスを離れるなら、安定した普及水準には達しない可能性があります。経営者は参加者の獲得費用と、参加者が継続的に取引することで生まれる長期的な価値を区別しなければなりません。"
+      },
+      {
+        "en": "Competition among platforms depends partly on whether users participate in more than one network, a behavior known as multihoming. Consumers often carry several cards, and merchants may accept numerous payment methods. In other markets, technical incompatibility, switching costs or exclusive agreements make simultaneous participation difficult. Multihoming can limit the power of an individual platform, but its consequences depend on which side can switch easily and whether a platform controls access to participants who are otherwise difficult to reach. Strong network effects can contribute to concentration, yet they do not imply that every two-sided industry inevitably becomes a monopoly.",
+        "zh": "平台間競爭部分取決於使用者是否同時參與多個網路，稱為多重歸屬。消費者常持有多張卡片，商家也可能受理多種支付方式。在其他市場，技術不相容、轉換成本或排他協議使同時參與變得困難。多重歸屬可能限制單一平台的力量，但其後果取決於哪一方容易轉換，以及某平台是否掌控難以透過其他途徑接觸的參與者。強大網路效應可能促進集中，但不意味每個雙邊產業必然成為獨占。",
+        "ja": "プラットフォーム間の競争は、利用者が複数のネットワークに参加するかどうかにも左右されます。この行動はマルチホーミングと呼ばれます。消費者は複数のカードを持ち、加盟店は多くの決済手段に対応することがあります。別の市場では、技術的な非互換性、切替費用、排他的な契約によって同時参加が難しくなります。マルチホーミングは個々のプラットフォームの力を制限し得ますが、その結果はどちら側が容易に切り替えられるか、ほかの手段では接触しにくい参加者へのアクセスをプラットフォームが握っているかによって異なります。強いネットワーク効果は市場集中を促し得ますが、すべての両面市場が必然的に独占になるという意味ではありません。"
+      },
+      {
+        "en": "Welfare analysis must similarly take account of the interdependence between groups. A policy that lowers charges for merchants might increase their surplus, but it could also reduce funding for cardholder benefits or change the level of acceptance and usage. Neither a positive nor a negative overall effect follows automatically. An assessment should examine how costs are passed through, whether competing networks constrain prices, and how users without cards may be affected by changes in retail prices. Distributional questions are important because aggregate efficiency can improve even while particular groups lose, or deteriorate while some groups benefit.",
+        "zh": "福利分析同樣必須考量群體相互依賴。降低商家費用的政策可能增加其剩餘，但也可能減少持卡人福利資金，或改變受理及使用水準。整體效果不會自動是正或負。評估應檢視成本如何轉嫁、競爭網路是否限制價格，以及零售價格變動如何影響無卡使用者。分配問題很重要，因為整體效率可能改善而特定群體受損，也可能惡化而某些群體受益。",
+        "ja": "厚生分析でも利用者集団間の相互依存を考慮しなければなりません。加盟店の料金を下げる政策は加盟店の余剰を増やす可能性がありますが、カード会員向け特典の財源を減らしたり、受入れや利用の水準を変えたりする可能性もあります。全体への効果が正か負かは自動的には決まりません。費用がどのように転嫁されるか、競合ネットワークが価格を制約するか、小売価格の変化がカードを持たない利用者にどう影響するかを評価する必要があります。全体の効率性が改善しても特定集団が損失を被ることがあり、逆に一部が利益を得ても全体の効率性が悪化することがあるため、分配の問題は重要です。"
+      },
+      {
+        "en": "Ultimately, the economics of two-sided markets encourages a broader view of business performance. A platform should not judge the success of a pricing change solely by the revenue earned from the group whose fee was adjusted. It must examine participation on both sides, transaction quality, retention, operating costs and the availability of alternatives. The most informative analysis asks not only who pays, but also whose participation creates value for whom, which incentives sustain that participation, and whether the resulting arrangements benefit society beyond the platform itself.",
+        "zh": "最終，雙邊市場經濟學鼓勵更廣泛的企業績效觀。平台不應只依調整費用的群體所產生收入判斷定價變動成敗，而應檢視雙方參與、交易品質、留存、營運成本及替代方案可得性。最有資訊價值的分析不只問誰付費，也問誰的參與為誰創造價值、哪些誘因維持參與，以及所得安排是否惠及平台本身之外的社會。",
+        "ja": "最終的に、両面市場の経済学は事業成果をより広い視点から捉えるよう促します。料金を変更した集団から得た収入だけで、その価格変更の成否を判断すべきではありません。両側の参加状況、取引の質、継続利用、運営費用、代替手段の利用可能性を調べる必要があります。最も有益な分析は、誰が料金を払うかだけでなく、誰の参加が誰に価値を生むのか、どのインセンティブが参加を持続させるのか、そしてその仕組みがプラットフォーム自体を超えて社会に利益をもたらすのかを問うものです。"
+      }
+    ],
+    "wordCount": 914,
+    "translationMode": "fullTranslation",
+    "readingTime": "9–12 min",
+    "why": "理解跨邊網路效應、平台定價與支付網路競爭。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "intermediary",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈmidiˌɛri/",
+        "zh": "中介者",
+        "ja": "仲介者",
+        "usage": "how intermediaries organize"
+      },
+      {
+        "term": "mutually",
+        "pos": "adverb",
+        "ipa": "/ˈmjutʃuəli/",
+        "zh": "相互地",
+        "ja": "相互に",
+        "usage": "mutually dependent"
+      },
+      {
+        "term": "externality",
+        "pos": "noun",
+        "ipa": "/ˌɛkstərˈnæləti/",
+        "zh": "外部性",
+        "ja": "外部性",
+        "usage": "network externalities"
+      },
+      {
+        "term": "magnitude",
+        "pos": "noun",
+        "ipa": "/ˈmæɡnəˌtud/",
+        "zh": "大小、程度",
+        "ja": "大きさ",
+        "usage": "direction and magnitude"
+      },
+      {
+        "term": "invariably",
+        "pos": "adverb",
+        "ipa": "/ɪnˈvɛriəbli/",
+        "zh": "必然地",
+        "ja": "必ず",
+        "usage": "invariably beneficial"
+      },
+      {
+        "term": "subsidize",
+        "pos": "verb",
+        "ipa": "/ˈsʌbsəˌdaɪz/",
+        "zh": "補貼",
+        "ja": "補助する",
+        "usage": "subsidize one group"
+      },
+      {
+        "term": "exploitative",
+        "pos": "adjective",
+        "ipa": "/ɪkˈsplɔɪtətɪv/",
+        "zh": "剝削性的",
+        "ja": "搾取的な",
+        "usage": "efficient or exploitative"
+      },
+      {
+        "term": "interchange",
+        "pos": "noun",
+        "ipa": "/ˈɪntərˌtʃeɪndʒ/",
+        "zh": "交換、交換費",
+        "ja": "インターチェンジ",
+        "usage": "Interchange fees"
+      },
+      {
+        "term": "coordination",
+        "pos": "noun",
+        "ipa": "/koʊˌɔrdəˈneɪʃən/",
+        "zh": "協調",
+        "ja": "調整",
+        "usage": "coordination problem"
+      },
+      {
+        "term": "adoption",
+        "pos": "noun",
+        "ipa": "/əˈdɑpʃən/",
+        "zh": "採用、普及",
+        "ja": "採用・普及",
+        "usage": "level of adoption"
+      },
+      {
+        "term": "multihoming",
+        "pos": "noun",
+        "ipa": "/ˌmʌltiˈhoʊmɪŋ/",
+        "zh": "多重歸屬",
+        "ja": "マルチホーミング",
+        "usage": "known as multihoming"
+      },
+      {
+        "term": "incompatibility",
+        "pos": "noun",
+        "ipa": "/ˌɪnkəmˌpætəˈbɪləti/",
+        "zh": "不相容",
+        "ja": "非互換性",
+        "usage": "technical incompatibility"
+      },
+      {
+        "term": "surplus",
+        "pos": "noun",
+        "ipa": "/ˈsɝpləs/",
+        "zh": "剩餘",
+        "ja": "余剰",
+        "usage": "increase their surplus"
+      },
+      {
+        "term": "distributional",
+        "pos": "adjective",
+        "ipa": "/ˌdɪstrəˈbjuʃənəl/",
+        "zh": "分配的",
+        "ja": "分配上の",
+        "usage": "Distributional questions"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "depend partly on the participation of the other group",
+        "explanation": "部分取決於另一群體的參與。"
+      },
+      {
+        "term": "pass costs through",
+        "explanation": "將成本轉嫁至交易另一方。"
+      },
+      {
+        "term": "does not follow automatically",
+        "explanation": "不能直接推導出該結論。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "not only A, but also B",
+        "body": "The most informative analysis asks not only who pays, but also whose participation creates value for whom. 用於從表面價格延伸到更深的價值關係。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which side generates the strongest cross-group network effect?",
+        "explanation": "哪一方產生最強的跨群體網路效應？"
+      },
+      {
+        "term": "We need to measure participation after introductory incentives expire.",
+        "explanation": "我們須衡量初期優惠到期後的參與情況。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can price allocation matter even if the total charge remains unchanged?",
+        "answer": "Both sides respond differently to fees, and participation on each side affects the value of participation on the other."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rochet and Tirole — Platform Competition in Two-Sided Markets (2003)",
+        "url": "https://doi.org/10.1162/154247603322493212",
+        "note": "雙邊市場價格結構與跨邊網路效應的經典研究。"
+      }
+    ],
+    "quality": "原創經濟學教學；價格案例為假設，卡片制度及監管規則因市場而異。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
