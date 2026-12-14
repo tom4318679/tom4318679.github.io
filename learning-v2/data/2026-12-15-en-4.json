@@ -1,0 +1,197 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-15-4",
+    "date": "2026-12-15",
+    "title": "Survival Analysis: Predicting When Events Happen",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A subscription business wants to understand when customers are likely to cancel their memberships. A conventional classification model can predict whether a customer will cancel within the next three months, but that prediction does not directly answer questions about other time periods. Survival analysis provides a framework for studying the time until an event occurs. Although its name comes from applications involving survival and mortality, the event can also be a machine failure, an insurance claim, a customer's departure or the completion of a loan repayment.",
+        "zh": "訂閱制企業想了解顧客可能在何時取消會員資格。傳統分類模型可以預測顧客是否在未來三個月內取消，但該預測無法直接回答其他期間的問題。存活分析提供研究事件發生前所經時間的架構。雖然名稱源於涉及存活與死亡的應用，事件也可以是機器故障、保險理賠、顧客流失或貸款清償完畢。",
+        "ja": "サブスクリプション事業者は、顧客がいつ契約を解約しそうかを把握したいと考えます。通常の分類モデルでは今後三か月以内に解約するかどうかを予測できますが、別の期間についての問いには直接答えられません。生存時間分析は、ある事象が発生するまでの時間を研究する枠組みです。名称は生存や死亡に関する応用に由来しますが、機械の故障、保険金請求、顧客の離脱、ローンの返済完了なども対象になります。"
+      },
+      {
+        "en": "A central challenge is that the event has not necessarily happened for every individual when the observation period ends. Suppose a customer has remained subscribed for eight months and the study finishes today. We know that the customer's membership lasted at least eight months, but we do not know its eventual duration. This is an example of right censoring. Removing such customers would discard valuable information, while treating the end of observation as a cancellation would introduce a false event. Survival methods use their known event-free time without pretending that the unknown future is observable.",
+        "zh": "核心挑戰是觀察期結束時，並非每個個體都已發生事件。假設某顧客已持續訂閱八個月，而研究今天結束。我們知道其會員資格至少維持八個月，卻不知道最終持續多久。這是右設限的例子。刪除這些顧客會捨棄有價值的資訊，把觀察期結束當成解約則引入虛假事件。存活分析方法利用已知未發生事件的期間，不假裝未知未來可以觀察。",
+        "ja": "中心的な課題は、観察期間が終わった時点ですべての対象者に事象が発生しているとは限らないことです。顧客が八か月間契約を継続し、今日で研究が終了するとします。少なくとも八か月は継続したことが分かりますが、最終的な継続期間は不明です。これは右打ち切りの例です。このような顧客を除外すると有用な情報が失われ、観察終了を解約として扱うと架空の事象が生じます。生存時間分析では、未知の将来を観測できると仮定せず、事象が発生していないと確認できた期間を利用します。"
+      },
+      {
+        "en": "The survival function describes the probability that the time to an event exceeds a specified duration. For a membership, a survival probability of eighty percent at six months means that an estimated eighty percent of comparable customers remain subscribed beyond that point. The probability generally starts at one and cannot increase as time passes. A related quantity is the hazard rate, which describes the instantaneous rate of event occurrence among individuals who have remained event-free up to that time. A hazard is a rate, not an ordinary probability, and its numerical value depends on the chosen unit of time.",
+        "zh": "存活函數描述事件發生時間超過指定期間的機率。對會員而言，六個月存活機率80%表示估計80%的相似顧客在該時間點之後仍維持訂閱。機率通常由1開始，不能隨時間增加。相關量為風險率，描述截至該時間仍未發生事件的個體之瞬時事件發生率。風險率是速率而非普通機率，其數值取決於所選時間單位。",
+        "ja": "生存関数は、事象が発生するまでの時間が指定した期間を超える確率を表します。会員契約の場合、六か月時点の生存確率が80％なら、比較可能な顧客の推定80％がその時点を超えて契約を継続することを意味します。この確率は通常1から始まり、時間とともに増加することはありません。関連する量にハザード率があり、その時点まで事象が発生していない対象者における瞬間的な事象発生率を表します。ハザードは通常の確率ではなく率であり、数値は選択した時間単位に依存します。"
+      },
+      {
+        "en": "The Kaplan-Meier estimator calculates a survival curve without requiring a particular mathematical distribution for event times. At each observed event time, it updates the estimated probability using the number of events and the number of individuals still at risk immediately beforehand. Censored individuals contribute information until they leave observation, but censoring itself does not cause a downward step in the curve. The method relies on assumptions about censoring. If customers disappear from the records precisely because they are about to cancel, the resulting estimate may be misleading.",
+        "zh": "Kaplan–Meier 估計量不要求事件時間遵循特定數學分布，即可計算存活曲線。每個觀察到的事件時間點，它使用事件數與緊接此前仍處於風險集合中的個體數更新估計機率。設限個體在離開觀察前仍提供資訊，但設限本身不使曲線向下跳階。此方法依賴設限相關假設。若顧客恰因即將解約而從紀錄中消失，估計可能具有誤導性。",
+        "ja": "Kaplan–Meier推定量は、事象時間について特定の数学的分布を仮定せず、生存曲線を計算します。観測された各事象時点で、事象数と直前のリスク集合に属する対象者数を用いて推定確率を更新します。打ち切られた対象者も観察から外れるまでは情報を提供しますが、打ち切り自体によって曲線が下がるわけではありません。この方法は打ち切りに関する仮定に依存します。解約が迫っていることを理由に顧客が記録から消えるのであれば、推定結果は誤解を招く可能性があります。"
+      },
+      {
+        "en": "When analysts want to examine how customer characteristics relate to event timing, they may use a Cox proportional hazards model. It expresses the hazard as a baseline hazard multiplied by a factor determined by explanatory variables. For example, an estimated hazard ratio of two for one group relative to another means that its instantaneous event rate is estimated to be twice as high, conditional on the model variables. It does not mean that the group has exactly twice the probability of cancellation at every future date. The proportional hazards assumption should also be checked rather than taken for granted.",
+        "zh": "分析師想研究顧客特徵與事件時間的關聯時，可能使用 Cox 比例風險模型。它將風險率表達為基準風險率乘上由解釋變數決定的因子。例如一群體相對另一群體的估計風險比為2，表示在模型變數條件下，其瞬時事件發生率估計為兩倍。這不代表該群體在每個未來日期都有恰好兩倍的解約機率。比例風險假設也應檢查，而非視為理所當然。",
+        "ja": "顧客特性と事象発生時期の関係を調べる際には、Cox比例ハザードモデルを使うことがあります。ハザードをベースラインハザードと説明変数によって決まる係数の積で表します。例えば、ある集団の別の集団に対する推定ハザード比が2であれば、モデルの変数を条件として瞬間的な事象発生率が二倍と推定されることを意味します。将来のあらゆる時点における解約確率が正確に二倍になるという意味ではありません。比例ハザードの仮定も当然視せずに確認する必要があります。"
+      },
+      {
+        "en": "The practical value of these models depends on data design. Analysts must define the starting point consistently, such as the date a membership begins, and distinguish cancellation from other ways a contract can end. A customer who switches to a different product may represent a competing event rather than ordinary censoring, depending on the question. Predictors must be available at the time a prediction is made. Using a complaint recorded after cancellation would create leakage and make retrospective performance look unrealistically good. Validation on later cohorts can reveal changes in customer behavior over time.",
+        "zh": "這些模型的實務價值取決於資料設計。分析師須一致定義起點，例如入會日期，並區分解約與其他合約終止方式。顧客轉換至其他產品，依研究問題可能屬於競爭事件而非一般設限。預測因子必須在預測當下可取得。使用解約後記錄的抱怨會造成資料洩漏，使回溯績效不切實際地好。使用後期世代驗證可揭露顧客行為隨時間的變化。",
+        "ja": "これらのモデルの実務的価値はデータ設計に左右されます。分析者は契約開始日などの起点を一貫して定義し、解約と他の契約終了形態を区別する必要があります。別の商品に切り替えた顧客は、研究上の問いによっては通常の打ち切りではなく競合事象に該当します。説明変数は予測を行う時点で利用可能でなければなりません。解約後に記録された苦情を使うとデータリーケージが発生し、過去データ上の性能が非現実的に良く見えます。後の時期のコホートで検証すれば、顧客行動の経時変化を把握できます。"
+      },
+      {
+        "en": "Finally, predicting cancellation is not the same as identifying a successful retention intervention. A customer with a high estimated hazard may be impossible to retain, while another customer might respond positively to assistance. Survival predictions can support capacity planning and help prioritize investigations, but a causal evaluation is needed to establish whether a particular action changes event timing. The strongest analytical workflow combines careful time definitions, appropriate treatment of incomplete observations, honest validation and a clear connection to the business decision.",
+        "zh": "最後，預測解約不等於辨識成功的留客介入。估計風險率很高的顧客可能無法挽留，而另一位顧客可能對協助有正向反應。存活預測可支援資源規劃及協助決定調查優先順序，但須透過因果評估確認特定行動是否改變事件時間。最健全的分析流程結合嚴謹的時間定義、適當處理不完整觀察、誠實驗證，以及與業務決策的明確連結。",
+        "ja": "最後に、解約を予測することと、効果的な解約防止施策を特定することは同じではありません。推定ハザードが高い顧客は引き留められない場合がある一方、別の顧客は支援に好意的に反応するかもしれません。生存時間予測は処理能力の計画や調査の優先順位付けに役立ちますが、特定の行動が事象発生時期を変えるかを確認するには因果的な評価が必要です。最も堅実な分析手順は、厳密な時間定義、不完全な観測の適切な処理、誠実な検証、事業上の意思決定との明確な結び付きを組み合わせます。"
+      }
+    ],
+    "wordCount": 641,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "理解事件時間、設限、存活函數與比例風險模型。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "duration",
+        "pos": "noun",
+        "ipa": "/dʊˈreɪʃən/",
+        "zh": "持續時間",
+        "ja": "継続期間",
+        "usage": "eventual duration"
+      },
+      {
+        "term": "censoring",
+        "pos": "noun",
+        "ipa": "/ˈsɛnsərɪŋ/",
+        "zh": "設限",
+        "ja": "打ち切り",
+        "usage": "right censoring"
+      },
+      {
+        "term": "discard",
+        "pos": "verb",
+        "ipa": "/dɪˈskɑrd/",
+        "zh": "捨棄",
+        "ja": "捨てる",
+        "usage": "discard valuable information"
+      },
+      {
+        "term": "event-free",
+        "pos": "adjective",
+        "ipa": "/ɪˈvɛnt fri/",
+        "zh": "未發生事件的",
+        "ja": "事象未発生の",
+        "usage": "event-free time"
+      },
+      {
+        "term": "instantaneous",
+        "pos": "adjective",
+        "ipa": "/ˌɪnstənˈteɪniəs/",
+        "zh": "瞬時的",
+        "ja": "瞬間的な",
+        "usage": "instantaneous rate"
+      },
+      {
+        "term": "hazard",
+        "pos": "noun",
+        "ipa": "/ˈhæzərd/",
+        "zh": "風險率、危險",
+        "ja": "ハザード",
+        "usage": "hazard rate"
+      },
+      {
+        "term": "estimator",
+        "pos": "noun",
+        "ipa": "/ˈɛstəˌmeɪtər/",
+        "zh": "估計量",
+        "ja": "推定量",
+        "usage": "Kaplan-Meier estimator"
+      },
+      {
+        "term": "baseline",
+        "pos": "noun",
+        "ipa": "/ˈbeɪsˌlaɪn/",
+        "zh": "基準",
+        "ja": "ベースライン",
+        "usage": "baseline hazard"
+      },
+      {
+        "term": "proportional",
+        "pos": "adjective",
+        "ipa": "/prəˈpɔrʃənəl/",
+        "zh": "比例的",
+        "ja": "比例の",
+        "usage": "proportional hazards"
+      },
+      {
+        "term": "conditional",
+        "pos": "adjective",
+        "ipa": "/kənˈdɪʃənəl/",
+        "zh": "條件式的",
+        "ja": "条件付きの",
+        "usage": "conditional on the model variables"
+      },
+      {
+        "term": "retrospective",
+        "pos": "adjective",
+        "ipa": "/ˌrɛtrəˈspɛktɪv/",
+        "zh": "回溯的",
+        "ja": "後ろ向きの",
+        "usage": "retrospective performance"
+      },
+      {
+        "term": "cohort",
+        "pos": "noun",
+        "ipa": "/ˈkoʊhɔrt/",
+        "zh": "世代、同期群",
+        "ja": "コホート",
+        "usage": "later cohorts"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "take for granted",
+        "explanation": "視為理所當然。"
+      },
+      {
+        "term": "remain event-free",
+        "explanation": "維持未發生事件狀態。"
+      },
+      {
+        "term": "conditional on the model variables",
+        "explanation": "以模型變數為條件。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while + contrasting clause",
+        "body": "Removing such customers would discard valuable information, while treating ... would introduce a false event. 對照兩種錯誤處理方式。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How should we define the time origin and competing events?",
+        "explanation": "我們應如何定義時間起點及競爭事件？"
+      },
+      {
+        "term": "Let's validate the survival predictions on later cohorts.",
+        "explanation": "在較晚的同期群驗證存活預測。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Does censoring cause a downward step in the Kaplan-Meier curve?",
+        "answer": "No. Censoring changes the subsequent risk set, but is not an event."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yale Library StatLab — Survival Analysis",
+        "url": "https://yalelibrarystatlab.github.io/statlab/guides/survival-analysis/",
+        "note": "設限、Kaplan–Meier、Cox 模型及競爭風險。"
+      }
+    ],
+    "quality": "原創統計教學；假設例子不代表實際顧客資料，關聯不等於因果。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
