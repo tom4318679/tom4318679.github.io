@@ -1,0 +1,202 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-16-4",
+    "date": "2026-12-16",
+    "title": "The Mathematics of A/B Testing and Statistical Power",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A financial services company wants to know whether a new marketing message increases the number of customers who apply for an insurance product. It randomly assigns eligible customers to two groups. Group A receives the existing message, while group B receives the new one. Both groups are observed using the same definition of an application and the same follow-up period. Random assignment helps make the groups comparable before the intervention. However, a well-designed experiment needs more than randomization. The number of participants must also be large enough to detect an effect that matters to the business.",
+        "zh": "一家金融服務企業想知道新的行銷訊息是否能增加申請保險產品的顧客數。它將合格顧客隨機分成兩組。A 組收到既有訊息，B 組收到新訊息。兩組採用相同的申請定義及追蹤期間。隨機分配有助於介入前兩組的可比性。然而設計良好的實驗不只需要隨機化，參與者數量也必須足以偵測對企業有意義的效果。",
+        "ja": "金融サービス企業が、新しい販促メッセージによって保険商品の申込者が増えるかを知りたいとします。対象顧客を無作為に二つの群に割り付けます。A群には既存のメッセージを、B群には新しいメッセージを送ります。両群で申し込みの定義と追跡期間を統一します。無作為割付は介入前の両群の比較可能性を高めます。しかし適切な実験には無作為化だけでは不十分です。事業上重要な効果を検出できるだけの参加者数も必要です。"
+      },
+      {
+        "en": "Statistical power describes the probability of rejecting a null hypothesis when a specified alternative is true. In this example, the null hypothesis might state that the two application rates are equal. If the new message truly raises the rate by a particular amount, power is the probability that the chosen test will identify a statistically significant difference under the planned conditions. A power of eighty percent does not mean that eighty percent of significant findings are correct. It refers to repeated experiments under the specified alternative and assumptions.",
+        "zh": "統計檢定力描述指定對立假設為真時拒絕虛無假設的機率。此例虛無假設可能主張兩組申請率相等。若新訊息確實使申請率增加特定幅度，檢定力就是在計畫條件下所選檢定辨識出統計顯著差異的機率。80% 檢定力並非表示80%的顯著結果正確，而是指在指定對立假設及假設條件下反覆實驗的情況。",
+        "ja": "検定力とは、指定された対立仮説が真である場合に帰無仮説を棄却する確率です。この例の帰無仮説は、二つの申し込み率が等しいというものです。新しいメッセージが実際に一定の幅で申し込み率を高める場合、計画した条件の下で選択した検定が統計的に有意な差を検出する確率が検定力です。80％の検定力は、有意な結果の80％が正しいという意味ではありません。指定された対立仮説と前提の下で実験を繰り返した場合の確率を指します。"
+      },
+      {
+        "en": "Two kinds of statistical error are relevant. A type I error occurs when a true null hypothesis is rejected. A type II error occurs when a false null hypothesis is not rejected. The significance level, often denoted by alpha, controls the first error probability under the null hypothesis. Power equals one minus the type II error probability for a specified alternative. Increasing the sample size generally helps distinguish a genuine difference from random variation. By contrast, demanding stronger evidence through a lower significance level can reduce power unless the sample size is increased.",
+        "zh": "兩類統計錯誤與此相關。第一類錯誤是拒絕為真的虛無假設，第二類錯誤是未拒絕為假的虛無假設。顯著水準通常以 alpha 表示，控制虛無假設下第一類錯誤機率。檢定力等於1減去指定對立假設下的第二類錯誤機率。增加樣本數通常有助區分真實差異與隨機變異。相對地，降低顯著水準以要求更強證據，若不增加樣本數，可能降低檢定力。",
+        "ja": "二種類の統計的な誤りが関係します。第一種の過誤は真の帰無仮説を棄却することであり、第二種の過誤は偽の帰無仮説を棄却しないことです。有意水準は通常アルファで表され、帰無仮説の下で第一種の過誤の確率を制御します。検定力は、指定された対立仮説における第二種の過誤の確率を1から引いた値です。標本数を増やすと一般に、真の差と偶然の変動を区別しやすくなります。一方、有意水準を下げてより強い証拠を要求すると、標本数を増やさない限り検定力が低下する可能性があります。"
+      },
+      {
+        "en": "The minimum detectable effect is a useful planning concept. Suppose the current application rate is 0.5 percent and the team wants to detect an increase to 0.6 percent. This is a difference of 0.1 percentage points, equivalent to a relative increase of twenty percent. For independent groups of equal size, a conventional normal approximation for a two-sided test at a five percent significance level and eighty percent power requires roughly 86,000 customers per group. The exact requirement depends on the statistical method and assumptions. A modest relative improvement in a rare event can require a surprisingly large experiment.",
+        "zh": "最小可偵測效果是有用的規劃概念。假設目前申請率為0.5%，團隊想偵測上升至0.6%。這是0.1個百分點的差異，相當於相對增加20%。對等樣本數的獨立兩組，採雙尾檢定、5%顯著水準及80%檢定力的常見常態近似，每組約需86,000名顧客。確切需求取決於統計方法及假設。罕見事件的適度相對改善可能需要出乎意料的大型實驗。",
+        "ja": "最小検出効果は計画に役立つ概念です。現在の申し込み率が0.5％で、0.6％への上昇を検出したいとします。差は0.1パーセントポイントであり、相対的には20％の増加です。独立した同数の二群について、有意水準5％、検定力80％の両側検定に通常の正規近似を用いると、一群当たり約86,000人の顧客が必要です。正確な必要数は統計手法や前提に依存します。まれな事象における比較的小さな相対的改善でも、驚くほど大規模な実験が必要になることがあります。"
+      },
+      {
+        "en": "Allocation also matters. If the cost and variance of observations are similar in both groups, equal allocation often gives the greatest precision for a fixed total sample size. A company may nevertheless choose an unequal allocation because of operational constraints or the expected value of a particular intervention. A seventy-to-thirty split leaves fewer observations in the smaller group, making its estimated response rate less precise. The sample size calculation should use the intended allocation rather than assume equal groups and then change the design without reconsidering power.",
+        "zh": "分配比例也重要。兩組觀測成本及變異相近時，對固定總樣本數而言，等比例分配通常提供最高精度。然而企業仍可能因營運限制或特定介入的預期價值採不等比分配。70比30使較小組觀測數較少，估計回應率精度降低。樣本數計算應使用預定分配比例，而非假設等組後改變設計卻不重新考量檢定力。",
+        "ja": "割付比率も重要です。両群の観測費用と分散が近い場合、固定された総標本数に対して等割付が最も高い精度を与えることが多いです。ただし、運用上の制約や特定施策の期待価値により、不均等な割付を選ぶ企業もあります。70対30の割付では小さい群の観測数が少なくなり、反応率の推定精度が低下します。標本数の計算には予定している割付比率を使用し、等割付を仮定した後で検定力を見直さずに設計を変更すべきではありません。"
+      },
+      {
+        "en": "The analysis plan should be established before results are examined. Repeatedly testing the data and stopping as soon as a significant result appears can increase the false positive rate unless an appropriate sequential procedure is used. Testing many outcomes or customer segments introduces similar concerns. Analysts should identify a primary outcome, define when observations are complete, and decide how to handle missing information. If applications take several weeks to mature, comparing groups before the full observation period has passed can distort the estimated effect.",
+        "zh": "分析計畫應在檢視結果前建立。反覆檢定資料並在顯著結果出現時立即停止，若未採適當序列程序，可能提高偽陽性率。檢定多個結果或顧客群也有類似問題。分析師應指定主要結果、定義觀測何時完整，並決定如何處理缺失資訊。若申請需數週才成熟，在完整觀測期結束前比較兩組可能扭曲估計效果。",
+        "ja": "分析計画は結果を見る前に定めるべきです。適切な逐次検定手法を用いずにデータを繰り返し検定し、有意な結果が出た時点で停止すると、偽陽性率が高まる可能性があります。多数の結果指標や顧客層を検定する場合にも同様の問題が生じます。主要評価項目を指定し、観測が完了する時点を定義し、欠損情報の処理方法を決める必要があります。申し込み結果の確定に数週間かかるなら、観測期間が終了する前の群間比較は推定効果をゆがめる可能性があります。"
+      },
+      {
+        "en": "Finally, a statistically significant result is not automatically a profitable result. The estimated increase should be translated into incremental applications, expected economic value and campaign costs, with confidence intervals that communicate uncertainty. A non-significant result also does not prove that the treatments are identical, particularly if the experiment had little power. A useful experiment connects its sample design, estimation method and decision threshold to a clear business objective.",
+        "zh": "最後，統計顯著結果不會自動帶來獲利。估計增幅應轉換為增量申請、預期經濟價值及活動成本，並以信賴區間傳達不確定性。不顯著也不能證明兩種處置相同，尤其當實驗檢定力不足時。有用的實驗會將樣本設計、估計方法與決策門檻連結至明確業務目標。",
+        "ja": "最後に、統計的に有意な結果が自動的に利益をもたらすわけではありません。推定された増加を増分申し込み件数、期待経済価値、キャンペーン費用に換算し、信頼区間で不確実性を伝えるべきです。有意でない結果も、特に検定力が低い場合には、二つの施策が同一であることを証明しません。有益な実験では、標本設計、推定方法、意思決定の基準が明確な事業目的と結び付いています。"
+      }
+    ],
+    "wordCount": 614,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "理解低契約率實驗的樣本數、檢定力及決策設計。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "randomization",
+        "pos": "noun",
+        "ipa": "/ˌrændəməˈzeɪʃən/",
+        "zh": "隨機化",
+        "ja": "無作為化",
+        "usage": "more than randomization"
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvɛnʃən/",
+        "zh": "介入措施",
+        "ja": "介入",
+        "usage": "before the intervention"
+      },
+      {
+        "term": "reject",
+        "pos": "verb",
+        "ipa": "/rɪˈdʒɛkt/",
+        "zh": "拒絕、棄卻",
+        "ja": "棄却する",
+        "usage": "rejecting a null hypothesis"
+      },
+      {
+        "term": "null hypothesis",
+        "pos": "noun",
+        "ipa": "/nʌl haɪˈpɑθəsɪs/",
+        "zh": "虛無假設",
+        "ja": "帰無仮説",
+        "usage": "a true null hypothesis"
+      },
+      {
+        "term": "alternative",
+        "pos": "noun",
+        "ipa": "/ɔlˈtɝnətɪv/",
+        "zh": "對立假設",
+        "ja": "対立仮説",
+        "usage": "a specified alternative"
+      },
+      {
+        "term": "significance",
+        "pos": "noun",
+        "ipa": "/sɪɡˈnɪfɪkəns/",
+        "zh": "顯著性",
+        "ja": "有意性",
+        "usage": "significance level"
+      },
+      {
+        "term": "detectable",
+        "pos": "adjective",
+        "ipa": "/dɪˈtɛktəbəl/",
+        "zh": "可偵測的",
+        "ja": "検出可能な",
+        "usage": "minimum detectable effect"
+      },
+      {
+        "term": "approximation",
+        "pos": "noun",
+        "ipa": "/əˌprɑksəˈmeɪʃən/",
+        "zh": "近似",
+        "ja": "近似",
+        "usage": "a conventional normal approximation"
+      },
+      {
+        "term": "allocation",
+        "pos": "noun",
+        "ipa": "/ˌæləˈkeɪʃən/",
+        "zh": "分配",
+        "ja": "割付",
+        "usage": "equal allocation"
+      },
+      {
+        "term": "precision",
+        "pos": "noun",
+        "ipa": "/prɪˈsɪʒən/",
+        "zh": "精度",
+        "ja": "精度",
+        "usage": "the greatest precision"
+      },
+      {
+        "term": "sequential",
+        "pos": "adjective",
+        "ipa": "/sɪˈkwɛnʃəl/",
+        "zh": "序列的",
+        "ja": "逐次の",
+        "usage": "an appropriate sequential procedure"
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmɛntəl/",
+        "zh": "增量的",
+        "ja": "増分の",
+        "usage": "incremental applications"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "under the specified alternative",
+        "explanation": "在指定對立假設下。"
+      },
+      {
+        "term": "for a fixed total sample size",
+        "explanation": "在固定總樣本數下。"
+      },
+      {
+        "term": "stop as soon as a significant result appears",
+        "explanation": "顯著結果一出現就停止；一般固定樣本檢定不可任意採用此策略。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "unless + clause",
+        "body": "... can reduce power unless the sample size is increased. 表示除非滿足後面的條件，否則可能出現前述結果。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the smallest effect worth detecting?",
+        "explanation": "最小值得偵測的效果是多少？"
+      },
+      {
+        "term": "Recalculate power using the intended allocation.",
+        "explanation": "依實際預定分配比例重新計算檢定力。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Does a non-significant result prove equal application rates?",
+        "answer": "No. The experiment may lack sufficient power to detect a meaningful difference."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST/SEMATECH — Quantitative Techniques",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35.htm",
+        "note": "第一、第二類錯誤與檢定力。"
+      },
+      {
+        "label": "NIST — Difference of proportions hypothesis test",
+        "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/diffprop.htm",
+        "note": "兩比例檢定背景；本文樣本數為常態近似自行計算。"
+      }
+    ],
+    "quality": "原創統計教學；示例為假設的獨立二項比例，未考慮叢集效應與流失。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
