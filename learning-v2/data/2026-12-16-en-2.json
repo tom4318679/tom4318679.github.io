@@ -1,0 +1,156 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-16-2",
+    "date": "2026-12-16",
+    "title": "How Companies Manage Credit Risk",
+    "level": "B2",
+    "contentType": "Business & Finance",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "A company that delivers goods before receiving payment is taking a financial risk. Its customer may pay late, dispute the invoice or fail to pay at all. Banks face a similar problem when they provide loans, while credit card issuers face it when cardholders borrow money through their accounts. Credit risk is the possibility of financial loss because another party fails to meet its obligations. Managing this risk does not mean refusing every uncertain transaction. It means identifying exposures, estimating potential losses and choosing terms that make the expected return appropriate for the risk involved.",
+        "zh": "企業先交付商品後收款，就承擔財務風險。顧客可能延遲付款、對發票提出爭議或完全不付款。銀行提供貸款時面臨類似問題，信用卡發卡機構也在持卡人透過帳戶借款時面臨此風險。信用風險是交易對手未履行義務而造成財務損失的可能性。管理風險並非拒絕每項不確定交易，而是辨識曝險、估計潛在損失，並選擇使預期報酬與風險相稱的條件。",
+        "ja": "代金を受け取る前に商品を引き渡す企業は、財務上のリスクを負っています。顧客は支払いを遅らせたり、請求内容に異議を唱えたり、全く支払わなかったりする可能性があります。銀行が融資を行う場合や、カード会社が会員に信用を供与する場合も同様です。信用リスクとは、相手方が義務を履行しないことによって財務的損失が生じる可能性です。管理とは不確実な取引をすべて拒否することではなく、エクスポージャーを特定し、潜在的な損失を推定し、リスクに見合う期待収益を得られる条件を選ぶことです。"
+      },
+      {
+        "en": "Before granting credit, a lender typically examines the applicant's financial circumstances and repayment history using information that it is permitted to collect. A business supplier may review a customer's financial statements, previous payment behavior and the size of outstanding invoices. A statistical scoring model can help organize this information, but its predictions remain uncertain. The relationship between past behavior and future repayment may change when unemployment rises or a major customer loses an important contract. Analysts therefore need both a reliable model and a process for reviewing unusual cases.",
+        "zh": "授信前，貸方通常利用獲准收集的資訊檢視申請人的財務狀況與還款紀錄。企業供應商可能查看客戶財報、以往付款行為及未結發票規模。統計評分模型有助整理資訊，但預測仍具不確定性。失業率上升或重要客戶失去重大合約時，過去行為與未來還款的關係可能改變。因此分析師既需要可靠模型，也需要審查異常案例的流程。",
+        "ja": "信用供与に先立ち、貸し手は収集が認められている情報を用いて申込者の財務状況や返済履歴を調べるのが一般的です。企業間取引の供給業者なら、顧客の財務諸表、過去の支払行動、未回収請求額などを確認します。統計的なスコアリングモデルは情報の整理に役立ちますが、予測には不確実性が残ります。失業率が上昇したり主要顧客が重要な契約を失ったりすると、過去の行動と将来の返済との関係が変わることがあります。そのため、信頼できるモデルと例外的な事例を審査する手順の両方が必要です。"
+      },
+      {
+        "en": "A common simplified framework separates three components of expected loss. Probability of default estimates the chance that a borrower defaults during a specified period. Exposure at default estimates the amount owed when that event occurs. Loss given default describes the fraction of that exposure that is ultimately lost, taking account of recoveries. If the probability is two percent, the exposure is ten thousand dollars and the loss fraction is forty percent, the simplified expected loss is eighty dollars. This is an average estimate across comparable exposures, not a prediction that one borrower will lose exactly that amount.",
+        "zh": "常見的簡化架構將預期損失拆成三個組成部分。違約機率估計借款人在特定期間內違約的可能性。違約曝險額估計事件發生時的欠款金額。違約損失率描述考量回收後最終損失占曝險額的比例。若機率為2%、曝險額一萬美元、損失率40%，簡化預期損失為80美元。這是相似曝險的平均估計，而非預測某一借款人恰好造成該金額損失。",
+        "ja": "一般的な簡易モデルでは期待損失を三つの要素に分けます。デフォルト確率は、指定期間内に借り手が債務不履行に陥る確率です。デフォルト時エクスポージャーは、その時点での債務残高を推定するものです。デフォルト時損失率は、回収額を考慮した上で最終的に失われる割合を表します。確率が2％、エクスポージャーが1万ドル、損失率が40％なら、簡易的な期待損失は80ドルです。これは同様のエクスポージャーにおける平均的な推定値であり、一人の借り手が正確にその額の損失を生むという予測ではありません。"
+      },
+      {
+        "en": "Credit limits and collateral provide different forms of protection. A supplier may restrict the total value of unpaid invoices for a new customer until a reliable payment history develops. A lender may require collateral that can be recovered and sold if the borrower defaults, subject to the applicable legal arrangements. Collateral can reduce the loss after default, but its value may decline at the same time that the borrower encounters financial difficulties. An apparently secure portfolio can therefore become vulnerable when many borrowers depend on the same industry or economic conditions.",
+        "zh": "信用額度與擔保品提供不同形式的保護。供應商可能限制新客戶未付款發票的總額，直到建立可靠付款紀錄。貸方可能要求在借款人違約時依適用法律安排可回收並出售的擔保品。擔保品可減少違約後的損失，但其價值可能在借款人遭遇財務困難時同時下降。因此，當許多借款人依賴相同產業或經濟條件時，看似安全的組合仍可能變得脆弱。",
+        "ja": "与信限度額と担保は異なる形の保護を提供します。供給業者は新規顧客について、信頼できる支払実績が形成されるまで未回収請求額の合計を制限する場合があります。貸し手は借り手が債務不履行に陥った場合に、法的な取り決めに従って回収・売却できる担保を求めることがあります。担保はデフォルト後の損失を減らせますが、借り手が財務的な困難に陥るのと同時に価値が下がる可能性もあります。多くの借り手が同じ業界や経済条件に依存している場合、一見安全なポートフォリオも脆弱になり得ます。"
+      },
+      {
+        "en": "Accounting for credit losses also requires attention to future conditions. Under IFRS 9, relevant financial assets and certain credit commitments are subject to expected credit loss requirements. For many instruments under the general approach, the allowance initially reflects twelve-month expected credit losses and moves to lifetime expected credit losses after a significant increase in credit risk. Certain trade receivables are subject to simplified requirements. The calculation considers probability-weighted outcomes, the time value of money and reasonable forward-looking information. A single multiplication using three risk parameters is useful for learning, but does not represent every accounting requirement.",
+        "zh": "信用損失的會計處理也須關注未來條件。IFRS 9 對相關金融資產及部分授信承諾規定預期信用損失要求。一般方法下許多工具最初按12個月預期信用損失提列，信用風險顯著增加後改採存續期間預期信用損失。某些應收帳款適用簡化要求。計算考量機率加權結果、貨幣時間價值及合理的前瞻資訊。三項風險參數相乘適合入門學習，但不能代表全部會計要求。",
+        "ja": "信用損失の会計処理では将来の状況にも注意が必要です。IFRS第9号では、対象となる金融資産や一部の信用供与コミットメントに予想信用損失の規定が適用されます。一般的なアプローチにおける多くの金融商品では、当初は12か月の予想信用損失を反映し、信用リスクが著しく増大した後は全期間の予想信用損失に移行します。一部の売上債権には簡便法が適用されます。測定では確率加重した結果、貨幣の時間価値、合理的な将来予測情報を考慮します。三つのリスク要素の単純な積は学習には有用ですが、会計上のすべての要求事項を表すものではありません。"
+      },
+      {
+        "en": "Once credit has been granted, the company still needs to monitor its portfolio. It can track overdue payments, changes in risk scores and concentrations by industry, while testing how a recession might affect repayment and recovery. A useful review compares observed default rates with predictions and investigates whether the population has changed. Decisions about individual customers should follow applicable rules and avoid unjustified discrimination. The objective is sustainable credit provision: supporting legitimate transactions while keeping losses and capital requirements within manageable limits. Sound credit management is an ongoing process, not simply an approval decision at the beginning of a relationship.",
+        "zh": "授信之後，企業仍須監控組合。可追蹤逾期付款、風險分數變化及產業集中度，並測試景氣衰退如何影響還款與回收。有用的檢視會比較觀測違約率與預測，並調查母體是否變化。個別顧客決策須遵循適用規則，避免無正當理由的歧視。目標是可持續的信用供給：支持正當交易，同時將損失及資本需求控制於可管理範圍。穩健信用管理是持續流程，而非僅在關係開始時作一次核准決策。",
+        "ja": "信用供与を行った後も、企業はポートフォリオを監視する必要があります。延滞、リスクスコアの変化、業種別の集中度を追跡し、不況が返済や回収に与える影響を検証できます。有益なレビューでは実際のデフォルト率を予測値と比較し、対象母集団が変化したかを調べます。個別顧客についての判断は適用される規則に従い、正当化できない差別を避ける必要があります。目的は持続可能な信用供与、つまり正当な取引を支えながら損失と資本需要を管理可能な範囲に保つことです。健全な信用管理は継続的なプロセスであり、取引開始時の承認だけではありません。"
+      }
+    ],
+    "wordCount": 568,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解授信、PD/LGD/EAD、預期信用損失及組合監控。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "obligation",
+        "pos": "noun",
+        "ipa": "/ˌɑbləˈɡeɪʃən/",
+        "zh": "義務",
+        "ja": "義務",
+        "usage": "meet its obligations"
+      },
+      {
+        "term": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "zh": "曝險",
+        "ja": "エクスポージャー",
+        "usage": "identifying exposures"
+      },
+      {
+        "term": "repayment",
+        "pos": "noun",
+        "ipa": "/riˈpeɪmənt/",
+        "zh": "還款",
+        "ja": "返済",
+        "usage": "repayment history"
+      },
+      {
+        "term": "default",
+        "pos": "noun/verb",
+        "ipa": "/dɪˈfɔlt/",
+        "zh": "違約",
+        "ja": "債務不履行",
+        "usage": "probability of default"
+      },
+      {
+        "term": "collateral",
+        "pos": "noun",
+        "ipa": "/kəˈlætərəl/",
+        "zh": "擔保品",
+        "ja": "担保",
+        "usage": "require collateral"
+      },
+      {
+        "term": "allowance",
+        "pos": "noun",
+        "ipa": "/əˈlaʊəns/",
+        "zh": "損失準備",
+        "ja": "引当金",
+        "usage": "the allowance initially reflects"
+      },
+      {
+        "term": "receivable",
+        "pos": "noun",
+        "ipa": "/rɪˈsivəbəl/",
+        "zh": "應收款",
+        "ja": "売上債権",
+        "usage": "trade receivables"
+      },
+      {
+        "term": "concentration",
+        "pos": "noun",
+        "ipa": "/ˌkɑnsənˈtreɪʃən/",
+        "zh": "集中度",
+        "ja": "集中度",
+        "usage": "concentrations by industry"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "grant credit",
+        "explanation": "提供授信。"
+      },
+      {
+        "term": "subject to applicable legal arrangements",
+        "explanation": "依適用法律安排而定。"
+      },
+      {
+        "term": "within manageable limits",
+        "explanation": "維持於可管理範圍內。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than / not simply",
+        "body": "Sound credit management is an ongoing process, not simply an approval decision. 以否定狹義理解強調持續管理。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Compare observed default rates with model predictions.",
+        "explanation": "比較實際違約率與模型預測。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the simplified expected loss in the example?",
+        "answer": "$80, calculated as 0.02 × $10,000 × 0.40."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IFRS Foundation — IFRS 9 Financial Instruments",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+        "note": "預期信用損失會計背景。"
+      }
+    ],
+    "quality": "原創假設示例；簡化模型不替代會計準則、信貸政策或法律要求。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
