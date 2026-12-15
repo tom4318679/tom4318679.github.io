@@ -1,0 +1,228 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-16-5",
+    "date": "2026-12-16",
+    "title": "The Economics of Auctions: Information, Incentives and the Winner's Curse",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "An auction is a mechanism for allocating an item or a right among competing participants according to a set of rules. Auctions are familiar from the sale of paintings and antiques, but their economic importance extends to government securities, electricity markets, online advertising and licenses to use radio spectrum. A seller may choose an auction when it is difficult to determine the appropriate price in advance because prospective buyers possess different information and valuations. Nevertheless, an auction is not simply a device that reveals the highest possible price. Its rules shape how participants express their preferences, what they learn from their competitors and how they respond to uncertainty.",
+        "zh": "拍賣是一種依據一套規則，將物品或權利分配給相互競爭參與者的機制。人們熟悉藝術品和古董拍賣，但其經濟重要性延伸到政府證券、電力市場、網路廣告及無線電頻譜使用執照。若潛在買方掌握不同資訊與估值，使賣方難以事先決定適當價格，賣方可能採用拍賣。然而拍賣並非單純揭露最高可能價格的裝置，其規則會塑造參與者如何表達偏好、從競爭者學到什麼，以及如何應對不確定性。",
+        "ja": "オークションとは、一定の規則に従って競争する参加者の間で財や権利を配分する仕組みです。絵画や骨董品の販売でよく知られていますが、国債、電力市場、オンライン広告、電波周波数の利用免許にも経済的な重要性があります。買い手候補が異なる情報や評価額を持ち、適正価格を事前に決めにくい場合、売り手はオークションを選ぶことがあります。ただし、オークションは単に最高価格を明らかにする装置ではありません。規則は、参加者が選好を表明する方法、競争相手から何を学ぶか、不確実性にどう対応するかを左右します。"
+      },
+      {
+        "en": "The familiar ascending auction allows participants to observe an increasing price and decide whether to remain in the competition. In a descending auction, the announced price begins high and falls until a participant accepts it. Sealed-bid auctions work differently because participants submit offers without seeing competing offers before the deadline. Under a first-price rule, the winner generally pays the amount of the winning bid. Under a second-price rule for a single item, the winner pays the second-highest bid, subject to any applicable reserve price. Although all these mechanisms may award an item to the highest bidder, their incentives are not identical.",
+        "zh": "常見的升價拍賣讓參與者觀察不斷增加的價格，並決定是否繼續競爭。降價拍賣從高價開始，直到有參與者接受逐步下降的報價。密封投標拍賣的運作不同，參與者在截止前無法看見競爭報價便提交出價。在第一價格規則下，得標者一般支付自己的得標價。在單一物品的第二價格規則下，得標者支付次高價，並受適用底價約束。雖然這些機制都可能將物品分配給最高出價者，但其誘因不完全相同。",
+        "ja": "よく知られる競り上げ式では、参加者は上昇する価格を見ながら競争に残るかを判断します。競り下げ式では高い提示価格から始め、誰かが受け入れるまで価格を下げます。封印入札方式では、締切前に他者の提示額を見ることなく入札します。第一価格方式では通常、落札者は自らの落札額を支払います。単一財の第二価格方式では、適用される最低落札価格を前提として、落札者は二番目に高い入札額を支払います。いずれも最高額の入札者に財を配分する可能性がありますが、インセンティブは同一ではありません。"
+      },
+      {
+        "en": "Consider a simplified setting in which each bidder has a private valuation that does not depend on the information held by other bidders. In a single-item second-price auction, bidding one's true valuation is a weakly dominant strategy under standard assumptions. If the highest competing bid is below one's valuation, winning at that price is preferable to losing. If the competing bid is above one's valuation, losing is preferable to paying more than the item is worth. Reporting a different amount cannot improve these choices, although it can sometimes make the outcome worse. This result explains why carefully selected payment rules can encourage truthful bidding.",
+        "zh": "考慮簡化情境，每位投標者的私人估值不依賴其他投標者掌握的資訊。在標準假設下，單一物品的第二價格拍賣中，如實提出自身估值是弱優勢策略。若最高競爭出價低於自身估值，以該價得標比落標好；若競爭出價高於自身估值，落標比支付超過物品價值的金額好。提出不同金額無法改善這些選擇，卻有時使結果更差。此結果說明精心選擇的付款規則如何鼓勵誠實出價。",
+        "ja": "各入札者が他の入札者の情報に依存しない私的評価額を持つ単純な状況を考えます。標準的な仮定の下では、単一財の第二価格オークションにおいて、自らの評価額を正直に入札することは弱支配戦略です。他者の最高入札額が自分の評価額を下回れば、その価格で落札する方が落札できないより望ましいです。逆に上回れば、財の価値以上に支払うより落札しない方が望ましいです。異なる金額を申告してもこの選択を改善できず、結果を悪化させることがあります。この結果は、適切な支払規則が正直な入札を促し得る理由を示しています。"
+      },
+      {
+        "en": "The strategic problem changes in a first-price auction. A participant who bids the full private valuation obtains no surplus from winning at that amount. Bidding less creates a positive surplus if the bid succeeds, but it also raises the likelihood of losing to another participant. This trade-off is known as bid shading. The optimal degree of shading depends on beliefs about competing valuations, the number of competitors and attitudes toward risk. Comparing bids across different auction formats without considering these incentives can lead to misleading conclusions about willingness to pay. An observed offer is a strategic action, not necessarily a direct measure of underlying value.",
+        "zh": "第一價格拍賣的策略問題有所不同。若參與者出價等於完整私人估值，即使得標也沒有剩餘利益。降低出價若成功便創造正剩餘，卻同時增加輸給其他參與者的可能性。此取捨稱為壓低出價。最適壓價程度取決於對競爭者估值的信念、競爭者數量及風險態度。若不考量這些誘因便比較不同拍賣形式的出價，可能對支付意願產生誤導性結論。觀測到的報價是策略行動，不一定是內在價值的直接衡量。",
+        "ja": "第一価格オークションでは戦略上の問題が変わります。私的評価額をそのまま入札すれば、その額で落札しても余剰は得られません。低く入札すれば落札時の余剰は正になりますが、他者に負ける可能性も高まります。このトレードオフは入札額の抑制と呼ばれます。最適な抑制の程度は、競争相手の評価額に関する予想、競争相手の数、リスクに対する態度によって異なります。これらのインセンティブを考慮せず異なる方式の入札額を比較すると、支払意思額について誤解を招く可能性があります。観測された入札額は戦略的な行動であり、必ずしも潜在的な価値を直接測ったものではありません。"
+      },
+      {
+        "en": "A more difficult setting involves common value. Imagine firms bidding for the right to extract resources from a site whose future production is uncertain. Each firm has conducted an independent assessment and formed an estimate of the project's profitability. The underlying resource may have approximately the same economic value to all firms, but their estimates differ because their information is imperfect. The firm with the most optimistic estimate is particularly likely to win. Conditional on winning, its estimate may therefore be unusually high relative to the true value. This selection effect is the foundation of the winner's curse, a central insight of auction theory.",
+        "zh": "更困難的情境涉及共同價值。想像企業競標某處資源開採權，未來產量不確定。各企業獨立評估並形成對專案獲利能力的估計。底層資源對各企業可能具大致相同經濟價值，但因資訊不完美，估計有所不同。估計最樂觀的企業尤其可能得標。因此在得標的條件下，其估計相對真實價值可能異常偏高。此選擇效應構成贏家詛咒的基礎，是拍賣理論核心洞見。",
+        "ja": "より難しいのは共通価値を含む状況です。将来の産出量が不確実な場所の資源採掘権を企業が競うとします。各企業は独自の調査を行い、事業の収益性を推定しています。資源そのものの経済価値は各社にとっておおむね同じでも、情報が不完全なので推定値は異なります。最も楽観的に推定した企業ほど落札しやすくなります。そのため、落札したという条件の下では、その推定が真の価値に比べて異常に高い可能性があります。この選択効果が、オークション理論の中心的な洞察である勝者の呪いの基礎です。"
+      },
+      {
+        "en": "Sophisticated bidders can respond by taking the informational meaning of winning into account before submitting an offer. This is not simply a matter of subtracting an arbitrary discount from an estimate. They need to consider what their rivals may know and how the auction format permits information to emerge. In an ascending auction, the decisions of other participants to remain or withdraw can reveal information about their assessments. Such information may allow remaining bidders to revise their beliefs. In practice, the value of an item often includes both private and common components, making the informational environment more complex than either pure theoretical example.",
+        "zh": "成熟投標者可在提交報價前考量得標所具有的資訊含意。這並非單純從估計中扣掉任意折扣，而須考慮競爭者可能知道什麼，以及拍賣形式如何讓資訊浮現。在升價拍賣中，其他參與者繼續或退出的決定可揭露其評估資訊，讓剩餘投標者修正信念。實務上物品價值通常兼具私人與共同成分，因此資訊環境比任一純粹理論例子更複雜。",
+        "ja": "経験豊富な入札者は、提示額を決める前に、落札すること自体が持つ情報上の意味を考慮できます。単に推定額から任意の割引を引けばよいわけではありません。競争相手が何を知っているか、オークション方式によって情報がどう明らかになるかを考える必要があります。競り上げ式では、他の参加者が残るか撤退するかという判断から、その評価について情報が得られる場合があります。それによって残った参加者は予想を修正できます。実際には財の価値には私的価値と共通価値の両方が含まれることが多く、情報環境はどちらか一方だけの理論例より複雑です。"
+      },
+      {
+        "en": "Auction design becomes especially challenging when multiple items are related. Telecommunications companies, for example, may value licenses in neighboring regions more when they can acquire both of them. If licenses are sold separately, a bidder might win only one and discover that it cannot implement its intended business plan. This exposure problem can discourage participation or distort the amounts offered. Auction designers have developed formats in which related items are offered simultaneously over multiple rounds, as well as mechanisms that allow bids for packages. These approaches can improve coordination, but they introduce trade-offs involving computational complexity, opportunities for strategic behavior and the practical burden on participants.",
+        "zh": "多個物品相互關聯時，拍賣設計尤其困難。例如電信公司若能同時取得鄰近地區的執照，可能更重視這些執照。若分開出售，投標者可能只得標一項，才發現無法執行原商業計畫。此曝險問題可抑制參與或扭曲出價金額。拍賣設計者發展出將相關物品同時提供並進行多輪的形式，以及允許組合出價的機制。這些方法能改善協調，卻帶來計算複雜度、策略行為機會及參與者實務負擔等取捨。",
+        "ja": "複数の財が相互に関連している場合、オークション設計は特に難しくなります。例えば通信会社は、隣接する地域の免許を両方取得できる場合に、より高い価値を見いだすことがあります。免許が別々に販売されると、一つだけ落札して予定していた事業計画を実行できないと判明するかもしれません。このエクスポージャー問題は参加を抑制し、入札額をゆがめる可能性があります。設計者は関連する財を同時に複数ラウンドで提供する方式や、組み合わせで入札できる仕組みを開発してきました。調整を改善できる一方、計算の複雑さ、戦略的行動の機会、参加者の実務負担に関するトレードオフも生じます。"
+      },
+      {
+        "en": "A seller's revenue is not the only criterion for evaluating an auction. A public authority allocating scarce resources may also care about efficient use, competition, transparency and access for smaller participants. A reserve price can protect the seller against accepting an unusually low offer, but an excessively high reserve can leave valuable resources unallocated. Participation fees may discourage frivolous bids while deterring legitimate entrants with limited resources. Rules concerning disclosure and communication can influence the risk of collusion. Good design requires an explicit account of these objectives and constraints, rather than assuming that a mechanism maximizing immediate receipts will necessarily produce the best social outcome.",
+        "zh": "賣方收入並非評估拍賣的唯一標準。分配稀缺資源的公共機關也可能關注有效使用、競爭、透明度及小型參與者的進入機會。底價可避免賣方接受異常低的報價，但過高底價可能使有價值資源未獲分配。參與費可抑制不認真的出價，也可能阻礙資源有限的正當參與者。揭露與溝通規則會影響合謀風險。良好設計需要明確說明這些目標與限制，而非假設最大化即時收入的機制必然產生最佳社會成果。",
+        "ja": "売り手の収入はオークションを評価する唯一の基準ではありません。希少な資源を配分する公的機関は、効率的な利用、競争、透明性、小規模な参加者の参入機会も重視する場合があります。最低落札価格は異常に低い提示額を受け入れることを防げますが、高すぎると価値ある資源が配分されない可能性があります。参加費は不真面目な入札を抑える一方、資金の限られた正当な参入者を遠ざけることがあります。情報開示や意思疎通に関する規則は談合リスクにも影響します。適切な設計には、目先の収入を最大化する仕組みが必ず最良の社会的結果を生むと仮定せず、こうした目的と制約を明示することが必要です。"
+      },
+      {
+        "en": "Ultimately, auction theory provides a framework for understanding how institutions transform dispersed information into allocation decisions. Its practical lesson is that economic outcomes depend not only on what participants want but also on what they know, which actions the rules permit and how payments are determined. The same group of bidders may behave differently under another format. Designers should therefore evaluate candidate mechanisms under realistic assumptions, investigate likely failure modes and compare their consequences for buyers, sellers and other affected groups. The aim is not to identify one universally superior auction, but to select and refine a mechanism that fits the particular economic environment.",
+        "zh": "最終，拍賣理論提供理解制度如何將分散資訊轉化為分配決策的架構。其實務啟示是經濟結果不只取決於參與者想要什麼，也取決於他們知道什麼、規則允許哪些行動及如何決定付款。同一群投標者可能在另一形式下有不同行為。因此設計者應在真實假設下評估候選機制、研究可能失敗模式，並比較其對買方、賣方及其他受影響群體的後果。目的不是找出普遍優越的拍賣，而是選擇並改善適合特定經濟環境的機制。",
+        "ja": "最終的に、オークション理論は、制度が分散した情報をどのように配分の意思決定へ変換するかを理解する枠組みを提供します。実務上の教訓は、経済的な結果が参加者の望むものだけでなく、参加者の知識、規則が許す行動、支払額の決め方にも左右されるということです。同じ入札者集団でも別の方式では異なる行動を取るかもしれません。そのため設計者は現実的な仮定の下で候補となる仕組みを評価し、起こり得る失敗の形を調べ、買い手、売り手、その他の関係者への影響を比較すべきです。目的は普遍的に優れた方式を一つ特定することではなく、個別の経済環境に適合する仕組みを選択し改善することです。"
+      }
+    ],
+    "wordCount": 940,
+    "translationMode": "fullTranslation",
+    "readingTime": "9–12 min",
+    "why": "理解拍賣形式、私人與共同價值、贏家詛咒及機制設計。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "allocate",
+        "pos": "verb",
+        "ipa": "/ˈæləˌkeɪt/",
+        "zh": "分配",
+        "ja": "配分する",
+        "usage": "allocating an item"
+      },
+      {
+        "term": "prospective",
+        "pos": "adjective",
+        "ipa": "/prəˈspɛktɪv/",
+        "zh": "潛在的",
+        "ja": "見込みのある",
+        "usage": "prospective buyers"
+      },
+      {
+        "term": "valuation",
+        "pos": "noun",
+        "ipa": "/ˌvæljuˈeɪʃən/",
+        "zh": "估值",
+        "ja": "評価額",
+        "usage": "a private valuation"
+      },
+      {
+        "term": "ascending",
+        "pos": "adjective",
+        "ipa": "/əˈsɛndɪŋ/",
+        "zh": "遞增的",
+        "ja": "競り上げ式の",
+        "usage": "ascending auction"
+      },
+      {
+        "term": "descending",
+        "pos": "adjective",
+        "ipa": "/dɪˈsɛndɪŋ/",
+        "zh": "遞減的",
+        "ja": "競り下げ式の",
+        "usage": "descending auction"
+      },
+      {
+        "term": "reserve price",
+        "pos": "noun",
+        "ipa": "/rɪˈzɝv praɪs/",
+        "zh": "底價",
+        "ja": "最低落札価格",
+        "usage": "applicable reserve price"
+      },
+      {
+        "term": "dominant",
+        "pos": "adjective",
+        "ipa": "/ˈdɑmənənt/",
+        "zh": "優勢的",
+        "ja": "支配的な",
+        "usage": "weakly dominant strategy"
+      },
+      {
+        "term": "surplus",
+        "pos": "noun",
+        "ipa": "/ˈsɝpləs/",
+        "zh": "剩餘利益",
+        "ja": "余剰",
+        "usage": "positive surplus"
+      },
+      {
+        "term": "shading",
+        "pos": "noun",
+        "ipa": "/ˈʃeɪdɪŋ/",
+        "zh": "壓低出價",
+        "ja": "入札額の抑制",
+        "usage": "bid shading"
+      },
+      {
+        "term": "conditional",
+        "pos": "adjective",
+        "ipa": "/kənˈdɪʃənəl/",
+        "zh": "有條件的",
+        "ja": "条件付きの",
+        "usage": "Conditional on winning"
+      },
+      {
+        "term": "withdraw",
+        "pos": "verb",
+        "ipa": "/wɪðˈdrɔ/",
+        "zh": "退出",
+        "ja": "撤退する",
+        "usage": "remain or withdraw"
+      },
+      {
+        "term": "frivolous",
+        "pos": "adjective",
+        "ipa": "/ˈfrɪvələs/",
+        "zh": "不認真的",
+        "ja": "不真面目な",
+        "usage": "frivolous bids"
+      },
+      {
+        "term": "collusion",
+        "pos": "noun",
+        "ipa": "/kəˈluʒən/",
+        "zh": "合謀",
+        "ja": "談合",
+        "usage": "risk of collusion"
+      },
+      {
+        "term": "dispersed",
+        "pos": "adjective",
+        "ipa": "/dɪˈspɝst/",
+        "zh": "分散的",
+        "ja": "分散した",
+        "usage": "dispersed information"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "conditional on winning",
+        "explanation": "以得標為條件，與無條件估計不同。"
+      },
+      {
+        "term": "a weakly dominant strategy",
+        "explanation": "弱優勢策略，其他人採任何策略時皆不比其他選擇差。"
+      },
+      {
+        "term": "transform dispersed information into allocation decisions",
+        "explanation": "將分散資訊轉化為分配決策。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "not only A but also B",
+        "body": "Outcomes depend not only on what participants want but also on what they know. 用平行名詞子句拓展分析範圍。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What information will participants learn during the auction?",
+        "explanation": "參與者在拍賣過程中將取得哪些資訊？"
+      },
+      {
+        "term": "Evaluate the mechanism against explicit allocation objectives.",
+        "explanation": "依明確分配目標評估機制。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does winning a common-value auction convey information?",
+        "answer": "Winning can indicate that one's estimate was unusually optimistic relative to competing estimates."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize — Economic Sciences 2020",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+        "note": "拍賣理論與新拍賣形式的研究背景。"
+      },
+      {
+        "label": "Stanford Report — The bid picture: Nobel prize winners explain auction theory",
+        "url": "https://news.stanford.edu/stories/2020/11/bid-picture-nobel-prize-winners-explain-auction-theory-collaboration",
+        "note": "拍賣形式、資訊及贏家詛咒。"
+      }
+    ],
+    "quality": "原創經濟學教學；策略結果依獨立私人價值等理論假設及拍賣規則而異。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
