@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-16｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "English 5＋日本語 3。英語は衣服の試着、信用リスク、GPS測位、A/Bテストの検定力、オークション理論、日本語は連結財務諸表、モデルの説明可能性と公平性、町内会と地域自治を扱う正式版。",
+  "parts": [
+    "2026-12-16-en-1.json",
+    "2026-12-16-en-2.json",
+    "2026-12-16-en-3.json",
+    "2026-12-16-en-4.json",
+    "2026-12-16-en-5.json",
+    "2026-12-16-ja-1.json",
+    "2026-12-16-ja-2.json",
+    "2026-12-16-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 311,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 568,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 591,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 614,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 940,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1148,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1158,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1157,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
