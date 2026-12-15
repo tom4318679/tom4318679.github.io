@@ -1,0 +1,166 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-16-3",
+    "date": "2026-12-16",
+    "title": "How GPS Determines Your Location",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "When a traveler opens a map on a smartphone, a small dot often appears near the traveler's current position. Behind this familiar experience is a system that depends on precisely measured time and signals transmitted from space. The Global Positioning System, or GPS, is operated by the United States and is one of several global satellite navigation systems. A receiver does not usually need to send a message to GPS satellites to determine its position. Instead, it listens to their broadcasts and uses the information they contain to estimate where it is.",
+        "zh": "旅客在智慧型手機開啟地圖時，通常會在目前位置附近看到一個小圓點。這個熟悉體驗背後的系統依賴精確測量時間及從太空發送的訊號。全球定位系統 GPS 由美國營運，是數個全球衛星導航系統之一。接收器通常不必向 GPS 衛星傳送訊息即可定位，而是接收其廣播並運用其中資訊估計自身位置。",
+        "ja": "旅行者がスマートフォンで地図を開くと、現在地の近くに小さな点が表示されることがあります。この身近な体験の背後には、精密な時間測定と宇宙から送信される信号に依存するシステムがあります。GPSは米国が運用する複数の全球測位衛星システムの一つです。受信機は通常、位置を求めるためにGPS衛星へメッセージを送る必要はありません。衛星からの放送を受信し、その情報を使って自分の位置を推定します。"
+      },
+      {
+        "en": "Each satellite broadcasts signals that allow a receiver to identify it and obtain information about its orbit and the time of transmission. Radio waves travel at approximately the speed of light in a vacuum. If the travel time of a signal were known perfectly, multiplying that time by the speed of light would give an estimate of the distance between satellite and receiver. Because light travels so quickly, even a tiny timing error can produce a substantial distance error. One millionth of a second corresponds to roughly three hundred meters.",
+        "zh": "每顆衛星廣播訊號，使接收器能辨識衛星並取得軌道及發送時間資訊。無線電波在真空中大約以光速傳播。如果能完美掌握訊號傳播時間，乘上光速就可估計衛星與接收器的距離。由於光速極快，即使極小的時間誤差也可能造成相當大的距離誤差。一百萬分之一秒相當於約三百公尺。",
+        "ja": "各衛星は、受信機が衛星を識別し、軌道や送信時刻に関する情報を取得できる信号を放送します。電波は真空中でほぼ光速で伝わります。信号の伝搬時間が完全に分かれば、その時間に光速を掛けて衛星と受信機の距離を推定できます。光速は非常に大きいため、わずかな時刻誤差でも距離の誤差は大きくなり得ます。百万分の一秒はおよそ300メートルに相当します。"
+      },
+      {
+        "en": "Imagine drawing a sphere around a satellite, with the estimated distance as its radius. A receiver located at that distance could be anywhere on the surface of the sphere. Information from additional satellites reduces the set of possible locations. This geometric process is related to trilateration, which uses distances rather than angles. In practice, the receiver must estimate three spatial coordinates and the error in its own clock. It therefore normally needs measurements from at least four satellites for a full three-dimensional position and clock solution.",
+        "zh": "想像以一顆衛星為中心畫出球體，半徑為估計距離。處於該距離的接收器可能位於球面任何位置。其他衛星的資訊能縮小可能位置範圍。這種幾何程序與三邊定位相關，使用距離而非角度。實務上接收器須估計三個空間座標及自身時鐘誤差，因此通常需要至少四顆衛星的測量，才能求得完整三維位置與時鐘解。",
+        "ja": "推定距離を半径として衛星を中心に球を描くとします。その距離にある受信機は球面上のどこかに位置します。別の衛星の情報を加えると、位置の候補を絞れます。この幾何学的な処理は、角度ではなく距離を利用する三辺測量に関連します。実際には受信機は三つの空間座標と自分の時計の誤差を推定しなければなりません。そのため、完全な三次元位置と時計の解を求めるには通常、少なくとも四つの衛星からの測定値が必要です。"
+      },
+      {
+        "en": "GPS satellites carry highly accurate atomic clocks, but their clocks are affected by physical conditions that differ from those on Earth. According to relativity, motion and differences in gravitational potential affect the rate at which clocks run. The combined effect would create important timing errors if it were ignored. Engineers incorporate relativistic corrections into the system, alongside other corrections and updates to satellite information. Satellite navigation is therefore a practical application of modern physics rather than merely an exercise in drawing geometric shapes on a map.",
+        "zh": "GPS 衛星搭載高精度原子鐘，但其時鐘受到與地球表面不同的物理條件影響。根據相對論，運動與重力位能差異會影響時鐘運行速率。若忽略其合併效果，將造成重要時間誤差。工程師將相對論修正與其他修正及衛星資訊更新納入系統。因此衛星導航是現代物理的實際應用，而非只是在地圖上畫幾何圖形。",
+        "ja": "GPS衛星は高精度の原子時計を搭載していますが、地上とは異なる物理的条件の影響を受けます。相対性理論によれば、運動や重力ポテンシャルの違いは時計の進む速さに影響します。両者の影響を無視すると重大な時刻誤差が生じます。技術者は他の補正や衛星情報の更新とともに相対論的な補正をシステムに組み込んでいます。衛星測位は地図上に幾何学的な図形を描くだけの作業ではなく、現代物理学の実用的な応用なのです。"
+      },
+      {
+        "en": "The accuracy experienced by a user also depends on the local environment. Signals may be delayed as they pass through the atmosphere, blocked by buildings or reflected from walls before reaching a receiver. Reflected signals travel along longer paths, creating an effect known as multipath. In a street surrounded by tall buildings, some satellites may be invisible and the remaining measurements may provide poor geometric coverage. A position can consequently appear on the wrong side of a road even though the satellites themselves are operating normally.",
+        "zh": "使用者體驗到的精準度也取決於當地環境。訊號通過大氣時可能延遲，被建築物阻擋，或在抵達接收器前由牆面反射。反射訊號沿較長路徑傳播，造成多路徑效應。在高樓環繞的街道中，部分衛星可能無法接收，剩餘測量的幾何分布也可能不佳。因此即使衛星本身正常運行，位置仍可能顯示在道路錯誤的一側。",
+        "ja": "利用者が体感する精度は周囲の環境にも依存します。信号は大気を通過する際に遅れたり、建物に遮られたり、壁で反射してから受信機に届いたりします。反射信号は長い経路を通り、マルチパスと呼ばれる現象を引き起こします。高層建物に囲まれた道路では一部の衛星を受信できず、残りの測定値の幾何学的な配置も悪くなることがあります。その結果、衛星自体が正常に動作していても、道路の反対側にいるように表示される場合があります。"
+      },
+      {
+        "en": "Satellite geometry matters even in an open field. Measurements from satellites spread across the sky generally constrain position more effectively than measurements from satellites clustered in one direction. Additional independent observations can also help estimate uncertainty and identify inconsistent measurements. However, simply counting the number of visible satellites does not tell us everything about the quality of a solution.",
+        "zh": "即使在空曠地區，衛星幾何分布仍然重要。分散在天空各處的衛星測量，通常比集中於同一方向的衛星測量更能限制位置範圍。額外的獨立觀測也有助估計不確定性並辨識不一致的測量。然而僅計算可見衛星數量，並不能完全掌握定位解的品質。",
+        "ja": "開けた場所でも衛星の幾何学的な配置は重要です。空全体に分散した衛星の測定値は、一方向に集中した衛星の測定値よりも、一般に位置の候補を効果的に絞り込めます。独立した観測値を追加すれば、不確実性を推定し、整合しない測定値を特定する助けにもなります。ただし、見える衛星の数を数えるだけでは測位解の品質をすべて把握することはできません。"
+      },
+      {
+        "en": "Modern phones may combine satellite measurements with information from Wi-Fi networks, mobile towers, motion sensors and map data. Such combinations can help a device estimate movement or improve its initial position in difficult conditions. Professional receivers may also use multiple frequencies and correction services for more demanding applications. Nevertheless, no single displayed position is a guarantee of exact location. Navigation software, emergency services and surveying equipment have different requirements for accuracy and reliability. Understanding these limitations helps users interpret a location estimate as evidence with uncertainty rather than as an unquestionable fact.",
+        "zh": "現代手機可能將衛星測量與 Wi-Fi 網路、行動基地台、動作感測器及地圖資料結合。這些組合有助於裝置估計移動，或在困難條件下改善初始位置。專業接收器也可能為要求更高的應用採用多頻率及修正服務。然而單一顯示位置並不保證確切地點。導航軟體、緊急服務及測量設備對精準度和可靠性的要求不同。理解這些限制有助使用者將位置估計視為帶有不確定性的證據，而不是不容置疑的事實。",
+        "ja": "現代のスマートフォンは衛星からの測定値とWi-Fi、携帯電話基地局、動作センサー、地図情報を組み合わせることがあります。これにより移動を推定したり、難しい環境で初期位置の推定を改善したりできます。専門的な受信機は、より高い精度が必要な用途で複数周波数や補正サービスを利用することもあります。ただし、表示された一つの位置が正確な所在地を保証するわけではありません。ナビゲーション、緊急サービス、測量機器では精度と信頼性の要求が異なります。制約を理解すれば、位置推定を疑いようのない事実ではなく、不確実性を伴う情報として解釈できます。"
+      }
+    ],
+    "wordCount": 591,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解衛星定位、時間誤差與都市環境限制。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "receiver",
+        "pos": "noun",
+        "ipa": "/rɪˈsivər/",
+        "zh": "接收器",
+        "ja": "受信機",
+        "usage": "A receiver does not usually need"
+      },
+      {
+        "term": "transmission",
+        "pos": "noun",
+        "ipa": "/trænsˈmɪʃən/",
+        "zh": "傳送",
+        "ja": "送信",
+        "usage": "time of transmission"
+      },
+      {
+        "term": "vacuum",
+        "pos": "noun",
+        "ipa": "/ˈvækjum/",
+        "zh": "真空",
+        "ja": "真空",
+        "usage": "in a vacuum"
+      },
+      {
+        "term": "radius",
+        "pos": "noun",
+        "ipa": "/ˈreɪdiəs/",
+        "zh": "半徑",
+        "ja": "半径",
+        "usage": "as its radius"
+      },
+      {
+        "term": "trilateration",
+        "pos": "noun",
+        "ipa": "/traɪˌlætəˈreɪʃən/",
+        "zh": "三邊定位",
+        "ja": "三辺測量",
+        "usage": "related to trilateration"
+      },
+      {
+        "term": "coordinate",
+        "pos": "noun",
+        "ipa": "/koʊˈɔrdənət/",
+        "zh": "座標",
+        "ja": "座標",
+        "usage": "three spatial coordinates"
+      },
+      {
+        "term": "relativistic",
+        "pos": "adjective",
+        "ipa": "/ˌrɛlətɪˈvɪstɪk/",
+        "zh": "相對論的",
+        "ja": "相対論的な",
+        "usage": "relativistic corrections"
+      },
+      {
+        "term": "multipath",
+        "pos": "noun",
+        "ipa": "/ˈmʌltiˌpæθ/",
+        "zh": "多路徑",
+        "ja": "マルチパス",
+        "usage": "known as multipath"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at approximately the speed of light",
+        "explanation": "大約以光速。"
+      },
+      {
+        "term": "reduce the set of possible locations",
+        "explanation": "縮小可能位置範圍。"
+      },
+      {
+        "term": "identify inconsistent measurements",
+        "explanation": "辨識不一致的測量。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If + past, would + verb",
+        "body": "If the travel time ... were known perfectly, multiplying ... would give an estimate. 用假設語氣描述理想條件。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What accuracy is required for this application?",
+        "explanation": "此應用需要何種精度？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does a receiver normally need at least four satellites?",
+        "answer": "To estimate three spatial coordinates and its own clock error."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GPS.gov — GPS Accuracy",
+        "url": "https://www.gps.gov/gps-accuracy",
+        "note": "定位精準度及環境因素。"
+      },
+      {
+        "label": "NIST — How Do You Measure Your Location Using GPS?",
+        "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps",
+        "note": "衛星時鐘、時間與定位背景。"
+      }
+    ],
+    "quality": "原創科普；距離示例以真空光速近似，實際定位精度依環境與設備而異。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
