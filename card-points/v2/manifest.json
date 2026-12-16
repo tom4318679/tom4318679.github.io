@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-14",
+  "latest": "2026-12-16",
   "issues": [
+    {
+      "id": "2026-12-16",
+      "headline": "Bic Camera 購物與轉點加碼、JAL Mall 聖誕活動",
+      "descriptor": "data/2026-12-16.json"
+    },
     {
       "id": "2026-12-14",
       "headline": "EPOS 丸井年末抽獎、Marriott 度假住宅加 27,000 點、資生堂 PayPay 回饋",
