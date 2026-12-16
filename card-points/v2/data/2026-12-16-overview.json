@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 16 日更新",
+      "items": [
+        {
+          "text": "本期 43 項未截止優惠，新增 5 項。Bic Camera 門市購物可加哩，哩程轉 Bic Point 另有加碼。Hilton 歐洲、中東及非洲優惠補上官方詳細頁。兩項 Amex 舊優惠待複核。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-bic-buy-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-bic-convert-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-mall-xmas-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-hulu-202612"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-emea"
+        },
+        {
+          "section": "offers",
+          "id": "epos-marui-gourmet-202612"
+        },
+        {
+          "section": "hotels",
+          "id": "bonvoy-hv-27k-202611"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-shiseido-retail-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-mall-food-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-mall-shiseido-202612"
+        }
+      ]
+    }
+  ]
+}
