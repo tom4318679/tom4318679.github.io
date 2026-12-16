@@ -1,0 +1,166 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-17-3",
+    "date": "2026-12-17",
+    "title": "The Economics of Repairing Instead of Replacing",
+    "level": "B2",
+    "contentType": "Economics & Consumer Choices",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "When a phone stops charging or a washing machine begins making a strange noise, the owner faces a familiar decision: repair the product or replace it. A new product may seem attractive because it offers a warranty, updated features, and an immediate solution. Yet buying a replacement can involve more than the price on its label. Delivery, installation, disposal, and the time needed to learn a new device may all create additional costs. Understanding the economics of repair means comparing the full consequences of both choices rather than looking only at today's repair bill.",
+        "zh": "手機無法充電或洗衣機發出怪聲時，所有人都要面對熟悉的抉擇：維修還是換新。新品看來很吸引人，因為有保固、新功能並能立即解決問題。但換新成本不只是標價，還可能有配送、安裝、廢棄處理，以及學習操作新設備的時間。理解維修經濟學，代表比較兩個選項的完整後果，而非只看眼前的維修報價。",
+        "ja": "携帯電話が充電できなくなったり、洗濯機から異音がしたりすると、持ち主は修理するか買い替えるかを選びます。新品には保証や新機能があり、すぐに解決できるため魅力的です。しかし買い替えの負担は表示価格だけではありません。配送、設置、廃棄、新しい操作の習得にも費用や時間がかかります。修理の経済性を考えるには、今日の修理代だけでなく両方の選択がもたらす結果を比較する必要があります。"
+      },
+      {
+        "en": "A useful first calculation is the expected remaining life of the product. Suppose a repair costs one hundred dollars and is likely to keep an appliance working for two additional years. That means the direct repair expense averages fifty dollars per year, although future failures remain possible. A replacement that costs four hundred dollars and lasts eight years has a similar simple annual purchase cost. The example does not prove the alternatives are equal. Energy use, reliability, warranties, and the value of avoiding an unexpected breakdown may change the decision.",
+        "zh": "第一步可計算商品預期剩餘使用壽命。假設維修費一百美元，可讓家電再使用兩年，單純平均維修成本就是每年五十美元，但仍可能再故障。若新品四百美元、使用八年，單純年均購買成本也相似。這不代表兩者一定一樣好：耗電量、可靠性、保固及避免突然壞掉的價值，都可能影響決定。",
+        "ja": "まず製品の残りの使用年数を考えます。修理に百ドルかかり、家電をさらに二年間使える見込みなら、単純平均の修理費は年五十ドルです。ただし再び故障する可能性は残ります。新品が四百ドルで八年間使えるなら、単純な年平均購入費は同程度です。それでも同じ選択とは限りません。消費電力、信頼性、保証、突然の故障を避ける価値が判断を変えるからです。"
+      },
+      {
+        "en": "Repair also depends on access. An independent technician needs spare parts, diagnostic information, and suitable tools. If a manufacturer restricts those resources, a repair that is technically possible may become expensive or inconvenient. The debate about the right to repair concerns these practical barriers as well as consumer choice. Supporters argue that more repair options can strengthen competition and extend product life. Manufacturers may raise concerns about safety, cybersecurity, intellectual property, and the quality of unauthorized work. Policies must address legitimate risks without assuming every restriction is necessary.",
+        "zh": "維修還取決於資源取得。獨立技師需要零件、診斷資訊及合適工具。若製造商限制這些資源，原本技術上可行的維修便可能變得昂貴或不方便。「維修權」辯論涉及這些障礙和消費者選擇。支持者認為更多維修管道可促進競爭、延長產品壽命；製造商則可能提出安全、資安、智慧財產及非授權維修品質的疑慮。政策必須處理真正風險，卻不能預設所有限制都有必要。",
+        "ja": "修理には部品、診断情報、工具へのアクセスも必要です。メーカーがこれらを制限すれば、技術的に可能な修理が高額で不便になることがあります。修理する権利の議論は、こうした障壁と消費者の選択を扱います。支持者は修理の選択肢が競争を促し寿命を延ばすと主張します。一方、メーカーは安全性、サイバーセキュリティ、知的財産、無許可修理の品質を懸念することがあります。正当な危険には対応しつつ、すべての制限が必要だと決めつけない政策が求められます。"
+      },
+      {
+        "en": "Environmental consequences add another layer to the comparison. Manufacturing a new device requires materials, electricity, water, and transportation. Keeping an existing device in service can avoid some of that production burden, but repairing is not always the greener option. For example, an extremely inefficient old appliance might use so much extra electricity that replacement becomes reasonable. The answer depends on how long the repaired item will survive, the environmental impact of production, and the energy used during operation. A life-cycle assessment tries to examine these stages together.",
+        "zh": "環境影響讓比較更複雜。製造新設備需要材料、電力、水及運輸。讓舊設備繼續使用可避免部分製造負擔，但維修不一定永遠較環保。例如極度耗電的舊家電可能因運轉耗能過高，反而適合換新。答案取決於修後可用多久、製造過程的環境負擔以及運轉耗能。生命週期評估就是試著把這些階段放在一起觀察。",
+        "ja": "環境面も比較を複雑にします。新品の製造には材料、電力、水、輸送が必要です。今ある製品を使い続ければ製造による負荷の一部を避けられますが、修理が必ず環境に優しいとは限りません。非常に効率の悪い古い家電は、運転時の電力消費が大きく、買い替えが妥当な場合があります。修理後の寿命、製造時の負荷、使用中のエネルギーをまとめて考えるのがライフサイクル評価です。"
+      },
+      {
+        "en": "Consumers must also consider uncertainty. A technician may discover additional damage after opening a device, increasing the final cost. A repair shop may offer a limited warranty, or it may be unable to guarantee that the fault will not return. Before authorizing work, customers can ask for a written estimate, the expected completion date, and the terms of any guarantee. For important household equipment, the cost of being without it for several days may be significant. Repair decisions therefore involve time and risk, not simply money.",
+        "zh": "消費者還需考量不確定性。技師拆機後可能發現其他損壞，導致最後費用增加；維修店可能提供有限保固，也可能無法保證問題不再發生。送修前可索取書面估價、預計完成日期及保固條款。重要家電若停用數日也可能造成顯著損失。因此維修決策包含時間與風險，而不只是金錢。",
+        "ja": "不確実性も重要です。技師が内部を開けて追加の損傷を見つければ費用が増えます。修理店が限定保証を出すこともありますが、故障の再発を防げるとは限りません。依頼前に見積書、完成予定日、保証条件を確認できます。生活に欠かせない家電を数日使えない負担も無視できません。修理の判断は金額だけでなく時間と危険も含みます。"
+      },
+      {
+        "en": "Businesses have incentives on both sides. A company that sells replacement products may earn revenue when customers buy again. A company that offers reliable repairs may instead build loyalty, earn service fees, and distinguish itself from competitors. Design choices matter: replaceable batteries, accessible screws, and modular parts can reduce future repair expenses. These features may require investment during development, but they can create value for customers over many years. Evaluating them requires companies to think beyond the next quarter's sales figures.",
+        "zh": "企業在兩端都有誘因。販售替換新品的公司可透過再購獲利；提供可靠維修服務的公司則可建立忠誠度、收取服務費並與競爭者區隔。設計也很重要：可更換電池、容易拆卸的螺絲及模組化零件，都可能降低日後維修費。這些特色或許提高研發投入，卻能在多年內為顧客創造價值。評估時不能只看下一季的銷售數字。",
+        "ja": "企業側にも両方向の誘因があります。買い替え販売で売上を得る企業もあれば、信頼できる修理で顧客との関係を深め、サービス収入を得る企業もあります。交換可能な電池、外しやすいねじ、部品のモジュール化は将来の修理費を下げられます。開発時の投資は必要でも、長年にわたり顧客に価値を与える可能性があります。次の四半期の販売額だけで評価すべきではありません。"
+      },
+      {
+        "en": "The best decision is often a practical comparison rather than an ideological rule. Estimate the remaining useful life, ask about parts and service, calculate the likely total cost, and consider environmental effects and inconvenience. If a repair is safe, affordable, and likely to last, it deserves serious consideration. If a product is dangerous or beyond economical repair, replacement may be justified. Giving people reliable information and meaningful choices makes both markets and households better able to manage their resources.",
+        "zh": "最好的選擇通常是務實比較，而非僵化口號。估計剩餘壽命、詢問零件和服務、計算可能總成本，再考慮環境影響與不方便。若維修安全、合理且可長期使用，就值得認真考慮；若商品危險或維修費已不划算，換新也可能合理。讓人們取得可靠資訊與真正的選擇，能幫助市場及家庭有效管理資源。",
+        "ja": "最善の決定は理念ではなく現実的な比較から生まれます。残りの使用年数、部品とサービスの入手性、総費用、環境への影響、不便さを調べます。安全で手ごろな価格の修理が長持ちするなら十分検討する価値があります。危険で経済的に修理できない製品なら買い替えも妥当です。信頼できる情報と選択肢が、家庭と市場の資源管理を改善します。"
+      }
+    ],
+    "wordCount": 605,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "理解維修權、長期持有成本、產品生命週期與不確定性。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "repair",
+        "pos": "verb",
+        "ipa": "/rɪˈpɛr/",
+        "zh": "維修",
+        "ja": "修理する",
+        "usage": "repair the product"
+      },
+      {
+        "term": "replacement",
+        "pos": "noun",
+        "ipa": "/rɪˈpleɪsmənt/",
+        "zh": "替換",
+        "ja": "買い替え",
+        "usage": "a replacement"
+      },
+      {
+        "term": "remaining life",
+        "pos": "noun",
+        "ipa": "/rɪˈmeɪnɪŋ laɪf/",
+        "zh": "剩餘壽命",
+        "ja": "残存寿命",
+        "usage": "remaining life"
+      },
+      {
+        "term": "spare parts",
+        "pos": "noun",
+        "ipa": "/spɛr pɑrts/",
+        "zh": "備用零件",
+        "ja": "交換部品",
+        "usage": "spare parts"
+      },
+      {
+        "term": "restriction",
+        "pos": "noun",
+        "ipa": "/rɪˈstrɪkʃən/",
+        "zh": "限制",
+        "ja": "制限",
+        "usage": "repair restrictions"
+      },
+      {
+        "term": "warranty",
+        "pos": "noun",
+        "ipa": "/ˈwɔrənti/",
+        "zh": "保固",
+        "ja": "保証",
+        "usage": "limited warranty"
+      },
+      {
+        "term": "life-cycle assessment",
+        "pos": "noun",
+        "ipa": "/ˈlaɪf ˌsaɪkəl əˈsɛsmənt/",
+        "zh": "生命週期評估",
+        "ja": "ライフサイクル評価",
+        "usage": "life-cycle assessment"
+      },
+      {
+        "term": "estimate",
+        "pos": "noun",
+        "ipa": "/ˈɛstəmət/",
+        "zh": "估價",
+        "ja": "見積もり",
+        "usage": "written estimate"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "beyond economical repair",
+        "explanation": "已不符合經濟效益的維修。"
+      },
+      {
+        "term": "over many years",
+        "explanation": "在多年期間觀察效益。"
+      },
+      {
+        "term": "a written estimate",
+        "explanation": "書面估價單。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "may / might",
+        "body": "比較維修結果時避免絕對化推論。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Could you provide a written repair estimate?",
+        "explanation": "可否提供書面維修報價？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why may a cheap repair still be risky?",
+        "answer": "Extra damage or repeated failure may raise total costs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US FTC — Nixing the Fix",
+        "url": "https://www.ftc.gov/reports/nixing-fix-ftc-report-congress-repair-restrictions",
+        "note": "維修限制與消費者選擇。"
+      },
+      {
+        "label": "European Commission — Directive on repair of goods",
+        "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en",
+        "note": "歐盟產品維修政策背景。"
+      }
+    ],
+    "quality": "例子為簡化的假設成本比較，非特定產品建議。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
