@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-16",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-16-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-16"
+    },
+    "offers": {
+      "path": "data/2026-12-14-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-16-signup.r1.json",
+      "status": "verified",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-14-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-16-hotels.json",
+      "status": "verified",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-16-airlines.json",
+      "status": "verified",
+      "checkedAt": "2026-12-16"
+    },
+    "status-match": {
+      "path": "data/2026-12-10-status-match.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "增量核實 JAL 五項活動及 Hilton 歐洲、中東、非洲促銷的官方詳細頁。ANA Hotels.com 4 倍條款可讀且 12/16 仍有效。輕量掃描支付、卡片、卡組織、會籍匹配及飯店，其餘沿用，未全面重查 PP 或入會史。 12/17 修訂僅重核 JCB Gold 本期官方入會特典，其他入會資料及歷史高點沿用各自核實狀態。",
+    "sourceFailures": [
+      "ANA 本週特典機票頁未取得正文；Hertz 與指定飯店會籍對日本居民的資格未核定；Amex 兩項舊優惠仍待複核。"
+    ]
+  }
+}
