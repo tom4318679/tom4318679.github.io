@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "section": "signup",
+  "title": "入會優惠比較",
+  "blocks": [
+    {
+      "type": "table",
+      "title": "入會優惠觀測",
+      "columns": [
+        {
+          "key": "name",
+          "label": "卡片"
+        },
+        {
+          "key": "current",
+          "label": "目前優惠"
+        },
+        {
+          "key": "max1y",
+          "label": "近一年已確認最高"
+        },
+        {
+          "key": "max2y",
+          "label": "近兩年已確認最高"
+        },
+        {
+          "key": "requirement",
+          "label": "消費門檻"
+        },
+        {
+          "key": "timing",
+          "label": "申辦時機"
+        },
+        {
+          "key": "source",
+          "label": "官方來源",
+          "format": "link"
+        }
+      ],
+      "rows": [
+        {
+          "id": "jcb-gold",
+          "cardId": "jcb-gold",
+          "name": "JCB Gold",
+          "current": "官方宣傳組合最高 ¥80,000 等值；一般消費最高 ¥40,000 等值 J-POINT。各特典及併領限制見下方。",
+          "max1y": "紀錄不完整，歷史高點未核定",
+          "max2y": "紀錄不完整，歷史高點未核定",
+          "requirement": "主活動及手機支付至 2027/01/14 入會；Apple、迪士尼等另有期限。網路新申請首年免年費，次年 ¥11,000。",
+          "source": "https://www.jcb.co.jp/ordercard/kojin_card/gold2.html?link_id=cojp_cp1",
+          "checkedAt": "2026-12-17",
+          "timing": "有自然支出再考慮。已有指定 Apple 採購或可用手機支付時，按各自條款估算。"
+        },
+        {
+          "id": "smbc-gold-nl",
+          "cardId": "smbc-gold-nl",
+          "name": "三井住友 Gold（NL）",
+          "current": "10,000 V Point＋次年起免年費；循環活動獨立比較",
+          "max1y": "歷史高點未核定",
+          "max2y": "歷史高點未核定",
+          "requirement": "1/31 前入會或切換；¥500,000 且產生循環利息",
+          "timing": "可略過；與年度 10,000 點互斥",
+          "source": "https://www.smbc-card.com/nyukai/campaign/26/cardinfo3010704.jsp",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cardFilter": true,
+      "cardFilterMode": "unowned"
+    },
+    {
+      "type": "notes",
+      "title": "比較規則",
+      "items": [
+        {
+          "text": "點數種類、年費、申辦資格與消費門檻不同時不可直接比較。歷史缺漏標記為未確認。"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "本期入會活動",
+      "items": [
+        {
+          "id": "smbc-gold-nl-revo-202611",
+          "category": "入會優惠",
+          "provider": "三井住友カード",
+          "title": "三井住友 Gold（NL）指定循環付款活動",
+          "reward": "10,000 V Point、次年起免年費",
+          "start": "2026-11-01",
+          "end": "2027-01-31",
+          "deadline": "入會或切換",
+          "summary": "入會次月底前登錄マイ・ペイすリボ並維持至贈點，加入起第 11 個月後月底前滿 ¥500,000，且期間須實際產生循環利息。",
+          "eligibility": "日本發行個人三井住友 Gold（NL）的新入會或合資格切換者，首年適用。",
+          "rules": [
+            "不得與年度滿 ¥1,000,000 的 10,000 點續卡獎勵重複領取。未達成時次年年費 ¥5,500。",
+            "年費、循環手續費、現金借款、電子錢包儲值及 SBI 信用卡積立等不計門檻。通常在消費期結束後約兩個月內給點。"
+          ],
+          "tip": "有循環成本，單為獎勵申辦可略過。",
+          "url": "https://www.smbc-card.com/nyukai/campaign/26/cardinfo3010704.jsp",
+          "cardIds": [
+            "smbc-gold-nl"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "id": "jcb-gold-202612-signup",
+          "category": "入會優惠",
+          "provider": "JCB",
+          "title": "JCB Gold 新入會與附帶特典",
+          "reward": "一般消費最高 ¥40,000 等值 J-POINT；另有手機支付、Apple Store、迪士尼門票及家族卡特典",
+          "summary": "2026 年 12 月入會者，2027/02/15 前合資格消費滿 ¥700,000 得 ¥20,000 等值，2027/06/15 前累計滿 ¥1,500,000 再得 ¥20,000 等值。兩階段皆須於各自期限內登入 MyJCB App 並登錄；也可只參加第二階段。",
+          "start": "2026-12-03",
+          "end": "2027-01-14",
+          "deadline": "入會",
+          "eligibility": "JCB 直接發行 Gold；現持卡或過去一年持有者原則不適用；指定升級例外。",
+          "rules": [
+            "兩階段均須按期限登入 MyJCB App 並登錄；可只參加第二階段。",
+            "年費、電子錢包儲值、禮品卡及信用卡積立等不計。",
+            "官方卡片頁宣傳多活動組合最高 ¥80,000 等值。各活動各有門檻，部分條款載明可能不得併領。各項上限與門票不可直接相加當作保證回饋。網路新申請首年免年費，次年 ¥11,000。",
+            "手機支付 20%，Gold 上限 ¥23,000。2027/01/14 前入會，入會月的次次月 15 日前登入 MyJCB App、登錄及使用日本國內指定手機支付。12 月入會到 2027/02/15。適用 Apple Pay、Google Pay、Samsung Wallet 或 MyJCB Pay 的指定店頭交易，含合資格 QUICPay。實體卡感應、線上支付、海外交易及指定儲值等排除。",
+            "Apple Store 10%，上限 ¥20,000。2027/04/30 前申請且 05/31 前入會。2026/12 至 2027/02 入會的購買及消費期限為 2027/04/15。須在指定日本 Apple Store 購買，並在 Apple Store 以外另刷滿 ¥10,000；須於期限內完成訂單且 JCB 收到銷售資料。",
+            "東京迪士尼度假區雙人票，2027/03/31 前申請且 04/30 前入會。2026/12 或 2027/01 入會者須在 2027/06/15 前完成登錄及合資格消費 ¥1,500,000，預計 8 月寄送，日本國內地址限定。¥5,000 禮卡只限 Platinum。",
+            "家族卡每張 ¥2,000、最多 ¥4,000，可同時申請或由既有會員加辦。2026/10 至 2027/03 家族卡入會批次須於 2027/04/30 前以每張家族卡各自登錄並至少刷一次，曾持有者受排除條款限制。",
+            "預借現金活動另計。2027/03/31 前入會並在申請時設定非零額度可參加 ¥10,000 抽獎；入會月次次月 15 日前使用合資格預借現金可增加抽獎機會，實付利息最多返還 ¥3,000。"
+          ],
+          "url": "https://www.jcb.co.jp/campaign/gold2612/index.html",
+          "checkedAt": "2026-12-17",
+          "cardIds": [
+            "jcb-gold"
+          ],
+          "tip": "一般消費門檻宜用原定開支達成。只有既定 Apple 採購才把該項計入。借款抽獎及利息返還可略過。"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "JCB Gold 各項官方條款",
+      "columns": [
+        {
+          "key": "name",
+          "label": "特典"
+        },
+        {
+          "key": "source",
+          "label": "官方條款",
+          "format": "link"
+        }
+      ],
+      "rows": [
+        {
+          "name": "J-POINT 兩階段",
+          "source": "https://www.jcb.co.jp/campaign/gold2612/index.html"
+        },
+        {
+          "name": "手機支付",
+          "source": "https://www.jcb.co.jp/campaign/sp_20cb_2604/index.html"
+        },
+        {
+          "name": "Apple Store",
+          "source": "https://www.jcb.co.jp/promotion/ordercard/apple2609/index.html"
+        },
+        {
+          "name": "東京迪士尼雙人票",
+          "source": "https://www.jcb.co.jp/promotion/pop_nyukai/parkticket2610/index.html"
+        },
+        {
+          "name": "家族卡",
+          "source": "https://www.jcb.co.jp/campaign/family_card_os2604/index.html"
+        },
+        {
+          "name": "預借現金",
+          "source": "https://www.jcb.co.jp/campaign/cashing_2610/index.html"
+        }
+      ]
+    }
+  ]
+}
