@@ -1,0 +1,206 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-17-4",
+    "date": "2026-12-17",
+    "title": "How Supply Chains Manage Hidden Dependencies",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A manufacturer may believe it has diversified its suppliers because it purchases components from three different companies. Yet those three companies might all depend on the same factory for a critical chemical or electronic chip. If that factory closes, every apparent alternative disappears at once. This illustrates a hidden dependency: the visible list of direct suppliers does not reveal all the relationships that determine whether production can continue. Understanding these connections is essential for firms that promise customers reliable deliveries, especially when a shortage can interrupt an entire product line.",
+        "zh": "製造商可能以為自己向三家公司採購零件，已達成供應來源多元化；但三家公司可能都仰賴同一家工廠提供關鍵化學品或晶片。那座工廠一旦停工，看似存在的所有替代方案就會同時消失。這就是隱性依賴：直接供應商名單無法呈現決定產線能否持續的全部關係。對承諾穩定交貨、且可能因缺料而停線的企業尤其重要。",
+        "ja": "メーカーは三社から部品を購入しているので調達先を分散できたと考えるかもしれません。しかし三社とも重要な化学品や半導体を同じ工場から仕入れている可能性があります。その工場が止まれば、代替先に見えた選択肢が同時に失われます。これが隠れた依存関係です。直接の仕入先一覧だけでは、生産継続に必要なつながりを把握できません。納期を約束する企業にとって重要な問題です。"
+      },
+      {
+        "en": "Companies often describe suppliers by tiers. Tier one suppliers sell directly to the manufacturer. Tier two firms supply those suppliers, while still more distant businesses provide raw materials, software, specialized equipment, or transportation services. A problem several tiers away can travel through the network before anyone notices its source. For instance, a small provider of industrial sensors may depend on a single chip design produced at one location. Its customers may not know that location exists, yet a disruption there can delay finished machines around the world.",
+        "zh": "企業通常以層級描述供應商。第一層直接向製造商供貨，第二層供應第一層，更遠的企業則提供原料、軟體、特殊設備或運輸。多層以外的問題可能沿網路傳播，在有人發現源頭前就造成衝擊。例如小型工業感測器廠商依賴某地單一晶片設計，下游客戶可能根本不知道該產地存在，但當地出問題就會拖延全球設備交貨。",
+        "ja": "供給業者は階層で表されます。一次サプライヤーはメーカーへ直接販売し、二次サプライヤーは一次業者へ供給します。さらに遠い企業は原料、ソフトウェア、特殊設備、輸送を担います。遠い階層で起きた問題がネットワークを伝わり、原因が分かる前に影響が出ることがあります。小さなセンサー会社が一か所で製造される特定の半導体に依存し、その事実を知らない顧客の機械納入まで遅れる場合があります。"
+      },
+      {
+        "en": "Mapping the network is more useful than simply counting names. Procurement teams can ask which facilities make critical components, which materials have no approved substitutes, and how long suppliers could operate after an interruption. They may identify shared logistics providers, ports, or cloud platforms that create common points of failure. However, deeper mapping costs money and suppliers may treat commercial relationships as confidential. A sensible risk assessment concentrates first on items that are difficult to replace and would cause the greatest operational damage.",
+        "zh": "繪製供應網路比單純數供應商名稱更有用。採購部門可詢問關鍵零件在哪些廠製造、哪些材料沒有核准替代品，以及供應商受中斷後能運作多久。他們也可能找出共用物流商、港口或雲端平台形成的共同失效點。但深入調查耗費金錢，供應商也可能將商業關係視為機密。合理風險評估應先關注最難替換、停擺損失最大的品項。",
+        "ja": "名前の数を数えるだけでなく、供給網の地図を作る方が有益です。調達担当者は重要部品の工場、承認済み代替品のない材料、中断後に稼働できる期間などを確認できます。共通の物流会社、港、クラウド基盤が単一障害点になることもあります。ただし調査には費用がかかり、取引関係は機密であることも多いです。交換が難しく、停止時の影響が大きい品目を優先します。"
+      },
+      {
+        "en": "Visibility is not the same as control. Knowing that two suppliers depend on the same facility does not necessarily give a buyer the power to change that facility's production schedule. Firms can still prepare alternative designs, qualify additional materials, maintain limited safety stock, or agree on emergency communication procedures. These responses involve trade-offs. Extra inventory ties up cash and storage space, while alternative suppliers may charge higher prices. Management should compare the cost of resilience with the financial and reputational damage of a prolonged shutdown.",
+        "zh": "看得見不代表能控制。即使知道兩家供應商依賴同一工廠，買方也未必有權改變其排程。但企業仍可準備替代設計、認證其他材料、維持適度安全庫存或建立緊急通報程序。這些方法都有取捨：額外庫存占用現金和倉儲空間，替代供應商可能收費更高。管理者應比較韌性成本，以及長時間停產的財務與聲譽損失。",
+        "ja": "可視化と管理権限は別です。二社が同じ工場に依存すると分かっても、買い手が工場の生産計画を変えられるとは限りません。それでも代替設計、別材料の認証、適度な安全在庫、緊急連絡手順を準備できます。追加在庫は現金と倉庫を使い、代替先は高額かもしれません。経営者は強靭性の費用と、長期停止による財務・信用上の損害を比較すべきです。"
+      },
+      {
+        "en": "A useful Deep Dive considers a hypothetical risk model. Suppose a component contributes little to total production cost but is required for every finished unit. A shortage of that one inexpensive part could halt expensive assembly lines. A purchasing dashboard that ranks materials only by annual spending might classify the part as unimportant. Instead, a more complete score could combine replacement time, the number of approved sources, concentration at sub-tier facilities, inventory coverage, and estimated production losses. The weights should reflect actual business priorities rather than merely what is easiest to measure.",
+        "zh": "更深入可看一個假設風險模型。某零件占總生產成本很小，卻是每件成品必需品；缺少這種便宜零件，也可能使昂貴產線停擺。若採購儀表板只按年度支出排序，可能把它列為不重要。較完整的分數可綜合替換時間、合格供應商數、次級供應設施集中度、庫存可支撐天數和預估停產損失。權重應反映真正業務優先次序，而非只看容易測量的項目。",
+        "ja": "仮のリスクモデルを考えましょう。製造原価に占める割合が小さくても、すべての完成品に必要な部品があります。その安価な部品の不足だけで高価な組立ラインが止まります。年間調達額だけで順位を付けるダッシュボードでは重要性を見落とします。代替に要する期間、承認済み調達先の数、下位施設の集中度、在庫の持続日数、推定停止損失を合わせて評価し、測りやすさではなく事業への影響に応じて重みを決めるべきです。"
+      },
+      {
+        "en": "Scenario exercises can reveal the weaknesses of a plan. A team might simulate the loss of one factory, a regional power outage, or a cyberattack on a logistics provider. It should ask which orders would be delayed, when existing inventory would run out, and who could authorize substitutions. Teams sometimes discover that a technically available alternative still requires several weeks of testing or regulatory approval. Testing these assumptions before a crisis turns a supply chain map into a practical decision tool rather than a decorative diagram.",
+        "zh": "情境演練可以揭露計畫弱點。團隊可模擬單一工廠停工、區域停電或物流商遭網攻，並確認哪些訂單會延誤、庫存何時耗盡及誰有權核准替代品。有時技術上可用的替代零件仍需數週測試或監管許可。危機前測試假設，才能讓供應鏈圖成為決策工具，而非僅供展示的圖畫。",
+        "ja": "シナリオ訓練は計画の弱点を明らかにします。工場停止、地域停電、物流会社へのサイバー攻撃を想定し、遅延する注文、在庫切れの時期、代替品を承認できる担当者を確認します。技術的に利用可能な部品でも、試験や規制承認に数週間かかることがあります。危機前に前提を検証してこそ、供給網の地図は飾りではなく意思決定の道具になります。"
+      },
+      {
+        "en": "The strongest organizations do not attempt to eliminate every risk. Complete visibility may be impossible, and unnecessary duplication would make products unaffordable. Instead, they identify critical dependencies, test their assumptions, and update their plans when suppliers or technologies change. They also encourage honest reporting of uncertainty. A warning that a supplier relationship is unknown may be more useful than a confident but inaccurate statement that the supply chain is fully diversified. Resilience begins with recognizing which connections a company does not yet understand.",
+        "zh": "強健的組織不會企圖消除所有風險。完整可視化可能辦不到，不必要的重複配置也會使產品過於昂貴。更好的方式是找出關鍵依賴、檢驗假設，並隨供應商與技術變化更新計畫，也鼓勵如實回報不確定性。「尚不知道此供應關係」的警告，可能比「供應鏈已完全分散」的錯誤自信更有用。韌性從認出尚未掌握的連結開始。",
+        "ja": "優れた組織でもすべてのリスクは消せません。完全な可視化は難しく、過剰な二重化は価格を押し上げます。重要な依存関係を特定して前提を試し、取引先や技術が変われば計画を更新します。不確実性を率直に報告することも必要です。「この取引関係はまだ分からない」という警告は、根拠なく「完全に分散した」と断言するより役立ちます。強靭性は未知のつながりを認めることから始まります。"
+      }
+    ],
+    "wordCount": 606,
+    "translationMode": "fullTranslation",
+    "readingTime": "7–9 min",
+    "why": "深入理解多層供應商、共同失效點、風險評分與營運韌性。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "diversify",
+        "pos": "verb",
+        "ipa": "/daɪˈvɝsəˌfaɪ/",
+        "zh": "多元化",
+        "ja": "分散する",
+        "usage": "diversified its suppliers"
+      },
+      {
+        "term": "critical",
+        "pos": "adjective",
+        "ipa": "/ˈkrɪtɪkəl/",
+        "zh": "關鍵的",
+        "ja": "重要な",
+        "usage": "critical chemical"
+      },
+      {
+        "term": "dependency",
+        "pos": "noun",
+        "ipa": "/dɪˈpɛndənsi/",
+        "zh": "依賴關係",
+        "ja": "依存関係",
+        "usage": "hidden dependency"
+      },
+      {
+        "term": "tier",
+        "pos": "noun",
+        "ipa": "/tɪr/",
+        "zh": "層級",
+        "ja": "階層",
+        "usage": "tier one"
+      },
+      {
+        "term": "sub-tier",
+        "pos": "adjective",
+        "ipa": "/ˈsʌbˌtɪr/",
+        "zh": "次級的",
+        "ja": "下位の",
+        "usage": "sub-tier facilities"
+      },
+      {
+        "term": "visibility",
+        "pos": "noun",
+        "ipa": "/ˌvɪzəˈbɪləti/",
+        "zh": "可視性",
+        "ja": "可視性",
+        "usage": "Visibility is not control"
+      },
+      {
+        "term": "concentration",
+        "pos": "noun",
+        "ipa": "/ˌkɑnsənˈtreɪʃən/",
+        "zh": "集中度",
+        "ja": "集中度",
+        "usage": "concentration"
+      },
+      {
+        "term": "qualify",
+        "pos": "verb",
+        "ipa": "/ˈkwɑləˌfaɪ/",
+        "zh": "認證合格",
+        "ja": "認証する",
+        "usage": "qualify additional materials"
+      },
+      {
+        "term": "safety stock",
+        "pos": "noun",
+        "ipa": "/ˈseɪfti stɑk/",
+        "zh": "安全庫存",
+        "ja": "安全在庫",
+        "usage": "safety stock"
+      },
+      {
+        "term": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪdˌɔf/",
+        "zh": "取捨",
+        "ja": "トレードオフ",
+        "usage": "trade-offs"
+      },
+      {
+        "term": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪliəns/",
+        "zh": "韌性",
+        "ja": "強靭性",
+        "usage": "cost of resilience"
+      },
+      {
+        "term": "scenario",
+        "pos": "noun",
+        "ipa": "/səˈnɛrioʊ/",
+        "zh": "情境",
+        "ja": "シナリオ",
+        "usage": "Scenario exercises"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "a common point of failure",
+        "explanation": "共同失效點，可能導致多條供應鏈同時中斷。"
+      },
+      {
+        "term": "inventory coverage",
+        "explanation": "庫存可持續供應的時間範圍。"
+      },
+      {
+        "term": "test assumptions before a crisis",
+        "explanation": "危機前檢驗計畫假設。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "might / may",
+        "body": "供應鏈假設情境應明示不確定性。"
+      },
+      {
+        "title": "rather than + noun phrase",
+        "body": "比較不同應對方式時使用。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which sub-tier facilities are common to our suppliers?",
+        "explanation": "我們的供應商共用哪些下游設施？"
+      },
+      {
+        "term": "We need to validate the alternative before approving substitution.",
+        "explanation": "核准替代前需先驗證替代方案。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can supplier diversification be misleading?",
+        "answer": "Multiple direct suppliers may share a single lower-tier facility."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NIST — How Small Manufacturers Can Develop Risk Management Strategies",
+        "url": "https://www.nist.gov/feature-stories/how-small-manufacturers-can-develop-risk-management-strategies-their-supply-chains",
+        "note": "供應鏈分層與風險管理。"
+      },
+      {
+        "label": "NIST — C-SCRM Due Diligence Quick-Start Guide",
+        "url": "https://www.nist.gov/publications/nist-cybersecurity-supply-chain-management-due-diligence-assessment-quick-start-guide",
+        "note": "次級供應商調查理念；主要聚焦 ICT 風險。"
+      }
+    ],
+    "quality": "假設案例用於教學；風險評分沒有通用唯一權重。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
