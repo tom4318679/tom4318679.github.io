@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-17｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋退換貨、都市透水鋪面、維修經濟、供應鏈隱性依賴與 Goodhart 定律；日文涵蓋內部統制與不正風險、AI 模型費用對効果，以及日本年末文化。八篇正式版均附語言學習模組。",
+  "parts": [
+    "2026-12-17-en-1.json",
+    "2026-12-17-en-2.json",
+    "2026-12-17-en-3.json",
+    "2026-12-17-en-4.json",
+    "2026-12-17-en-5.json",
+    "2026-12-17-ja-1.json",
+    "2026-12-17-ja-2.json",
+    "2026-12-17-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 302,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 603,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 605,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 606,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 938,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1041,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1037,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1192,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
