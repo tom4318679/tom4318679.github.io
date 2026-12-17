@@ -1,0 +1,237 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-17-5",
+    "date": "2026-12-17",
+    "title": "When Measurement Changes What We Measure",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "Organizations measure performance because decisions made without evidence can become arbitrary. Hospitals monitor waiting times, schools record examination results, companies track sales, and public agencies count completed services. A numerical indicator can reveal patterns that human observers might otherwise miss. Yet measurement changes the environment when managers attach rewards, penalties, or public rankings to a particular number. People begin making choices with the indicator in mind. Sometimes those choices improve the underlying service. In other cases, the number rises while the outcome that the organization truly values remains unchanged or even deteriorates. This tension is commonly discussed through Goodhart's law.",
+        "zh": "組織衡量績效，是因為缺乏證據的決策容易流於任意。醫院追蹤候診時間，學校記錄考試成績，企業衡量銷售額，政府機關統計完成服務數。數字指標可揭露肉眼難以察覺的模式。但管理者一旦把獎懲與公開排名連結至特定數字，衡量本身就改變環境。人們開始為了指標採取行動，有時改善真正服務，有時數字上升、真正重視的結果卻不變甚至惡化。這種張力常透過古德哈特定律討論。",
+        "ja": "組織が業績を測るのは、根拠のない判断が恣意的になり得るからです。病院は待ち時間、学校は試験結果、企業は売上、公的機関は処理件数を追います。数値指標は見落としやすい傾向を示します。しかし報酬や罰則、順位を数字に結びつけると、測定そのものが環境を変えます。人々は指標を意識して行動し、本来のサービスが改善する場合も、数字だけが上がり本来の結果が悪化する場合もあります。この緊張関係はグッドハートの法則として議論されます。"
+      },
+      {
+        "en": "Charles Goodhart originally described a problem in monetary policy: a statistical relationship that was useful for observation could become unreliable once authorities tried to exploit it for control. The popular slogan about a measure ceasing to be useful when it becomes a target is a later paraphrase, not a sentence that should automatically be presented as Goodhart's own wording. The broader principle concerns feedback. A measure is not a passive window into reality if the people being measured can adapt their behavior. Incentives, expectations, and strategic responses alter the very process that produced the historical data.",
+        "zh": "查爾斯・古德哈特最初討論貨幣政策的問題：原本有助觀察的統計關係，一旦政策當局試圖將其用作控制工具，便可能失去可靠性。常見的「衡量指標一旦成為目標，就不再是好指標」是後來流行的轉述，不應直接視為古德哈特原文。更廣泛的原理關乎回饋作用：受評估者能調整行為時，指標就不是被動反映現實的窗戶。誘因、預期與策略反應會改變產生歷史數據的過程。",
+        "ja": "チャールズ・グッドハートが元々論じたのは金融政策です。観察に役立っていた統計関係も、当局が政策操作に利用すると信頼性を失うことがあります。「指標が目標になるとよい指標ではなくなる」という有名な標語は後世の言い換えであり、本人の原文と断定すべきではありません。重要なのは反作用です。測定対象の人が行動を変えられるなら、指標は現実を映すだけの窓ではありません。誘因と予測、戦略的反応が過去のデータを生み出した仕組みを変えます。"
+      },
+      {
+        "en": "Consider a customer support department evaluated solely on the number of tickets closed each day. Employees might learn useful shortcuts and resolve simple requests faster, which would be a genuine improvement. But they could also close difficult tickets prematurely or encourage customers to open separate requests for complex problems. The reported productivity would increase, even as customers experienced more frustration. The error lies not in counting tickets but in treating that count as a complete representation of service quality. Closure speed, repeat contacts, complaint severity, and independent satisfaction checks can provide a more balanced view.",
+        "zh": "假設客服部門只以每日結案件數評價員工。員工可能學會有效流程，加速處理簡單案件，這是真正改善；但也可能過早結束困難案件，或要求顧客把複雜問題拆開提出。報表產能上升，顧客卻更挫折。問題不在統計件數，而在把件數當作服務品質的完整代表。結案速度、重複聯絡、客訴嚴重程度及獨立滿意度調查，才能形成更平衡的視角。",
+        "ja": "顧客対応部門が一日のチケット完了件数だけで評価されるとします。社員が効率的な方法を学び、簡単な相談を早く解決するなら本当の改善です。しかし難しい案件を早めに終了したり、複雑な問題を別々の依頼に分けさせたりするかもしれません。数字は上がっても顧客の不満は増えます。件数を数えること自体ではなく、サービスの質を完全に表すと考えることが問題です。再問い合わせ、苦情の重大度、独立した満足度調査も併せて見る必要があります。"
+      },
+      {
+        "en": "A second example involves predictive models. A bank may assess a fraud detection system using overall accuracy because the measure is easy to explain. If fraudulent transactions are rare, a model that labels everything as legitimate could achieve impressive accuracy while detecting no fraud. Precision, recall, false-positive costs, and the consequences of missed cases are more informative for operational decisions. Yet even a sophisticated metric can be gamed or become misleading if the data collection process changes. The appropriate measure depends on the decision, the distribution of cases, and the real-world costs of different errors.",
+        "zh": "第二個例子是預測模型。銀行可能因整體準確率易於解釋而用它衡量詐欺偵測系統。若詐欺交易很少，將一切判定為正常的模型也可有很高準確率，卻完全抓不到詐欺。精確率、召回率、誤報成本及漏判後果對營運決策更有用。不過即使指標更精細，當資料蒐集過程改變仍可能被操弄或失真。適當指標取決於決策、案件分布及不同錯誤的實際成本。",
+        "ja": "もう一つは予測モデルです。銀行は説明しやすいという理由で不正検知モデルを全体正解率で評価するかもしれません。不正取引が少なければ、すべてを正常と判断するモデルでも高い正解率を得られますが、不正は一件も検知しません。適合率、再現率、誤検知の費用、見逃しの影響の方が実務判断に役立ちます。ただし高度な指標でも収集過程が変われば誤解を招きます。適切な指標は判断目的、事例の分布、誤りの実際の費用に依存します。"
+      },
+      {
+        "en": "Why are organizations tempted to rely on a single number? Simple indicators are cheap to communicate, easy to compare, and convenient for contracts. Senior executives can scan a dashboard quickly, and employees know what will affect their bonuses. Unfortunately, simplicity often hides variation across customers, regions, and time. Averages may improve while vulnerable groups receive worse treatment. A single percentage can also conceal changes in the denominator. For example, an approval rate may rise because stricter screening removes difficult applications before they enter the measured population, not because decisions have become more accurate.",
+        "zh": "組織為何偏好單一數字？簡單指標容易溝通、比較，也便於寫進契約。主管可迅速掃描儀表板，員工也知道獎金受什麼影響。但簡單常隱藏顧客、地區與時間的差異。平均數改善的同時，弱勢群體可能受到更差待遇。單一百分比也能掩蓋分母變化；例如核准率提高，可能只是更嚴格的前置篩選把困難申請排除在統計母體外，而非決策更準確。",
+        "ja": "組織が単一指標に頼るのは、伝えやすく比較しやすく、契約にも使いやすいからです。幹部は画面をすぐ確認でき、社員も賞与に関わる数字を理解できます。しかし単純さは顧客、地域、時期の違いを隠します。平均が改善しても弱い立場の人への対応が悪化することがあります。割合では分母の変化も見えにくく、承認率の上昇が判断精度ではなく難しい申請を事前に除外した結果かもしれません。"
+      },
+      {
+        "en": "This problem can be framed as a difference between a proxy and an objective. The objective might be healthier patients, better learning, trustworthy financial services, or genuinely resolved customer problems. A proxy is an observable quantity that is correlated with that goal under some conditions. Because the objective is difficult to observe directly, managers use the proxy to guide resources. Trouble emerges when a strong incentive to maximize the proxy causes people to discover shortcuts that bypass the objective. The link between the observable quantity and the valued result then weakens, even if the dashboard looks remarkably successful.",
+        "zh": "可將問題理解為代理指標與真正目標的差異。真正目標可能是病人更健康、學習更扎實、金融服務更可靠或顧客問題真正解決。代理指標則是在特定條件下與目標相關、且容易觀察的數量。管理者因難以直接衡量目標，便以代理指標分配資源。但當強烈誘因促使人們找到繞過真正目標、只提高數字的捷徑時，代理與結果之間的關係便變弱，儀表板卻仍可能看似非常成功。",
+        "ja": "この問題は代理指標と本当の目的の違いとして説明できます。目的は患者の健康、学習の質、信頼できる金融、顧客問題の真の解決かもしれません。代理指標は一定条件下で目的と相関する観察しやすい数値です。目的を直接測りにくいため、管理者は代理指標で資源を配分します。しかし数字だけを高める抜け道が強い誘因によって生まれると、観測値と本来の成果のつながりが弱くなり、画面上は成功に見えてしまいます。"
+      },
+      {
+        "en": "A practical response starts with a theory of change. Leaders should explain how an activity is expected to create the desired outcome and which assumptions connect each step. They can then select a small family of indicators: one for activity, another for quality, and several guardrails for potential harm. For a support center, these might include response time, resolution confirmed by customers, repeat contacts, and severe complaints. For a medical service, a waiting-time target should not encourage staff to exclude difficult cases. Metrics should reflect the causal story, not merely the data fields that are already available.",
+        "zh": "務實的因應方式從「變革理論」開始。領導者應說明活動如何產生期望結果，以及每一步的假設。接著可選擇少量相互補充的指標：活動量、品質及防止負面影響的護欄。例如客服中心可同時看回應時間、顧客確認解決率、重複聯絡與重大客訴；醫療機構的候診目標也不應誘使員工排除困難病人。指標應服務因果邏輯，而非只因資料欄位現成就採用。",
+        "ja": "実務上は変化の理論から始めます。活動がどのように成果を生むのか、各段階を結ぶ前提は何かを説明します。そして活動量、品質、害を防ぐガードレールを含む少数の指標を選びます。顧客窓口なら応答時間、顧客による解決確認、再問い合わせ、重大な苦情などです。医療の待ち時間目標が難しい患者の排除につながってはいけません。指標は既存データの都合ではなく因果関係に基づいて選ぶべきです。"
+      },
+      {
+        "en": "Independent audits and qualitative evidence can help identify gaming. Sampled cases may reveal tickets marked as closed despite unresolved concerns. Interviews can show why employees behave differently when supervisors monitor a number. Periodically changing or reviewing incentives can prevent a convenient proxy from becoming permanent doctrine. Nevertheless, adding more metrics does not automatically solve the problem. If every indicator becomes a high-pressure target, organizations may simply create additional opportunities for manipulation. Judgment is still required to balance competing goals and decide when unusual results deserve investigation.",
+        "zh": "獨立稽核與質性證據有助辨認指標操弄。抽查案件可能發現問題未解決卻已被標記結案；訪談能揭露員工為何在主管監控數字時改變行為。定期檢討獎勵設計，可避免方便的代理指標變成永久教條。然而增加指標不一定解決問題；若每個指標都成為高壓目標，只會創造更多操弄機會。仍需專業判斷來平衡彼此競爭的目的，並決定哪些異常值得追查。",
+        "ja": "独立監査と質的な情報は指標の操作を見抜く助けになります。標本調査で未解決なのに完了扱いになった案件が見つかるかもしれません。聞き取りは、上司が数字を見るときに社員の行動が変わる理由を示します。誘因の見直しは代理指標の固定化を防ぎます。ただし指標を増やすだけでは十分ではありません。すべてを高圧的な目標にすると操作の機会が増えます。複数の目的を調整し、異常値を調べる判断が必要です。"
+      },
+      {
+        "en": "An advanced lesson is that Goodhart-style failures need not involve dishonesty. A teacher can sincerely help students prepare for an exam while unintentionally narrowing the curriculum. A salesperson may focus on profitable customers because the compensation system rewards short-term revenue, without intending to undermine long-term trust. Even an automated model may optimize the wrong outcome faithfully. The failure arises from the design of the feedback system, not necessarily from bad character. That is why ethical appeals alone cannot replace thoughtful measurement, good incentives, and a willingness to revisit the original objective.",
+        "zh": "更進階的一課是：古德哈特式失敗未必涉及欺騙。教師可能真心協助學生準備考試，卻無意中限縮課程；業務員可能因薪酬偏重短期收入而集中服務高利潤顧客，並非刻意破壞長期信任。自動化模型也可能忠實地最佳化錯誤目標。失敗常來自回饋系統設計，不一定是人的品格差，因此單靠道德呼籲不能取代合理衡量、良好誘因及持續反思原始目標。",
+        "ja": "さらに重要なのは、こうした失敗に不正が伴うとは限らないことです。教師が誠実に試験対策をしながら授業内容を狭める場合があります。営業担当者は短期売上を重視する報酬制度によって高利益顧客に集中しても、長期の信頼を損なう意図はないかもしれません。自動モデルも誤った目的を忠実に最適化します。原因は個人の性格ではなくフィードバック設計にある場合が多く、倫理の訴えだけでなく指標と誘因の再検討が必要です。"
+      },
+      {
+        "en": "The central lesson is not to abandon measurement. Without numbers, managers can become blind to persistent problems and unequal outcomes. The lesson is to keep measures accountable to the purposes they are supposed to serve. Before rewarding a higher score, ask what behavior produced it, who benefited, who was left out, and whether an independent outcome improved. Review the denominator, the distribution, and the effects over time. A useful metric is a tool for learning about reality, not a substitute for deciding what reality should be improved.",
+        "zh": "核心教訓不是放棄衡量。缺乏數字，管理者可能無視長期問題與不平等結果。真正要做的是讓指標持續對其服務的目的負責。在獎勵更高分數前，應詢問數字由何種行為產生、誰受益、誰被排除，以及獨立衡量的真正結果是否改善。檢視分母、分布與長期效果。有用的指標是理解現實的工具，而不是取代我們決定應改善何種現實的思考。",
+        "ja": "結論は測定をやめることではありません。数字がなければ長期的な問題や不公平を見逃します。指標が本来の目的に役立っているか常に確かめることが大切です。点数の上昇を評価する前に、どんな行動で実現したか、誰が得をし、誰が取り残されたか、独立した成果も改善したかを問います。分母、分布、長期的な影響を調べます。よい指標は現実から学ぶ道具であって、何を改善すべきかという判断の代用品ではありません。"
+      }
+    ],
+    "wordCount": 938,
+    "translationMode": "fullTranslation",
+    "readingTime": "10–13 min",
+    "why": "深入理解古德哈特定律、代理指標、行為誘因、分母偏誤及評估設計。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "indicator",
+        "pos": "noun",
+        "ipa": "/ˈɪndəˌkeɪtɚ/",
+        "zh": "指標",
+        "ja": "指標",
+        "usage": "numerical indicator"
+      },
+      {
+        "term": "arbitrary",
+        "pos": "adjective",
+        "ipa": "/ˈɑrbəˌtrɛri/",
+        "zh": "任意的",
+        "ja": "恣意的な",
+        "usage": "arbitrary"
+      },
+      {
+        "term": "incentive",
+        "pos": "noun",
+        "ipa": "/ɪnˈsɛntɪv/",
+        "zh": "誘因",
+        "ja": "誘因",
+        "usage": "strong incentive"
+      },
+      {
+        "term": "proxy",
+        "pos": "noun",
+        "ipa": "/ˈprɑksi/",
+        "zh": "代理指標",
+        "ja": "代理指標",
+        "usage": "a proxy"
+      },
+      {
+        "term": "feedback",
+        "pos": "noun",
+        "ipa": "/ˈfidˌbæk/",
+        "zh": "回饋",
+        "ja": "フィードバック",
+        "usage": "feedback"
+      },
+      {
+        "term": "denominator",
+        "pos": "noun",
+        "ipa": "/dɪˈnɑməˌneɪtɚ/",
+        "zh": "分母",
+        "ja": "分母",
+        "usage": "denominator"
+      },
+      {
+        "term": "recall",
+        "pos": "noun",
+        "ipa": "/rɪˈkɔl/",
+        "zh": "召回率",
+        "ja": "再現率",
+        "usage": "precision, recall"
+      },
+      {
+        "term": "precision",
+        "pos": "noun",
+        "ipa": "/prɪˈsɪʒən/",
+        "zh": "精確率",
+        "ja": "適合率",
+        "usage": "Precision, recall"
+      },
+      {
+        "term": "guardrail",
+        "pos": "noun",
+        "ipa": "/ˈɡɑrdˌreɪl/",
+        "zh": "護欄指標",
+        "ja": "ガードレール指標",
+        "usage": "guardrails"
+      },
+      {
+        "term": "qualitative",
+        "pos": "adjective",
+        "ipa": "/ˈkwɑləˌteɪtɪv/",
+        "zh": "質性的",
+        "ja": "質的な",
+        "usage": "qualitative evidence"
+      },
+      {
+        "term": "audit",
+        "pos": "noun",
+        "ipa": "/ˈɔdɪt/",
+        "zh": "稽核",
+        "ja": "監査",
+        "usage": "independent audits"
+      },
+      {
+        "term": "causal",
+        "pos": "adjective",
+        "ipa": "/ˈkɔzəl/",
+        "zh": "因果的",
+        "ja": "因果の",
+        "usage": "causal story"
+      },
+      {
+        "term": "distribution",
+        "pos": "noun",
+        "ipa": "/ˌdɪstrəˈbjuʃən/",
+        "zh": "分布",
+        "ja": "分布",
+        "usage": "the distribution"
+      },
+      {
+        "term": "deteriorate",
+        "pos": "verb",
+        "ipa": "/dɪˈtɪriəˌreɪt/",
+        "zh": "惡化",
+        "ja": "悪化する",
+        "usage": "deteriorates"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "a proxy for an objective",
+        "explanation": "真實目標的可觀測替代指標。"
+      },
+      {
+        "term": "a theory of change",
+        "explanation": "描述投入如何透過機制帶來成果的變革理論。"
+      },
+      {
+        "term": "gaming the metric",
+        "explanation": "為達指標而改變操作、卻未改善真正結果。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "could / might",
+        "body": "討論誘因產生的可能結果時保留不確定性。"
+      },
+      {
+        "title": "not necessarily",
+        "body": "否定必然性，避免把制度性問題簡化成個人不誠實。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What behavior is this metric incentivizing?",
+        "explanation": "這個指標正在鼓勵何種行為？"
+      },
+      {
+        "term": "We should monitor guardrails alongside the primary KPI.",
+        "explanation": "應將風險護欄與主要 KPI 同時監控。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can a high accuracy score hide a poor fraud model?",
+        "answer": "A rare positive class allows an all-negative model to score highly while catching no fraud."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Goodhart's Law — original formulation and attribution",
+        "url": "https://www.damtp.cam.ac.uk/user/mem2/papers/LHCE/goodhart.html",
+        "note": "古德哈特原始論述與通俗轉述的區別。"
+      },
+      {
+        "label": "When a Measure Becomes a Target — PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7901608/",
+        "note": "指標與獎懲造成的評估風險。"
+      }
+    ],
+    "quality": "原創教學；案例用於示意指標回饋，並區分通俗格言與原始 Goodhart 表述。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
