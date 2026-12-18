@@ -1,0 +1,157 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-18-2",
+    "date": "2026-12-18",
+    "title": "How Credit Card Networks Make Money",
+    "level": "B2",
+    "contentType": "Business & Finance",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "When a customer pays for lunch with a credit card, the payment appears to be a simple exchange between the customer and the restaurant. Behind that exchange, however, several independent organizations cooperate within seconds. The restaurant needs to know whether the payment is approved, the customer's bank needs to know how much it is being asked to pay, and the two sides need a reliable way to exchange information. A card network provides much of the shared infrastructure that makes this possible. Its business is not identical to that of the bank whose name appears on the card.",
+        "zh": "顧客用信用卡支付午餐時，看起來只是顧客與餐廳之間簡單的交易。然而，背後有數個獨立組織在幾秒內協作。餐廳需要知道付款是否獲准，顧客的銀行需要知道被要求支付多少金額，雙方也需要可靠的資訊交換方式。信用卡網路提供相當大部分的共同基礎設施，使這一切成為可能。其商業模式與卡面印有名稱的銀行並不相同。",
+        "ja": "客がクレジットカードで昼食代を払うと、客とレストランの単純な取引に見えます。しかし、その裏では複数の独立した組織が数秒以内に協力しています。店は支払いが承認されたかを知る必要があり、顧客の銀行は請求額を把握し、双方には情報を交換する信頼できる仕組みが必要です。カードネットワークはこれを可能にする共通基盤の多くを提供します。その事業はカードに名前が印刷された銀行の事業とは同じではありません。"
+      },
+      {
+        "en": "In a typical four party arrangement, the cardholder obtains a card from an issuer, while the merchant works with an acquirer or a payment provider. The acquirer connects the merchant to the payment system, and the network helps route messages between the acquirer and the issuer. The issuer generally decides whether to authorize the purchase, taking into account the available credit and its fraud controls. Approval is not the same as final settlement. Later processes establish the amounts owed between participants and arrange for the funds to move according to the relevant rules.",
+        "zh": "在典型的四方架構中，持卡人從發卡機構取得卡片，而商家與收單機構或支付服務商合作。收單機構將商家接入支付系統，網路則協助在收單與發卡機構間傳送訊息。發卡機構一般會依據可用信用額度與防詐措施決定是否授權購買。授權不等於最終清算交割。後續流程確認各參與者應付金額，並依適用規則安排資金移轉。",
+        "ja": "典型的な四者間モデルでは、カード会員は発行会社からカードを取得し、加盟店は加盟店契約会社や決済事業者と契約します。加盟店契約会社は店を決済システムに接続し、ネットワークは両社間のメッセージを中継します。発行会社は通常、利用可能枠や不正対策を考慮して購入を承認するか判断します。承認と最終的な資金決済は同じではありません。その後の処理で参加者間の債務額を確定し、該当するルールに従って資金移動を行います。"
+      },
+      {
+        "en": "One common misunderstanding concerns the fee paid by the merchant. Imagine a fictional purchase of one hundred dollars for which the merchant receives ninety seven dollars after fees. The missing three dollars does not automatically become revenue for the card network. Part may go to the issuer through interchange, part may compensate the acquirer and its service providers, and another part may pay network charges. The actual distribution depends on contracts, geography, transaction characteristics and applicable regulations. This example illustrates why merchant fees and network revenue should never be treated as interchangeable figures.",
+        "zh": "商家支付的費用常遭誤解。假設一筆虛構的一百美元交易，扣除費用後商家收到九十七美元。差額三美元並不會自動成為信用卡網路收入。一部分可能透過交換費支付給發卡機構，一部分支付收單機構及服務商，另一部分則用於網路費用。實際分配取決於合約、地區、交易性質與適用法規。這個例子說明商家手續費與網路收入絕不能視為相同數字。",
+        "ja": "加盟店が支払う手数料にはよく誤解があります。百ドルの架空の購入で、手数料控除後に加盟店が九十七ドルを受け取るとします。差額の三ドルが自動的にネットワークの売上になるわけではありません。一部はインターチェンジ手数料として発行会社に、一部は加盟店契約会社やサービス事業者に、残りの一部はネットワーク利用料に充てられる場合があります。実際の配分は契約、地域、取引特性、適用規制によって異なります。この例は加盟店手数料とネットワーク収入を同じ金額として扱えない理由を示しています。"
+      },
+      {
+        "en": "Visa offers a useful example of how a network describes its income. Its financial reports separate service revenue associated with the use of payment services from revenue connected with processing transactions. They also identify international transaction revenue and other activities. Payments made to clients as incentives reduce reported net revenue. These categories are more informative than simply multiplying the value of every card purchase by a single percentage. A company may earn different amounts when transaction numbers change, when purchase amounts rise, or when international activity becomes a larger share of its business.",
+        "zh": "Visa 是瞭解網路如何描述收入的好例子。其財務報告將與支付服務使用相關的服務收入，與交易處理相關收入分開列示，也區分國際交易收入及其他活動。提供給客戶的獎勵會減少報告中的淨收入。這些類別比單純將所有卡片交易金額乘上同一個百分比更有資訊價值。交易筆數、購買金額增加，或國際業務占比提高，都可能對公司收入產生不同影響。",
+        "ja": "Visaはネットワークが収入をどう説明するかを見る良い例です。財務報告では、決済サービス利用に関するサービス収益と、取引処理に関連する収益を区分しています。また国際取引収益やその他の活動も示しています。顧客へのインセンティブは報告される純収益を減少させます。こうした分類は全カード購入額に一律の割合を掛けるより有益です。取引件数、購入金額、国際取引の事業構成比が変わると、会社が得る収益も異なる可能性があります。"
+      },
+      {
+        "en": "The network must also make itself attractive to both consumers and merchants. A card is more convenient when many shops accept it, while merchants find a payment method more valuable when many customers carry it. This relationship is an example of a network effect. It can encourage rapid expansion after a system becomes established, but it does not remove the need for investment. The operator must maintain reliable connections, respond to security threats, develop new services and negotiate with organizations that may also have relationships with competing payment networks.",
+        "zh": "信用卡網路也必須同時吸引消費者與商家。越多商店接受一張卡，該卡越便利；而越多顧客持有某支付工具，商家就越重視它。此關係是網路效應的例子。系統建立後，網路效應可能促進快速擴張，但並不代表無須投資。營運商必須維持可靠連線、應對安全威脅、開發新服務，並與可能同時和競爭網路合作的組織談判。",
+        "ja": "ネットワークは消費者と加盟店の双方に魅力的である必要があります。多くの店で使えるカードほど便利になり、多くの客が持つ決済手段ほど加盟店にとって価値があります。この関係はネットワーク効果の例です。仕組みが確立した後の急速な拡大を促すことがありますが、投資が不要になるわけではありません。運営会社は信頼できる接続を維持し、セキュリティ上の脅威に対応し、新サービスを開発し、競合ネットワークとも取引する組織と交渉する必要があります。"
+      },
+      {
+        "en": "Some payment companies combine roles that are separate in the four party model. An integrated business may issue cards directly, maintain merchant relationships and operate a payment network. Its earnings and costs can therefore include activities that do not appear in the same form at a network focused business. For example, interest on outstanding card balances is generally connected to lending, not merely to sending payment messages. Comparing two companies without examining their business models can lead to misleading conclusions about margins, risk and the importance of consumer rewards.",
+        "zh": "部分支付公司整合了四方模式中各自獨立的角色。整合型企業可能直接發卡、維持商家關係並營運支付網路。因此，其收入與成本可能包含在專注網路業務的企業中不以相同形式存在的活動。例如信用卡未償餘額的利息通常與放款有關，而非僅與傳送支付訊息有關。不先檢視商業模式就比較兩家公司，容易對利潤率、風險和消費者回饋的重要性得出誤導性的結論。",
+        "ja": "決済会社の中には四者間モデルでは分かれている役割を統合する企業もあります。統合型企業は自社でカードを発行し、加盟店との関係を維持し、決済ネットワークも運営する場合があります。その収益や費用にはネットワーク中心の企業とは同じ形で現れない活動が含まれ得ます。例えば未払い残高の利息は通常、決済メッセージの送信自体ではなく貸付事業と関係します。事業モデルを調べず二社を比較すると、利益率やリスク、消費者向け特典の重要性について誤った結論につながります。"
+      },
+      {
+        "en": "For an analyst, the key question is not merely whether people spend more, but how that spending becomes revenue. Transaction volumes, cross-border activity, pricing arrangements and incentive expenses all deserve separate attention. A useful analysis follows the money from the customer to the merchant, distinguishes the participants, and then checks which figures are actually included in the company's accounts. That approach turns an everyday experience into a practical lesson in business economics.",
+        "zh": "分析師的關鍵問題不只是人們是否花更多錢，而是這些支出如何轉為收入。交易量、跨境活動、定價安排及獎勵費用都應分別注意。有用的分析會追蹤從顧客到商家的資金流向，區分參與者，再確認公司帳目實際包含哪些數字。這種方法能將日常經驗化為商業經濟學的實務課程。",
+        "ja": "分析担当者にとって重要なのは、人々の支出が増えるかだけではなく、その支出がどう収益になるかです。取引量、越境取引、価格設定、インセンティブ費用はそれぞれ注目に値します。有益な分析は顧客から加盟店まで資金の流れを追い、参加者を区別し、どの数値が実際に企業の会計に含まれるかを確認します。この方法によって日常体験が実践的な企業経済学の学びになります。"
+      }
+    ],
+    "wordCount": 627,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–7 min",
+    "why": "理解支付產業角色及營收分析。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "issuer",
+        "pos": "noun",
+        "ipa": "/ˈɪʃuɚ/",
+        "zh": "發卡機構",
+        "ja": "発行会社",
+        "usage": "from an issuer"
+      },
+      {
+        "term": "acquirer",
+        "pos": "noun",
+        "ipa": "/əˈkwaɪrɚ/",
+        "zh": "收單機構",
+        "ja": "加盟店契約会社",
+        "usage": "an acquirer"
+      },
+      {
+        "term": "authorize",
+        "pos": "verb",
+        "ipa": "/ˈɔθəˌraɪz/",
+        "zh": "授權",
+        "ja": "承認する",
+        "usage": "authorize the purchase"
+      },
+      {
+        "term": "settlement",
+        "pos": "noun",
+        "ipa": "/ˈsɛtəlmənt/",
+        "zh": "資金交割",
+        "ja": "資金決済",
+        "usage": "final settlement"
+      },
+      {
+        "term": "interchange",
+        "pos": "noun",
+        "ipa": "/ˈɪntɚˌtʃeɪndʒ/",
+        "zh": "交換費",
+        "ja": "インターチェンジ手数料",
+        "usage": "through interchange"
+      },
+      {
+        "term": "incentive",
+        "pos": "noun",
+        "ipa": "/ɪnˈsɛntɪv/",
+        "zh": "獎勵",
+        "ja": "奨励金",
+        "usage": "as incentives"
+      },
+      {
+        "term": "outstanding",
+        "pos": "adjective",
+        "ipa": "/aʊtˈstændɪŋ/",
+        "zh": "未償付的",
+        "ja": "未払いの",
+        "usage": "outstanding card balances"
+      },
+      {
+        "term": "margin",
+        "pos": "noun",
+        "ipa": "/ˈmɑrdʒɪn/",
+        "zh": "利潤率",
+        "ja": "利益率",
+        "usage": "conclusions about margins"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "take into account",
+        "explanation": "將……納入考量。"
+      },
+      {
+        "term": "be treated as interchangeable",
+        "explanation": "被視為可以互換。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while + clause",
+        "body": "對比兩個角色：while the merchant works with an acquirer。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How does spending translate into revenue?",
+        "explanation": "支出如何轉化為營收？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is a merchant fee not equal to network revenue?",
+        "answer": "It may be divided among several participants."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Visa SEC filing 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "note": "收入類型與網路服務說明。"
+      }
+    ],
+    "quality": "原創學習文章；正文與逐段雙語翻譯已核對。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
