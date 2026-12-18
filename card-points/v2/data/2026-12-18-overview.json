@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 18 日更新",
+      "items": [
+        {
+          "text": "本期 40 項有效優惠及票價情報，另有 JAL／JTA 燃油附加費改定。新增 1 項夏威夷票價，補上 Amex 轉 JAL 首次轉點時限。兩項舊 Amex 優惠待複核，未計入有效數。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "值得關注",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-fuel-jp-202701"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-hawaii-fares-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-amex-transfer-202612"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-us-ca"
+        }
+      ]
+    }
+  ]
+}
