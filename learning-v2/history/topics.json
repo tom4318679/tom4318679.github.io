@@ -1,0 +1,570 @@
+{
+  "2026-12-18": {
+    "english": "飯店入住、信用卡網路商業模式、熱泵效率、資料分析選擇偏誤與顧客鎖定經濟學",
+    "japanese": "稅效果會計、時序驗證資料洩漏與日本百貨店文化"
+  },
+  "2026-12-17": {
+    "english": "退換貨、都市透水鋪面、維修經濟、供應鏈隱性依賴與 Goodhart 定律",
+    "japanese": "內部統制與不正風險、AI 模型費用對効果，以及日本年末文化"
+  },
+  "2026-12-16": {
+    "english": "衣服の試着、信用リスク、GPS測位、A/Bテストの検定力、オークション理論",
+    "japanese": "連結財務諸表、モデルの説明可能性と公平性、町内会と地域自治"
+  },
+  "2026-12-15": {
+    "english": "歯科予約、保険会社の収益、ノイズキャンセリング、生存時間分析、両面市場",
+    "japanese": "引当金、モデル監視、公共図書館"
+  },
+  "2026-12-14": {
+    "english": "郵便局、営業レバレッジ、リチウムイオン電池の劣化、確率校正、不完備契約",
+    "japanese": "資本コスト、BigQueryのデータ配置、商店街"
+  },
+  "2026-12-13": {
+    "english": "薬局、為替と企業収益、海水淡水化、アップリフトモデリング、規制の虜",
+    "japanese": "運転資本、データリネージ、正月文化"
+  },
+  "2026-12-12": {
+    "english": "散髪、債券価格と金利、緊急地震速報、シンプソンのパラドックス、集積の経済",
+    "japanese": "有価証券の含み損益、特徴量ストア、地下街の都市空間"
+  },
+  "2026-12-11": {
+    "english": "商品の返品、世帯別インフレ、睡眠と記憶、統計的有意性、探索費用と価格分散",
+    "japanese": "自己資本比率、不均衡データの適合率と再現率、銭湯文化"
+  },
+  "2026-12-10": {
+    "english": "ホテルでの会話、規模の経済、海洋循環、代理問題、リアルオプション",
+    "japanese": "のれん、時系列データのリーケージ、百貨店文化"
+  },
+  "2026-12-09": {
+    "english": "食事の注文、利益と資金繰り、衛星観測、ブルウィップ効果、限定合理性",
+    "japanese": "退職給付債務、データドリフト、出版文化の歴史"
+  },
+  "2026-12-08": {
+    "english": "駅での案内、資本配分、航空機の巡航高度、保険のリスク分散、経路依存性",
+    "japanese": "減損会計、SHAP、鉄道沿線開発"
+  },
+  "2026-12-07": {
+    "english": "診察予約、為替ヘッジ、原子時計、両面市場、レモン市場",
+    "japanese": "繰延税金資産、生存時間分析、地名と地形の歴史"
+  },
+  "2026-12-06": {
+    "english": "バスの利用、在庫管理、博物館の保存科学、価格差別、共有地の悲劇",
+    "japanese": "政策保有株式、予測確率の較正、空き家問題"
+  },
+  "2026-12-05": {
+    "english": "返品・返金、混雑課金、ヒートポンプ、サブスクリプション疲れ、ルーカス批判",
+    "japanese": "自社株買い、アップリフトモデリング、ふるさと納税"
+  },
+  "2026-12-04": {
+    "english": "レイトチェックアウト、債券価格、ノイズキャンセリング、航空会社のオーバーブッキング、プリンシパル・エージェント問題",
+    "japanese": "のれん、データリーケージ、道の駅の地域振興"
+  },
+  "2026-12-03": {
+    "english": "遺失物、流動性、凍結膨張、海底通信ケーブル、選択のパラドックス",
+    "japanese": "引当金と偶発債務、多重共線性、地下街の発展"
+  },
+  "2026-12-02": {
+    "english": "美容院の予約、分散投資、渡り鳥、ダイナミックプライシング、グッドハートの法則",
+    "japanese": "収益認識、特徴量ドリフト、純喫茶文化"
+  },
+  "2026-12-01": {
+    "english": "国際郵便、利益と資金繰り、海流と気候、クラウドの経済性、リバウンド効果",
+    "japanese": "資本コスト、選択バイアス、城下町の歴史"
+  },
+  "2026-11-30": {
+    "english": "レイトチェックアウト、個人のインフレ、皆既日食とコロナ、航空マイルの経済性、プリンシパル・エージェント問題",
+    "japanese": "のれん、確率キャリブレーション、鉄道と沿線開発"
+  },
+  "2026-11-29": {
+    "english": "クリーニング、為替ヘッジ、砂漠の夜間冷却、サブスクリプションの経済性、経路依存性",
+    "japanese": "自社株買い、アップリフトモデリング、百貨店と贈答文化"
+  },
+  "2026-11-28": {
+    "english": "薬局、債券と金利、考古学の年代測定、半導体製造の経済性、定量化の限界",
+    "japanese": "減損会計、データリーケージ、銭湯文化"
+  },
+  "2026-11-27": {
+    "english": "返品、保険の免責金額、博物館の保存技術、蓄電の経済性、組織の複雑性",
+    "japanese": "税効果会計、データ契約、地名と土地の歴史"
+  },
+  "2026-11-26": {
+    "english": "ヘアサロン、総保有コスト、空港スロット、データリネージ、標準化",
+    "japanese": "運転資本、検索技術、季節文化"
+  },
+  "2026-11-25": {
+    "english": "日常の予定管理、利便性のコスト、予測と意思決定、都市住宅、制度的信頼",
+    "japanese": "資本効率、生成AI評価、コミュニケーション文化"
+  },
+  "2026-11-24": {
+    "english": "Asking About a Train Disruption、Communicating Uncertainty Without Sounding Unprepared、The Hidden Cost of Currency Conversion、Evaluating Models with Imbalanced Data、The Economics of Attention",
+    "japanese": "自社株買いと株主還元の考え方、モデルの説明可能性とSHAPの限界、温泉文化と地域経済のつながり"
+  },
+  "2026-11-23": {
+    "english": "Asking Questions at a Pharmacy、Negotiating Priorities and Unrealistic Deadlines、Fixed and Floating Mortgage Rates: Understanding the Trade-offs、Missing Data and Selection Bias in Everyday Analytics、Recommendation Algorithms, Attention, and the Quality of Public Discussion",
+    "japanese": "企業の為替リスクとヘッジ方針、特徴量リークと機械学習の評価設計、博物館の展示解説と文化財の伝え方"
+  },
+  "2026-11-22": {
+    "english": "飯店更換房間、跨部門決策、家庭沉沒成本、資料異常值、數位身分治理",
+    "japanese": "企業設備投資、異常偵測實務、公共空間禮儀"
+  },
+  "2026-11-21": {
+    "english": "百貨公司退換貨、專案交接、家庭緊急預備金、A/B 測試、AI 代理治理",
+    "japanese": "企業價格轉嫁、AI 權限與稽核、地方書店文化"
+  },
+  "2026-11-20": {
+    "english": "咖啡店過敏原與更換飲品、建設性異議、信用卡點數實際價值、資料漂移與樣本偏差、生成式 AI 的品質與長期能力",
+    "japanese": "資本配置、模型監控、世代交流"
+  },
+  "2026-11-19": {
+    "english": "飯店延後退房與寄放行李、跨部門責任、家庭資金移動與代墊、相關與因果、AI代理治理",
+    "japanese": "營運資金、代理稽核、閱讀與注意力"
+  },
+  "2026-11-18": {
+    "english": "藥妝店退換貨、建設性異議、購屋壓力測試、A/B測試偏差與生成式AI組織生產力",
+    "japanese": "企業定價、資料品質責任與都市公共空間"
+  },
+  "2026-11-17": {
+    "english": "車站遺失物、跨部門交付、信用卡回饋、資料漂移與自動化公平性",
+    "japanese": "營運資金、生成AI評估與公共圖書館"
+  },
+  "2026-11-16": {
+    "english": "餐廳過敏原、會議異議、房貸現金流、因果推論與AI代理治理",
+    "japanese": "價格轉嫁、資料管線監控與町內會防災"
+  },
+  "2026-11-15": {
+    "english": "飯店寄放行李、建設性回饋、機票總成本、資料品質與數位身分",
+    "japanese": "設備投資、生成AI品質評估與日本商店街"
+  },
+  "2026-11-14": {
+    "english": "藥妝店購物、跨部門會議、訂閱隱藏成本、A/B測試與AI治理",
+    "japanese": "營運資本、統計決策和公共圖書館的社會角色"
+  },
+  "2026-11-13": {
+    "english": "咖啡店客製化點餐、合理期限調整、信用卡實際成本、資料洩漏與時間驗證、供應鏈韌性",
+    "japanese": "價格轉嫁、機器學習驗證、公共交通優先席"
+  },
+  "2026-11-12": {
+    "english": "飯店行李寄放與延後退房、會議異議表達、家庭預算、因果推論、AI 人工監督",
+    "japanese": "資金繰り、生成 AI 品質評估、日本回禮文化"
+  },
+  "2026-11-11": {
+    "english": "藥妝店購物、專案延期溝通、信用卡回饋、資料交接、Goodhart's Law",
+    "japanese": "資本成本、資料品質監控、公共場所默契"
+  },
+  "2026-11-10": {
+    "english": "餐廳飲食需求、建設性反對、旅遊匯率風險、需求範圍管理、實驗外部效度",
+    "japanese": "運轉資金、特徵洩漏與お歳暮禮儀"
+  },
+  "2026-11-09": {
+    "english": "藥局溝通、跨部門分工、機票總成本、分析不確定性、AI 因果與治理",
+    "japanese": "設備投資、資料漂移、紅葉文化"
+  },
+  "2026-11-08": {
+    "english": "餐廳食物過敏、建設性反對意見、旅遊保險、員工培訓評估、演算法定價",
+    "japanese": "庫存資金管理、生成 AI 品質評估和社區防災"
+  },
+  "2026-11-07": {
+    "english": "郵局寄件、跨部門需求變更、信用卡回饋、住宅節能改造、因果推論與 A/B 測試",
+    "japanese": "設備投資、資料管線品質和商店街轉型"
+  },
+  "2026-11-06": {
+    "english": "藥局日常購物、遠距協作、資料品質、訂閱定價、AI 決策問責",
+    "japanese": "營運資金、模型漂移監控與公共圖書館"
+  },
+  "2026-11-05": {
+    "english": "住宅漏水報修、電子產品維修、宜步行城市、產品指標設計、企業現金流",
+    "japanese": "損益兩平、模型可解釋性與日本地方祭典"
+  },
+  "2026-11-04": {
+    "english": "麵包店實用英語、數位圖書館、超市需求預測、A/B 測試因果推論、都市交通韌性",
+    "japanese": "企業投資、生成式 AI 權限管理與日本商店街文化"
+  },
+  "2026-11-03": {
+    "english": "藥局溝通、降噪技術、防洪建築、資料中心能源管理、企業分拆",
+    "japanese": "價格轉嫁、特徵洩漏與日本防災社區"
+  },
+  "2026-11-02": {
+    "english": "腳踏車維修、都市樹木、地圖投影、推薦系統回饋循環、維修經濟學",
+    "japanese": "應收帳款、因果推論與錯峰上班"
+  },
+  "2026-11-01": {
+    "english": "鄰居借傘、建築隔音、食品冷鏈、鋰電池老化、食品浪費經濟學",
+    "japanese": "企業內控、差分隱私與日本町內會"
+  },
+  "2026-10-31": {
+    "english": "預訂生日蛋糕、博物館文物保存、飛機亂流、海水淡化、住宅供給",
+    "japanese": "DCF 企業價值評估、模型漂移監控與公共圖書館"
+  },
+  "2026-10-30": {
+    "english": "車站失物、海底光纜、蝙蝠回聲定位、地震速報、碳邊境調整",
+    "japanese": "設備投資、RAG 評估與日本錢湯文化"
+  },
+  "2026-10-29": {
+    "english": "超市退貨、地源熱泵、衛星軌道、都市熱島、先進半導體封裝",
+    "japanese": "運轉資金、資料血緣與食品期限文化"
+  },
+  "2026-10-28": {
+    "english": "理髮改約、古畫褪色、高樓供水、擁堵收費、稀土供應鏈",
+    "japanese": "為替ヘッジ、AIエージェント權限設計與落語文化"
+  },
+  "2026-10-27": {
+    "english": "圖書館借還書、潮汐、密碼管理器、污水處理、開源軟體經濟學",
+    "japanese": "貸倒引当金、AI推論成本與駅弁文化"
+  },
+  "2026-10-26": {
+    "english": "網球場預約、候鳥遷徙追蹤、橋梁風力振動、GPS 弱訊號定位、保險風險池經濟學",
+    "japanese": "企業內部控制、資料管線冪等性、二十四節氣與日本季節感"
+  },
+  "2026-10-25": {
+    "english": "花店購物、地圖投影、考古定年、電梯安全、藥品專利經濟學",
+    "japanese": "企業併購、模型機率校準與日本地名歷史"
+  },
+  "2026-10-24": {
+    "english": "腳踏車修理、等待心理、都市野生動物、主動降噪、都市高溫經濟學",
+    "japanese": "營運資金、RAG 評估與公共指引的日文表達"
+  },
+  "2026-10-23": {
+    "english": "自助洗衣店、手寫學習、航空行李延誤、食物發酵、海底電纜維修",
+    "japanese": "訂閱制指標、特徵量儲存系統與銭湯的社區功能"
+  },
+  "2026-10-22": {
+    "english": "服飾店尺寸詢問、嗅覺與記憶、電影字幕製作、電網供需平衡、太空垃圾清除經濟",
+    "japanese": "事業承繼、LLM 結構化輸出與傳統工藝傳承"
+  },
+  "2026-10-21": {
+    "english": "理髮英語、電子設備維修、博物館策展、供應鏈復原、稀土回收經濟",
+    "japanese": "價格轉嫁、資料漂移與空屋活化"
+  },
+  "2026-10-20": {
+    "english": "退貨英文、睡眠與學習、數位隱私、專案預算、水資源稀缺",
+    "japanese": "設備折舊、資料血緣與日本防災"
+  },
+  "2026-10-19": {
+    "english": "火車購票、習慣養成、餐廳過敏安全、預測不確定性、住房與經濟流動性",
+    "japanese": "匯率避險、AI Agent 稽核與公共交通禮儀"
+  },
+  "2026-10-18": {
+    "english": "牙科預約、城市噪音、網路評論、A/B 測試、薪資與生產力",
+    "japanese": "投資敏感度分析、生成 AI 搜尋品質、公共圖書館"
+  },
+  "2026-10-17": {
+    "english": "領取包裹、城市飲水安全、會議效率、無密碼驗證、氣候調適成本",
+    "japanese": "企業資金周轉、時間序列驗證與地方祭典"
+  },
+  "2026-10-16": {
+    "english": "朋友共煮晚餐、商品標示、食物浪費、圖表識讀、氣候調適融資",
+    "japanese": "企業內控、生成AI評估與觀光禮儀"
+  },
+  "2026-10-15": {
+    "english": "雨天通勤、維修權、博物館、管理者回饋、供應鏈韌性",
+    "japanese": "設備投資、資料品質與訂閱疲勞"
+  },
+  "2026-10-14": {
+    "english": "圖書館、睡眠與學習、公共運輸、團隊決策、經濟預測",
+    "japanese": "價格轉嫁、AI Agent 安全性與日語意見表達"
+  },
+  "2026-10-13": {
+    "english": "農夫市集、都市綠地、快速配送、組織知識與注意力經濟",
+    "japanese": "金利、資料治理和職場閒聊"
+  },
+  "2026-10-12": {
+    "english": "社區廚房、維修與環保、預測應用、職場回饋、公共決策AI",
+    "japanese": "家計、生成AI評估與商務敬語"
+  },
+  "2026-10-11": {
+    "english": "小鎮旅行、公共圖書館、訂閱成本、交通規劃、自動化決策",
+    "japanese": "物價與薪資、特徵量重要度、日語拒絕表達"
+  },
+  "2026-10-10": {
+    "english": "家庭園藝、有效會議、扣款週期、語言學習、產品指標",
+    "japanese": "價格轉嫁、AIエージェント權限與自然日語雜談"
+  },
+  "2026-10-09": {
+    "english": "數位休息、都市遮蔭、通知成本、旅行路線、缺失資料",
+    "japanese": "住宅貸款、RAG品質與日語距離感"
+  },
+  "2026-10-08": {
+    "english": "工作確認、訂閱成本、AIエージェント安全邊界、KPI副作用與可靠性工程",
+    "japanese": "金利波及、エージェント品質評価與推し活文化"
+  },
+  "2026-10-07": {
+    "english": "百分比判讀、相關與因果、資料洩漏、顧客分群演變與增量效果",
+    "japanese": "企業収益力、説明可能AI、タイパと余白"
+  },
+  "2026-10-06": {
+    "english": "Why Averages Can Hide Important Differences、Selection Bias: When the People You Observe Are Not the People You Need、Why More Features Can Make a Model Worse、The Planning Fallacy: Why Projects Keep Taking Longer Than Expected、From Model Scores to Business Decisions: Thresholds, Costs, and Capacity Constraints",
+    "japanese": "「値下げしたのに売上が伸びない」――価格弾力性と客数・購入頻度をどう読むか、「精度が高いモデル」をそのまま本番投入してはいけない理由――学習時と運用時のずれ、「選択肢が多いほど幸せ」とは限らない――選択のパラドックスを日常から考える"
+  },
+  "2026-10-05": {
+    "english": "Why Small Samples Can Give Big Surprises、Goodhart’s Law in Practice: When KPIs Change the Behavior They Measure、The Hidden Cost of Context Switching at Work、Why Defaults Are So Powerful in Product Design、Causal Inference Beyond A/B Tests: What Can We Learn When Randomization Is Impossible?",
+    "japanese": "値上げしても売上が伸びるのはなぜか――価格・数量・顧客構成を分けて考える、RAGはなぜ期待どおりに答えないのか――検索・分割・評価を切り分ける、「もったいないから捨てられない」は合理的？――サンクコストと日常の判断"
+  },
+  "2026-10-04": {
+    "english": "Why Averages Can Hide Important Differences、Correlation Drift: When Relationships Change Over Time、The Planning Fallacy: Why Projects Keep Taking Longer Than Expected、When Personalization Becomes Too Personal、From Prediction to Decision: Why the Best Model May Not Produce the Best Business Action",
+    "japanese": "「売上は伸びたのに儲からない」をどう説明するか――売上高・粗利・固定費の読み方、AIエージェントは従来の生成AIと何が違うのか――自律性・ツール利用・失敗設計、「みんなが選んでいる」に引っ張られる理由――社会的証明と口コミ"
+  },
+  "2026-10-03": {
+    "english": "Why More Data Does Not Always Mean Better Data、The Base-Rate Trap: Why a High Accuracy Number Can Mislead You、Opportunity Cost: The Hidden Price of Choosing One Good Option、Why Customer Segmentation Can Create False Confidence、Causal Inference Without Randomization: What Can Observational Data Really Tell Us?",
+    "japanese": "「値上げ＝悪」ではない――価格転嫁と企業収益をどう読むか、生成AIの回答を「正しい／間違い」だけで評価しない、なぜ人は「限定」に弱いのか――希少性と意思決定"
+  },
+  "2026-10-02": {
+    "english": "Why an Average Can Hide Two Very Different Groups、Survivorship Bias: What Disappeared From Your Dataset?、Goodhart’s Law: When a Useful Metric Becomes a Bad Target、Calibration vs. Ranking: A Model Can Order Customers Well and Still Give Bad Probabilities、Simpson’s Paradox: When Every Segment Says One Thing but the Total Says the Opposite",
+    "japanese": "「利益が増えた」の中身を読む――売上・粗利率・固定費・一時要因を切り分ける、「相関がある」をどこまで言ってよいか――分析結果の確信度を日本語で調整する、「すみません」を使いすぎない――謝罪・呼びかけ・感謝を自然に言い分ける"
+  },
+  "2026-10-01": {
+    "english": "Why “Per Customer” Can Change the Story、Regression to the Mean: Why Extreme Customers Often Look More Normal Next Time、When More Data Makes a Bad Estimate More Convincing、Concept Drift: When the Relationship Your Model Learned Stops Holding、The Identification Problem: Why Prediction Is Easier Than Knowing What Caused an Outcome",
+    "japanese": "「売上は伸びたが、成長したとは限らない」――既存店・新店・単価・客数を分けて読む、「精度が落ちた」だけでは足りない――model劣化をどう説明するか、「大丈夫です」が大丈夫ではない場面――肯定・辞退・問題なしをどう言い分けるか"
+  },
+  "2026-09-30": {
+    "english": "A Percentage Needs a Starting Point、Survivorship Bias: Learning Only from the Winners、Why a Stable Overall KPI Can Hide Major Customer Changes、Thresholds Are Business Decisions, Not Just Model Settings、The Feedback Loop Problem: When Predictions Change the Data They Later Learn From",
+    "japanese": "「利益が増えた」の中身を読む――売上高・粗利・営業利益を混同しない、threshold 0.5に根拠はあるか――classification modelを業務判断につなげる、「一応」は便利だが危ない――曖昧さを生む職場日本語"
+  },
+  "2026-09-29": {
+    "english": "Average Is Not the Same as Typical、Why More Features Can Make a Model Worse、Cohort Analysis: Stop Mixing Customers Who Started at Different Times、Precision at K: Evaluating Models When You Can Act on Only a Fixed Number of Cases、When a Proxy Becomes the Target: Goodhart’s Law in Data-Driven Organizations",
+    "japanese": "「前年比プラス」だけでは読めない――価格・数量・mixに分解して説明する、「特徴量を増やせば強くなる」は本当か――feature selectionを実務で考える、「なるほど」は失礼なのか――相づちの距離感と自然な使い分け"
+  },
+  "2026-09-28": {
+    "english": "A Bigger Number Is Not Always Better、Regression to the Mean: Why Extreme Customers Often Look More Normal Later、Calibration vs. Ranking: Two Different Ways a Model Can Be Good、Why Historical Data Can Encode Yesterday’s Business Rules、Uplift Modeling: Finding Customers Whose Behavior You Can Actually Change",
+    "japanese": "「売上が伸びたのに儲からない」はなぜ起きる――限界利益から事業を見る、「精度が高いmodel」をどう説明するか――AUC・適合率・calibrationの使い分け、「一応」「とりあえず」は便利だが危ない――仕事で伝わる温度差"
+  },
+  "2026-09-27": {
+    "english": "Why a Percentage Needs a Denominator、Simpson’s Paradox: When Every Segment Improves but the Total Gets Worse、Data Drift Is Not the Same as Concept Drift、Why “No Significant Difference” Does Not Mean “The Same”、From Prediction to Decision: The Economics of Model Thresholds",
+    "japanese": "「利益が増えた」の中身を見る――売上総利益・営業利益・一時要因をどう説明するか、「再学習すれば解決する」とは限らない――model劣化の原因をどう切り分けるか、「大丈夫です」が意味するもの――承諾・拒否・問題なしをどう聞き分けるか"
+  },
+  "2026-09-26": {
+    "english": "Why the Average Customer May Not Be a Real Customer、Survivorship Bias: What You Miss When You Study Only Active Customers、Selection Bias in Machine-Learning Campaigns、Why More Features Can Make a Model Less Useful、Causal Inference When Randomization Is Not Available",
+    "japanese": "値上げしても客数が減らないなら成功か――価格弾力性を経営判断につなげる、「相関がある」から「施策が効く」へ飛ばない――因果関係を説明する日本語、「なるほど」は失礼なのか――相づちから見る距離感と会話の温度"
+  },
+  "2026-09-25": {
+    "english": "Why More Customers Does Not Always Mean More Growth、Why a High Conversion Rate Can Be Misleading When Eligibility Changes、Regression to the Mean: Why Your Best Customers Often Look Worse Next Year、Why a Significant A/B Test Result Can Still Be Too Small to Matter、The Hidden Cost of Optimizing a Proxy Metric",
+    "japanese": "「前年比プラス」をどう読むか――物価上昇・客数・数量を分けて考える、「精度が高いmodel」だけでは足りない――目的変数とbusiness KPIのずれ、「念のため」「一応」「差し支えなければ」――便利だけれど誤解されやすいクッション表現"
+  },
+  "2026-09-24": {
+    "english": "Why a Customer’s First Purchase Does Not Always Mean Acquisition、Why Average Spend per Visit Can Rise Even When Customer Behavior Does Not Improve、When Random Sampling Is Not Enough: Why Experiments Use Stratification、Feature Importance Is Not a Business Driver: Reading SHAP Without Overclaiming Causality、From Model Drift to Decision Drift: When the Model Is Stable but the Business Rule Becomes Wrong",
+    "japanese": "売上は伸びたのに利益が増えない――売上・粗利・限界利益の違い、SHAP値を「原因」と呼ばない――model説明と因果説明を切り分ける、「一方で」「他方で」「ただし」「もっとも」――反対材料を自然につなぐ日本語"
+  },
+  "2026-09-23": {
+    "english": "Why a Customer Can Spend Less but Still Become More Valuable、Why Retention Rates Need a Clear Starting Population、Why Calibration Matters When a Model Score Is Used as a Probability、Why More Data History Is Not Always Better for Prediction、Designing Metrics for Agentic AI: Measuring Outcomes, Control, and Recovery",
+    "japanese": "顧客価値を「利用額」だけで決めない――収益性・継続性・将来性をどう見るか、calibrationを理解する――model scoreを「確率」として使う前に確認すべきこと、「減少した」「縮小した」「低下した」「悪化した」――マイナス変化をどう言い分けるか"
+  },
+  "2026-09-22": {
+    "english": "Why Buying More Categories Can Signal a Deeper Customer Relationship、Why Customer Migration Tables Need Both Rates and Absolute Numbers、Beyond Propensity Scores: Who Should Actually Receive the Campaign?、Why Missing Data Is Sometimes a Business Signal, Not Just a Data Problem、From Prediction to Decision: Building an AI System That Knows When to Escalate to Humans",
+    "japanese": "顧客の「ランク移動」をどう読むか――比率と実数を併記する意味、欠損値をすぐ補完しない――missingnessから業務processを読む、「増加した」「拡大した」「上昇した」「改善した」――資料で数字をどう言い分けるか"
+  },
+  "2026-09-21": {
+    "english": "Why Average Spending Can Rise Even When Most Customers Spend Less、Why Customer Rank Thresholds Should Be Tested for Reachability, Not Just Distribution、From A/B Test to Incrementality: What the Control Group Actually Protects You From、Why Model Monitoring Needs Separate Data, Score, and Business Layers、When Personalization Becomes Over-Optimization: Designing for Long-Term Customer Value",
+    "japanese": "「平均が上がった」をそのまま成果にしない――分布と中央値から経営数字を読む、model monitoringを一つの指標で済ませない――data・score・businessを分けて見る、「～にすぎない」「～とは限らない」「～だけではない」――断定しすぎない説明の使い分け"
+  },
+  "2026-09-20": {
+    "english": "Why More Visits Do Not Always Mean a More Loyal Customer、Why Year-over-Year Customer Growth Should Separate Retained, New, Reactivated, and Lost Customers、Why Offline Lift Can Disappear After a Model Enters Production、Why a Successful A/B Test May Still Be Too Small to Matter Financially、Designing Customer Tiers as a Dynamic System: Entry, Upgrade, Downgrade, and Benefit Economics",
+    "japanese": "会員ランクは「区切る」だけでは機能しない――昇格・降格・特典原価まで設計する、offlineでは良かったのに本番で効かない――model performance gapを切り分ける、「増える」「伸びる」「高まる」はどう使い分ける――数字の変化を自然に説明する"
+  },
+  "2026-09-19": {
+    "english": "Why Spending More Does Not Always Mean Buying More、Why Customer Migration Tables Need Both Rows and Columns、Why the Best Prediction Threshold Is a Business Decision, Not a Model Property、Why Retraining More Often Does Not Automatically Make a Model Better、From Customer Value to Next-Best Action: Separating Who Matters from What to Do",
+    "japanese": "顧客ランクの遷移表をどう読むか――「残った人」と「入ってきた人」を分けて考える、予測scoreの閾値を0.5に固定しない――business constraintからcutoffを設計する、「見直す」「改める」「修正する」はどう違う――会議で改善を伝える自然な日本語"
+  },
+  "2026-09-18": {
+    "english": "Why an Average Can Rise Even When Most Customers Spend Less、Why Customer Frequency Should Be Split into Active Days and Purchases per Day、Why a Stable Model Score Distribution Can Still Hide Model Drift、Why More Features Can Make a Model Worse in Production、From Segmentation to Intervention: Turning Customer Groups into Testable Growth Strategies",
+    "japanese": "平均値だけでは顧客変化を見誤る――中央値・分布・上位顧客の影響をどう読むか、score分布が安定していても安心できない――model driftを多面的に監視する、「対応します」「対処します」「処理します」はどう違う――問題発生時の自然な言い分け"
+  },
+  "2026-09-17": {
+    "english": "Why a Customer Can Spend More but Move to a Lower Rank、Why Growth Among Existing Customers Can Be Hidden by New Customers、Why Feature Importance Does Not Tell You What Will Happen If You Change the Feature、Why a High Conversion Rate Can Still Be a Bad Campaign Result、Building a Customer-Tier Strategy Around Upgrade Potential, Not Just Current Value",
+    "japanese": "「優良顧客ほど施策すべき」とは限らない――現在価値と伸びしろを分けて考える、SHAP値を因果効果と誤解しない――「予測に効く」と「変えれば結果が変わる」の違い、「念のため」「一応」「万が一」はどう違う――リスクを伝える日本語のニュアンス"
+  },
+  "2026-09-16": {
+    "english": "Why ‘Top 10%’ Does Not Always Mean the Same Customers、Why Revenue Growth Should Be Split into Price, Frequency, and Customer Effects、Why Calibration Can Matter More Than Ranking for Business Decisions、Why Comparing This Year’s Rank 1 with Last Year’s Rank 1 Can Mislead You、Beyond Prediction Accuracy: Designing Models Around the Decision They Need to Improve",
+    "japanese": "「前年比プラス」を分解する――価格・頻度・顧客数のどれが伸びたのか、AUCが高くても確率は正しくない――calibrationを意思決定につなげる、「認識しています」「理解しています」「承知しています」はどう違う――会議で自然に使い分ける"
+  },
+  "2026-09-15": {
+    "english": "Why ‘Same Sales’ Can Hide Very Different Customer Behavior、Why a Model Can Improve AUC but Make Targeting Worse、Why Missing Data Is Sometimes a Signal, Not Just a Problem、Why a Larger Sample Does Not Fix a Biased Experiment、From Customer Rank to Customer Trajectory: Measuring Direction, Speed, and Persistence",
+    "japanese": "「平均単価が上がった」をそのまま喜ばない――分母・顧客構成・購入頻度を確認する、欠損値は単なるノイズではない――missingnessを特徴量として扱うときの注意点、「共有します」「連携します」「展開します」はどう違う――仕事で自然な使い分け"
+  },
+  "2026-09-14": {
+    "english": "Why ‘More Customers’ Does Not Always Mean ‘More Growth’、Why a High Retention Rate Can Hide Customer Downgrades、Why Training on the Most Recent Data Is Not Always Best、Why Statistical Significance Is Not the Same as Business Value、Measuring Customer Movement Properly: Cohorts, Transition Rates, and Value Migration",
+    "japanese": "「売上は伸びているのに顧客価値が下がる」ことはある――人数・単価・頻度を分けて考える、「最新データほど正しい」とは限らない――学習期間をどう決めるか、「結構です」は便利だが誤解される――承諾・拒否・十分の意味を使い分ける"
+  },
+  "2026-09-13": {
+    "english": "Why ‘Average Customer’ May Describe Almost Nobody、Why Rank-Up Rate Needs a Proper Denominator、Why a Stable Model Score Can Hide Population Drift、Why More Campaign Responses Do Not Necessarily Mean More Incremental Customers、Designing Membership Tiers as a Dynamic System: Thresholds, Mobility, and Long-Term Value",
+    "japanese": "「会員数が増えた」を成果にしない――母数と構成変化からKPIを読み解く、平均スコアが変わらなくても安心できない――データドリフトを分解して見る、「一旦」「とりあえず」「ひとまず」は同じではない――仕事で誤解されない使い分け"
+  },
+  "2026-09-12": {
+    "english": "Why ‘Up 10%’ Does Not Always Mean ‘10 Percentage Points’、Why Customers Near a Rank Boundary Deserve Special Attention、Why More Features Can Make a Customer Model Worse、Why Random Assignment Does Not Guarantee a Balanced Sample、The Economics of Customer Rank-Up: From Revenue Gap to Expected Incremental Value",
+    "japanese": "会員ランクは「上位顧客を分類する仕組み」だけではない――育成設計として考える、特徴量を増やす前に考えたいこと――精度・リーケージ・運用負荷のバランス、「念のため確認します」は失礼ではない――確認を柔らかくする日本語"
+  },
+  "2026-09-11": {
+    "english": "Why ‘About the Same’ Can Hide an Important Change、Why a Customer Can Move Down a Rank Without Spending Less、Why Feature Importance Is Not a Customer Persona、Why a Successful A/B Test May Fail When Rolled Out to Everyone、From Prediction to Intervention: Why the Highest-Score Customers May Not Be the Best Targets",
+    "japanese": "「売上が伸びた」を分解する――客数・頻度・単価のどこが動いたのか、SHAP値をそのままペルソナにしない――モデル解釈と顧客理解の違い、「認識です」は便利だが使いすぎない――自然な確認表現の使い分け"
+  },
+  "2026-09-10": {
+    "english": "Why ‘Soon’ Is Not a Deadline、Why a Stable Average Can Hide Customer Migration、Why Calibration Matters When Scores Drive Business Decisions、Why Data Freshness Needs Its Own Service-Level Objective、Why Customer Rank Design Should Optimize Movement, Not Just Classification",
+    "japanese": "平均が横ばいでも、顧客が動いていないとは限らない、AUCだけでは分からない――確率を使うならcalibrationも見る、「認識です」は便利だが、何を確認したいのかを一段具体化する"
+  },
+  "2026-09-09": {
+    "english": "Why ‘Let Me Know if Anything Changes’ Needs a Trigger、Why Training-Serving Skew Can Break a Good Model、Why Average Treatment Effects Can Hide the Customers Who Benefit Most、Why Percentages Need Their Denominators、Why One Metric Is Rarely Enough for a Complex Decision",
+    "japanese": "前年差だけでは足りない――変化の寄与を分解して説明する、training-serving skewを防ぐ――学習時と本番時で特徴量を一致させる、「一応」は便利だが、確認範囲をぼかさない"
+  },
+  "2026-09-08": {
+    "english": "Why ‘I’ll Check’ Needs a Follow-Up Time、Why Revenue per Customer Can Rise After Losing Valuable Customers、Why a Good Propensity-Score Model Is Not Necessarily a Good Causal Model、Why Retries Can Turn a Small Failure into Duplicate Data、Why the Best Rank Threshold Is Not Necessarily a Quartile",
+    "japanese": "客単価が上がっていても、「顧客価値が高まった」とは限らない、傾向スコアモデルはAUCが高いほど良い、とは限らない、「一旦」はどこまでやるのか――仕事で曖昧になりやすい区切り方"
+  },
+  "2026-09-07": {
+    "english": "Why ‘Almost Done’ Is Not a Useful Status Update、Why Average Purchase Frequency Can Rise Even When Customers Are Buying Less Often、Why Weight Stabilization Does Not Fix a Lack of Positivity、Why a Successful Pipeline Run Can Still Produce Stale Data、Why the Optimal Targeting Threshold Changes When Capacity Changes",
+    "japanese": "平均利用回数が増えていても、顧客の来店頻度が高まったとは限らない、stabilized weightを使ってもpositivityの問題は消えない、「微妙です」は何が微妙なのか――便利な一語を仕事で具体化する"
+  },
+  "2026-09-06": {
+    "english": "Why a Deadline Should Include a Time, Not Just a Day、Why a High Conversion Rate Can Hide a Shrinking Opportunity、Why Trimming Extreme Propensity Scores Changes the Question You Are Answering、Why Backfills Can Break an Otherwise Reliable Data Pipeline、Why the Best Decision Rule Is Often a Threshold, Not a Ranking",
+    "japanese": "CVRが上がっていても、ビジネス機会そのものが縮小していることがある、傾向スコアをtrimすると、「誰への効果」を推定しているかが変わる、「大丈夫です」は、承諾・不要・問題なしのどれなのか"
+  },
+  "2026-09-05": {
+    "english": "Why Writing Down an Assumption Can Prevent Rework、Why Customer Growth Can Hide Weak Retention、Why Overlap Matters Before You Trust a Propensity-Score Estimate、Why Data Contracts Can Stop Silent Pipeline Failures、Why More Information Can Sometimes Make a Decision Worse",
+    "japanese": "顧客数が増えていても、リテンションが改善したとは限らない、SMDが小さくても安心できない――overlapを別に確認する理由、「念のため確認です」は便利だが、使いすぎると意図がぼやける"
+  },
+  "2026-09-04": {
+    "english": "Why a Small Example Can Make an Explanation Much Clearer、Why Revenue per Customer Can Rise After Low-Spending Customers Leave、Why Standardized Mean Difference Is Better Than a P-Value for Checking Balance、Why Data Pipelines Need Idempotent Writes、Why a Good Metric Can Become a Bad Target",
+    "japanese": "客単価が上がったからといって、既存顧客の支出が増えたとは限らない、バランス確認で「有意差なし」だけを見てはいけない理由、「認識合わせ」は便利だが、何を合わせるのかまで言えると強い"
+  },
+  "2026-09-03": {
+    "english": "Why a Clear Owner Makes a Task More Likely to Happen、Why Average Purchase Frequency Can Rise Even When Nobody Shops More Often、Why Effective Sample Size Matters After Weighting、Why Feature Stores Need Point-in-Time Correctness、Why a Reversible Decision Should Be Made Differently From an Irreversible One",
+    "japanese": "平均利用回数が上がっても、顧客一人ひとりの利用が増えたとは限らない、重み付け後の10万人は、本当に「10万人分」の情報を持っているのか、「腹落ちする」は便利だが、「理解する」とは少し違う"
+  },
+  "2026-09-02": {
+    "english": "Why Writing the Decision Down Prevents the Same Discussion Tomorrow、Why Customer Retention and Purchase Frequency Measure Different Things、Why Weighting Can Reduce Bias but Increase Variance、Why Event-Driven Systems Need Dead-Letter Queues、Why More Choices Can Sometimes Make a Decision Worse",
+    "japanese": "「継続率が高い」と「よく利用している」は同じではない、重み付けでバイアスを減らしても、推定が安定するとは限らない、「解像度が高い」は便利だが、仕事では何が具体的になったのかを言いたい"
+  },
+  "2026-09-01": {
+    "english": "Why Naming a File Clearly Saves Time Later、Why a Higher Conversion Rate Can Still Produce Fewer Customers、Why Propensity Scores Balance Observed Variables, Not Hidden Differences、Why Data Contracts Help Stop Silent Pipeline Breakage、Why Sunk Costs Should Not Decide What You Do Next",
+    "japanese": "CVRが上がっても契約者数が減ることがある、傾向スコアで「観測されていない差」まで消えるわけではない、「逆に」は本当に反対の話をするときだけ使う言葉ではない"
+  },
+  "2026-08-31": {
+    "english": "Why a Two-Minute Check Can Prevent a Long Rework、Why Customer Frequency and Spending per Visit Tell Different Stories、Why Difference-in-Differences Needs Parallel Trends, Not Just a Control Group、Why Retry Logic Needs Exponential Backoff and Jitter、Why Incentives Can Improve a Metric While Damaging the Goal Behind It",
+    "japanese": "客単価が上がっただけでは「顧客が強くなった」とは言えない、対照群があれば十分ではない――差の差法と「平行トレンド」、「普通に」は意味が広がりすぎて、世代や文脈で受け取り方が変わる"
+  },
+  "2026-08-30": {
+    "english": "Why Saving a Small Example Makes Future Work Faster、Why a High Average Can Hide a Weak Median Customer、Why Regression Discontinuity Can Turn a Business Threshold Into a Natural Experiment、Why Feature Stores Need Point-in-Time Correct Joins、Why Good Decisions Can Produce Bad Outcomes—and Bad Decisions Can Get Lucky",
+    "japanese": "平均利用額が伸びても「典型的な顧客」が伸びたとは限らない、予測時点では存在しなかったデータを使う「未来情報リーク」、「微妙」は便利すぎて、何が問題なのか伝わらないことがある"
+  },
+  "2026-08-29": {
+    "english": "Why Writing Down the Next Step Makes Work Easier to Restart、Why Revenue Growth Can Hide Customer Concentration Risk、Why Simpson’s Paradox Can Reverse the Story in Aggregated Data、Why Data Pipelines Need Idempotent Processing、Why the Value of Information Depends on Whether It Can Change a Decision",
+    "japanese": "売上が伸びていても「顧客集中リスク」は高まることがある、集計すると結論が逆転する「シンプソンのパラドックス」、「一応」は便利だが、仕事では自信がないようにも聞こえる"
+  },
+  "2026-08-28": {
+    "english": "Why a Clear File Name Saves Time Later、Why Gross Margin Can Fall Even When Prices Rise、Why Survivorship Bias Makes Successful Cases Look More Typical Than They Are、Why Model Monitoring Needs More Than Accuracy、Why Optionality Has Value Under Uncertainty",
+    "japanese": "値上げしても粗利率が改善するとは限らない、本番モデルの監視は「精度を見る」だけでは足りない、「わざわざ」は感謝にも皮肉にも聞こえる"
+  },
+  "2026-08-27": {
+    "english": "Why a Two-Minute Review Helps Before You Send、Why Cash Flow Can Weaken While Profit Grows、Why Regression to the Mean Can Make an Intervention Look Successful、Why Feature Stores Need Point-in-Time Correctness、Why Incentives Change the Meaning of a Metric",
+    "japanese": "運転資本が増えると、黒字でも資金繰りが苦しくなる、モデルの再学習は「毎月やる」より条件を決める方が難しい、「せっかく」は好意にもプレッシャーにもなる"
+  },
+  "2026-08-26": {
+    "english": "Why Writing Down the Next Step Saves Time、Why Revenue Growth Can Hide Customer Concentration Risk、Why Correlation Can Change After You Split the Data、Why Data Pipelines Need Idempotent Operations、Why Good Decisions Depend on the Value of Information",
+    "japanese": "売上総利益率が改善しても事業が強くなったとは限らない、特徴量リークは高精度なモデルほど見逃しやすい、「一応」は便利だからこそ誤解を生みやすい"
+  },
+  "2026-08-25": {
+    "english": "Choose One Priority Before Opening Your Inbox、Why Cohort Analysis Reveals What Averages Hide、Why Waiting Time Explodes Near Full Capacity、Why Blameless Postmortems Produce Better Learning、Why Causal Inference Starts With the Counterfactual",
+    "japanese": "自社株買いは株主還元だけでは評価できない、RAGの品質はモデル性能だけでは決まらない、「すみません」は謝罪だけではない"
+  },
+  "2026-08-24": {
+    "english": "Why a Meeting Note Needs an Owner、Why Capacity Planning Should Include Review Work、Why Data Lineage Matters When Metrics Change、Why Faster Customer Service Can Increase Repeat Contacts、The Economics of Optionality: Why Flexible Systems Can Be Worth More Than Efficient Ones",
+    "japanese": "値上げより「価格体系」を変える方が効く場合がある、RAG評価では「正解率」より根拠到達率を分けて見る、相手の説明を一文で要約して返すと会話が進みやすい"
+  },
+  "2026-08-23": {
+    "english": "Why “Done” Should Have a Clear Meaning、Why Revenue Growth Can Produce Less Cash、Why a Model Threshold Is a Business Decision, Not Just a Statistical One、Why Production AI Needs Monitoring After Deployment、Why Slack Capacity Is Not Waste",
+    "japanese": "利益が増えても「稼ぐ力」が強くなったとは限らない、AIモデルは精度が高いだけでは運用できない、相手の話に詳しくなくても「具体化」で雑談は続けられる"
+  },
+  "2026-08-22": {
+    "english": "Why a Handover Should Name the Next Action、Why Lower Cost per Transaction Can Hide Higher Total Cost、Why Forecast Error Should Be Split Into Bias and Variation、Why AI Systems Need a Fallback When a Tool Is Unavailable、The Economics of Queueing: Why Utilization Near 100% Creates Delays",
+    "japanese": "借入金が増えても財務悪化とは限らない、Feature importanceをそのまま施策理由にしてはいけない、雑談では沈黙をすぐ埋めなくてもいい"
+  },
+  "2026-08-21": {
+    "english": "Why a Short Status Update Should Include a Blocker、Why a Growing Backlog Can Be Bad News、Why Correlation Drift Matters Even When Accuracy Looks Stable、Why AI Agents Need Idempotent Actions、Why Interfaces Can Matter More Than Components",
+    "japanese": "在庫が減っても経営効率が上がったとは限らない、モデル監視で平均値だけを見ると異常を見逃す、「詳しくないので」で会話を終わらせない聞き方"
+  },
+  "2026-08-20": {
+    "english": "Why a Checklist Helps When Work Is Repeated、Why a Full Pipeline Can Still Produce Weak Sales、Why an A/B Test Needs a Stable Population、Why AI Systems Need Versioned Prompts and Tools、Why Waiting Can Have Economic Value",
+    "japanese": "人件費が増えても生産性が悪化したとは限らない、機械学習配信でA/Bテストとholdoutを分けて考える理由、名前を忘れたときに会話を不自然にしない聞き直し方"
+  },
+  "2026-08-19": {
+    "english": "When a Task Is Too Big, Make the First Step Smaller、Why Average Customer Value Can Mislead a Business、Why a Model's Best Threshold Is Not a Business Decision、Why AI Agents Need a Budget, Not Just Permissions、Why a Business Case Should Include the Value of Learning",
+    "japanese": "値下げで販売数量が増えても利益が増えるとは限らない、AI評価では「正解率」より失敗の構造を分類する、雑談で意見が違ったときに「勝ち負け」にしない返し方"
+  },
+  "2026-08-18": {
+    "english": "Why Teams Use a Parking Lot in Meetings、Why Revenue Growth Can Hide a Customer Retention Problem、Why a Control Group Can Be More Valuable Than a Bigger Campaign、Why AI Systems Need an Abstain Option、When Better Forecasts Do Not Produce Better Decisions",
+    "japanese": "「売上高営業利益率」が上がっても経営が強くなったとは限らない、ベクトル検索の評価でRecall@Kだけを見てはいけない理由、雑談で相手の話を奪わない「自分の話は半歩だけ」の感覚"
+  },
+  "2026-08-17": {
+    "english": "Why a Small Buffer Can Protect a Project、Why a Good KPI Can Still Create Bad Behavior、The Hidden Cost of Keeping Too Many Options Open、Why AI Systems Need an Abstain Option、When Better Forecasts Do Not Produce Better Decisions",
+    "japanese": "値上げで利益が増えても「価格決定力」が強いとは限らない、RAGの精度改善を「検索精度」だけで考えない、雑談で「質問が思いつかない」ときは感想を返す"
+  },
+  "2026-08-16": {
+    "english": "Why Writing Down a Decision Saves Time Later、A Cheap Product Can Be Expensive to Switch Away From、Why Productivity Is Harder to Measure in a Digital Business、An AI Agent Should Have Its Own Identity、Why Data Portability Can Change the Economics of a Digital Platform",
+    "japanese": "設備投資が増えても「強気」とは限らない、AIエージェントの権限設計は「できること」より「してよいこと」から考える、「知っています」で会話を終わらせない相づち"
+  },
+  "2026-08-15": {
+    "english": "Why a Meeting Needs One Clear Owner、Revenue Growth Can Hide Customer Concentration Risk、Why a Good Forecast Should Include a Range, Not Just One Number、AI Agents Need Permission Boundaries, Not Just Better Prompts、When Efficiency Creates More Demand: The Rebound Effect in AI Computing",
+    "japanese": "「売上成長」と「利益成長」がずれる企業をどう読むか、AIエージェントの評価を「正答率」だけで終わらせない、雑談で話題を広げる「一段ずらす」技術"
+  },
+  "2026-08-14": {
+    "english": "A Small Buffer Can Protect a Deadline、Profit Can Rise While Cash Flow Gets Worse、A Leading Indicator Is Useful Only If It Changes a Decision、AI Incident Response Needs a Human Escalation Path、The Grid Bottleneck Behind the AI Data-Centre Boom",
+    "japanese": "為替レートより「価格改定までの時間差」を見る、RAGの精度を上げる前に「検索失敗の種類」を分ける、意見が違うときに「否定」に聞こえない返し方"
+  },
+  "2026-08-13": {
+    "english": "Why a Faster Payment System Can Help Small Businesses、AI Skills Are Becoming a Management Problem, Not Just a Training Problem、Why an AI Benchmark Score Is Not the Same as Evidence、When Cheap Information Makes Attention More Expensive、The Verification Economy: Why AI May Increase the Value of Proof",
+    "japanese": "「値上げできる企業」と「値上げできない企業」の差はどこから生まれるのか、AI評価で「平均スコア」だけを見ると判断を誤る理由、会議で「分かりません」と言わずに確認する日本語"
+  },
+  "2026-08-12": {
+    "english": "Why Writing Down a Decision Helps、A Good Dashboard Should Tell You What Changed Before Telling You Why、The Most Valuable AI Use Case May Be the Boring One、Why Small Experiments Need a Stop Rule、The Productivity Paradox of Generative AI: Faster Tasks Do Not Automatically Create Faster Organizations",
+    "japanese": "実質賃金が上がっても「生活が楽になった」と感じないのはなぜか、分析モデルの精度が高くても「運用条件」が変われば価値は落ちる、「知っている話題」を増やすより、知らない話を広げる相づちを覚える"
+  },
+  "2026-08-11": {
+    "english": "Why a Small Sample Can Give a Big Surprise、Selection Bias: When Your Data Is Not the Population、Why Correlation Can Disappear After Segmentation、Data Leakage: When a Model Learns from the Future、From Prediction to Action: Why Business Value Needs More Than Accuracy",
+    "japanese": "「売上が増えた」を分解する――客数・客単価・頻度から考える、「学習データと本番データは同じ」と思わない――data driftの基本、「結構です」はOKなのかNGなのか――文脈で変わる丁寧表現"
+  },
+  "2026-08-10": {
+    "english": "Ask One More Question Before You Start、AI Skills Are Becoming a Workflow Problem, Not a Training Problem、Why AI Financial Advice Needs Friction、A KPI Can Improve Behavior and Still Damage the Business、AI Competition Is About Ecosystems, Not Just Model Rankings",
+    "japanese": "「金利が上がるか」より「借換えがいつ来るか」を管理する、生成AIの社内検索では「回答精度」より先に権限漏れを疑う、雑談では「情報量」より「相手が返しやすい形」が大切"
+  },
+  "2026-08-09": {
+    "english": "Why Backup Plans Make Teams Faster、Why Japan’s Wage Growth Matters More Than a Single Pay Raise、AI Agents Need Permission Boundaries, Not Just Better Prompts、Why Better Data Quality Can Beat a Bigger Model、The Economics of Resilience: Why Efficient Systems Still Need Slack",
+    "japanese": "値上げ後の「数量減」をどう読むか、AIエージェントの権限設計はプロンプトより先に決める、雑談で「正解」を返そうとしない方が会話が続く"
+  },
+  "2026-08-08": {
+    "english": "A Simple Rule for Better AI Use at Work、Why AI Labour Policy Is Moving Beyond the Question of Job Loss、The Electricity Problem Behind the AI Boom、Why Model Governance Should Start Before the Model Is Chosen、The Forecasting Error That Comes From Changing the Definition",
+    "japanese": "金融政策を読むときは「水準」より「経路」を見る、AI評価で「正解率」と「説明可能性」を同じ表に置かない、相手に質問しすぎない人ほど雑談が続く理由"
+  },
+  "2026-08-07": {
+    "english": "Clear Instructions Save More Time Than Fast Answers、When Customer Growth Hides a Retention Problem、Why Good Forecasts Need More Than One Scenario、Why Chip Strategy Is Also a Supply-Chain Strategy、The Hidden Trade-Off Between Automation and Organizational Learning",
+    "japanese": "金利上昇局面で企業が見るべき三つの時間軸、生成AI導入では利用率より再作業率を測る、雑談で相手の反応が短いときの自然な引き方"
+  },
+  "2026-08-06": {
+    "english": "A Small Checklist Can Protect an AI Project、Why Data-Center Growth Is Becoming a Management Question、The Metric Is Not the Meaning、Why AI Pilots Stall After a Good Demo、Productivity Gains Depend on the Work Around the Tool",
+    "japanese": "意思決定の質を高める「撤退条件」の設計、AI評価では平均精度より失敗の分布を見る、雑談で信頼をつくるのは知識量ではなく接続力"
+  },
+  "2026-08-05": {
+    "english": "A Small AI Tool Can Change a Team、When More Data Is Not Better Data、The Hidden Cost of Data Centers、Why Good AI Projects Still Get Delayed、Productivity Beyond the Pilot: Why Organizational Complementarity Matters",
+    "japanese": "投資判断では「始める理由」より「やめる条件」が重要になる、AI運用では責任分界を「例外処理」から設計する、雑談力は知識量より「解像度の合わせ方」で決まる"
+  },
+  "2026-08-04": {
+    "english": "The United States funds new semiconductor research、China defends an industry-first economic model、NIH wants community-engaged AI to reduce health disparities、Public biosignal data may be essential for safer medical LLMs、AI demand may create a new kind of inflation shock for Japan",
+    "japanese": "AI需要は日本の物価をどう変えるのか、医療LLMに公開生体信号データが必要な理由、「便利なAI」だけでは健康格差は縮まらない"
+  },
+  "2026-08-03": {
+    "english": "Japan’s earthquake tests factories and supply chains、MediaTek raises money for a bigger AI-chip push、Amazon’s cloud growth changes the debate over AI spending、FDA seeks better evidence for digital health tools in drug trials、AI earnings revive stocks, but bond markets tell a different story",
+    "japanese": "日銀据え置き後に読むべき「反応関数」、GENIACが目指す企業データの「使える化」、災害報道を雑談と仕事の会話につなげる"
+  },
+  "2026-08-02": {
+    "english": "South Korea’s exports jump on AI demand、Japan earthquake tests auto and chip supply-chain resilience、Tech earnings revive confidence in AI spending—but bond yields rise、Meaningful oversight of medical AI requires more than a human in the loop、FDA’s TEMPO pilot links digital health access to real-world evidence",
+    "japanese": "据え置きの中にあるタカ派シグナル、食料品消費税1％案をどう評価するか、2026年7月の日本：制度、インフラ、災害"
+  },
+  "2026-08-01": {
+    "english": "Japan keeps interest rates at 1%、MediaTek plans $5 billion financing for AI data-center chips、The U.S. Treasury signals possible support for the yen、AI spending passes a trillion dollars、Natural-language models can track adolescents’ negative emotions—but cannot diagnose them",
+    "japanese": "植田総裁会見：インフレ上振れと利上げペース、三菱電機の米国冷却工場とAI周辺需要、ふるさと納税：理念と返礼品は寄附先をどう動かすか"
+  },
+  "2026-07-31": {
+    "english": "Japan lowers its growth forecast as energy costs rise、Japan steps into the currency market to support the yen、Europe plans seven AI gigafactories in a race for computing power、Meta’s AI spending creates a difficult compute allocation problem、A midlife shift in brain immune cells may offer clues about cognitive aging",
+    "japanese": "骨太ショックと市場の信認、AI投資100兆円時代：ゴールドラッシュかダークファイバーの再来か、発酵を食品から産業プラットフォームとして捉える"
+  },
+  "preview-2026-08-23-ja-v2": {
+    "english": "Why “Done” Should Have a Clear Meaning、Why Revenue Growth Can Produce Less Cash、Why a Model Threshold Is a Business Decision, Not Just a Statistical One、Why Production AI Needs Monitoring After Deployment、Why Slack Capacity Is Not Waste",
+    "japanese": "会議では「決める」前に論点をそろえる、生成AIの評価は平均点だけでは決められない、「大丈夫です」は肯定にも断りにもなる"
+  }
+}
