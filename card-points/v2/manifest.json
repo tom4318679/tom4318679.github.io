@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-16",
+  "latest": "2026-12-18",
   "issues": [
+    {
+      "id": "2026-12-18",
+      "descriptor": "data/2026-12-18.json",
+      "headline": "JAL 燃油附加費調整、日本往返夏威夷票價"
+    },
     {
       "id": "2026-12-16",
       "headline": "Bic Camera 購物與轉點加碼、JAL Mall 聖誕活動",
