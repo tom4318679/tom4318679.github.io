@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-18｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋飯店入住、信用卡網路商業模式、熱泵效率、資料分析選擇偏誤與顧客鎖定經濟學；日文涵蓋稅效果會計、時序驗證資料洩漏與日本百貨店文化。八篇正式版均附語言學習模組。",
+  "parts": [
+    "2026-12-18-en-1.json",
+    "2026-12-18-en-2.json",
+    "2026-12-18-en-3.json",
+    "2026-12-18-en-4.json",
+    "2026-12-18-en-5.json",
+    "2026-12-18-ja-1.json",
+    "2026-12-18-ja-2.json",
+    "2026-12-18-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 304,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 627,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 599,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 612,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 984,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1110,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1158,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1146,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
