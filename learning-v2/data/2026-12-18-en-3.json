@@ -1,0 +1,157 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-18-3",
+    "date": "2026-12-18",
+    "title": "Why Heat Pumps Are So Efficient",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "deepDive": false,
+    "paragraphs": [
+      {
+        "en": "On a cold winter morning, turning on an electric heater seems like the most direct way to warm a room. Electricity passes through a heating element, which becomes hot and transfers energy to the surrounding air. A heat pump takes a different approach. Instead of producing all of the heat inside the room, it collects heat from somewhere else and moves it indoors. This distinction explains why a well designed heat pump can supply considerably more heat than an ordinary electric heater using the same amount of electricity.",
+        "zh": "寒冷冬晨，打開電暖器似乎是最直接的暖房方式。電流流經發熱元件，使其升溫並將能量傳給周圍空氣。熱泵採取不同方法：它不是在房內產生全部熱量，而是從其他地方收集熱量並移入室內。這項差異解釋了為什麼設計良好的熱泵能以同樣電量供應比普通電暖器多得多的熱量。",
+        "ja": "寒い冬の朝、電気ヒーターをつけることは部屋を暖める最も直接的な方法に思えます。電気が発熱体を通り、熱くなった発熱体が周囲の空気にエネルギーを伝えます。ヒートポンプは異なる方法を取ります。室内ですべての熱を作り出す代わりに、別の場所から熱を集めて室内に移します。この違いにより、適切に設計されたヒートポンプは普通の電気ヒーターと同じ電力量でかなり多くの熱を供給できます。"
+      },
+      {
+        "en": "Even outdoor air on a cold day contains thermal energy. A heat pump uses a special fluid called a refrigerant to absorb some of that energy. The fluid circulates through a closed system and changes between liquid and gas as its pressure and temperature change. When it passes through the outdoor heat exchanger in heating mode, it can absorb heat from air that feels cold to humans. The important point is that the refrigerant at that stage is colder than the air around it, allowing energy to flow into the fluid.",
+        "zh": "即使寒冷日子的室外空氣也含有熱能。熱泵使用稱為冷媒的特殊流體吸收部分熱能。流體在封閉系統中循環，隨壓力和溫度變化在液體與氣體間轉換。在暖房模式流經室外熱交換器時，它能從人體感覺寒冷的空氣吸熱。重點在於此階段冷媒比周圍空氣更冷，因此能量得以流入流體。",
+        "ja": "寒い日の屋外の空気にも熱エネルギーが含まれます。ヒートポンプは冷媒という特殊な流体でその一部を吸収します。冷媒は閉じた系内を循環し、圧力と温度の変化に伴い液体と気体の間で状態を変えます。暖房時に屋外の熱交換器を通ると、人には冷たく感じられる空気から熱を吸収できます。その段階では冷媒が周囲の空気より低温であるため、エネルギーが冷媒へ流れることが重要です。"
+      },
+      {
+        "en": "A compressor then increases the pressure of the refrigerant vapor. This process requires electricity and raises the temperature of the vapor, making it hot enough to release heat into the building. Inside the heat exchanger, the refrigerant transfers energy to indoor air or to water used for heating. It then passes through a device that reduces its pressure, allowing the cycle to begin again. The system works repeatedly, transporting energy rather than depending only on direct conversion of electricity into heat.",
+        "zh": "接著壓縮機提高冷媒蒸氣的壓力。此過程需要電力並提高蒸氣溫度，使它熱到足以將熱量釋入建築物內。在熱交換器中，冷媒將能量傳給室內空氣或暖房用水。之後流經降低壓力的裝置，使循環重新開始。系統反覆運轉以搬運能量，而非只依靠電能直接轉換為熱能。",
+        "ja": "次に圧縮機が冷媒蒸気の圧力を高めます。この過程は電気を必要とし、蒸気の温度を上げ、建物内へ熱を放出できる状態にします。熱交換器内で冷媒は室内空気や暖房用の水にエネルギーを渡します。その後圧力を下げる装置を通り、サイクルが再び始まります。電気を直接熱に変えるだけでなく、エネルギーを運ぶ動作を繰り返します。"
+      },
+      {
+        "en": "Engineers describe this performance with a measure known as the coefficient of performance, or COP. Suppose a unit consumes one kilowatt hour of electricity while delivering three kilowatt hours of useful heat. Its heating COP for that period is three. The additional heat comes from the environment; it is not created from nothing. This example therefore does not violate the law of conservation of energy. It is also important to remember that COP describes performance under particular conditions, not a fixed promise for every hour of operation.",
+        "zh": "工程師用稱為性能係數（COP）的指標描述此效率。假設一台設備耗用一度電，同時供應三度電等量的有效熱量，該時段的暖房 COP 為三。額外熱量來自環境，而非憑空產生，因此此例不違反能量守恆定律。也要記住 COP 描述特定條件下的表現，而非每小時運轉都固定達到的承諾。",
+        "ja": "技術者は成績係数、すなわちCOPという指標で性能を表します。ある機器が一キロワット時の電気を消費し、三キロワット時の有効な熱を供給したとします。その期間の暖房COPは三です。追加の熱は環境から得られ、無から生じるものではありません。そのためこの例はエネルギー保存則に反しません。またCOPは特定の条件での性能を表し、すべての運転時間で一定の値を保証するものではないことも重要です。"
+      },
+      {
+        "en": "Performance changes with the weather and the requirements of the building. Moving heat across a large temperature difference usually requires more effort from the compressor than moving it across a small difference. In freezing conditions, moisture may form ice on an outdoor unit, and the system may need to spend energy removing it. Buildings with suitable insulation and heating equipment that operates at lower water temperatures may allow a heat pump to work more efficiently. Correct sizing and installation are therefore just as important as attractive figures printed in a product brochure.",
+        "zh": "性能會隨天氣及建築需求而變化。跨越較大溫差搬運熱量，通常需要壓縮機付出比小溫差更多的功。在低溫結冰條件下，水分可能在室外機形成冰，系統需要耗能除霜。隔熱適當且暖房設備能以較低水溫運作的建築，可能讓熱泵更有效率。因此，正確選型和安裝與產品型錄上亮眼的數字同樣重要。",
+        "ja": "性能は天候と建物の要求に応じて変化します。大きな温度差を越えて熱を運ぶには、小さな温度差の場合より一般に圧縮機の仕事が多く必要です。凍結する条件では室外機に水分が付着して氷となり、除去にエネルギーが必要になる場合があります。適切に断熱され、低い水温で運転できる暖房設備を備えた建物ではヒートポンプがより効率的に働く可能性があります。したがって適切な容量選定と施工はカタログの魅力的な数値と同じくらい重要です。"
+      },
+      {
+        "en": "Energy efficiency and financial savings are related but not identical. A household comparing a heat pump with a gas boiler must consider the prices of electricity and gas, the efficiency of the existing equipment, installation expenses and expected years of use. Environmental benefits likewise depend partly on the electricity supply and on the management of refrigerants. A device with excellent laboratory performance can still disappoint if it is poorly installed or operated in unsuitable conditions. Seasonal measurements provide a broader picture than a single test on a mild afternoon.",
+        "zh": "能源效率與金錢節省有關但並不相同。比較熱泵與瓦斯鍋爐的家庭須考慮電價與瓦斯價格、現有設備效率、安裝費用及預期使用年數。環境效益同樣部分取決於電力來源與冷媒管理。實驗室表現優異的裝置若安裝不良或在不適合的條件運轉，仍可能令人失望。季節性量測比溫和午後的單次測試提供更全面的圖像。",
+        "ja": "エネルギー効率と金銭的な節約は関係しますが、同じではありません。ヒートポンプをガスボイラーと比較する家庭は電気とガスの価格、既存機器の効率、施工費、想定使用年数を考慮する必要があります。環境面の利点も電力供給や冷媒の管理にある程度左右されます。実験室で優れた性能を示す機器でも、不適切に施工されたり適さない条件で運転されたりすれば期待外れになる可能性があります。季節を通じた測定は穏やかな午後の一回の測定より幅広い実態を示します。"
+      },
+      {
+        "en": "The broader lesson is that useful engineering often depends on choosing the right process rather than simply increasing the amount of energy supplied. Heat pumps make use of energy already present in the surroundings, and electricity enables that energy to move in the desired direction. Understanding this principle helps consumers ask better questions about heating equipment and helps explain why heat pumps are increasingly discussed as part of building energy strategies.",
+        "zh": "更廣泛的教訓是，有效工程往往依賴選擇正確流程，而非單純增加供給能量。熱泵利用環境中既存的能量，而電力使能量朝所需方向移動。理解此原理有助消費者對暖房設備提出更好的問題，也解釋熱泵為何日益成為建築能源策略的討論重點。",
+        "ja": "より広い教訓は、有用な工学技術は単に供給エネルギーを増やすのではなく、適切な過程を選ぶことに依存する場合が多いということです。ヒートポンプは周囲にすでに存在するエネルギーを利用し、電気によってそのエネルギーを望む方向へ移します。この原理を理解すると消費者は暖房機器についてより良い質問ができ、建物のエネルギー戦略でヒートポンプが注目される理由も理解できます。"
+      }
+    ],
+    "wordCount": 599,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解熱泵、能源效率及實際購置評估的基本概念。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "thermal",
+        "pos": "adjective",
+        "ipa": "/ˈθɝməl/",
+        "zh": "熱的",
+        "ja": "熱の",
+        "usage": "thermal energy"
+      },
+      {
+        "term": "refrigerant",
+        "pos": "noun",
+        "ipa": "/rɪˈfrɪdʒərənt/",
+        "zh": "冷媒",
+        "ja": "冷媒",
+        "usage": "a refrigerant"
+      },
+      {
+        "term": "circulate",
+        "pos": "verb",
+        "ipa": "/ˈsɝkjəˌleɪt/",
+        "zh": "循環",
+        "ja": "循環する",
+        "usage": "circulates through"
+      },
+      {
+        "term": "compressor",
+        "pos": "noun",
+        "ipa": "/kəmˈprɛsɚ/",
+        "zh": "壓縮機",
+        "ja": "圧縮機",
+        "usage": "a compressor"
+      },
+      {
+        "term": "coefficient",
+        "pos": "noun",
+        "ipa": "/ˌkoʊəˈfɪʃənt/",
+        "zh": "係數",
+        "ja": "係数",
+        "usage": "coefficient of performance"
+      },
+      {
+        "term": "conservation",
+        "pos": "noun",
+        "ipa": "/ˌkɑnsɚˈveɪʃən/",
+        "zh": "守恆",
+        "ja": "保存",
+        "usage": "conservation of energy"
+      },
+      {
+        "term": "insulation",
+        "pos": "noun",
+        "ipa": "/ˌɪnsəˈleɪʃən/",
+        "zh": "隔熱",
+        "ja": "断熱",
+        "usage": "suitable insulation"
+      },
+      {
+        "term": "seasonal",
+        "pos": "adjective",
+        "ipa": "/ˈsizənəl/",
+        "zh": "季節性的",
+        "ja": "季節を通じた",
+        "usage": "seasonal measurements"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "rather than depending on",
+        "explanation": "而不是依賴……"
+      },
+      {
+        "term": "under particular conditions",
+        "explanation": "在特定條件下"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "making it hot enough to",
+        "body": "分詞片語表前述動作的結果。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the seasonal performance?",
+        "explanation": "整個季節的效能如何？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where does the additional heat come from?",
+        "answer": "From the environment."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEA — How a heat pump works",
+        "url": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+        "note": "熱泵運轉及 COP 原理。"
+      }
+    ],
+    "quality": "原創學習文章；正文與逐段雙語翻譯已核對。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
