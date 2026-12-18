@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-18",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-18-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-18"
+    },
+    "offers": {
+      "path": "data/2026-12-14-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-16-signup.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-14-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-18-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-18-airlines.json",
+      "status": "verified",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2026-12-16-status-match.r2.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "核對 JAL 燃油、夏威夷、Amex 轉點條款。航空依 JAL、ANA 分區。飯店與航空已截止項目清理。其餘沿用，未全面重查卡片、卡組織、會籍、支付、PP 或入會歷史。",
+    "sourceFailures": [
+      "ANA 新期燃油頁未能開啟正文；Marriott 部分夏威夷促銷頁未呈現完整條款；兩項 Amex 舊優惠待複核。"
+    ]
+  }
+}
