@@ -1,0 +1,241 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-18-5",
+    "date": "2026-12-18",
+    "title": "The Economics of Switching Costs and Customer Lock-In",
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "A competitive market is often imagined as a place where buyers continuously compare prices and move effortlessly toward whichever supplier offers the best deal. Yet this picture overlooks an important distinction between choosing a product for the first time and replacing a product that is already embedded in daily life. A customer considering a new bank account may need only a few minutes to examine its advertised benefits, but actually transferring salary deposits, standing instructions, saved payment details and household records may be remarkably burdensome. Even if the alternative is objectively attractive, the customer may rationally decide that the transition is not worth the trouble.",
+        "zh": "競爭市場往往被想像為買方不斷比較價格，並毫不費力轉向提供最佳交易的供應商的地方。但這個圖像忽略了首次選擇產品與更換已深植日常生活的產品之間的重要差別。考慮新銀行帳戶的顧客可能只需幾分鐘研究廣告所列利益，但實際轉移薪資入帳、常設付款指示、已儲存的付款資料及家庭紀錄可能極為繁重。即使替代方案客觀上很有吸引力，顧客仍可能理性地決定轉換不值得這些麻煩。",
+        "ja": "競争市場は買い手が常に価格を比較し、最も有利な条件を提示する供給者へ容易に移る場だと考えられがちです。しかしこの見方は、初めて商品を選ぶことと、すでに日常生活に組み込まれている商品を置き換えることの重要な違いを見落としています。新しい銀行口座を検討する顧客は宣伝された特典を数分で確認できても、給与振込、定期的な支払い指示、保存された決済情報、家計記録を実際に移す作業は著しく負担になるかもしれません。代替案が客観的に魅力的でも、顧客は移行の手間に見合わないと合理的に判断する場合があります。"
+      },
+      {
+        "en": "Economists describe the barriers that arise when moving between suppliers as switching costs. These costs need not involve a payment of money. They may include the time required to learn an unfamiliar interface, the possibility of losing valuable information, the inconvenience of establishing new relationships, or uncertainty about whether a competing service will perform as expected. A subscription cancellation charge is an explicit switching cost; the fear of disrupting an established business workflow is a less visible one. In both cases, previous decisions shape the choices that seem worthwhile today, even when the original purchase price has ceased to matter.",
+        "zh": "經濟學家將供應商之間轉換時產生的障礙稱為轉換成本。這些成本不一定涉及支付金錢，可能包含學習陌生介面的時間、遺失重要資料的可能性、建立新關係的不便，或競爭服務能否達到預期的不確定性。訂閱取消費用是明確的轉換成本，而害怕打亂既有商業流程則是較不明顯的成本。在兩種情況下，先前決策都塑造今日值得採取的選擇，即使原始購買價格已不再重要。",
+        "ja": "経済学では供給者を変更する際に生じる障壁をスイッチングコストと呼びます。必ずしも金銭の支払いを伴うわけではありません。不慣れな画面を学ぶ時間、大切な情報を失う可能性、新たな関係を築く不便、競合サービスが期待どおりに機能するかという不確実性などが含まれます。契約解約料は明示的なコストですが、定着した業務フローを乱すことへの懸念は見えにくいコストです。いずれの場合も当初の購入価格が重要でなくなった後でさえ、以前の決定が現在の有益な選択肢を形作ります。"
+      },
+      {
+        "en": "Consider a hypothetical software firm that charges an organization twelve thousand dollars annually. A rival offers a comparable service for nine thousand dollars, suggesting an annual saving of three thousand. However, migrating historical records, training employees and temporarily operating both systems would cost eight thousand dollars. Ignoring discounting and other differences, the organization would not recover the migration expense within two years, although it would do so within three. Whether switching is sensible therefore depends on its planning horizon, its expectations of future prices and the reliability of the proposed migration. A superficial comparison of subscription prices misses almost everything that matters.",
+        "zh": "假設一家軟體公司每年向某組織收費一萬二千美元，競爭者提供相近服務只收九千美元，看似每年節省三千美元。然而移轉歷史資料、員工訓練及暫時同時運轉兩套系統要花八千美元。忽略折現與其他差異，該組織兩年內不能收回移轉成本，但三年內可以。因此是否值得轉換取決於規劃期間、對未來價格的預期，以及移轉方案的可靠性。只比較訂閱價格幾乎錯過全部關鍵。",
+        "ja": "ある架空のソフトウェア企業が組織に年額一万二千ドルを請求しているとします。競合企業は同等のサービスを九千ドルで提供し、年間三千ドル安くなります。しかし過去データの移行、社員教育、両システムの一時的な並行運用には八千ドルかかります。割引計算やその他の差を無視すれば、二年以内に移行費用を回収できませんが、三年以内なら可能です。変更が妥当かは計画期間、将来価格の予想、移行案の信頼性に左右されます。表面的な契約価格の比較では重要な点のほとんどを見落とします。"
+      },
+      {
+        "en": "For suppliers, the existence of switching costs changes the economics of acquiring customers. A firm may initially offer generous discounts, subsidized installation or attractive rewards because an established relationship is expected to generate future revenue. The relevant calculation is not whether the first transaction is profitable, but whether the expected stream of future contributions will justify the acquisition expense. Competitive pressure can consequently be intense at the point of entry, while becoming weaker once customers have made investments that cannot easily be transferred. This creates a tension between competition for new customers and competition to retain established ones.",
+        "zh": "對供應商而言，轉換成本的存在改變獲客的經濟模式。企業初期可能提供慷慨折扣、安裝補貼或具吸引力的獎勵，因為預期建立後的關係將產生未來收入。相關計算並不在於第一筆交易是否獲利，而在於預期未來持續貢獻是否足以合理化獲客支出。因此，競爭壓力在初次加入時可能很強，但顧客完成難以轉移的投資之後可能減弱。這造成爭取新顧客與留住既有顧客的競爭之間的張力。",
+        "ja": "供給者にとってスイッチングコストの存在は顧客獲得の経済性を変えます。関係を確立すれば将来収益が見込めるため、企業は当初に大幅な割引、導入補助、魅力的な特典を用意する場合があります。重要なのは初回取引の黒字ではなく、将来の貢献利益の見込みが獲得費用を正当化できるかです。そのため契約開始時の競争圧力は強くても、顧客が移転しにくい投資を行うと弱くなることがあります。新規顧客獲得の競争と既存顧客維持の競争との間に緊張関係が生じます。"
+      },
+      {
+        "en": "Customer lock-in should nevertheless be distinguished from simple loyalty. Someone who repeatedly visits a neighborhood bakery because the bread is delicious and the staff are welcoming may face almost no meaningful barrier to trying another shop. Continued patronage reflects satisfaction rather than captivity. By contrast, an enterprise may remain with a disappointing supplier because leaving would jeopardize access to critical data or require a lengthy certification process. The observable behavior is the same in both situations: the customer stays. Its economic meaning is radically different, however, and a retention metric alone cannot reveal which mechanism is responsible.",
+        "zh": "然而顧客鎖定應與單純忠誠區分。因為麵包美味、員工親切而反覆光顧街坊麵包店的人，嘗試其他店家可能幾乎沒有實質障礙。持續光顧反映滿意而非被困住。相反，企業可能繼續使用令人失望的供應商，因為離開會危及重要資料存取，或需要漫長認證流程。兩種情況可觀測行為相同：顧客留下來。但經濟意義極為不同，而單靠留存指標無法判定背後機制。",
+        "ja": "ただし顧客のロックインは単なるロイヤルティーと区別すべきです。パンがおいしく店員の対応が良いので近所のパン屋に通う人は、他店を試す際に実質的な障壁がほとんどないかもしれません。継続利用は拘束ではなく満足を反映しています。一方、企業は離れると重要データへのアクセスが危うくなったり、長い認証手続きが必要になったりするため、不満のある供給者と取引を続けることがあります。観測される行動は両方とも顧客が残るという同じものです。しかし経済的な意味は大きく異なり、維持率だけではどの仕組みが原因か判断できません。"
+      },
+      {
+        "en": "Network effects can amplify these difficulties, although the two concepts are not synonymous. A communication platform becomes more useful when colleagues and friends also use it. An individual who adopts an alternative may therefore lose convenient access to those contacts, irrespective of the quality of the rival platform. Compatibility between systems can mitigate this obstacle by allowing people to communicate across services. In other markets, shared technical standards or widely supported file formats can reduce the sacrifice associated with leaving a particular vendor. The economic significance of interoperability lies partly in preserving the usefulness of earlier investments.",
+        "zh": "網路效應可能放大這些困難，雖然兩個概念並非同義。當同事朋友也使用某通訊平台時，它會變得更有用。因此，改用替代平台的個人可能失去方便聯絡這些人的能力，無論競爭平台品質如何。系統相容性可讓人跨服務通訊，進而緩和障礙。在其他市場，共同技術標準或受到廣泛支援的檔案格式能降低離開特定供應商所伴隨的犧牲。互通性的經濟意義部分在於保留先前投資的效用。",
+        "ja": "ネットワーク効果がこれらの困難を増幅することもありますが、両概念は同義ではありません。同僚や友人も使っていると、コミュニケーションサービスの有用性が高まります。別のサービスを使う人は、競合の品質に関係なく、その連絡先に容易にアクセスできなくなる可能性があります。サービスをまたいで通信可能な互換性は、この障壁を緩和できます。別の市場では共通技術規格や広くサポートされるファイル形式が特定ベンダーを離れる際の犠牲を減らせます。相互運用性の経済的意義は、過去の投資の有用性を維持する点にもあります。"
+      },
+      {
+        "en": "From a competition perspective, the implications are ambiguous. Customer commitments can encourage suppliers to invest in training, infrastructure and specialized products whose development would otherwise be commercially unattractive. Long term agreements may also enable both parties to coordinate complex projects and allocate risk. On the other hand, contracts that unnecessarily hinder departure can shield incumbent firms from competitive pressure and raise the barriers facing entrants. The question is not whether all switching costs should disappear, but whether particular restrictions serve a legitimate economic purpose and whether less restrictive alternatives could achieve the same objective.",
+        "zh": "從競爭角度來看，其影響並不單一。顧客承諾可能鼓勵供應商投資訓練、基礎設施及專門產品，否則開發這些事項在商業上可能不具吸引力。長期合約也能讓雙方協調複雜專案及分配風險。另一方面，不必要阻礙退出的合約可能保護既有企業免受競爭壓力並提高新進者面臨的障礙。問題不是所有轉換成本是否應消失，而是特定限制是否有正當經濟目的，以及較少限制的替代方案能否達成同一目標。",
+        "ja": "競争の観点からの影響は一面的ではありません。顧客のコミットメントは、それがなければ商業的に魅力の乏しい教育、基盤、専門製品への投資を供給者に促すことがあります。長期契約によって双方が複雑な案件を調整し、リスクを配分できる場合もあります。一方、離脱を不必要に妨げる契約は既存企業を競争圧力から守り、新規参入者の障壁を高め得ます。問題はすべてのコストをなくすべきかではなく、個々の制約に正当な経済目的があり、より制約の少ない方法で同じ目的を達成できるかです。"
+      },
+      {
+        "en": "An analyst studying this phenomenon must resist the temptation to interpret low customer turnover as proof of market power. High retention can result from superior quality, complementary products, differences in customer preferences or the absence of attractive alternatives. To distinguish these explanations, researchers might examine behavior after a reduction in contractual penalties, compare customers with different migration requirements or investigate whether price increases are followed by changes in cancellation rates. Each approach requires careful consideration of other factors that could explain the observed pattern. Mere correlation is insufficient to establish the role of switching costs.",
+        "zh": "研究此現象的分析師必須避免將低顧客流失率解讀為市場力量的證明。高留存可能來自優越品質、互補產品、顧客偏好差異或缺乏具吸引力的替代品。為區分這些解釋，研究者可檢查合約違約金減少後的行為、比較具有不同移轉需求的顧客，或調查漲價後取消率是否改變。各方法都需審慎考慮其他可能解釋觀測模式的因素。單純相關不足以確立轉換成本的角色。",
+        "ja": "この現象を調べる分析者は、顧客離脱率の低さを市場支配力の証明と解釈する誘惑を避ける必要があります。高い維持率は優れた品質、補完製品、顧客の好みの違い、魅力的な代替品の欠如から生じることもあります。説明を区別するため、契約上の違約金が減った後の行動を調べ、移行要件が異なる顧客を比較し、値上げ後に解約率が変化したかを検討できます。いずれも観測されたパターンを説明し得る他の要因に慎重な配慮が必要です。相関だけではスイッチングコストの役割を確立できません。"
+      },
+      {
+        "en": "Organizations purchasing technology can incorporate these insights into procurement. Evaluating a supplier should include questions about the format of exported records, the cost of obtaining historical information, contractual notice periods and the availability of independent technical support. The ability to leave a service has value even when a customer never exercises it, because a credible alternative strengthens the customer's negotiating position. Maintaining documentation and periodically testing migration procedures can be viewed as investments in flexibility. Their benefits may not appear immediately in an operating budget, yet they can reduce exposure to future disruption.",
+        "zh": "採購科技的組織可以將這些見解納入採購流程。評估供應商應包含匯出資料格式、取得歷史資訊的成本、合約通知期間、獨立技術支援的可得性等問題。即便顧客從未實際離開某服務，離開的能力本身仍具價值，因為可信替代方案可強化顧客談判地位。維護文件及定期測試移轉程序可以視為對彈性的投資。效益或許不會立即反映在營運預算中，但能降低未來面對中斷的風險。",
+        "ja": "技術を調達する組織はこれらの知見を購買に取り入れられます。供給者を評価する際には、エクスポートした記録の形式、過去情報の取得費用、契約上の通知期間、独立した技術支援の有無を確認すべきです。実際にはサービスを離れなくても離脱できる能力自体に価値があります。信頼できる代替案は顧客の交渉力を高めるからです。文書の維持や定期的な移行手順の検証は柔軟性への投資と捉えられます。効果はすぐ運営予算には現れないかもしれませんが、将来の混乱へのリスクを減らせます。"
+      },
+      {
+        "en": "Ultimately, the economics of switching costs invites us to look beyond the price visible at the moment of purchase. Markets operate across time, and customers accumulate commitments, knowledge and relationships that influence future decisions. Suppliers can create enduring value by making those investments worthwhile, or exploit dependence by making departure unnecessarily painful. Understanding the distinction helps businesses design better contracts, helps analysts interpret retention more cautiously, and helps consumers evaluate the full consequences of a purchase. Freedom of choice is not merely the presence of competing offers; it also depends on whether choosing differently remains practical after the initial decision has been made.",
+        "zh": "最終，轉換成本經濟學邀請我們超越購買當下可見的價格。市場跨時間運作，顧客累積承諾、知識及關係，影響未來決策。供應商可以讓這些投資物有所值來創造長期價值，或透過讓退出變得不必要地痛苦而利用依賴。理解差異能幫企業設計更好的合約、讓分析師更謹慎解讀留存率，也讓消費者評估購買的完整後果。選擇自由不只在於存在競爭性報價，也取決於初次決策後，改做不同選擇是否仍切實可行。",
+        "ja": "結局、スイッチングコストの経済学は購入時に見える価格の先を見るよう促します。市場は時間をまたいで働き、顧客は将来の意思決定に影響する約束、知識、関係を蓄積します。供給者はそうした投資に価値を与えて持続的な価値を生み出すことも、離脱を不必要に困難にして依存を利用することもできます。この区別を理解すれば、企業はより良い契約を設計し、分析者は維持率をより慎重に解釈し、消費者は購入の影響全体を評価できます。選択の自由とは競合提案が存在することだけでなく、最初の決定後も別の選択をすることが実行可能かに依存しています。"
+      }
+    ],
+    "wordCount": 984,
+    "translationMode": "fullTranslation",
+    "readingTime": "9–11 min",
+    "why": "結合經濟學、企業採購與資料分析，辨析留存率及鎖定成本。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "embedded",
+        "pos": "adjective",
+        "ipa": "/ɪmˈbɛdɪd/",
+        "zh": "深植的",
+        "ja": "組み込まれた",
+        "usage": "embedded in daily life"
+      },
+      {
+        "term": "burdensome",
+        "pos": "adjective",
+        "ipa": "/ˈbɝdənsəm/",
+        "zh": "繁重的",
+        "ja": "負担の大きい",
+        "usage": "remarkably burdensome"
+      },
+      {
+        "term": "explicit",
+        "pos": "adjective",
+        "ipa": "/ɪkˈsplɪsɪt/",
+        "zh": "明確的",
+        "ja": "明示的な",
+        "usage": "an explicit switching cost"
+      },
+      {
+        "term": "discounting",
+        "pos": "noun",
+        "ipa": "/ˈdɪsˌkaʊntɪŋ/",
+        "zh": "折現",
+        "ja": "割引現在価値計算",
+        "usage": "Ignoring discounting"
+      },
+      {
+        "term": "acquisition",
+        "pos": "noun",
+        "ipa": "/ˌækwəˈzɪʃən/",
+        "zh": "取得／獲客",
+        "ja": "獲得",
+        "usage": "acquisition expense"
+      },
+      {
+        "term": "subsidized",
+        "pos": "adjective",
+        "ipa": "/ˈsʌbsəˌdaɪzd/",
+        "zh": "受補貼的",
+        "ja": "補助された",
+        "usage": "subsidized installation"
+      },
+      {
+        "term": "patronage",
+        "pos": "noun",
+        "ipa": "/ˈpeɪtrənɪdʒ/",
+        "zh": "光顧",
+        "ja": "愛顧",
+        "usage": "Continued patronage"
+      },
+      {
+        "term": "captivity",
+        "pos": "noun",
+        "ipa": "/kæpˈtɪvəti/",
+        "zh": "被束縛狀態",
+        "ja": "拘束",
+        "usage": "rather than captivity"
+      },
+      {
+        "term": "jeopardize",
+        "pos": "verb",
+        "ipa": "/ˈdʒɛpɚˌdaɪz/",
+        "zh": "危及",
+        "ja": "危うくする",
+        "usage": "jeopardize access"
+      },
+      {
+        "term": "interoperability",
+        "pos": "noun",
+        "ipa": "/ˌɪntɚˌɑpərəˈbɪləti/",
+        "zh": "互通性",
+        "ja": "相互運用性",
+        "usage": "significance of interoperability"
+      },
+      {
+        "term": "incumbent",
+        "pos": "adjective",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "zh": "既有的",
+        "ja": "既存の",
+        "usage": "incumbent firms"
+      },
+      {
+        "term": "procurement",
+        "pos": "noun",
+        "ipa": "/prəˈkjʊrmənt/",
+        "zh": "採購",
+        "ja": "調達",
+        "usage": "insights into procurement"
+      },
+      {
+        "term": "credible",
+        "pos": "adjective",
+        "ipa": "/ˈkrɛdəbəl/",
+        "zh": "可信的",
+        "ja": "信頼できる",
+        "usage": "a credible alternative"
+      },
+      {
+        "term": "enduring",
+        "pos": "adjective",
+        "ipa": "/ɪnˈdʊrɪŋ/",
+        "zh": "持久的",
+        "ja": "持続的な",
+        "usage": "enduring value"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "not whether ... but whether ...",
+        "explanation": "不是是否……，而是是否……。"
+      },
+      {
+        "term": "irrespective of",
+        "explanation": "不論……。"
+      },
+      {
+        "term": "serve a legitimate economic purpose",
+        "explanation": "具有正當經濟目的。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "whose development would otherwise be ...",
+        "body": "whose 引導所有格關係子句，otherwise 指若沒有前述條件。"
+      },
+      {
+        "title": "even when a customer never exercises it",
+        "body": "even when 表讓步，exercise a right 指行使權利。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the total cost of migration?",
+        "explanation": "完整移轉成本是多少？"
+      },
+      {
+        "term": "Can we export our records in a standard format?",
+        "explanation": "能以標準格式匯出紀錄嗎？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How does loyalty differ from lock-in?",
+        "answer": "Loyalty can reflect satisfaction while lock-in arises from barriers to leaving."
+      },
+      {
+        "question": "Why might portability strengthen customers?",
+        "answer": "It gives them a credible alternative in negotiations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OECD — Competition Issues in Aftermarkets",
+        "url": "https://www.oecd.org/en/events/2017/06/competition-issues-in-aftermarkets.html",
+        "note": "轉換成本與售後市場競爭。"
+      },
+      {
+        "label": "OECD — Banking competition",
+        "url": "https://www.oecd.org/en/publications/balancing-prudential-regulation-and-competition-considerations-in-banking_faeb8509-en/full-report/component-4.html",
+        "note": "銀行轉換障礙及市場競爭分析。"
+      }
+    ],
+    "quality": "原創學習文章；正文與逐段雙語翻譯已核對。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
