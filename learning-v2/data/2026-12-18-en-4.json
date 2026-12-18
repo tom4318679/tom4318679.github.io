@@ -1,0 +1,205 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-18-4",
+    "date": "2026-12-18",
+    "title": "Understanding Selection Bias in Data Analysis",
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "deepDive": true,
+    "paragraphs": [
+      {
+        "en": "Imagine that a company wants to measure satisfaction with its mobile application. It sends a survey to customers who have opened the application during the past week. Thousands of users reply, and the average score is excellent. The management team celebrates the result, believing that most customers are happy. However, the survey has excluded people who stopped using the application because they found it confusing or unreliable. Even if every recorded answer is accurate, the conclusion may be wrong. The problem lies in the process that determined who could appear in the dataset.",
+        "zh": "想像一家公司要衡量顧客對手機應用程式的滿意度。它向過去一週開啟過應用程式的顧客發送問卷。數千名使用者回覆，平均評分很高。管理團隊慶祝成果，認為大部分顧客都滿意。然而問卷排除了因為覺得難用或不可靠而停止使用程式的人。即使每筆記錄答案都正確，結論仍可能錯誤。問題出在決定哪些人能出現在資料集中的過程。",
+        "ja": "ある会社がモバイルアプリへの満足度を測定したいとします。過去一週間にアプリを開いた顧客へアンケートを送ります。数千人が回答し、平均評価は非常に高い水準です。経営陣は大半の顧客が満足していると考え、結果を喜びます。しかし、使いにくい、または信頼できないと感じて利用をやめた人は調査から除外されています。記録された回答がすべて正確でも、結論は誤っている可能性があります。問題は誰がデータセットに含まれるかを決めた過程にあります。"
+      },
+      {
+        "en": "This is an example of selection bias, a systematic distortion caused by the way observations enter or remain in a sample. The target population might be all customers, while the observed population consists only of active users. A larger sample reduces some forms of random uncertainty, but it cannot by itself correct a selection process that favors certain individuals. Ten thousand responses from highly engaged users may give a very precise estimate of their opinions while providing a misleading estimate of satisfaction across the entire customer base.",
+        "zh": "這是選擇偏誤的例子，也就是觀測值進入或留在樣本中的方式造成系統性扭曲。目標母體可能是所有顧客，而觀測母體僅由活躍使用者組成。較大樣本會降低部分隨機不確定性，但無法自行修正偏向某些個體的選樣機制。一萬份高度活躍使用者的回覆或許能非常精準估計他們的看法，卻對整體顧客滿意度提供誤導性估計。",
+        "ja": "これは選択バイアスの例で、観測値が標本に入る、または残る仕組みによって生じる系統的なゆがみです。対象母集団は全顧客かもしれませんが、観測される集団はアクティブユーザーだけです。標本数を増やすと一部のランダムな不確実性は小さくなりますが、特定の人を選びやすい仕組み自体は修正できません。利用頻度の高い人の一万件の回答は、その人々の意見を精密に推定できても、顧客全体の満足度を誤って推定する可能性があります。"
+      },
+      {
+        "en": "Selection can also cause misleading relationships between variables. Consider a scholarship program that admits students with either excellent examination results or impressive artistic achievements. Among admitted students, someone with relatively low examination results is likely to have strong artistic achievements because that was another route into the program. An analyst might observe a negative relationship between the two abilities within the admitted group, even if no such relationship exists among applicants as a whole. Admission is influenced by both variables, so restricting the analysis to admitted students can create a relationship that was not present before selection.",
+        "zh": "選樣也可能造成變數之間的誤導性關係。假設獎學金計畫錄取考試成績優秀或藝術成就傑出的學生。在錄取者中，考試成績相對較低的人很可能有強大的藝術成就，因為那是另一個錄取途徑。分析師可能在錄取群體發現兩種能力呈負相關，即使所有申請者中並不存在該關係。錄取受兩個變數共同影響，因此只分析錄取學生可能產生選樣前不存在的關係。",
+        "ja": "選択によって変数間の関係が誤って見える場合もあります。試験成績が優秀、または芸術的実績が顕著な学生を採用する奨学金制度を考えます。採用者の中で試験成績が比較的低い人は、別の採用経路だった芸術的実績が高い可能性があります。応募者全体にはその関係がなくても、採用者の中では二つの能力に負の関係が見えるかもしれません。採用は両変数の影響を受けるため、採用者だけを分析すると選択以前にはなかった関係が生じ得ます。"
+      },
+      {
+        "en": "A related problem appears when organizations evaluate marketing campaigns using only customers who received a message. Suppose an existing model selected people with a high predicted probability of purchasing. Their conversion rate may exceed the average rate of all customers even if the message had no effect. The observed difference combines the characteristics of the selected group with any genuine impact of the campaign. To estimate an incremental effect, analysts should design an appropriate comparison, ideally allocating eligible participants randomly to treatment and control groups when feasible. Eligibility and actual assignment must be documented.",
+        "zh": "組織只用收到訊息的顧客評估行銷活動時，也會出現相關問題。假設現有模型挑出預測購買機率高的人。即使訊息完全無效，他們的轉換率仍可能超過所有顧客的平均值。觀測差異混合了選中群體的特性與活動真正的影響。為估計增量效果，分析師應設計適當比較，在可行時最好將符合資格者隨機分派到實驗組與對照組。必須記錄資格條件與實際分派情況。",
+        "ja": "メッセージを受け取った顧客だけでマーケティング施策を評価する際にも関連する問題が起きます。既存モデルが購入確率の高い人を選んだとします。施策の効果がまったくなくても、その人々の成約率は全顧客の平均を上回る可能性があります。観測された差には選ばれた集団の特性と施策の真の効果が混在しています。増分効果を推定するには適切な比較を設計し、可能であれば対象資格を持つ人を介入群と対照群に無作為に割り当てます。資格と実際の割り当ては記録すべきです。"
+      },
+      {
+        "en": "Another form is survivorship bias. A researcher investigating business success might study only companies that are still operating after ten years. Their strategies could seem universally effective, but companies that used similar strategies and failed are absent from the records. Looking only at successful survivors hides important evidence about risk. In practice, an analyst should ask whether the data collection process records exits, rejected applications, cancelled subscriptions or other outcomes that remove people and organizations from the visible population. Missing records can themselves reveal a limitation in the study design.",
+        "zh": "另一種形式是倖存者偏誤。研究企業成功的人可能只研究十年後仍營運的公司。它們的策略看似普遍有效，但採用類似策略卻失敗的公司不在記錄中。只看成功倖存者會隱藏重要的風險證據。實務上分析師應詢問資料收集流程是否記錄退出、被拒絕申請、取消訂閱或其他使人及組織離開可見母體的結果。缺失記錄本身可能揭示研究設計限制。",
+        "ja": "別の形態は生存者バイアスです。企業の成功を研究する人が十年後も営業している会社だけを調べるかもしれません。その戦略は普遍的に有効に見えますが、似た戦略を使って失敗した会社は記録に存在しません。成功した生存者だけを見ると、リスクに関する重要な証拠が隠れます。実務では離脱、却下された申請、解約、その他の観測可能な母集団から人や組織を除く結果が記録されているかを確認すべきです。記録の欠落自体が研究設計の限界を示すことがあります。"
+      },
+      {
+        "en": "Statistical adjustment can sometimes help when the factors influencing selection are observed and suitable assumptions are justified. Weighting responses by estimated participation probabilities is one possible approach. However, no mathematical technique automatically reconstructs the views of an entirely unobserved group. If the relevant characteristics are missing or the probability of inclusion is effectively zero, analysts must be cautious. Sensitivity analysis, alternative data sources and transparent descriptions of limitations may be more honest than asserting that a corrected estimate is definitely unbiased.",
+        "zh": "若影響選樣的因素可以觀測，且適當假設有充分依據，統計調整有時能提供幫助。依估計參與機率為回覆加權是一種方法。然而任何數學技術都無法自動重建完全未觀測群體的觀點。如果相關特徵缺失，或納入機率實際為零，分析師必須謹慎。敏感度分析、替代資料來源及透明說明限制，可能比斷言修正後估計必然無偏更誠實。",
+        "ja": "選択に影響する要因が観測され、適切な仮定が正当化される場合、統計的調整が役立つことがあります。推定参加確率に応じて回答に重みを付けるのが一つの方法です。しかし完全に観測されない集団の意見を自動的に再構成できる数学的技法はありません。関連特性が欠けている、または組み入れ確率が実質ゼロである場合は慎重さが必要です。補正した推定値が確実に不偏だと断言するより、感度分析、代替データ源、限界の明示の方が誠実な場合があります。"
+      },
+      {
+        "en": "A practical review begins with three questions: who should the results describe, who actually appears in the data, and why are some observations missing? Answering them before calculating performance metrics can prevent expensive mistakes. Selection bias is ultimately a reminder that data analysis begins with the collection process, not with a spreadsheet or a machine learning algorithm. Good evidence depends on understanding the path from the world to the dataset.",
+        "zh": "實務檢視從三個問題開始：結果應描述誰、資料實際包含誰，以及為什麼有些觀測值缺失？在計算績效指標前回答這些問題，能預防代價高昂的錯誤。選擇偏誤最終提醒我們：資料分析始於收集流程，而非試算表或機器學習演算法。良好證據依賴對現實世界如何轉化為資料集的理解。",
+        "ja": "実務的なレビューは三つの問いから始まります。結果は誰を説明すべきか、実際に誰がデータに現れるのか、なぜ一部の観測値が欠けているのか。性能指標を計算する前に答えることで高くつく誤りを防げます。選択バイアスは、データ分析が表計算や機械学習アルゴリズムではなく収集過程から始まることを思い出させます。良い証拠は現実世界からデータセットへの経路を理解することに依存します。"
+      }
+    ],
+    "wordCount": 612,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–7 min",
+    "why": "從實務問卷與行銷案例理解母體、選樣及因果評估。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "distortion",
+        "pos": "noun",
+        "ipa": "/dɪˈstɔrʃən/",
+        "zh": "扭曲",
+        "ja": "ゆがみ",
+        "usage": "systematic distortion"
+      },
+      {
+        "term": "observation",
+        "pos": "noun",
+        "ipa": "/ˌɑbzɚˈveɪʃən/",
+        "zh": "觀測值",
+        "ja": "観測値",
+        "usage": "observations enter"
+      },
+      {
+        "term": "population",
+        "pos": "noun",
+        "ipa": "/ˌpɑpjəˈleɪʃən/",
+        "zh": "母體",
+        "ja": "母集団",
+        "usage": "target population"
+      },
+      {
+        "term": "uncertainty",
+        "pos": "noun",
+        "ipa": "/ʌnˈsɝtənti/",
+        "zh": "不確定性",
+        "ja": "不確実性",
+        "usage": "random uncertainty"
+      },
+      {
+        "term": "precise",
+        "pos": "adjective",
+        "ipa": "/prɪˈsaɪs/",
+        "zh": "精密的",
+        "ja": "精密な",
+        "usage": "a very precise estimate"
+      },
+      {
+        "term": "restrict",
+        "pos": "verb",
+        "ipa": "/rɪˈstrɪkt/",
+        "zh": "限制",
+        "ja": "制限する",
+        "usage": "restricting the analysis"
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmɛntəl/",
+        "zh": "增量的",
+        "ja": "増分の",
+        "usage": "incremental effect"
+      },
+      {
+        "term": "eligible",
+        "pos": "adjective",
+        "ipa": "/ˈɛlɪdʒəbəl/",
+        "zh": "符合資格的",
+        "ja": "対象資格のある",
+        "usage": "eligible participants"
+      },
+      {
+        "term": "survivorship",
+        "pos": "noun",
+        "ipa": "/sɚˈvaɪvɚˌʃɪp/",
+        "zh": "倖存",
+        "ja": "生存",
+        "usage": "survivorship bias"
+      },
+      {
+        "term": "weighting",
+        "pos": "noun",
+        "ipa": "/ˈweɪtɪŋ/",
+        "zh": "加權",
+        "ja": "重み付け",
+        "usage": "Weighting responses"
+      },
+      {
+        "term": "inclusion",
+        "pos": "noun",
+        "ipa": "/ɪnˈkluʒən/",
+        "zh": "納入",
+        "ja": "組み入れ",
+        "usage": "probability of inclusion"
+      },
+      {
+        "term": "transparent",
+        "pos": "adjective",
+        "ipa": "/trænsˈpɛrənt/",
+        "zh": "透明的",
+        "ja": "透明な",
+        "usage": "transparent descriptions"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "by itself",
+        "explanation": "單憑其本身。"
+      },
+      {
+        "term": "even if no such relationship exists",
+        "explanation": "即使不存在那樣的關係。"
+      },
+      {
+        "term": "when feasible",
+        "explanation": "在可行時。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Even if + clause",
+        "body": "讓步條件：即使答案正確，結論仍可能有誤。"
+      },
+      {
+        "title": "rather than + gerund",
+        "body": "用於對比不同做法：rather than asserting。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Who is missing from the sample?",
+        "explanation": "樣本缺少哪些人？"
+      },
+      {
+        "term": "We need to isolate the incremental effect.",
+        "explanation": "我們需要分離增量效果。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Can a very large sample eliminate selection bias?",
+        "answer": "No. Sample size does not fix systematic selection."
+      },
+      {
+        "question": "Why compare randomly allocated groups?",
+        "answer": "To reduce systematic differences in group assignment and estimate an intervention effect."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC Field Epidemiology Manual",
+        "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+        "note": "選擇偏誤、隨機誤差及其他解釋。"
+      }
+    ],
+    "quality": "原創學習文章；正文與逐段雙語翻譯已核對。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
