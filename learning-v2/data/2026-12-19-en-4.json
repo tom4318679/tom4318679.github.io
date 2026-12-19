@@ -1,0 +1,184 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-19-4",
+    "date": "2026-12-19",
+    "title": "The Hidden Engineering of Modern Museums",
+    "level": "B2",
+    "contentType": "Engineering & Culture",
+    "paragraphs": [
+      {
+        "en": "A week before a new exhibition opens, a museum employee walks into an empty gallery with a sheet of white paper. She holds it against the wall, steps back and asks a colleague to open the door. A bright rectangle appears on the paper. At this hour, sunlight from a window across the hall reaches the exact spot where a delicate watercolor is supposed to hang. The building has just failed a very cheap test.",
+        "zh": "新展開幕前一週，一位美術館員工拿著一張白紙走進空展廳。她把紙貼在牆上，退後一步，請同事開門。紙上出現明亮的長方形。這個時段，走廊對面窗戶透進的陽光正好照到預定懸掛一幅脆弱水彩畫的位置。這棟建築剛在一次成本極低的測試中沒過關。",
+        "ja": "新しい展覧会の開幕一週間前、美術館の職員が白い紙を一枚持って空の展示室に入る。壁に紙を当て、一歩下がって同僚に扉を開けてもらう。紙の上に明るい長方形が浮かぶ。この時間、廊下の向こうの窓から差す日光が、繊細な水彩画を掛ける予定の場所にちょうど当たる。建物はごく安上がりな試験に落ちたわけだ。"
+      },
+      {
+        "en": "Light makes the picture visible and can gradually destroy some of its colors. A pale pink flower may lose its color long before the dark lines around it change. Moving the painting into storage later will slow further damage, but the original pink will not return after a good rest in the dark. This is why a conservator asks how much light the picture has already received, including during earlier exhibitions at other museums.",
+        "zh": "光讓畫作可見，也可能逐漸破壞某些顏色。淡粉色的花朵可能早在周圍深色線條改變前就已褪色。之後把畫移入庫房能減緩後續損害，但在黑暗中好好休息也無法恢復原本的粉色。因此，保存修復人員會詢問畫作已經受過多少光照，包括過去在其他美術館展出時的曝光量。",
+        "ja": "光があるから絵は見えるが、光によって徐々に失われる色もある。淡いピンクの花は、周囲の濃い線に変化が出るずっと前に色あせるかもしれない。後で収蔵庫に移せば劣化の進行は遅くなるが、暗い所で十分に休ませても元のピンクは戻らない。そこで保存修復の担当者は、他館での過去の展示も含めて、作品がすでにどれだけ光を浴びたかを尋ねる。"
+      },
+      {
+        "en": "For planning purposes, the team can multiply the light level at the surface, measured in lux, by the number of hours the lamps are on. Imagine a gallery lit at fifty lux for eight hours a day over thirty days. That gives twelve thousand lux hours. Leaving the lights on for two extra hours each day for cleaning adds three thousand more. The cleaning schedule alone has increased exposure by a quarter without giving visitors a single extra minute.",
+        "zh": "規劃時，團隊可以把作品表面以勒克斯量測的照度乘上開燈時數。假設展廳照度五十勒克斯，每天開燈八小時，持續三十天，累積為一萬兩千勒克斯小時。若每天為清潔多開燈兩小時，還要再加三千。光是清潔時程就使曝光量增加四分之一，觀眾卻連一分鐘都沒有多看。",
+        "ja": "計画を立てる際には、作品表面の照度をルクスで測り、点灯時間を掛ければよい。五十ルクスで一日八時間、三十日間照らすと一万二千ルクス時になる。清掃のために毎日二時間余分につけると、さらに三千ルクス時が加わる。来館者が鑑賞できる時間は一分も延びないのに、清掃の日程だけで露光量は四分の一増えた。"
+      },
+      {
+        "en": "That calculation is a useful starting point. Two lamps can give the same reading on a light meter while producing different mixtures of wavelengths. Different pigments also react differently to those wavelengths. The museum therefore needs information about the materials and the light source before it can decide how long to display the work. A single number on a meter cannot tell the whole history of a painting.",
+        "zh": "這項計算是有用的起點。兩盞燈的照度計讀數可以相同，光的波長組成卻不同。各種顏料對這些波長的反應也各異。因此，美術館必須先了解材料和光源，才能決定展出多久。儀器上的單一數字無法交代一幅畫的全部經歷。",
+        "ja": "この計算は手がかりになる。照度計の値が同じ二つの照明でも、含まれる光の波長の構成は違い得る。顔料によっても各波長への反応が異なる。そこで美術館は素材と光源の情報を踏まえて展示期間を決める必要がある。計器の数字一つでは作品がたどってきた経緯のすべては分からない。"
+      },
+      {
+        "en": "Air presents another puzzle. Paper takes up moisture from the air and releases it as conditions change. A sheet held firmly along its edges may develop waves as it expands. Relative humidity depends partly on temperature. If air cools near an outside wall while its water vapor content stays the same, the relative humidity rises. A sensor in the middle of the gallery may describe the room quite accurately and still miss what is happening behind the frame.",
+        "zh": "空氣又帶來另一道難題。紙張會隨環境變化吸收或釋放水分。邊緣固定得很緊的紙，膨脹時可能起波浪。相對濕度部分取決於溫度。若外牆附近的空氣冷卻，水蒸氣含量維持不變，相對濕度就會升高。展廳中央的感測器即使相當準確地反映室內狀態，仍可能漏掉畫框後方的變化。",
+        "ja": "空気にも別の難しさがある。紙は環境の変化に応じて空気中の水分を吸ったり放出したりする。縁をしっかり固定した紙は膨張すると波打つことがある。相対湿度は温度にも左右される。外壁付近で水蒸気の量が変わらないまま空気が冷えると、相対湿度は上がる。展示室中央のセンサーが室内の状態をかなり正確に捉えていても、額の裏で起きている変化を見落とすことがある。"
+      },
+      {
+        "en": "The engineer places a second sensor near the proposed display and compares the two records overnight. If the readings separate whenever the heating system changes its setting, the team has a clue worth investigating. They might move the painting to an interior wall or use a specially designed enclosure to slow changes around the object. Either option could be easier to manage than changing conditions throughout a large building for one small picture.",
+        "zh": "工程師在預定展示位置附近安裝第二個感測器，比較兩者整晚的紀錄。若暖氣系統每次更改設定，兩邊讀數就拉開，團隊便有了值得追查的線索。他們可以把畫移到內牆，或用特製展示裝置減緩作品周圍的環境變化。為一幅小畫調整整棟大樓的環境，管理上可能比這兩種選擇都困難。",
+        "ja": "技術者は展示予定地の近くにもう一つセンサーを置き、一晩分の記録を比較する。暖房の設定が変わるたびに値が離れるなら、調べる手がかりが得られる。作品を内壁に移すか、専用のケースで周囲の環境変化を緩やかにする方法もある。小さな絵一枚のために大きな建物全体の環境を変えるより、どちらも管理しやすいかもしれない。"
+      },
+      {
+        "en": "Visitors have a role in the design as well. Someone walking straight from a sunny courtyard into a dim gallery may struggle to see the flower. A shaded passage gives the eyes time to adjust. A bench away from reflections lets people stay longer. Large labels with strong contrast make the text easier to read without directing more light at the painting. In this room, the architect can improve visibility by changing the approach to the picture.",
+        "zh": "設計也得考慮觀眾。從陽光充足的中庭直接走進昏暗展廳，可能很難看清花朵。有遮蔭的通道讓眼睛有時間適應。避開反光的長椅讓人能多停留一會兒。字大、對比強的說明牌使文字容易閱讀，也不必讓更多光照到畫上。在這裡，建築師可以改變走近作品的路徑，讓畫面更容易看清。",
+        "ja": "来館者のことも設計に関わる。明るい中庭から薄暗い展示室に直行すると、花が見えにくいかもしれない。日陰の通路があれば目が慣れる時間ができる。映り込みを避けた場所にベンチがあれば、ゆっくり鑑賞できる。文字が大きくコントラストの高い解説板なら、絵に当てる光を増やさずに読みやすくなる。ここでは絵に近づく道筋を変えることで見やすさを改善できる。"
+      },
+      {
+        "en": "On opening day, the watercolor hangs around the corner. Visitors stop to look at the flower. Across the hall, a bright rectangle travels slowly over a wall that now carries only the exhibition title.",
+        "zh": "開幕當天，水彩畫掛在轉角另一側。觀眾停下腳步看花。走廊對面，明亮的長方形緩緩掃過一面如今只寫著展覽名稱的牆。",
+        "ja": "開幕の日、水彩画は角を曲がった先に掛かっている。来館者は立ち止まって花を眺める。廊下の向こうでは、今は展覧会の名前だけが記された壁を、明るい長方形がゆっくり移動していく。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 558,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "跟著一幅水彩畫進展廳，理解溫濕度、照明和建築動線如何共同決定展示方式。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "delicate",
+        "pos": "adjective",
+        "ipa": "/ˈdɛlɪkət/",
+        "zh": "脆弱的",
+        "ja": "繊細な",
+        "usage": "a delicate watercolor"
+      },
+      {
+        "term": "conservator",
+        "pos": "noun",
+        "ipa": "/kənˈsɝvətɚ/",
+        "zh": "保存修復人員",
+        "ja": "保存修復担当者",
+        "usage": "a conservator"
+      },
+      {
+        "term": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒɚ/",
+        "zh": "曝光量",
+        "ja": "露光量",
+        "usage": "increased exposure"
+      },
+      {
+        "term": "wavelength",
+        "pos": "noun",
+        "ipa": "/ˈweɪvˌlɛŋθ/",
+        "zh": "波長",
+        "ja": "波長",
+        "usage": "mixtures of wavelengths"
+      },
+      {
+        "term": "pigment",
+        "pos": "noun",
+        "ipa": "/ˈpɪɡmənt/",
+        "zh": "顏料",
+        "ja": "顔料",
+        "usage": "Different pigments"
+      },
+      {
+        "term": "moisture",
+        "pos": "noun",
+        "ipa": "/ˈmɔɪstʃɚ/",
+        "zh": "水分",
+        "ja": "水分",
+        "usage": "takes up moisture"
+      },
+      {
+        "term": "humidity",
+        "pos": "noun",
+        "ipa": "/hjuˈmɪdəti/",
+        "zh": "濕度",
+        "ja": "湿度",
+        "usage": "relative humidity"
+      },
+      {
+        "term": "enclosure",
+        "pos": "noun",
+        "ipa": "/ɪnˈkloʊʒɚ/",
+        "zh": "圍護裝置",
+        "ja": "ケース",
+        "usage": "a specially designed enclosure"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "A sheet held firmly along its edges may develop waves as it expands.",
+        "body": "held… 是修飾 sheet 的被動分詞片語。主幹為 A sheet may develop waves，as 引出同時發生的膨脹。"
+      },
+      {
+        "title": "without directing more light at the painting",
+        "body": "without 後接動名詞，表達改善閱讀時可避免的副作用。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "by a quarter",
+        "explanation": "增加原值的四分之一。若說 to a quarter，則是變成原值的四分之一。"
+      },
+      {
+        "term": "give the eyes time to adjust",
+        "explanation": "留時間讓眼睛適應。可替換成 give the team time to prepare。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Could we compare readings at both locations overnight?",
+        "explanation": "能否比對兩處整晚的讀數？"
+      },
+      {
+        "term": "Does the estimate include cleaning hours?",
+        "explanation": "估算有把清潔時間算進去嗎？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How much extra exposure comes from cleaning?",
+        "answer": "Fifty lux times two hours times thirty days gives 3,000 lux hours."
+      },
+      {
+        "question": "Why try an interior wall?",
+        "answer": "The air near the outside wall may be cooler and the local relative humidity higher."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Canadian Conservation Institute · Preventive conservation",
+        "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/basic-requirements-preventive-conservation.html",
+        "note": "環境與光照風險。"
+      },
+      {
+        "label": "CCI · Storing Works on Paper",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storing-works-paper.html",
+        "note": "紙質藏品與溫濕度。"
+      },
+      {
+        "label": "CCI · LED Lighting in Museums and Art Galleries",
+        "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/led-lighting-museums.html",
+        "note": "光譜和展示照明。"
+      }
+    ],
+    "quality": "展廳和人物為虛構。照度乘時間可比較相同光源下的曝光量，文中數值並非各類藏品通用的安全標準。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
