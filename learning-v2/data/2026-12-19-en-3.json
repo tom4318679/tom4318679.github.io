@@ -1,0 +1,216 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-19-3",
+    "date": "2026-12-19",
+    "title": "Why Good Models Can Make Bad Decisions",
+    "level": "B2",
+    "contentType": "Deep Dive · Data Science",
+    "paragraphs": [
+      {
+        "en": "At the morning meeting, a maintenance manager writes two numbers on the board. A visit to a machine costs forty dollars. An unexpected stop costs four hundred dollars in lost production. Then she points to a machine on her screen. The model gives it a twenty percent chance of stopping tomorrow. “Would you send someone?” she asks. The analyst says yes. The software says no. Both are using exactly the same prediction.",
+        "zh": "晨會上，維修主管在白板寫下兩個數字。派人檢查一部機器要四十美元，意外停機會帶來四百美元的生產損失。她接著指向螢幕上的一部機器。模型估計它明天有兩成機率停機。「你會派人去嗎？」她問。分析師說會，軟體說不會。兩者用的是完全相同的預測。",
+        "ja": "朝の会議で保守責任者が二つの数字を板書する。機械一台の点検に四十ドル、突然の停止による生産損失は四百ドル。次に画面上の一台を指す。モデルによると明日止まる確率は二割だ。「人を送りますか」。分析担当者は「はい」、ソフトは「いいえ」と答える。使っている予測は全く同じだ。"
+      },
+      {
+        "en": "The difference lies in the decision threshold. The software sends a team only when the estimated probability reaches fifty percent. That setting might sound reasonable if the question is simply which outcome is more likely. This machine will probably keep running. The manager, however, wants to know whether a visit is worth paying for. A relatively unlikely event can still be expensive enough to justify action.",
+        "zh": "差異在決策門檻。軟體只在估計機率達五成時派人。若問題只是何種結果比較可能，這個設定聽來合理。這部機器多半會繼續運轉。主管想知道的卻是值不值得花錢派人。機率較低的事件仍可能因代價夠高而值得採取行動。",
+        "ja": "違いは判断のしきい値にある。ソフトが作業員を送るのは推定確率が五割に達したときだけだ。どちらの結果が起きやすいかを問うなら、もっともらしい設定だ。この機械はおそらく動き続ける。だが責任者が知りたいのは点検にお金を払う価値があるかだ。起こりにくいことでも、損失が十分に大きければ対策を取る理由になる。"
+      },
+      {
+        "en": "Start with a deliberately simple assumption. A visit prevents every stop that would otherwise happen tomorrow, and the team has plenty of time. Without a visit, the expected loss on this machine is twenty percent of four hundred dollars, or eighty dollars. With a visit, the total cost is forty dollars. Across many similar cases, choosing the visit saves an average of forty dollars per case. An individual machine will rarely produce exactly that saving.",
+        "zh": "先刻意做一個簡化假設。派人能防止明天原本會發生的每一次停機，而且團隊時間充裕。若不派人，這部機器的預期損失是四百美元的兩成，也就是八十美元。派人的總成本是四十美元。看許多類似案例，選擇派人平均每案省四十美元。個別機器實際省下的錢很少剛好等於這個數字。",
+        "ja": "まず意図的に単純化しよう。点検すれば翌日起きるはずだった停止をすべて防げ、時間も十分にあるとする。点検しない場合の期待損失は四百ドルの二割で八十ドル。点検する場合の総費用は四十ドルだ。同じような事例を数多く集めれば、点検によって一件当たり平均四十ドルを節約できる。一台でちょうどその額が浮くことはめったにない。"
+      },
+      {
+        "en": "The break point comes at ten percent. At that probability, the expected loss without a visit equals the price of the visit. Above it, a visit pays on average under our assumptions. Notice that the team pays for every visit, including the ones that prevent a stop. Treating the visit fee as a cost only for false alarms would change the calculation and give the manager a different rule.",
+        "zh": "損益平衡點在一成。此時不派人的預期損失等於出勤費。高於一成，在上述假設下派人平均就划算。注意每次出勤都得付費，成功防止停機也一樣。若只在誤報時才計入出勤費，計算就會改變，主管得到的規則也會不同。",
+        "ja": "分岐点は一割だ。この確率で、点検しない場合の期待損失と点検費用が等しくなる。これを上回れば先ほどの前提では平均的に点検が割に合う。停止を防いだ場合も含め、費用は点検のたびに発生する。誤報のときだけ費用を計上すると計算が変わり、責任者が使う判断基準も変わってしまう。"
+      },
+      {
+        "en": "Now the engineer raises a practical objection. Some stops are caused by power failures outside the building. A visit cannot prevent those. Suppose the team can prevent only half of the stops in this group. The expected benefit of visiting our machine falls from eighty dollars to forty. The manager is now equally well off financially with either choice. The risk estimate has stayed the same throughout the discussion.",
+        "zh": "這時工程師提出實務上的疑問。有些停機是大樓外部停電造成的，派人也無法預防。假設這組機器的停機只有一半能預防。檢查這部機器的預期效益就從八十美元降至四十美元。現在兩個選擇在財務上的預期結果相同。整場討論中，風險估計始終沒變。",
+        "ja": "ここで技術者が現場の事情を指摘する。建物の外で起きる停電による停止は点検では防げない。このグループの停止の半分しか防げないとしよう。この機械を点検する期待便益は八十ドルから四十ドルに下がる。どちらを選んでも金銭面での期待値は同じになる。議論の間、リスクの推定値は変わっていない。"
+      },
+      {
+        "en": "A second problem appears when there is time for just one visit. Machine A has a sixty percent chance of stopping, but only a quarter of its stops can be prevented. Machine B has a forty percent chance, and three quarters of its stops can be prevented. At the same loss per stop, the expected savings after paying for the visit are twenty dollars for A and eighty for B. A team working down a list sorted by risk would choose A.",
+        "zh": "如果只來得及檢查一部，就出現第二個問題。A 機停機機率六成，但只有四分之一能預防。B 機停機機率四成，其中四分之三能預防。每次停機損失相同，扣掉出勤費後，A 的預期節省額為二十美元，B 為八十美元。若依風險排名從高往低處理，團隊會選 A。",
+        "ja": "一台しか点検できないと別の問題が生じる。Ａ機の停止確率は六割だが、防げるのはその四分の一だ。Ｂ機は停止確率が四割で、その四分の三を防げる。一回の損失額が同じなら、点検費用を引いた期待節約額はＡが二十ドル、Ｂが八十ドル。リスク順にリストの上から対応するチームはＡを選んでしまう。"
+      },
+      {
+        "en": "How would you test the recommendation? First check calibration on machines operating under comparable conditions without the proposed visit. Among cases given a score near twenty percent, roughly one in five should stop over the stated period if the probabilities are reliable. A model can put machines in the right order while giving every one of them a probability that is too high. Such a model may look good in a ranking test and still send too many crews out.",
+        "zh": "怎麼檢驗這項建議？先用運作條件相近、未接受擬議檢查的機器檢查機率校準。若機率可靠，分數接近兩成的案例在指定期間應約有五分之一停機。模型可能把機器的順序排對，卻高估每一部的機率。這種模型在排序測試中可能表現很好，仍會派出過多維修人員。",
+        "ja": "提案をどう検証するか。まず、稼働条件が近く、提案した点検を受けていない機械で確率の較正を確認する。確率が信頼できるなら、二割前後と予測された事例のうち、およそ五件に一件が所定の期間内に停止するはずだ。順番は正しくても全台の確率を高く見積もるモデルもある。順位の評価が良くても出動が多すぎる場合がある。"
+      },
+      {
+        "en": "Measuring prevention takes a separate study. A machine that runs smoothly after a visit could have run smoothly anyway. Where conditions permit a fair and safe trial, randomly assigning eligible machines to different maintenance policies can help estimate the difference those policies make. Keep mandatory inspections in place. Use one set of observations to choose a rule and fresh observations to evaluate its performance. Otherwise, a lucky result can easily become tomorrow's official policy.",
+        "zh": "衡量預防效果需要另外研究。檢查後運轉順利的機器，原本可能也會正常運轉。若條件容許公平且安全的試驗，可把符合條件的機器隨機分派到不同維修方案，估計方案帶來的差異。必要的強制檢查照常進行。用一批觀測資料選規則，再用新資料評估成效。否則，偶然的好結果很容易變成明天的正式政策。",
+        "ja": "予防効果の測定には別の調査が要る。点検後に順調に動いた機械は、何もしなくても動いたかもしれない。公平で安全な試験ができる場合は、対象機を異なる保守方針に無作為に割り付けると、方針による差を推定しやすい。義務付けられた点検は続ける。あるデータでルールを選んだら、新しいデータで成績を評価する。そうしないと偶然の好成績が明日の正式な方針になりかねない。"
+      },
+      {
+        "en": "At the next meeting, the manager asks for three figures beside each machine. How likely is a stop? How much of that risk can a visit remove? What will the visit cost? The analyst adds a fourth column for expected net savings. For the first time, the person who decides where to send the crew can see exactly which assumption to challenge.",
+        "zh": "下次開會，主管要求每部機器旁列出三個數字。停機機率多高？出勤能消除多少風險？費用多少？分析師加了第四欄，列出預期淨節省額。決定派人去哪裡的主管終於能一眼看出該質疑哪項假設。",
+        "ja": "次の会議で責任者は各機械の横に三つの数字を求める。停止確率はどれくらいか。点検でそのリスクをどれだけ減らせるか。費用はいくらか。分析担当者は四列目に費用を差し引いた期待節約額を加える。派遣先を決める人が、どの前提を問い直せばよいのか初めて一目で分かるようになる。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 649,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–8 min",
+    "why": "從一張維修工單算出決策門檻，再用有限的維修名額檢驗模型排序是否符合營運目標。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "maintenance",
+        "pos": "noun",
+        "ipa": "/ˈmeɪntənəns/",
+        "zh": "維修保養",
+        "ja": "保守",
+        "usage": "a maintenance manager"
+      },
+      {
+        "term": "threshold",
+        "pos": "noun",
+        "ipa": "/ˈθrɛʃhoʊld/",
+        "zh": "門檻",
+        "ja": "しきい値",
+        "usage": "decision threshold"
+      },
+      {
+        "term": "probability",
+        "pos": "noun",
+        "ipa": "/ˌprɑbəˈbɪləti/",
+        "zh": "機率",
+        "ja": "確率",
+        "usage": "estimated probability"
+      },
+      {
+        "term": "justify",
+        "pos": "verb",
+        "ipa": "/ˈdʒʌstəˌfaɪ/",
+        "zh": "使有充分理由",
+        "ja": "正当化する",
+        "usage": "justify action"
+      },
+      {
+        "term": "assumption",
+        "pos": "noun",
+        "ipa": "/əˈsʌmpʃən/",
+        "zh": "假設",
+        "ja": "前提",
+        "usage": "a deliberately simple assumption"
+      },
+      {
+        "term": "prevent",
+        "pos": "verb",
+        "ipa": "/prɪˈvɛnt/",
+        "zh": "預防",
+        "ja": "防ぐ",
+        "usage": "prevent a stop"
+      },
+      {
+        "term": "objection",
+        "pos": "noun",
+        "ipa": "/əbˈdʒɛkʃən/",
+        "zh": "異議",
+        "ja": "異論",
+        "usage": "a practical objection"
+      },
+      {
+        "term": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkæləˈbreɪʃən/",
+        "zh": "機率校準",
+        "ja": "確率の較正",
+        "usage": "check calibration"
+      },
+      {
+        "term": "comparable",
+        "pos": "adjective",
+        "ipa": "/ˈkɑmpərəbəl/",
+        "zh": "可比較的",
+        "ja": "比較可能な",
+        "usage": "comparable conditions"
+      },
+      {
+        "term": "eligible",
+        "pos": "adjective",
+        "ipa": "/ˈɛlɪdʒəbəl/",
+        "zh": "符合條件的",
+        "ja": "対象となる",
+        "usage": "eligible machines"
+      },
+      {
+        "term": "mandatory",
+        "pos": "adjective",
+        "ipa": "/ˈmændəˌtɔri/",
+        "zh": "強制的",
+        "ja": "義務的な",
+        "usage": "mandatory inspections"
+      },
+      {
+        "term": "net",
+        "pos": "adjective",
+        "ipa": "/nɛt/",
+        "zh": "扣除成本後的",
+        "ja": "正味の",
+        "usage": "expected net savings"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "that would otherwise happen tomorrow",
+        "body": "that 修飾 every stop。otherwise 暗藏「假如沒有檢查」的反事實條件。"
+      },
+      {
+        "title": "could have run smoothly anyway",
+        "body": "could have 加過去分詞指出過去的另一種可能。anyway 表示即使少了該措施，結果也可能一樣。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "pay on average",
+        "explanation": "就平均結果而言划算。pay 在此是不及物動詞。"
+      },
+      {
+        "term": "be equally well off",
+        "explanation": "兩個選擇下處境同樣好，本文限定為財務結果。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How sensitive is the decision to the visit fee?",
+        "explanation": "這項決策對出勤費的變動有多敏感？"
+      },
+      {
+        "term": "Can we evaluate the rule on a separate sample?",
+        "explanation": "能否用獨立樣本評估這條規則？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What happens to the break point if only half of stops can be prevented?",
+        "answer": "It rises to twenty percent because the expected avoided loss is now the probability times two hundred dollars."
+      },
+      {
+        "question": "Why choose B when only one visit is possible?",
+        "answer": "B saves $80 on average after costs, compared with $20 for A."
+      }
+    ],
+    "sources": [
+      {
+        "label": "scikit-learn · Tuning the decision threshold",
+        "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "note": "區分機率預測與行動選擇，使用獨立資料評估。"
+      },
+      {
+        "label": "scikit-learn · Cost-sensitive learning",
+        "url": "https://scikit-learn.org/dev/auto_examples/model_selection/plot_cost_sensitive_learning.html",
+        "note": "比較不同決策代價。"
+      }
+    ],
+    "quality": "數字均為教學假設。預期淨節省額＝停機機率 × 可預防比例 × 400 − 40。可預防比例須另外估計，無法單憑風險分數推得。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
