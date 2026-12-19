@@ -1,0 +1,230 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-19-5",
+    "date": "2026-12-19",
+    "title": "The Political Economy of Standards",
+    "level": "C1/C2",
+    "contentType": "Deep Dive · Political Economy",
+    "paragraphs": [
+      {
+        "en": "On the final afternoon of a software trial, a librarian returns a book to a branch that never owned it. The old system recognizes the loan, clears the reader's account and prints a slip directing the book home. The proposed replacement accepts the return but charges the reader another day of interest on an overdue fine. Both suppliers have signed a declaration saying that their products comply with the same international standard. The librarian has discovered a question that the purchasing committee neglected to ask. What, precisely, did the two suppliers agree to do in the same way?",
+        "zh": "軟體試用的最後一個下午，圖書館員把一本書還到從未擁有這本書的分館。舊系統辨識借閱紀錄、結清讀者帳戶，並印出指示將書送回原館的單據。候選新系統接受還書，卻對逾期罰款又多算了一天利息。兩家供應商都簽署聲明，宣稱產品符合相同國際標準。館員發現採購委員會漏問了一個問題。兩家廠商究竟同意在哪些事情上採用相同做法？",
+        "ja": "ソフトの試用最終日の午後、司書がある本を、その本を所蔵したことのない分館に返す。旧システムは貸出記録を照合し、利用者の精算を済ませ、本を所蔵館へ戻す指示票を印刷する。更新候補のシステムは返却を受け付けるが、延滞料にさらに一日分の利息を課す。両社とも同じ国際規格に適合すると署名入りで宣言している。司書は調達委員会が聞き漏らした問いに気づいた。二社はいったいどこまで同じやり方で処理すると合意したのか。"
+      },
+      {
+        "en": "In this hypothetical procurement, the standard specifies how to transmit a return date. It leaves each institution free to decide when a financial obligation ends. That discretion is defensible. Libraries operate under different rules, and a committee responsible for exchanging records might reasonably hesitate to dictate what a public institution should charge. Yet the freedom to choose a local policy has an economic consequence. Someone must translate that policy into software, verify the result and accept responsibility for errors. The boundary of a technical specification determines which tasks a buyer will still have to negotiate separately.",
+        "zh": "在這個假想採購案裡，標準規定如何傳送還書日期，至於金錢義務何時終止，則由各機構自行決定。保留這項裁量有道理。圖書館適用的規則各異，負責紀錄交換的委員會自然可能不願規定公共機構該收什麼費用。然而，地方自訂政策的自由也有經濟後果。得有人把政策寫成軟體、驗證結果並承擔出錯責任。技術規格的界線決定了買方仍須另行議價的工作。",
+        "ja": "この架空の調達案件で規格が定めるのは返却日の送信方法だ。支払い義務がいつ消えるかは各機関に委ねられる。その裁量には理由がある。図書館ごとに規則は異なり、記録交換を担う委員会が公共機関の料金にまで口を出すのをためらうのも無理はない。だが地域ごとに方針を選ぶ自由には経済的な帰結がある。誰かが方針をソフトに落とし込み、結果を検証し、誤りの責任を負う必要がある。技術仕様の範囲次第で、買い手が別途交渉すべき仕事が決まる。"
+      },
+      {
+        "en": "The appeal of a common format becomes apparent when a regional library network expands. If every new member needs a separate connection to every existing member, the number of potential relationships grows rapidly. Ten members have forty five possible pairs. An eleventh adds ten more. With a common format, the newcomer may be able to build one adapter and reuse it across the network. Each additional participant then increases the number of institutions with which the others can exchange records. This network effect gives even reluctant members a reason to adopt the prevailing convention.",
+        "zh": "區域圖書館網路擴大時，共通格式的吸引力就很明顯。如果每個新成員都要和每個既有成員分別連線，潛在關係數就會快速增加。十個成員能組成四十五對，加入第十一個又多十對。有了共通格式，新成員也許只須開發一個轉接程式，就能在整個網路重複使用。每增加一個參與者，其他機構可交換紀錄的對象就增加一個。這種網路效應讓原本不情願的成員也有理由採用主流慣例。",
+        "ja": "共通形式の魅力は地域の図書館網が広がると分かる。新規加盟館が既存の全館と個別に接続するなら、組み合わせは急増する。十館なら四十五通りで、十一館目が加わるとさらに十通り増える。形式が共通なら、新規館は変換プログラムを一つ作り、網全体で使い回せるかもしれない。参加館が一つ増すたびに、他の各館が記録を交換できる相手も増える。このネットワーク効果により、消極的な館にも広く普及した取り決めを採用する理由が生まれる。"
+      },
+      {
+        "en": "It does not follow that the convention with the widest adoption was technically superior when the choice was made. An early supplier may have persuaded a handful of large customers to accept its design in exchange for free installation. Once those customers had accumulated years of records, a rival proposing a cleaner design would have had to finance a transition. The rival might bear much of the expense while institutions joining years later enjoyed much of the benefit. Under those circumstances, a perfectly credible improvement can struggle to attract a sponsor.",
+        "zh": "但不能由此推論，採用最廣的慣例在當初選擇時就具備技術優勢。早期供應商可能以免費安裝換取幾家大型客戶接受其設計。等這些客戶累積多年紀錄，提出更簡潔設計的對手就得出資支應轉換。對手可能負擔大部分費用，許多好處卻由數年後才加入的機構享有。在這種情況下，即使改良方案相當可靠，也可能很難找到出資者。",
+        "ja": "だからといって、最も普及した方式が選択当時に技術的に優れていたとは限らない。初期の業者が無償導入と引き換えに少数の大口顧客を説得し、自社の設計を採用してもらった可能性もある。顧客が何年分もの記録を蓄えた後では、より簡潔な設計を提案する競合は移行費用を工面する必要があっただろう。費用の大半は競合が負い、恩恵の多くは何年も後に加わる機関が享受するかもしれない。そんな状況では十分に有望な改善策でも資金の出し手を見つけにくい。"
+      },
+      {
+        "en": "Influence also accumulates through the ordinary work of drafting. Consider a committee that invites anyone to comment on a proposed revision. A large supplier can assign an engineer to attend every meeting, prepare examples and revise the text after each objection. A small competitor may have to take its only engineer away from paying customers to attend a single session. Both have a voice under the rules. One has far more opportunities to turn its preferred terminology into the language in which everyone else must frame an objection.",
+        "zh": "影響力也會透過日常起草工作逐步累積。假設委員會邀請所有人評論修訂草案。大廠能指派工程師出席每次會議、準備案例，並在每次有人提出異議後修改條文。小型競爭者可能光是參加一場會議，就得讓唯一的工程師暫停服務付費客戶。規則賦予雙方發言權，其中一方卻有多得多的機會，把偏好的術語變成所有人提出異議時都得使用的語言。",
+        "ja": "影響力は日常の起草作業でも蓄積される。改訂案への意見を広く公募する委員会を考えよう。大手なら技術者を一人付けて毎回出席させ、事例を用意し、異論が出るたびに文案を直せる。小さな競合は一度出席するだけでも、たった一人の技術者を有償の顧客対応から外さなければならないかもしれない。規則上は両者に発言権がある。だが、自社が好む用語を他の全員が異議を唱える際にも使わざるを得ない言葉にする機会は、一方に圧倒的に多い。"
+      },
+      {
+        "en": "Testing can redistribute power a second time. Suppose the committee publishes the specification without charge, but the regional network accepts bids only from products certified by a single laboratory. A fixed testing fee weighs more heavily on a supplier expecting five sales than on one expecting five thousand. Long waiting times may be equally consequential. A firm that misses the annual purchasing cycle by a week may have to finance another year of development before it can earn any revenue from the product.",
+        "zh": "測試可能再次重新分配權力。假設委員會免費公開規格，但區域網路只接受經某一家實驗室認證的產品投標。固定測試費對預計賣出五套的廠商，負擔比預計賣出五千套的廠商更重。漫長等候也可能同樣關鍵。一家公司若晚了一週而錯過年度採購，可能得再支應一年的開發費，產品才有機會帶來收入。",
+        "ja": "試験で力関係が再び変わることもある。委員会が仕様を無償で公開しても、地域の図書館網が特定の一試験所の認証を受けた製品にしか入札を認めないとしよう。定額の試験料は五千件の販売を見込む業者より、五件を見込む業者に重くのしかかる。待ち時間の長さも同じほど重大になり得る。年一回の調達に一週間間に合わなければ、その製品で収入を得るまでさらに一年分の開発費を調達する必要が生じかねない。"
+      },
+      {
+        "en": "There are sound reasons to demand evidence that independent products work together. In the Internet standards process, for instance, RFC 6410 includes successful operation and widespread deployment of at least two independent implementations that interoperate among the criteria for advancing a specification to Internet Standard. Independent implementation can expose an ambiguity that no amount of testing against a supplier's own software would reveal. Two teams reading the same document may make different, entirely reasonable assumptions about what an empty field means.",
+        "zh": "要求獨立產品能共同運作的證據，有充分理由。例如在網際網路標準程序裡，RFC 6410 把至少兩套獨立、能互通的實作已廣泛部署並有成功運作經驗，列為規格晉升至 Internet Standard 的條件之一。獨立實作能揭露供應商只跟自家軟體測試多少次也看不出的歧義。兩個團隊讀同一份文件，可能對空白欄位的意義做出不同卻都完全合理的假設。",
+        "ja": "独立に作られた製品が連携できる証拠を求めるのには十分な理由がある。例えばインターネットの標準化手続きでは、RFC 6410が仕様を Internet Standard に昇格させる条件の一つとして、独立した少なくとも二つの実装が相互に動作し、広く導入され、良好な運用実績を持つことを挙げている。独立に実装すると、自社製ソフト同士でいくら試験しても分からない曖昧さが表面化することがある。同じ文書を読んだ二チームが、空欄の意味について異なる、しかもどちらも十分合理的な想定をすることはあり得る。"
+      },
+      {
+        "en": "Governments can alter the stakes by incorporating a technical reference into legislation. The European Union's common charger directive offers a useful contrast with the voluntary arrangements in our library example. For specified categories of equipment capable of wired charging, the directive refers to a particular technical specification for the charging port. A design decision that once might have depended on a manufacturer's assessment of consumer demand becomes a condition of access to a market. The scope of the reference matters. A familiar socket alone tells a buyer little about the durability of the device behind it.",
+        "zh": "政府把技術規格引用到法規裡，能改變各方利害關係。歐盟共用充電器指令可與圖書館案例的自願安排對照。針對指令列明且支援有線充電的設備類別，指令引用特定的充電埠技術規格。原本可能依廠商對消費需求的判斷而定的設計選擇，成為進入市場的條件。引用範圍很重要。只看到熟悉的插孔，買方仍很難知道裝置本身耐不耐用。",
+        "ja": "政府が法令に技術規格を引用すると、当事者の利害も変わる。欧州連合の充電器共通化指令は、図書館の例の自主的な取り決めと対照的だ。指令は有線充電に対応する所定の種類の機器について、充電端子の特定の技術仕様を参照している。かつてはメーカーが消費者の需要をどう見積もるかに委ねられていたかもしれない設計判断が、市場参入の条件になる。引用の範囲は重要だ。見慣れた端子だけでは機器本体の耐久性はほとんど分からない。"
+      },
+      {
+        "en": "Back at the library, the committee could respond by demanding a much longer specification. That would settle some disputes, although every additional requirement would impose costs on future bidders and might rule out legitimate local practices. The librarian suggests a narrower experiment. Publish a small collection of fictional borrowing histories, including the disputed return, and specify the account balance expected under the region's own rules. Let any prospective bidder run the examples before paying for formal assessment. Record which outcomes depend on local policy so that another region can substitute its own expectations.",
+        "zh": "回到圖書館，委員會可以要求更長的規格書。這能解決一些爭議，但每項新增要求都會增加未來投標者的成本，也可能排除正當的地方做法。館員提出範圍較小的實驗。公開一小組虛構借閱紀錄，納入有爭議的還書案例，並依當地規則寫明預期帳戶餘額。讓有意投標者在支付正式評估費用前先跑這些案例。標明哪些結果取決於地方政策，方便其他地區替換成自己的預期結果。",
+        "ja": "図書館に戻ろう。委員会はもっと長い仕様書を求めることもできる。いくつかの争いは解決するが、要件を増やすたびに将来の入札者の負担が増し、地域の妥当な慣行まで排除しかねない。司書はもっと小規模な実験を提案する。問題の返却を含む少数の架空の貸出履歴を公開し、地元の規則に照らして期待される残高を示す。参加を考える業者が正式な審査料を払う前に事例を試せるようにする。どの結果が地域の方針に依存するかも記録し、他地域が自分たちの期待値に差し替えられるようにする。"
+      },
+      {
+        "en": "The following year, the committee can ask how many firms attempted the trial, how many withdrew after seeing the examples and how much it cost the winner to transfer existing accounts. A rise in participation accompanied by a surge in billing errors would hardly count as a success. Neither would flawless transfers achieved by excluding every supplier except the incumbent. The most revealing evidence may be the first corrected bill issued by a company that previously could not afford to bid.",
+        "zh": "隔年，委員會可以問有多少公司試跑、多少家看過案例後退出，以及得標者移轉既有帳戶花了多少錢。參與者增加但帳單錯誤暴增，很難算成功。若把現有供應商以外的業者全部排除才換來零錯誤移轉，也同樣稱不上成功。最能說明問題的證據，可能是過去無力投標的公司開出的第一張更正帳單。",
+        "ja": "翌年、委員会は何社が試し、事例を見て何社が辞退し、落札者が既存の口座の移行にいくら費やしたかを尋ねられる。参加が増えても請求ミスが急増すれば成功とは言い難い。現行業者以外をすべて排除して完璧な移行を達成しても同じだ。最も雄弁な証拠は、かつて入札費用を賄えなかった会社が発行する最初の訂正済み請求書かもしれない。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 901,
+    "translationMode": "fullTranslation",
+    "readingTime": "7–10 min",
+    "why": "從圖書館採購案看國際技術標準如何改變市場准入、議價能力與轉換成本。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "comply",
+        "pos": "verb",
+        "ipa": "/kəmˈplaɪ/",
+        "zh": "遵守、符合",
+        "ja": "適合する",
+        "usage": "comply with the same international standard"
+      },
+      {
+        "term": "procurement",
+        "pos": "noun",
+        "ipa": "/prəˈkjʊrmənt/",
+        "zh": "採購",
+        "ja": "調達",
+        "usage": "hypothetical procurement"
+      },
+      {
+        "term": "discretion",
+        "pos": "noun",
+        "ipa": "/dɪˈskrɛʃən/",
+        "zh": "裁量權",
+        "ja": "裁量",
+        "usage": "That discretion"
+      },
+      {
+        "term": "specification",
+        "pos": "noun",
+        "ipa": "/ˌspɛsəfɪˈkeɪʃən/",
+        "zh": "規格",
+        "ja": "仕様",
+        "usage": "a technical specification"
+      },
+      {
+        "term": "prevailing",
+        "pos": "adjective",
+        "ipa": "/prɪˈveɪlɪŋ/",
+        "zh": "盛行的",
+        "ja": "広く普及した",
+        "usage": "the prevailing convention"
+      },
+      {
+        "term": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "zh": "過渡、轉換",
+        "ja": "移行",
+        "usage": "finance a transition"
+      },
+      {
+        "term": "revision",
+        "pos": "noun",
+        "ipa": "/rɪˈvɪʒən/",
+        "zh": "修訂",
+        "ja": "改訂",
+        "usage": "a proposed revision"
+      },
+      {
+        "term": "consequential",
+        "pos": "adjective",
+        "ipa": "/ˌkɑnsəˈkwɛnʃəl/",
+        "zh": "影響重大的",
+        "ja": "重大な",
+        "usage": "equally consequential"
+      },
+      {
+        "term": "interoperate",
+        "pos": "verb",
+        "ipa": "/ˌɪntɚˈɑpəˌreɪt/",
+        "zh": "互通運作",
+        "ja": "相互に動作する",
+        "usage": "implementations that interoperate"
+      },
+      {
+        "term": "ambiguity",
+        "pos": "noun",
+        "ipa": "/ˌæmbɪˈɡjuəti/",
+        "zh": "歧義",
+        "ja": "曖昧さ",
+        "usage": "expose an ambiguity"
+      },
+      {
+        "term": "legislation",
+        "pos": "noun",
+        "ipa": "/ˌlɛdʒɪsˈleɪʃən/",
+        "zh": "法規",
+        "ja": "法令",
+        "usage": "into legislation"
+      },
+      {
+        "term": "incumbent",
+        "pos": "noun",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "zh": "既有業者",
+        "ja": "既存業者",
+        "usage": "except the incumbent"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "One has far more opportunities to turn… into the language in which…",
+        "body": "One 指兩家公司中的一家。turn A into B 是核心，in which 回指 language，說明其他人得用何種語言表達異議。"
+      },
+      {
+        "title": "Neither would flawless transfers achieved by excluding…",
+        "body": "否定副詞 Neither 置首引起倒裝。主詞是 flawless transfers，achieved by… 修飾主詞，省去前句的 count as a success。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "It does not follow that…",
+        "explanation": "不能據此推論……。接受前提，同時質疑推論。"
+      },
+      {
+        "term": "weigh more heavily on",
+        "explanation": "對某一方造成相對較大負擔。"
+      },
+      {
+        "term": "rule out",
+        "explanation": "排除原有選項或可能性。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which requirements are specific to this procurement?",
+        "explanation": "哪些要求是本次採購特有的？"
+      },
+      {
+        "term": "Could we publish test cases before inviting bids?",
+        "explanation": "招標前能否公開測試案例？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many new pairs does a twelfth library add?",
+        "answer": "Eleven. It can connect to each of the eleven existing members."
+      },
+      {
+        "question": "Why publish local tests separately?",
+        "answer": "They make local expectations visible while leaving other regions free to apply different policies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Commission · Horizontal Guidelines, §7",
+        "url": "https://competition-policy.ec.europa.eu/system/files/2023-07/2023_revised_horizontal_guidelines_en.pdf#page=131",
+        "note": "標準制定的參與及競爭問題。"
+      },
+      {
+        "label": "RFC 6410 · Internet Standards Track",
+        "url": "https://www.rfc-editor.org/info/rfc6410/",
+        "note": "晉升 Internet Standard 的實作與互通條件。"
+      },
+      {
+        "label": "EUR-Lex · Directive (EU) 2022/2380",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32022L2380",
+        "note": "充電介面技術參照。"
+      }
+    ],
+    "quality": "圖書館、收費規則與投標條件均為假設。網路配對數為 n × (n − 1) ÷ 2。RFC 與歐盟指令各有適用範圍，文中只比較制度機制。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
