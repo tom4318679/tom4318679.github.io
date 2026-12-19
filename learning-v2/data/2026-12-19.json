@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-19｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋禮物退換與補差額、機場起降時段、模型決策與誤判成本、美術館保存工程、技術標準的政治經濟學；日文涵蓋股東回饋與成長投資、資料血緣與分析再現性、日本歲暮送禮與人際關係。兩篇英文深度閱讀分別討論維修派工和圖書館系統採購。",
+  "parts": [
+    "2026-12-19-en-1.json",
+    "2026-12-19-en-2.json",
+    "2026-12-19-en-3.json",
+    "2026-12-19-en-4.json",
+    "2026-12-19-en-5.json",
+    "2026-12-19-ja-1.json",
+    "2026-12-19-ja-2.json",
+    "2026-12-19-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 321,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 588,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 649,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 558,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 901,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1058,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1092,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1016,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
