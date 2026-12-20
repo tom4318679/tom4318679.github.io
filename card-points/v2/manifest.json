@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-18",
+  "latest": "2026-12-20",
   "issues": [
+    {
+      "id": "2026-12-20",
+      "descriptor": "data/2026-12-20.json",
+      "headline": "Hilton 首季住宿加點、楽天旅遊套裝券"
+    },
     {
       "id": "2026-12-18",
       "descriptor": "data/2026-12-18.json",
