@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 20 日更新",
+      "items": [
+        {
+          "text": "本期 45 項有效或已公告的優惠及票價情報，新增 5 項。Hilton 公布明年首季住宿加點，楽天旅遊增加主題樂園周邊套裝券，楽天 Gold 積立回饋率維持原條件。兩項舊 Amex 尚待複核，未計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期新增",
+      "refs": [
+        {
+          "section": "hotels",
+          "id": "hilton-more-stays-202701"
+        },
+        {
+          "section": "hotels",
+          "id": "rakuten-theme-air-20261219"
+        },
+        {
+          "section": "hotels",
+          "id": "rakuten-theme-air-20261226"
+        },
+        {
+          "section": "hotels",
+          "id": "rakuten-theme-rail-20261219"
+        },
+        {
+          "section": "hotels",
+          "id": "rakuten-theme-rail-20261226"
+        }
+      ]
+    }
+  ]
+}
