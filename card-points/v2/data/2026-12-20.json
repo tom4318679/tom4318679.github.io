@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-20",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-20-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-20"
+    },
+    "offers": {
+      "path": "data/2026-12-14-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-16-signup.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-20-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-20-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-08-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-18-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2026-12-16-status-match.r2.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "核實 Hilton 新促銷點數、楽天旅遊兩批套裝券及楽天 Gold 投信積立官方費率與上限。其餘沿用原核實日期。卡片、卡組織、會籍匹配、PP、入會歷史未全面重查。",
+    "sourceFailures": [
+      "Hilton 活動主頁未能直讀，官方點數確認頁搭配日文二手條款。ANA 新期燃油頁未能直開。兩項舊 Amex 尚待複核。"
+    ]
+  }
+}
