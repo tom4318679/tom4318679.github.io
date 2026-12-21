@@ -1,0 +1,210 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-21-4",
+    "date": "2026-12-21",
+    "title": "Why Simpson’s Paradox Matters",
+    "level": "B2",
+    "contentType": "Deep Dive · Data Science",
+    "paragraphs": [
+      {
+        "en": "A marketing manager receives an attractive chart. Customers who received a new email message purchased at an overall rate of twelve percent, while customers who received the ordinary message purchased at fourteen percent. The manager prepares to cancel the new campaign. An analyst asks for one additional table showing the results separately for recent customers and customers who have been inactive for months. The new message suddenly looks better in both groups. The two tables are based on the same underlying observations.",
+        "zh": "行銷主管收到一張醒目的圖表。收到新電子郵件的顧客整體購買率為十二％，收到一般郵件的顧客購買率為十四％。主管準備取消新活動。分析師要求另一張表，分別呈現近期顧客與數月未活動顧客的結果。新郵件突然在兩群都勝出。兩張表基於相同觀測資料。",
+        "ja": "マーケティング責任者が目を引くグラフを受け取った。新しいメールを受信した顧客の全体購入率は十二パーセント、従来のメールを受け取った顧客は十四パーセントだ。新施策の中止を準備する責任者に、分析担当者は最近利用した顧客と数カ月利用していない顧客を分けた表を求める。すると両方のグループで新しいメールの成績が勝っていた。二つの表は同じ観測データに基づいている。"
+      },
+      {
+        "en": "Here are the fictional numbers. Among recent customers, twenty out of one hundred purchased after receiving the new message. The ordinary message reached five hundred recent customers, of whom ninety purchased. The rates are twenty percent and eighteen percent. Among inactive customers, the new message reached five hundred customers and generated fifty purchases, while the ordinary message reached one hundred customers and generated six. The rates are ten percent and six percent. In each category, the observed purchase rate is higher for the new message.",
+        "zh": "以下是虛構數字。在近期顧客中，一百名收到新郵件者有二十人購買。一般郵件觸及五百名近期顧客，其中九十人購買。比率為二十％及十八％。在不活躍顧客中，新郵件觸及五百人，帶來五十筆購買；一般郵件觸及一百人，帶來六筆。比率為十％及六％。各類別內，新郵件的觀測購買率都比較高。",
+        "ja": "架空の数字を示そう。最近利用した顧客では、新メールを受け取った百人のうち二十人が購入した。従来のメールは五百人に届き、九十人が購入した。購入率は二十パーセントと十八パーセントだ。休眠顧客では新メールは五百人に届き、五十件の購入があった。従来のメールは百人に届き、六件の購入があった。購入率は十パーセントと六パーセントである。どちらの区分でも観測購入率は新メールのほうが高い。"
+      },
+      {
+        "en": "Now combine the rows. The new message produced seventy purchases among six hundred recipients, or approximately eleven point seven percent. The ordinary message produced ninety six purchases among six hundred recipients, or sixteen percent. Thus the opening chart would have rounded the first rate correctly, but fourteen percent for the second would be an error. The corrected chart still shows a reversal. Checking raw numerators and denominators is useful before interpreting any apparent paradox, since simple reporting errors can create surprising figures as well.",
+        "zh": "現在將資料列合併。新郵件六百名接收者產生七十筆購買，約十一點七％。一般郵件六百名接收者產生九十六筆購買，即十六％。所以開頭圖表把第一個比率四捨五入是正確的，但第二個十四％有錯。修正後的圖表依然反轉。解讀任何表面悖論前，檢查原始分子分母很有用，因為單純報表錯誤也可能造成意外數字。",
+        "ja": "行を合計しよう。新メールでは六百人中七十件、およそ十一・七パーセント。従来のメールでは六百人中九十六件、十六パーセントだ。冒頭のグラフは最初の率を正しく丸めていたが、二つ目の十四パーセントは誤りになる。修正後のグラフでも逆転は残る。単純な報告ミスでも意外な数字が生まれるため、パラドックスを解釈する前に元の分子と分母を確認するとよい。"
+      },
+      {
+        "en": "The reversal known as Simpson's paradox arises because an overall rate is a weighted average of the separate rates. Five sixths of the recipients of the new message belong to the inactive group, which tends to purchase less often. Five sixths of the ordinary message recipients belong to the recent group, which purchases more often. The overall numbers therefore combine two differences: the performance within each group and the relative proportions of customers belonging to each group.",
+        "zh": "稱為辛普森悖論的反轉發生，因為整體比率是各組比率的加權平均。新郵件接收者六分之五是不活躍顧客，而該群本來較少購買。一般郵件接收者六分之五是近期顧客，而該群較常購買。整體數字因此組合了兩種差異：各群組內的表現，以及屬於各群的顧客相對比例。",
+        "ja": "シンプソンのパラドックスと呼ばれる逆転が起こるのは、全体の率が各区分の率の加重平均だからだ。新メールの受信者の六分の五は購入頻度が低い傾向の休眠顧客である。従来のメールの受信者の六分の五は購入頻度が高い最近の顧客だ。全体の数字には、各区分での成績の違いと、各区分に属する顧客の構成比の違いが混ざっている。"
+      },
+      {
+        "en": "To compare the two messages under a common composition, imagine a target population consisting of equal numbers of recent and inactive customers. Give each group's observed purchase rate a weight of one half. For the new message, the adjusted rate is fifteen percent. For the ordinary message, it is twelve percent. The difference is three percentage points. This calculation answers a particular descriptive question: what rates would these observed group rates produce with an identical mixture of customer types?",
+        "zh": "為了在共同組成下比較兩種郵件，想像目標母體由同樣人數的近期與不活躍顧客構成。給各群觀測購買率二分之一權重。新郵件調整後為十五％，一般郵件為十二％，差距三個百分點。此計算回答特定描述性問題：相同顧客類型組成下，這些觀測組別比率會產生什麼整體比率？",
+        "ja": "共通の構成で二つのメールを比較するため、最近の顧客と休眠顧客が同数の対象母集団を考えよう。区分別の観測購入率に二分の一ずつの重みを付ける。新メールの調整後購入率は十五パーセント、従来のメールは十二パーセントで、差は三パーセントポイントだ。この計算は、観測された区分別購入率を同一の顧客構成に当てはめると何パーセントになるか、という特定の記述的な問いに答えている。"
+      },
+      {
+        "en": "Can the company conclude that switching messages will increase purchases by three percentage points? That requires additional assumptions or experimental evidence. The customers might have received different messages because of age, previous spending, or the timing of another promotion. Those factors could still differ within the two categories. If the choice of message and purchase probability are both influenced by an unmeasured factor, the observed difference can contain confounding. Reweighting the available categories cannot automatically remove differences that were never measured.",
+        "zh": "公司能因此得出改換郵件將使購買率增加三個百分點嗎？這需要額外假設或實驗證據。顧客可能因年齡、過往消費或另一次促銷時點而收到不同郵件。這些因素在兩類別內仍可能不同。若郵件選擇及購買機率都受未測因素影響，觀測差異可能含有混雜。重新加權現有類別並不會自動消除從未量測的差異。",
+        "ja": "メールを切り替えれば購入率が三パーセントポイント増えると結論できるだろうか。それには追加の仮定や実験的な根拠が必要だ。年齢、過去の購入額、別の販促の時期によって異なるメールが配信された可能性がある。二つの区分内でもそれらの要因が異なるかもしれない。メールの選択と購入確率の両方が未測定の要因に影響されるなら、観測された差に交絡が含まれ得る。利用できる区分の重みを変えても、測定していない差が自動的に取り除かれるわけではない。"
+      },
+      {
+        "en": "The timing of the grouping variable matters too. Recent purchasing behavior measured before the campaign can be useful in understanding the initial composition. Grouping customers according to whether they opened the message after receiving it is a different matter. The message itself may influence whether it is opened. Restricting an analysis to people who opened each message can select very different types of customers in the two groups. A statistical adjustment should follow a clear account of how each variable is related to the decision and outcome.",
+        "zh": "分組變數的時點同樣重要。活動前量測的近期購買行為有助理解初期組成。按收到郵件後是否開信分組則是不同問題。郵件本身可能影響是否開信。將分析限制於各郵件的開信者，可能在兩群選出非常不同類型的顧客。統計調整應基於對每個變數如何關聯決策與結果的清楚說明。",
+        "ja": "区分に使う変数を測るタイミングも重要だ。施策前に測定した最近の購入行動は当初の構成を理解するのに役立つ。受信後に開封したかどうかで区分するのは別の話だ。メール自体が開封に影響することがある。開封した人に分析を限定すると、二つの群でかなり異なるタイプの顧客を選んでしまい得る。統計的な調整は各変数が施策の選択や結果にどう関係するかの明確な説明に基づくべきだ。"
+      },
+      {
+        "en": "At the next meeting, the analyst brings three views: the actual overall conversion rates, the rates and sample sizes within each customer category, and standardized rates using the agreed target composition. She also proposes assigning future eligible customers randomly to messages within each category, then measuring purchases for all assigned customers over a fixed period. The decision can be informed by both the population the company wants to reach and the evidence about the effect of the message itself.",
+        "zh": "下一次會議，分析師帶來三種視角：實際整體轉換率、各客群比率及樣本數，以及使用約定目標組成的標準化比率。她還建議未來各類符合資格顧客隨機分配收到兩種郵件，並在固定期間量測所有獲分派顧客的購買。決策便能兼顧公司希望觸及的母體及郵件本身影響的證據。",
+        "ja": "次の会議で分析担当者は三つの見方を示す。実際の全体転換率、各顧客区分内の率と標本数、合意した対象構成を使った標準化率だ。さらに将来の対象顧客を区分内でメールに無作為に割り付け、一定期間に割付対象者全員の購入を測ることを提案する。企業が接触したい母集団と、メール自体の効果についての証拠の両方を判断に生かせる。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 654,
+    "translationMode": "fullTranslation",
+    "readingTime": "6–8 min",
+    "why": "以兩類會員的轉換率示範加權平均反轉，並區分描述性分群、混雜與因果推論。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "inactive",
+        "pos": "adjective",
+        "ipa": "/ɪnˈæktɪv/",
+        "zh": "不活躍的",
+        "ja": "休眠中の",
+        "usage": "inactive customers"
+      },
+      {
+        "term": "underlying",
+        "pos": "adjective",
+        "ipa": "/ˌʌndɚˈlaɪɪŋ/",
+        "zh": "底層的",
+        "ja": "基礎となる",
+        "usage": "underlying observations"
+      },
+      {
+        "term": "recipient",
+        "pos": "noun",
+        "ipa": "/rɪˈsɪpiənt/",
+        "zh": "接收者",
+        "ja": "受信者",
+        "usage": "six hundred recipients"
+      },
+      {
+        "term": "numerator",
+        "pos": "noun",
+        "ipa": "/ˈnuməˌreɪtɚ/",
+        "zh": "分子",
+        "ja": "分子",
+        "usage": "raw numerators"
+      },
+      {
+        "term": "denominator",
+        "pos": "noun",
+        "ipa": "/dɪˈnɑməˌneɪtɚ/",
+        "zh": "分母",
+        "ja": "分母",
+        "usage": "denominators"
+      },
+      {
+        "term": "reversal",
+        "pos": "noun",
+        "ipa": "/rɪˈvɝsəl/",
+        "zh": "反轉",
+        "ja": "逆転",
+        "usage": "The reversal"
+      },
+      {
+        "term": "weighted average",
+        "pos": "noun",
+        "ipa": "/ˈweɪtɪd ˈævərɪdʒ/",
+        "zh": "加權平均",
+        "ja": "加重平均",
+        "usage": "a weighted average"
+      },
+      {
+        "term": "composition",
+        "pos": "noun",
+        "ipa": "/ˌkɑmpəˈzɪʃən/",
+        "zh": "組成",
+        "ja": "構成",
+        "usage": "common composition"
+      },
+      {
+        "term": "descriptive",
+        "pos": "adjective",
+        "ipa": "/dɪˈskrɪptɪv/",
+        "zh": "描述性的",
+        "ja": "記述的な",
+        "usage": "descriptive question"
+      },
+      {
+        "term": "confounding",
+        "pos": "noun",
+        "ipa": "/kənˈfaʊndɪŋ/",
+        "zh": "混雜",
+        "ja": "交絡",
+        "usage": "contain confounding"
+      },
+      {
+        "term": "restrict",
+        "pos": "verb",
+        "ipa": "/rɪˈstrɪkt/",
+        "zh": "限制",
+        "ja": "限定する",
+        "usage": "Restricting an analysis"
+      },
+      {
+        "term": "standardized",
+        "pos": "adjective",
+        "ipa": "/ˈstændɚˌdaɪzd/",
+        "zh": "標準化的",
+        "ja": "標準化された",
+        "usage": "standardized rates"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Giving the two groups equal weight…",
+        "body": "此文以 Give each group's observed purchase rate a weight of one half 為實際祈使句，用 give A B 表給 A 以 B。"
+      },
+      {
+        "title": "If the choice of message and purchase probability are both influenced by an unmeasured factor…",
+        "body": "if 設定混雜情境，both 強調同時影響處置分派與結果。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "within each group",
+        "explanation": "在各群組內。"
+      },
+      {
+        "term": "be influenced by",
+        "explanation": "受到…影響。"
+      },
+      {
+        "term": "percentage point",
+        "explanation": "百分點，表示兩個百分比直接相減。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Can we compare standardized rates using a common population?",
+        "explanation": "能否用共同母體比較標準化比率？"
+      },
+      {
+        "term": "Was the grouping variable measured before treatment?",
+        "explanation": "分群變數是否在處置前量測？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What are the group-standardized rates?",
+        "answer": "15% for the new message and 12% for the ordinary one."
+      },
+      {
+        "question": "Why is the standardized difference not necessarily causal?",
+        "answer": "Unmeasured confounding may remain within customer categories."
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Illinois · Simpson’s Paradox",
+        "url": "https://dsdiscovery.web.illinois.edu/learn/Basics-of-Data-Science-with-Python/Simpsons-Paradox/",
+        "note": "聚合反轉與分群解讀。"
+      }
+    ],
+    "quality": "全部購買數字皆為假設。開頭特意加入錯誤的舊報表數字，正文會以原始計數更正為 16%，示範辨別報表錯誤與真正聚合反轉。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
