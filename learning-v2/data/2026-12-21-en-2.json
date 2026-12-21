@@ -1,0 +1,175 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-21-2",
+    "date": "2026-12-21",
+    "title": "How Hotel Revenue Management Works",
+    "level": "B2",
+    "contentType": "Business & Economics",
+    "paragraphs": [
+      {
+        "en": "A hotel near a conference center has one hundred rooms. On a quiet Sunday, a receptionist can offer a room to almost anyone who walks in. On a Saturday when a major event takes place, the same room may be much more expensive. The bed, shower and view have not changed. What has changed is the number of people competing for a room and the hotel's opportunity to sell that room to someone else.",
+        "zh": "會議中心附近的一家飯店有一百間客房。平靜的星期日，櫃檯幾乎能提供房間給任何走進來的人。有大型活動的星期六，同一間客房可能貴很多。床、淋浴設備和景觀沒有變。改變的是競爭客房的人數，以及飯店將該房間賣給別人的機會。",
+        "ja": "会議場の近くのホテルには百室ある。静かな日曜日なら、フロント係は飛び込みの客にもほとんど部屋を提供できる。大きなイベントがある土曜日には、同じ部屋がはるかに高くなるかもしれない。ベッドもシャワーも眺めも変わっていない。変わったのは部屋を争う人数と、その部屋を別の客に販売できる機会だ。"
+      },
+      {
+        "en": "Hotel revenue management starts with an unusual feature of the product. A room that remains empty on Tuesday night cannot be stored and sold as an extra room on Wednesday. Its sales opportunity expires. At the same time, accepting a very cheap reservation far in advance can mean losing a more profitable reservation later. Managers must balance the risk of leaving rooms empty against the risk of selling out before the most valuable customers are ready to book.",
+        "zh": "飯店收益管理始於住宿商品不尋常的特性。星期二晚上空著的房間不能保存到星期三當額外客房販售。它的銷售機會已到期。同時，太早接受低價預訂可能意味著後續失去更有利可圖的訂單。主管須平衡留空房與高價客人準備訂房前就售罄的兩種風險。",
+        "ja": "ホテルのレベニューマネジメントは商品の特殊な性質から始まる。火曜の夜に空いていた部屋を保管して水曜に追加販売することはできない。販売機会は失われる。同時に、かなり前に安い予約を受けてしまうと、後からより収益性の高い予約を逃す場合がある。責任者は空室が残るリスクと、高い料金を払う顧客が予約する前に満室になるリスクを調整する必要がある。"
+      },
+      {
+        "en": "Imagine two days with different results. On the first day, the hotel sells eighty rooms at an average daily rate of one hundred dollars, for room revenue of eight thousand dollars. Its occupancy rate is eighty percent. On the second day, only sixty rooms are sold, but their average rate is one hundred and fifty dollars, so room revenue reaches nine thousand dollars. The second day earns more from accommodation despite having twenty additional empty rooms.",
+        "zh": "想像兩天有不同結果。第一天賣出八十間，平均每日房價一百美元，客房收入八千美元。入住率為八成。第二天只賣六十間，但平均房價一百五十美元，所以客房收入達九千美元。第二天雖多了二十間空房，住宿收入卻更多。",
+        "ja": "異なる結果になった二日間を考えよう。一日目は八十室を平均客室単価百ドルで販売し、客室売上は八千ドルだ。稼働率は八割になる。二日目は六十室しか売れなかったが、平均単価百五十ドルなので客室売上は九千ドルに達する。空室は二十室も多いのに、宿泊売上は二日目のほうが高い。"
+      },
+      {
+        "en": "A common indicator called revenue per available room, or RevPAR, helps compare these results. Divide room revenue by the number of rooms available for sale. The two days produce eighty and ninety dollars respectively. You can obtain the same values by multiplying the average rate by occupancy expressed as a fraction. This measure focuses attention on how successfully the hotel uses its entire room capacity, including the rooms it fails to sell.",
+        "zh": "常用指標每間可用客房收入 RevPAR 有助比較結果。將客房收入除以可販售客房數，兩天分別得到八十與九十美元。也可以把平均房價乘以小數形式的入住率得到相同值。這項指標關注飯店如何有效運用全部客房容量，包含沒賣出的房間。",
+        "ja": "販売可能客室当たり売上高RevPARという一般的な指標で比較できる。客室売上を販売可能な客室数で割ると、それぞれ八十ドルと九十ドルだ。平均単価に割合として表した稼働率を掛けても同じ値になる。この指標は売れなかった部屋も含め、客室全体の供給能力をどれだけ活用したかに注目する。"
+      },
+      {
+        "en": "Revenue alone cannot tell the manager which day was more profitable. Suppose cleaning and supplying each occupied room costs twenty dollars and all other costs remain equal. The first day leaves six thousand four hundred dollars after those variable costs. The second leaves seven thousand eight hundred dollars. Yet guests on the first day might also have generated significant restaurant sales. Bookings from different distribution channels might involve different commissions. A fuller decision requires a wider view of revenue and expenses.",
+        "zh": "收入本身無法告訴主管哪天比較有利可圖。假設每間入住客房的清潔與備品成本二十美元，其他成本相同。第一天扣掉這些變動成本剩六千四百美元，第二天剩七千八百美元。不過第一天的房客也可能帶來大量餐廳營收，不同訂房通路也可能涉及不同佣金。更全面的決策須考慮更廣泛的收入與支出。",
+        "ja": "売上だけではどちらの日の利益が大きかったかは分からない。使用された一室当たりの清掃や備品に二十ドルかかり、他の費用は同じだとしよう。変動費を引くと一日目は六千四百ドル、二日目は七千八百ドル残る。ただし一日目の宿泊客がレストランに大きな売上をもたらしたかもしれない。予約経路が違えば手数料も違う。より適切な判断には収入と費用を広く見る必要がある。"
+      },
+      {
+        "en": "A manager also examines the pace at which reservations arrive. Four weeks before a conference, thirty rooms are booked. That may be encouraging if similar events normally produce just ten bookings at this stage, but worrying if they typically produce sixty. Looking at the cumulative number alone would miss this distinction. The team compares bookings on equivalent days before arrival, taking account of cancellations and changes in local demand.",
+        "zh": "主管也會檢查訂房到來的速度。會議前四週已有三十間房預訂。若類似活動通常在這階段只有十筆預訂，這可能令人樂觀；若通常有六十筆就值得擔心。光看累積預訂數會錯過此差異。團隊比較距離入住日相同天數的預訂情形，同時考慮取消及當地需求變化。",
+        "ja": "責任者は予約が入るペースも調べる。会議の四週間前に三十室の予約がある。同様のイベントならこの段階で通常十室しか予約されない場合は好調だが、通常六十室なら心配になる。累計数だけを見ればこの違いを見落とす。チームは到着日までの残り日数が同じ時点の予約を比較し、キャンセルや現地需要の変化も考慮する。"
+      },
+      {
+        "en": "Restrictions can be as important as the displayed price. Suppose a customer asks for a discount to stay on a busy Saturday but will leave on Sunday morning. Another customer wants to stay for both Saturday and Sunday, when Sunday rooms are usually hard to sell. The hotel may compare the combined value of the two requests. It can adjust offers or room availability, but it must also consider whether restrictive conditions will turn away customers who have perfectly reasonable travel plans.",
+        "zh": "限制條件可能和顯示的房價一樣重要。假設一位客人想在繁忙的星期六打折入住，星期日早上退房。另一位客人願意星期六、日都入住，而星期日的房通常較難賣。飯店可比較兩種需求的整體價值，調整優惠或可訂房量，但也必須考慮嚴格條件是否會嚇跑有合理行程需求的旅客。",
+        "ja": "制限条件は表示価格と同じくらい重要だ。ある客が混雑する土曜の割引を求め、日曜の朝に出発するとしよう。別の客は土曜と日曜の連泊を希望するが、日曜は普通売れにくい。ホテルは両方の希望が生む総合的な価値を比較できる。提案や販売可能な客室数を調整することもできるが、厳しい条件によって正当な旅程を持つ客を遠ざけないかも考えなければならない。"
+      },
+      {
+        "en": "For the traveler, a useful habit is to compare the full terms of several offers. Two prices for the same room may include different cancellation rights, breakfast or payment dates. For the hotel, the equivalent habit is to ask which source of demand and which booking condition explain a change in revenue. Both sides benefit from understanding the complete transaction.",
+        "zh": "對旅客而言，有用習慣是比較幾個優惠的完整條件。同一房間兩種價格可能包含不同取消權益、早餐或付款日。對飯店而言，相對應的習慣是追問哪種需求來源、哪項訂房條件能解釋收入變化。了解整體交易對雙方都有幫助。",
+        "ja": "旅行者には複数の提案の条件全体を比較する習慣が役立つ。同じ部屋の二つの料金でも、キャンセル条件、朝食、支払日が異なる場合がある。ホテル側では、どの需要源と予約条件によって売上が変化したのかを尋ねることがこれに当たる。取引全体を理解することは双方に役立つ。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 592,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "以百間客房和不同預訂時點的數字，理解房價、入住率、RevPAR 與收益管理。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "opportunity",
+        "pos": "noun",
+        "ipa": "/ˌɑpɚˈtunəti/",
+        "zh": "機會",
+        "ja": "機会",
+        "usage": "sales opportunity"
+      },
+      {
+        "term": "expire",
+        "pos": "verb",
+        "ipa": "/ɪkˈspaɪr/",
+        "zh": "到期",
+        "ja": "期限が切れる",
+        "usage": "opportunity expires"
+      },
+      {
+        "term": "reservation",
+        "pos": "noun",
+        "ipa": "/ˌrɛzɚˈveɪʃən/",
+        "zh": "預訂",
+        "ja": "予約",
+        "usage": "cheap reservation"
+      },
+      {
+        "term": "occupancy",
+        "pos": "noun",
+        "ipa": "/ˈɑkjəpənsi/",
+        "zh": "入住率",
+        "ja": "稼働率",
+        "usage": "occupancy rate"
+      },
+      {
+        "term": "respectively",
+        "pos": "adverb",
+        "ipa": "/rɪˈspɛktɪvli/",
+        "zh": "分別",
+        "ja": "それぞれ",
+        "usage": "dollars respectively"
+      },
+      {
+        "term": "commission",
+        "pos": "noun",
+        "ipa": "/kəˈmɪʃən/",
+        "zh": "佣金",
+        "ja": "手数料",
+        "usage": "different commissions"
+      },
+      {
+        "term": "cumulative",
+        "pos": "adjective",
+        "ipa": "/ˈkjumjələtɪv/",
+        "zh": "累計的",
+        "ja": "累計の",
+        "usage": "cumulative number"
+      },
+      {
+        "term": "restrictive",
+        "pos": "adjective",
+        "ipa": "/rɪˈstrɪktɪv/",
+        "zh": "限制性的",
+        "ja": "制約の多い",
+        "usage": "restrictive conditions"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Looking at the cumulative number alone would miss this distinction.",
+        "body": "動名詞片語為主詞。alone 限定只看累計量，would 表其可能結果。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "sell out",
+        "explanation": "售完、客滿。"
+      },
+      {
+        "term": "take account of",
+        "explanation": "納入考量。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Could we compare bookings at the same lead time?",
+        "explanation": "可否比較相同提前天數的預訂量？"
+      },
+      {
+        "term": "Does this rate include breakfast?",
+        "explanation": "此房價包含早餐嗎？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is RevPAR on the second day?",
+        "answer": "$90."
+      },
+      {
+        "question": "Why can higher occupancy coincide with lower revenue?",
+        "answer": "The rate per occupied room may be lower."
+      }
+    ],
+    "sources": [
+      {
+        "label": "STR · P&L Reporting Guidelines",
+        "url": "https://str.com/sites/default/files/pl_data_reporting_guidelines.pdf#page=10",
+        "note": "RevPAR 定義及客房收入、可用容量關係。"
+      },
+      {
+        "label": "Cornell School of Hotel Administration on Hospitality",
+        "url": "https://www.hospitality.ge/_files/ugd/1d7f3d_1f24ad93aa944c10b559e4ce6f0972fb.pdf#page=326",
+        "note": "飯店收益管理與房價、入住率。"
+      }
+    ],
+    "quality": "飯店與數字為虛構教學案例。實際獲利須核對通路佣金、餐飲等額外收入和其他成本。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
