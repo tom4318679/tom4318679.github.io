@@ -1,0 +1,233 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-21-5",
+    "date": "2026-12-21",
+    "title": "The Economics of Public Goods and Free Riding",
+    "level": "C1/C2",
+    "contentType": "Deep Dive · Economics",
+    "paragraphs": [
+      {
+        "en": "A riverside town is considering a small network of sensors that would measure the water level upstream and provide a public estimate of the risk of flooding. Residents disagree over who should pay for the project. People with businesses near the river expect to benefit substantially. Households on higher ground argue that they would gain less. Some shopkeepers suggest paying for a subscription to the warning service, while others point out that a shop can protect its stock after hearing the warning from a neighboring business. The discussion is about an economic difficulty that appears whenever the benefits of an activity extend beyond the parties who finance it.",
+        "zh": "河岸城鎮考慮建置小型感測器網路，量測上游水位並公開估計淹水風險。居民對誰應付費意見分歧。河邊商家預期受益甚多。地勢較高的家庭主張獲益較少。有些店家建議訂閱警報服務付費，其他人指出商家聽鄰店告警後也能保護存貨。討論涉及一項經濟難題，只要活動效益超出為它出資者，就可能發生。",
+        "ja": "川沿いの町で、上流の水位を測り洪水の危険性を公表する小規模なセンサーネットワークが検討されている。誰が事業費を負担するかについて住民の意見は分かれる。川の近くで商売する人々は大きな便益を期待し、高台の世帯は便益が小さいと主張する。警報サービスの利用料を払う案を出す店主もいれば、隣の店から警報を聞くだけでも商品を守れると指摘する人もいる。活動の便益が資金を負担する当事者以外にも及ぶときに生じる経済的な難しさが問題になっている。"
+      },
+      {
+        "en": "Economists classify goods using two distinct properties. A good is nonexcludable to the extent that preventing someone from enjoying its benefit is infeasible or prohibitively costly. It is nonrival to the extent that one person's enjoyment does not reduce what remains available to another. An openly broadcast warning can display both properties. Once a message has been broadcast, limiting its use by people who have not paid can be difficult. One additional listener does not normally consume the information or make the warning less informative to an earlier listener.",
+        "zh": "經濟學家依兩種不同特性分類財貨。如果阻止某人享受效益不可行或成本過高，財貨就具有非排他性。如果一人享有財貨未減少其他人能享有的份量，財貨則具非競爭性。公開廣播警報可能兼具兩者。廣播後要限制未付費者利用訊息可能很困難。多一名聽眾通常不會消耗資訊，也不會使警報對之前的聽眾資訊量減少。",
+        "ja": "経済学では財を二つの異なる性質で分類する。他人が便益を享受することを阻むのが不可能か極めて高くつくほど、その財は非排除的だ。一人が享受しても他の人が利用できる量が減らないほど、非競合的である。公開放送される警報には両方の性質があり得る。放送後に料金を払っていない人の利用を制限するのは難しい場合がある。聴き手が一人増えても通常、情報は消費されず、先に聞いた人にとっての情報量も減らない。"
+      },
+      {
+        "en": "Neither property follows automatically from public ownership. A meal sold by a publicly owned cafeteria can still be withheld from people who do not pay, and once a visitor has eaten it, the same meal cannot be eaten again. A privately operated street light, meanwhile, can illuminate an entire stretch of road without checking whether every pedestrian contributed to its installation. The relevant characteristics depend on the way the service is delivered, the boundaries of its benefits and the institutional arrangements surrounding it.",
+        "zh": "兩種特性都不會因公有就自動成立。公營餐廳販售的餐點仍可不提供給未付錢的人，一位客人吃完後，同一份餐不能再被吃一次。私人營運路燈則可以照亮整段道路，不必確認每名行人是否分攤安裝費。相關特性取決於服務提供方式、效益邊界及周遭制度安排。",
+        "ja": "どちらの性質も公的所有から自動的に生じるわけではない。公営食堂の食事でも支払わない人には提供しないことができ、ある人が食べた食事をもう一度食べることはできない。一方、民間運営の街灯も、通行人全員が設置費を負担したかを確認することなく道路を照らせる。関連する性質はサービスの提供方法、便益の届く範囲、周囲の制度によって決まる。"
+      },
+      {
+        "en": "To see the incentive problem, imagine that a simplified sensor project costs six hundred dollars and benefits three businesses. Each business expects to avoid an average loss worth three hundred dollars if the system is installed. The combined expected benefit is nine hundred dollars, exceeding the cost by three hundred. If they share the cost equally, each pays two hundred dollars and receives an expected net benefit of one hundred. From the perspective of the group, funding the project on these assumptions makes sense.",
+        "zh": "為了看清誘因問題，假設簡化版感測器專案花六百美元、使三家企業受益。若安裝系統，每家預期平均可避免三百美元損失。合計預期效益九百美元，超過成本三百。若平均分攤，每家付二百美元、預期淨效益一百美元。在這些假設下，從群體角度出資合理。",
+        "ja": "インセンティブの問題を見るため、単純化したセンサー事業の費用が六百ドルで三社に便益があるとしよう。導入されれば各社は平均三百ドルの損失を回避できると期待する。期待便益の合計は九百ドルで、費用を三百ドル上回る。均等負担なら各社は二百ドルを払い、期待純便益は百ドルだ。こうした仮定では集団として資金を出すのは合理的である。"
+      },
+      {
+        "en": "The difficulty emerges when each business decides whether to contribute before knowing what the others will do. If the other two agree to cover the full cost, the third might prefer to pay nothing and still receive the warning. If all three reason in that way, the project may never be funded. This free rider problem does not require people to dislike the public good or misunderstand its value. Given the prospect of receiving the benefit without contributing, each may be responding to a real incentive created by the financing arrangement.",
+        "zh": "困難出現在各企業尚不知其他人如何選擇前，就得決定是否出資。如果另外兩家同意承擔全部成本，第三家可能寧願不付錢，仍接收警報。如果三家都如此思考，專案可能永遠籌不到資金。這項搭便車問題不需要人們不喜歡公共財或誤解其價值。既然有不出資也能受益的可能，每家或許都在回應融資制度創造的真實誘因。",
+        "ja": "問題は、各社が他社の行動を知らないまま拠出するかを決めるときに生じる。他の二社が全額を負担することに同意すれば、三社目は何も払わずに警報を受け取るほうがよいと考えるかもしれない。三社とも同じように考えると、事業の資金はいつまでも集まらない可能性がある。フリーライダー問題は、人が公共財を嫌ったり価値を誤解したりしなくても起きる。負担せずに便益を得られる見込みがあれば、資金調達の仕組みが生む実際の誘因に応じているのかもしれない。"
+      },
+      {
+        "en": "Collective financing can change these incentives, although no arrangement is free of administrative costs. The town could use a public budget approved through its ordinary decision procedures. Businesses and households would contribute according to the applicable tax arrangements, rather than negotiating an individual payment at the moment of a warning. The government would still need to assess the project's expected benefits, compare alternative uses of the money and explain why the distribution of costs is reasonable. Collective payment resolves one question about funding while creating others about accountability.",
+        "zh": "集體融資可改變這些誘因，儘管任何安排都有行政成本。城鎮可以使用正常決策程序核准的公共預算。企業和家庭依適用稅制貢獻，而不是在警報發出時逐一議定給付。政府仍須評估專案預期效益、比較資金其他用途，並解釋成本分配何以合理。集體支付解決一個融資問題，也帶來其他問責問題。",
+        "ja": "集団での資金調達はこうした誘因を変えられるが、事務費用のかからない取り決めはない。町は通常の意思決定手続きを経て承認された公的予算を使える。企業や世帯は警報のたびに個別に支払いを交渉するのではなく、適用される税の仕組みに従って負担する。それでも行政は期待便益を評価し、資金の代替用途と比較し、負担の配分が妥当である理由を説明する必要がある。集団での支払いは資金の問題を一つ解決する一方、説明責任という別の問いを生む。"
+      },
+      {
+        "en": "A voluntary agreement may work in situations where participants meet repeatedly and can verify each other's commitment. Several neighboring stores might sign a contract under which funds are collected only if total promised contributions cover the project cost. Refund provisions can protect contributors when the required amount is not reached. A repeated relationship may support cooperation through trust and reputational concerns. Yet such mechanisms are less effective when beneficiaries are numerous, geographically dispersed or difficult to identify. The cost of organizing the participants may become substantial.",
+        "zh": "當參與者反覆見面且能驗證彼此承諾時，自願協議可能有效。數家鄰店也許簽訂合約，只有承諾出資總額足以涵蓋專案成本才收款。未達所需金額時，退款條款能保障出資者。反覆互動關係可能透過信任及聲譽考量支持合作。不過受益者眾多、地理分散或難以辨認時，這些機制較沒有效果。組織參與者的成本可能變得相當高。",
+        "ja": "参加者が繰り返し顔を合わせ、お互いの約束を確認できる状況では、自主的な協定が機能する場合もある。近隣の数店が、約束された拠出額の合計が事業費を賄える場合だけ資金を集める契約を結ぶかもしれない。必要額に達しないときの返金規定は拠出者を守れる。継続的な関係は信頼や評判への配慮を通じて協力を支え得る。しかし受益者が多く、地理的に分散し、特定しにくければこうした仕組みの効果は弱くなる。参加者を組織する費用が大きくなることがある。"
+      },
+      {
+        "en": "Technology can alter the characteristics of a service. A private provider could distribute detailed water level reports through authenticated accounts, while leaving basic information publicly available. Individual access can then be controlled more easily. This may make part of the service resemble a subscription product with a low additional cost per user. However, a technical ability to exclude people does not establish that exclusion is desirable. If rapid public dissemination of information generates additional benefits for residents and emergency responders, restricting access could reduce the total value of the system.",
+        "zh": "科技能改變服務特性。私人業者可透過已驗證帳號發送詳盡水位報告，同時公開基本資訊。如此可較容易控管個人存取。這可能使部分服務近似每新增一人邊際成本低的訂閱商品。然而，技術上能排除人們並不表示排除值得採用。如果快速公開傳播資訊為居民與救災人員創造額外效益，限制存取可能降低系統總價值。",
+        "ja": "技術はサービスの性質を変え得る。民間の事業者は詳しい水位情報を認証済みアカウントに配信しつつ、基本情報は一般公開できる。個別のアクセスを管理しやすくなるため、一部は追加利用者当たりの費用が低い購読サービスに近づく。ただし技術的に排除できることと、排除が望ましいことは別だ。迅速な公開によって住民や救助担当者に追加の便益が生まれるなら、アクセス制限はシステム全体の価値を下げる可能性がある。"
+      },
+      {
+        "en": "It is helpful to distinguish this case from a common resource, where access is difficult to restrict but one person's use reduces the amount remaining for others. Consider a crowded public parking area with no fee. Each driver may find it convenient to occupy a space for an entire day, but doing so prevents another driver from using that space during the same period. Its management problem concerns congestion and allocation of scarce capacity. A widely disseminated piece of information has very different consumption characteristics, even when both services are funded by local government.",
+        "zh": "將此境況和共有資源區分很有幫助。共有資源難以限制存取，但一人的使用會減少留給其他人的量。考慮擁擠且免費的公共停車場。每位駕駛可能覺得停一整天很方便，但同時阻止其他人使用該停車位。其管理問題涉及壅塞和稀缺容量分配。廣泛傳播的資訊具有非常不同的消費特性，即使兩種服務都由地方政府負擔也一樣。",
+        "ja": "この状況を、利用を制限しにくい一方で、一人が使うと他の人に残る量が減る共有資源と区別するとよい。料金のかからない混雑した公共駐車場を考えよう。一日中使えば各運転者には便利だが、同じ時間帯に他の人がその区画を使えなくなる。管理上の課題は混雑と希少な容量の配分にある。広く伝わる情報の消費特性は大きく異なる。どちらも自治体の資金で運営されていても同じである。"
+      },
+      {
+        "en": "The town's committee can therefore start by asking which benefits the proposed sensors would produce, who can enjoy those benefits, how costs would change with an additional user, and whether any group can be excluded at reasonable cost. Its answers can guide a financing proposal and reveal what evidence is still needed. What matters is the actual distribution of benefits and costs under each possible institutional arrangement. That makes the public goods problem a question of designing rules as much as a question of calculating prices.",
+        "zh": "因此城鎮委員會可先詢問擬議感測器能創造哪些效益、誰能享受這些效益、新增一位使用者時成本如何改變、以及是否能以合理成本排除某群人。答案可協助制定融資提案，並指出還需要什麼證據。重要的是每種可行制度安排下，效益和成本實際如何分布。這使公共財問題既是設計規則的問題，也是計算價格的問題。",
+        "ja": "町の委員会は、予定しているセンサーがどのような便益を生み、誰が享受でき、利用者が一人増えると費用がどう変わり、ある集団を合理的な費用で排除できるかを尋ねることから始められる。その答えは資金調達案を導き、さらに必要な証拠を明らかにする。重要なのは、それぞれの制度の下で便益と費用が実際にどう分布するかだ。公共財の問題は価格を計算するだけでなく、ルールを設計する問題でもある。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 899,
+    "translationMode": "fullTranslation",
+    "readingTime": "7–10 min",
+    "why": "以防洪資訊、公共照明和區域協力案例比較公共財特性、搭便車誘因與制度設計。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "substantially",
+        "pos": "adverb",
+        "ipa": "/səbˈstænʃəli/",
+        "zh": "相當程度地",
+        "ja": "大幅に",
+        "usage": "benefit substantially"
+      },
+      {
+        "term": "nonexcludable",
+        "pos": "adjective",
+        "ipa": "/ˌnɑnɪkˈskludəbəl/",
+        "zh": "非排他的",
+        "ja": "非排除的な",
+        "usage": "good is nonexcludable"
+      },
+      {
+        "term": "nonrival",
+        "pos": "adjective",
+        "ipa": "/ˌnɑnˈraɪvəl/",
+        "zh": "非競爭性的",
+        "ja": "非競合的な",
+        "usage": "It is nonrival"
+      },
+      {
+        "term": "infeasible",
+        "pos": "adjective",
+        "ipa": "/ɪnˈfizəbəl/",
+        "zh": "不可行的",
+        "ja": "実行不可能な",
+        "usage": "is infeasible"
+      },
+      {
+        "term": "prohibitively",
+        "pos": "adverb",
+        "ipa": "/proʊˈhɪbətɪvli/",
+        "zh": "昂貴到難以負擔",
+        "ja": "法外に",
+        "usage": "prohibitively costly"
+      },
+      {
+        "term": "withhold",
+        "pos": "verb",
+        "ipa": "/wɪðˈhoʊld/",
+        "zh": "不提供",
+        "ja": "差し控える",
+        "usage": "be withheld"
+      },
+      {
+        "term": "financing",
+        "pos": "noun",
+        "ipa": "/ˈfaɪnænsɪŋ/",
+        "zh": "融資、籌資",
+        "ja": "資金調達",
+        "usage": "financing arrangement"
+      },
+      {
+        "term": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "zh": "問責",
+        "ja": "説明責任",
+        "usage": "about accountability"
+      },
+      {
+        "term": "commitment",
+        "pos": "noun",
+        "ipa": "/kəˈmɪtmənt/",
+        "zh": "承諾",
+        "ja": "約束",
+        "usage": "each other's commitment"
+      },
+      {
+        "term": "reputational",
+        "pos": "adjective",
+        "ipa": "/ˌrɛpjəˈteɪʃənəl/",
+        "zh": "聲譽方面的",
+        "ja": "評判に関する",
+        "usage": "reputational concerns"
+      },
+      {
+        "term": "dispersed",
+        "pos": "adjective",
+        "ipa": "/dɪˈspɝst/",
+        "zh": "分散的",
+        "ja": "分散した",
+        "usage": "geographically dispersed"
+      },
+      {
+        "term": "dissemination",
+        "pos": "noun",
+        "ipa": "/dɪˌsɛməˈneɪʃən/",
+        "zh": "傳播",
+        "ja": "普及・伝達",
+        "usage": "public dissemination"
+      },
+      {
+        "term": "allocation",
+        "pos": "noun",
+        "ipa": "/ˌæləˈkeɪʃən/",
+        "zh": "分配",
+        "ja": "配分",
+        "usage": "allocation of scarce capacity"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If all three reason in that way, the project may never be funded.",
+        "body": "reason 為動詞，指進行推理。may never be funded 為可能性加被動，描述專案可能一直無法取得出資。"
+      },
+      {
+        "title": "A technical ability to exclude people does not establish that exclusion is desirable.",
+        "body": "to exclude 修飾 ability，that 子句作 establish 的受詞。區分技術可行性和制度價值判斷。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "to the extent that",
+        "explanation": "在…程度上。界定性質並非絕對。"
+      },
+      {
+        "term": "cover the full cost",
+        "explanation": "涵蓋全部成本。"
+      },
+      {
+        "term": "in exchange for a benefit",
+        "explanation": "使用交換帶來的效益；本文相近的條件句用 if total promised contributions cover the project cost 表達共同籌資門檻。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Who receives the benefits under each arrangement?",
+        "explanation": "各安排下誰享受效益？"
+      },
+      {
+        "term": "How would additional users affect the cost of provision?",
+        "explanation": "新增使用者如何影響供給成本？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the net collective benefit if the project costs $600 and each of three businesses receives $300?",
+        "answer": "$300."
+      },
+      {
+        "question": "Why is a parking space different from a broadcast warning?",
+        "answer": "Using a space prevents simultaneous use by another driver, while consuming the information ordinarily does not reduce its availability."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMF · What Are Global Public Goods?",
+        "url": "https://www.imf.org/en/publications/fandd/issues/2021/12/global-public-goods-chin-basics",
+        "note": "公共財、非競爭性與非排他性。"
+      },
+      {
+        "label": "OpenStax · Principles of Microeconomics, Public Goods",
+        "url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-3-public-goods",
+        "note": "搭便車問題與制度性供給。"
+      }
+    ],
+    "quality": "所有城鎮、企業與金額均為教學假設，不涉及實際防災制度的建議；公共財分類會隨技術、擁塞程度及制度設計而變化。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
