@@ -1,0 +1,175 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-21-3",
+    "date": "2026-12-21",
+    "title": "How Earthquake Early Warning Systems Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "Two friends are working in different towns when an earthquake begins. One feels the floor move almost immediately. The other receives a warning on her phone before she notices any shaking. They are experiencing the same earthquake, but information about it and the strongest shaking have reached them in a different order. The interesting feature of an earthquake early warning system is that it can sometimes deliver news about an event while the effects of that event are still traveling toward the recipient.",
+        "zh": "地震發生時，兩位朋友在不同城鎮工作。一位幾乎立即感到地板晃動，另一位在察覺任何震動前先收到手機警報。他們經歷同一場地震，但地震資訊與最強震動以不同順序抵達兩人。地震預警系統有趣之處在於，它有時能在事件影響還在傳向接收者時，就送達事件消息。",
+        "ja": "地震が起きたとき、二人の友人は異なる町で働いている。一人はほとんどすぐに床の揺れを感じる。もう一人は揺れに気づく前にスマートフォンで警報を受け取る。同じ地震を経験しているが、地震の情報と強い揺れの到達順序が異なる。緊急地震速報の興味深い点は、現象の影響が受信者に向かって伝わっている間に、その現象の情報を届けられる場合があることだ。"
+      },
+      {
+        "en": "Earthquakes release energy that travels through the ground in several forms. Primary waves, usually called P waves, generally travel faster through rock than secondary waves, called S waves. The Japan Meteorological Agency uses approximate speeds of seven kilometers per second for P waves and four for S waves to explain the principle of early warning. Actual speeds vary with the properties of the material they pass through, and real shaking includes more than these two simple arrivals.",
+        "zh": "地震釋放的能量以數種形式透過地面傳播。初達波通常稱為 P 波，在岩石中一般比稱為 S 波的次生波傳得快。日本氣象廳以 P 波每秒七公里、S 波每秒四公里的近似速度說明預警原理。實際速度隨穿過物質的特性而異，而真實震動也不只有這兩種簡化的波抵達。",
+        "ja": "地震で放出されたエネルギーは複数の形で地中を伝わる。初めに到達するP波は、一般にS波と呼ばれる波よりも岩石の中を速く伝わる。気象庁は速報の原理を説明するため、P波を秒速約七キロ、S波を約四キロとしている。実際の速さは通る物質の性質によって異なり、現実の揺れもこれら二種類の単純な到達だけでは表せない。"
+      },
+      {
+        "en": "Suppose a sensor is fourteen kilometers from the place where the waves begin, and a city is eighty kilometers away along a simplified path. At seven kilometers per second, the first P wave reaches the sensor in about two seconds. At four kilometers per second, the S wave reaches the city in about twenty seconds. If we assume that detection, analysis and communication take another five seconds, the message reaches the city around seven seconds after the earthquake starts. The difference is about thirteen seconds in this example.",
+        "zh": "假設感測器距波動起點十四公里，某城市沿簡化路徑距八十公里。P 波每秒七公里，約兩秒抵達感測器。S 波每秒四公里，約二十秒抵達城市。若再假設偵測、分析、通訊需要五秒，訊息約在地震開始七秒後到達城市。此例差距約十三秒。",
+        "ja": "波が発生した場所から十四キロ離れた観測点があり、単純化した経路で八十キロ離れた都市があるとしよう。秒速七キロならP波は約二秒で観測点に届く。秒速四キロならS波は約二十秒で都市に届く。検知、解析、通信にさらに五秒かかると仮定すれば、地震発生から約七秒後に情報が都市に届く。この例では約十三秒の差がある。"
+      },
+      {
+        "en": "A computer has more to do than notice that the ground is moving. It attempts to estimate the location and size of the earthquake and the expected intensity of shaking in different areas. Initial information may come from relatively few observations. As additional sensors report their measurements, the system can update its estimates. Nearby earthquakes that occur close together in time or an unusual source can complicate the interpretation of early signals. An early estimate is useful even when it is subject to revision.",
+        "zh": "電腦除了察覺地面運動，還要做更多事。它嘗試估計震源位置和規模，以及各地預期的震度。初始資訊可能來自較少觀測值。其他感測器回報量測值時，系統可更新估計。同時段鄰近發生的地震或不尋常的震源，可能讓早期訊號解讀更複雜。即使之後可能修訂，初始估計仍有用。",
+        "ja": "コンピューターには地面の動きを検知する以上の仕事がある。震源の位置や地震の規模、各地で予想される揺れの強さを推定する。初期情報は比較的少数の観測から得られる場合がある。追加の観測点から計測値が届けば推定を更新できる。時間的にも場所的にも近い地震が起きたり、震源が特殊だったりすると、初期信号の解釈は難しくなる。後で修正され得る推定値でも早期の情報には価値がある。"
+      },
+      {
+        "en": "Distance creates opposite benefits and limits. A city farther away may have a longer gap between the arrival of information and strong shaking, although it may experience a different level of shaking. A location close to the earthquake may have almost no warning time because the waves arrive before the system finishes analyzing and delivering its message. The warning is based on an earthquake that has already begun. It does not provide a prediction of the date of a future earthquake.",
+        "zh": "距離帶來相反的益處及限制。較遠城市可能有較長的訊息到達與強烈震動間隔，但可能經歷不同程度的震動。靠近震源處則幾乎沒有預警時間，因為系統完成分析與傳送前，地震波已抵達。預警基於已發生的地震，無法預先預測未來地震的日期。",
+        "ja": "距離は利点と限界の両方を生む。遠方の都市では情報の到達と強い揺れの間隔が長くなる可能性があるが、揺れの大きさも異なり得る。震源に近い場所では解析・伝達が終わる前に波が到達するため、ほとんど猶予がないこともある。速報はすでに発生した地震に基づいている。将来の地震の発生日を予知するものではない。"
+      },
+      {
+        "en": "An organization that receives warnings may connect them to predefined protective procedures. A transport operator, for example, can incorporate warning information into a system designed to reduce speed or stop trains under appropriate conditions. The response must account for the reliability of the incoming information, the characteristics of the equipment and the consequences of an unnecessary interruption. Engineers test how the complete system behaves, including the time required for the message to reach the equipment.",
+        "zh": "接收警報的組織可將其連結至預先定義的防護程序。例如運輸業者可將預警資訊納入設計為在適當條件下降速或停駛的系統。反應必須考慮收到資訊的可靠性、設備特性及不必要中斷的後果。工程師測試整個系統的表現，包括訊息送達設備所需時間。",
+        "ja": "速報を受信する組織は、あらかじめ決めた安全確保の手順と連携させることがある。例えば交通事業者は適切な条件で列車を減速・停止するよう設計されたシステムに速報情報を組み込める。対応には受信情報の信頼性、機器の特性、不必要な中断がもたらす影響を考慮しなければならない。技術者は設備にメッセージが届く時間を含め、システム全体の動きを試験する。"
+      },
+      {
+        "en": "For individuals, the agency emphasizes protecting oneself from falling or moving objects and following guidance appropriate to the location. A warning interval of only a few seconds makes preparation particularly valuable. Knowing in advance where to take cover can be more useful than trying to understand every technical detail of a message while the ground begins to move. Strong shaking may come without an alert, so ordinary earthquake preparedness remains important.",
+        "zh": "對個人而言，氣象廳強調保護自己不受掉落或移動物體傷害，並依所在場所適當指引行動。只有幾秒的預警間隔使事前準備特別重要。事先知道哪裡能避護，可能比地面開始晃動時試圖理解訊息的每項技術細節有用。強震也可能未及發出警報，因此平時地震準備仍然重要。",
+        "ja": "個人に対して気象庁は、落下物や移動する物から身を守り、場所に応じた指針に従うことを重視している。猶予が数秒しかない場合もあるので、事前の準備は特に価値がある。地面が揺れ始めてから情報の技術的詳細を理解しようとするより、あらかじめどこで身を守るかを知っているほうが役立つことがある。速報なしに強い揺れが来ることもあるため、普段からの備えも重要だ。"
+      },
+      {
+        "en": "The two friends can therefore receive warnings at different times without either experience proving that the system has malfunctioned. Its performance depends on both the physics of wave travel and the time needed to process and deliver information.",
+        "zh": "因此兩位朋友可能在不同時間收到警報，任一經歷都不能直接證明系統故障。表現同時取決於地震波傳遞的物理特性，以及處理與發送資訊所需時間。",
+        "ja": "二人が異なる時刻に速報を受信しても、どちらかの経験だけでシステムが故障したとはいえない。性能は地震波の伝わり方と、情報の処理・伝達に要する時間の両方に依存する。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 597,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "以地震波速度的近似計算，理解速報的原理、資訊延遲和預警限制。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "recipient",
+        "pos": "noun",
+        "ipa": "/rɪˈsɪpiənt/",
+        "zh": "接收者",
+        "ja": "受信者",
+        "usage": "toward the recipient"
+      },
+      {
+        "term": "release",
+        "pos": "verb",
+        "ipa": "/rɪˈlis/",
+        "zh": "釋放",
+        "ja": "放出する",
+        "usage": "release energy"
+      },
+      {
+        "term": "approximate",
+        "pos": "adjective",
+        "ipa": "/əˈprɑksəmət/",
+        "zh": "近似的",
+        "ja": "おおよその",
+        "usage": "approximate speeds"
+      },
+      {
+        "term": "detection",
+        "pos": "noun",
+        "ipa": "/dɪˈtɛkʃən/",
+        "zh": "偵測",
+        "ja": "検知",
+        "usage": "detection, analysis"
+      },
+      {
+        "term": "intensity",
+        "pos": "noun",
+        "ipa": "/ɪnˈtɛnsəti/",
+        "zh": "強度、震度",
+        "ja": "強さ・震度",
+        "usage": "expected intensity"
+      },
+      {
+        "term": "revision",
+        "pos": "noun",
+        "ipa": "/rɪˈvɪʒən/",
+        "zh": "修訂",
+        "ja": "修正",
+        "usage": "subject to revision"
+      },
+      {
+        "term": "interruption",
+        "pos": "noun",
+        "ipa": "/ˌɪntəˈrʌpʃən/",
+        "zh": "中斷",
+        "ja": "中断",
+        "usage": "unnecessary interruption"
+      },
+      {
+        "term": "preparedness",
+        "pos": "noun",
+        "ipa": "/prɪˈpɛrədnəs/",
+        "zh": "事前準備",
+        "ja": "備え",
+        "usage": "earthquake preparedness"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If we assume that detection, analysis and communication take another five seconds…",
+        "body": "if 明示假設，that 子句作 assume 賓語。another 表額外耗時。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "be subject to revision",
+        "explanation": "可能經後續修訂。"
+      },
+      {
+        "term": "take cover",
+        "explanation": "尋找遮蔽物以保護自己。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How much time does message delivery require?",
+        "explanation": "訊息傳送需要多少時間？"
+      },
+      {
+        "term": "What are the limits of the initial estimate?",
+        "explanation": "初始估計的限制是什麼？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the calculated warning interval?",
+        "answer": "About thirteen seconds under the assumptions."
+      },
+      {
+        "question": "Why might a location near the earthquake receive no useful advance warning?",
+        "answer": "Strong shaking may arrive before processing and communication finish."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Japan Meteorological Agency｜緊急地震速報のしくみ",
+        "url": "https://www.jma.go.jp/jma/kishou/know/jishin/eew/shikumi/shikumi.html",
+        "note": "P 波、S 波速度及速報原理。"
+      },
+      {
+        "label": "JMA · Limitations of Earthquake Early Warning",
+        "url": "https://www.jma.go.jp/jma/en/Activities/eew3.html",
+        "note": "預警時間與限制。"
+      }
+    ],
+    "quality": "時間與距離為簡化假設，並非實際震度或地震預測。防災行動應遵循所在位置的氣象廳及地方官方指引。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
