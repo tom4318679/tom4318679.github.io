@@ -1,0 +1,225 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-20-5",
+    "date": "2026-12-20",
+    "title": "The Economics of Information Asymmetry",
+    "level": "C1/C2",
+    "contentType": "Deep Dive · Economics",
+    "paragraphs": [
+      {
+        "en": "A photographer puts a used camera on a market stall. She bought it three years ago, carried it on several long trips and paid for a professional repair after dropping it. A second seller places an identical camera beside hers. His has barely left its box. The two cameras look equally attractive under the lamps. A prospective buyer would happily pay more for the second camera if she knew its history, yet neither seller can prove the account of past use simply by telling a convincing story. The resulting difficulty is central to the economics of information asymmetry.",
+        "zh": "攝影師把二手相機放上市集攤位。她三年前購買，帶它去過幾次長途旅行，摔傷後還付費請專業人員修理。另一個賣家在旁放上同款相機。他那台幾乎沒出過盒子。兩台在燈光下同樣吸引人。潛在買家若知道歷史，會樂意為第二台付更多錢，但任何賣家都無法光憑說得動聽就證明使用紀錄。這項困難正是資訊不對稱經濟學的核心。",
+        "ja": "写真家が中古カメラを露店に並べる。三年前に買い、何度か長旅に持ち出し、落とした後には専門業者に修理してもらったものだ。別の売り手が同じ機種を隣に置く。こちらはほとんど箱から出していない。照明の下ではどちらも同じくらい魅力的に見える。来店客は使用履歴が分かれば二台目により高い金額を払ってもよいと思うが、もっともらしい話をするだけではどちらの売り手も過去の使い方を証明できない。この難しさは情報の非対称性の経済学の中核にある。"
+      },
+      {
+        "en": "The problem becomes clearer in a deliberately simplified market. Half the cameras offered are in excellent condition, worth six hundred dollars to buyers and at least five hundred to their owners. The other half are heavily worn, worth three hundred to buyers and two hundred to their owners. Buyers cannot distinguish the two types before purchasing. A buyer who values the expected benefit and has no additional risk premium might therefore offer four hundred and fifty dollars, the average of the two valuations. That appears to be a rational price given the initial composition of the market.",
+        "zh": "在刻意簡化的市場中，問題更清楚。一半出售相機狀況極佳，對買家值六百美元，賣家至少要五百才肯賣。另一半磨損嚴重，對買家值三百，賣家願收二百。買家購買前無法區分兩類。按預期效益評價且沒有額外風險溢酬的買家，可能出價四百五十美元，也就是兩種評價的平均。給定市場最初組成，似乎是合理價格。",
+        "ja": "意図的に単純化した市場で考えると、問題がはっきりする。出品されるカメラの半分は状態が極めてよく、買い手には六百ドルの価値があり、持ち主は少なくとも五百ドルを求める。残る半分は摩耗が激しく、買い手には三百ドル、持ち主には二百ドルだ。購入前には種類を見分けられない。期待便益で評価し追加のリスクプレミアムを求めない買い手なら、二つの評価額の平均である四百五十ドルを提示するだろう。当初の市場構成を考えれば合理的な価格に見える。"
+      },
+      {
+        "en": "However, owners of the excellent cameras would decline that offer. Once they withdraw, the average quality of the remaining stock deteriorates. Buyers who understand the change should lower their willingness to pay toward three hundred dollars. Trade in worn cameras can continue, while trade in the better ones disappears even though buying them for a price between five hundred and six hundred would benefit both parties. Adverse selection occurs here because the decision to participate depends on quality known privately to sellers. A price derived from the original mix changes that very mix.",
+        "zh": "然而，狀況絕佳的相機賣家會拒絕出價。他們退出後，剩餘商品平均品質惡化。理解此變化的買家應把願付價格降至接近三百美元。磨損相機仍可交易，但好相機交易消失，即使五百至六百美元間的成交價能讓雙方受益。逆向選擇在此發生，因為是否參與市場取決於賣家私下知道的品質。由原先組合推得的價格，反過來改變了組合本身。",
+        "ja": "ところが状態のよいカメラの所有者はその提示を断る。彼らが撤退すれば残った商品群の平均品質は下がる。変化を理解する買い手は支払意思額を三百ドル近くまで下げるはずだ。摩耗したカメラの取引は続くが、良品については五百から六百ドルの間で売買すれば双方に利益があるにもかかわらず、取引が消える。参加するかどうかが売り手だけの知る品質に依存するため、逆選択が起こる。当初の構成から算出した価格が、その構成自体を変えてしまうのだ。"
+      },
+      {
+        "en": "One possible response is signaling by the informed party. Suppose a seller offers a one year repair guarantee backed by an independent service company. If well maintained cameras are less likely to require repairs, providing such a guarantee could be cheaper for their owners. A sufficiently credible guarantee may separate sellers who can stand behind their goods from those who cannot afford to do so. Its effectiveness depends on the details. A promise from a seller who can vanish tomorrow is worth much less than a guarantee that a buyer can actually enforce.",
+        "zh": "一種可能的對策是由知情方發出訊號。假設賣家提供由獨立服務公司支持的一年修理保證。如果維護良好的相機較少需要維修，其持有人提供保証的成本可能較低。足夠可信的保證能區分能對商品負責的賣家和無力負擔的賣家。成效取決於細節。明天就能消失的賣家口頭承諾，遠不及買家能實際執行的保證有價值。",
+        "ja": "一つの対応策は情報を持つ側によるシグナリングだ。独立した修理会社に裏付けられた一年間の修理保証を売り手が提供するとしよう。丁寧に整備されたカメラほど修理の可能性が低いなら、所有者にとって保証の費用は安く済むかもしれない。十分に信用できる保証は商品に責任を持てる売り手と、その費用に耐えられない売り手を区別できる。効果は細部による。翌日姿を消せる売り手の約束は、買い手が実際に権利を行使できる保証よりはるかに価値が低い。"
+      },
+      {
+        "en": "The less informed party can design a screening mechanism instead. An insurer, for instance, might offer customers a choice between a contract with a low premium and a large deductible and a contract with a higher premium and a smaller deductible. People who expect to file frequent claims may place more value on the second option, allowing contract choices to reveal information about expected risk. That interpretation is conditional: a person with little cash on hand or strong preferences concerning risk may select broader coverage for reasons unrelated to the probability of making a claim.",
+        "zh": "資訊較少的一方也可以設計篩選機制。例如保險公司可能提供低保費、高自負額的合約，以及高保費、低自負額的合約供客戶選擇。預期經常申請理賠的人可能更看重第二個選項，使合約選擇揭露預期風險資訊。這種解讀有條件：現金不多或對風險有強烈偏好的人，可能基於與理賠機率無關的理由選擇較全面的保障。",
+        "ja": "情報の少ない側はスクリーニングの仕組みを設計することもできる。例えば保険会社は低い保険料と大きな自己負担額の契約、高い保険料と小さな自己負担額の契約を提示できる。頻繁に保険金を請求すると予想する人は後者をより高く評価し、契約選択から予想リスクに関する情報を得られる可能性がある。ただしこの解釈には条件がある。手元資金が少ない人やリスクに対する選好が強い人は、請求確率とは別の理由で手厚い補償を選ぶかもしれない。"
+      },
+      {
+        "en": "Another difficulty concerns actions after the agreement is signed. Imagine that two bicycle owners have exactly the same probability of theft before buying insurance. After receiving complete coverage, one stops making an effort to use guarded parking. The conditions of the contract have altered the incentives surrounding an action that the insurer cannot easily observe. This is an example of moral hazard. The term describes the economic consequences of hidden behavior under an arrangement. It does not establish that a particular insured person is dishonest, and a change in behavior is not inevitable.",
+        "zh": "另一種困難涉及簽約後的行動。假設兩名腳踏車車主購買保險前被竊機率完全相同。獲得全額保障後，其中一人不再費心使用有人看管的停車處。合約條件改變了一項保險公司難以觀測的行為誘因。這是道德風險的例子。此術語描述某項安排下隱藏行為的經濟後果，並不認定特定被保險人不誠實，也不代表行為必然改變。",
+        "ja": "別の難しさは契約を結んだ後の行動に関わる。二人の自転車所有者の盗難確率が保険購入前には全く同じだったとする。全額補償を受けるようになって一人が管理された駐輪場を使う努力をしなくなった。契約条件が、保険会社には観測しにくい行動のインセンティブを変えたのだ。これはモラルハザードの例である。この用語は取り決めの下で見えにくい行動がもたらす経済的帰結を指す。特定の被保険者が不誠実だと断定するものでも、行動が必ず変わるという意味でもない。"
+      },
+      {
+        "en": "A purchasing team evaluating a software supplier faces both problems. Before signing, the supplier knows much more about recurring defects than the buyer does. Previous customers can provide references, but a reference selected by the supplier may reveal an unusually successful installation. The team could negotiate a trial on representative data and publish acceptance criteria before inviting bids. Suppliers that expect serious difficulties might choose to withdraw. Those remaining reveal some information through their willingness to undergo the same assessment.",
+        "zh": "評估軟體廠商的採購團隊面臨兩種問題。簽約前，廠商比買方更清楚反覆出現的缺陷。既有客戶能提供推薦，但由廠商挑選的客戶可能來自異常成功的導入案。團隊可議定使用具代表性資料試用，並在招標前公開驗收標準。預期遭遇嚴重困難的廠商可能選擇退出。留下者透過願意接受同一評估揭露一些資訊。",
+        "ja": "ソフトウェアの供給業者を評価する調達チームは両方の問題に直面する。契約前には繰り返し発生する欠陥について業者のほうが買い手より詳しい。既存顧客に紹介を依頼できるが、業者が選んだ顧客は特に成功した導入例かもしれない。代表性のあるデータでの試験導入を交渉し、入札前に受入基準を公開する方法もある。重大な困難を予想する業者は撤退するかもしれない。残った業者は同じ評価を受ける意思を通じ、一定の情報を明らかにしている。"
+      },
+      {
+        "en": "Once a supplier has been selected, the team must address the quality of work carried out after installation. It could make part of the payment conditional on verified performance over a defined period. However, performance measures can themselves be incomplete. Paying for the number of incidents closed might encourage a support team to close tickets prematurely. A more informative arrangement could combine an independent examination of sampled incidents, a measure of repeated failures and a procedure for customers to dispute unresolved cases. Each additional measure has a verification cost.",
+        "zh": "選定廠商後，團隊得處理導入後的工作品質。可約定部分付款以特定期間內驗證過的績效為條件。然而績效指標本身也可能不完整。按結案件數付款可能鼓勵支援團隊過早關閉工單。資訊更充足的安排可結合獨立抽查事件、重複故障指標以及讓客戶對未解決案例提出異議的程序。每多一項措施都會增加驗證成本。",
+        "ja": "業者を選定した後は導入後の作業品質に対処する必要がある。一定期間の確認済みの成果を支払いの一部の条件とすることができる。ただし成果指標自体が不完全な場合もある。解決件数に応じて支払うと、サポート担当者が早すぎるチケット終了を選ぶかもしれない。事例の独立した抜き取り調査、再発件数、顧客が未解決の案件について異議を申し立てる手続きを組み合わせれば、より多くの情報が得られる。指標を追加するたびに検証費用がかかる。"
+      },
+      {
+        "en": "There is also a distributional question. If verifying quality requires an expensive laboratory test, small suppliers with excellent products might be unable to enter the market. A rule that improves the reliability of information for established firms could reduce competition from new ones. Conversely, requiring no evidence might force honest suppliers to accept prices reflecting the possibility of inferior products. The practical challenge is to find evidence that reveals enough useful information at a cost that worthwhile participants can bear.",
+        "zh": "還有分配問題。如果驗證品質需要昂貴的實驗室測試，提供優質產品的小廠商可能無法進入市場。一項讓既有大企業資訊更可靠的規則，可能減少新進者帶來的競爭。相反地，完全不要求證據可能迫使誠實的供應商接受反映劣質產品可能性的價格。實務挑戰在於找出足以揭露有用資訊、且優質參與者能負擔的證據。",
+        "ja": "分配の問題もある。品質の確認に高価な試験所の検査が必要なら、優れた製品を持つ小規模業者が市場に参入できないかもしれない。既存企業についての情報の信頼性を高める規則が、新規企業との競争を減らすこともある。逆に証拠を一切求めなければ、誠実な業者も粗悪品の可能性を反映した価格を受け入れざるを得ない。十分に役立つ情報を、参加する価値のある人々が負担できる費用で引き出す証拠を見つけることが実務上の課題だ。"
+      },
+      {
+        "en": "Return to the camera stall. Perhaps the second seller can let the buyer inspect the camera with an independent technician. The buyer may be willing to pay five hundred and fifty dollars once the test supports the claim of excellent condition, while the seller may be willing to share the inspection fee. Whether the transaction takes place depends on what the examination can reveal and what it costs. This is why a good market needs institutions that make valuable information available on credible terms as well as prices that bring buyers and sellers together.",
+        "zh": "回到相機攤位。第二位賣家或許能讓買家與獨立技術人員一同檢查相機。一旦測試支持狀況極佳的說法，買家可能願付五百五十美元，賣家也可能願意分攤檢查費。交易是否發生取決於檢查能揭露什麼以及其成本。這就是為何好的市場除了需要撮合買賣雙方的價格，也需要以可信條件提供有價值資訊的制度。",
+        "ja": "カメラの露店に戻ろう。二人目の売り手は買い手が独立した技術者と一緒にカメラを点検することを認められるかもしれない。点検が良好な状態だという主張を裏付ければ、買い手は五百五十ドルを支払う気になり、売り手も検査費用の一部を負担するかもしれない。取引が成立するかは検査で何が分かるかと費用によって決まる。よい市場には売買双方を結びつける価格とともに、価値のある情報を信頼できる条件で提供する制度が必要なのである。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 912,
+    "translationMode": "fullTranslation",
+    "readingTime": "8–10 min",
+    "why": "透過二手相機、保險與企業採購，推導逆向選擇、訊號傳遞、篩選與道德風險。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "prospective",
+        "pos": "adjective",
+        "ipa": "/prəˈspɛktɪv/",
+        "zh": "潛在的",
+        "ja": "見込みのある",
+        "usage": "prospective buyer"
+      },
+      {
+        "term": "asymmetry",
+        "pos": "noun",
+        "ipa": "/eɪˈsɪmətri/",
+        "zh": "不對稱",
+        "ja": "非対称性",
+        "usage": "information asymmetry"
+      },
+      {
+        "term": "valuation",
+        "pos": "noun",
+        "ipa": "/ˌvæljuˈeɪʃən/",
+        "zh": "評價金額",
+        "ja": "評価額",
+        "usage": "two valuations"
+      },
+      {
+        "term": "deteriorate",
+        "pos": "verb",
+        "ipa": "/dɪˈtɪriəˌreɪt/",
+        "zh": "惡化",
+        "ja": "悪化する",
+        "usage": "stock deteriorates"
+      },
+      {
+        "term": "adverse selection",
+        "pos": "noun",
+        "ipa": "/ˈædvɝs səˈlɛkʃən/",
+        "zh": "逆向選擇",
+        "ja": "逆選択",
+        "usage": "Adverse selection occurs"
+      },
+      {
+        "term": "signaling",
+        "pos": "noun",
+        "ipa": "/ˈsɪɡnəlɪŋ/",
+        "zh": "訊號傳遞",
+        "ja": "シグナリング",
+        "usage": "signaling by"
+      },
+      {
+        "term": "credible",
+        "pos": "adjective",
+        "ipa": "/ˈkrɛdəbəl/",
+        "zh": "可信的",
+        "ja": "信頼できる",
+        "usage": "credible guarantee"
+      },
+      {
+        "term": "screening",
+        "pos": "noun",
+        "ipa": "/ˈskrinɪŋ/",
+        "zh": "篩選",
+        "ja": "スクリーニング",
+        "usage": "screening mechanism"
+      },
+      {
+        "term": "deductible",
+        "pos": "noun",
+        "ipa": "/dɪˈdʌktəbəl/",
+        "zh": "自負額",
+        "ja": "免責金額",
+        "usage": "large deductible"
+      },
+      {
+        "term": "moral hazard",
+        "pos": "noun",
+        "ipa": "/ˈmɔrəl ˈhæzɚd/",
+        "zh": "道德風險",
+        "ja": "モラルハザード",
+        "usage": "example of moral hazard"
+      },
+      {
+        "term": "prematurely",
+        "pos": "adverb",
+        "ipa": "/ˌpriməˈtʊrli/",
+        "zh": "過早地",
+        "ja": "早すぎる時点で",
+        "usage": "close tickets prematurely"
+      },
+      {
+        "term": "distributional",
+        "pos": "adjective",
+        "ipa": "/ˌdɪstrəˈbjuʃənəl/",
+        "zh": "分配方面的",
+        "ja": "分配上の",
+        "usage": "distributional question"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "A price derived from the original mix changes that very mix.",
+        "body": "derived from 為被動分詞修飾 price，very 強調正是該組合因價格而改變。"
+      },
+      {
+        "title": "If verifying quality requires an expensive laboratory test, … might be unable to enter the market.",
+        "body": "if 子句提出驗證成本條件，might 表可能造成市場進入障礙。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "stand behind one's goods",
+        "explanation": "願意對自家商品品質負責。"
+      },
+      {
+        "term": "conditional on",
+        "explanation": "以符合某項條件為前提。"
+      },
+      {
+        "term": "on credible terms",
+        "explanation": "以可信且可執行的條件。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Can we agree on independently verifiable acceptance criteria?",
+        "explanation": "能否同意獨立可驗證的驗收標準？"
+      },
+      {
+        "term": "Does the contract change incentives after signing?",
+        "explanation": "合約是否改變簽約後的行為誘因？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why do the excellent cameras leave the market at $450?",
+        "answer": "Their owners require at least $500."
+      },
+      {
+        "question": "How does moral hazard differ from the camera example?",
+        "answer": "Moral hazard concerns hidden actions affected by the contract after it is made."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Michael Spence, Signaling in Retrospect",
+        "url": "https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf#page=1",
+        "note": "訊號傳遞與資訊結構。"
+      },
+      {
+        "label": "Nobel Prize · Advanced Information, 2016",
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2016.pdf#page=6",
+        "note": "資訊不對稱的誘因理論與研究背景。"
+      }
+    ],
+    "quality": "例中價格與保險內容皆為假設。逆向選擇的結果基於簡化市場資訊及評價設定，並非所有市場都必然如此。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
