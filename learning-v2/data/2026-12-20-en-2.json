@@ -1,0 +1,170 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-20-2",
+    "date": "2026-12-20",
+    "title": "How Airlines Manage Overbooking",
+    "level": "B2",
+    "contentType": "Business & Economics",
+    "paragraphs": [
+      {
+        "en": "A flight from a small city to a capital has one hundred seats. Every seat has been sold, but as the departure time approaches, the airline receives several messages from travelers who will miss the flight. One has become ill, two are stuck on a late train, and another has changed his plans. If the airline could sell those seats again, more people could travel and the aircraft would carry fewer empty seats. However, some passengers never tell the airline that they will be absent.",
+        "zh": "一班從小城市飛往首都的航班有一百個座位。座位全數售出，但起飛時間接近時，航空公司收到幾則旅客無法搭機的訊息。一人生病，兩人困在誤點的列車上，另一人改了計畫。若能重新販售這些座位，就能讓更多人搭機、減少空位。然而，有些旅客根本不通知航空公司自己不會出現。",
+        "ja": "地方都市から首都に向かう便には百席ある。すべて売れたが、出発時刻が近づくと数人から乗れないという連絡が入る。一人は体調を崩し、二人は遅れた列車に足止めされ、もう一人は予定を変えた。席を再び販売できれば、より多くの人が移動でき、空席も減る。しかし、来られないことを航空会社に知らせない乗客もいる。"
+      },
+      {
+        "en": "Overbooking means accepting more reservations than there are seats available. An airline may estimate the number of passengers likely to show up using past records for similar flights, the type of ticket, and other relevant information. This is a forecast with uncertainty. If it sells one hundred and four tickets and predicts four absences, that does not mean exactly four people will fail to arrive on every flight. On some days, everybody will arrive.",
+        "zh": "超額訂位指接受超過可用座位數的訂位。航空公司可能利用相似航班的歷史紀錄、票種及其他相關資訊，估計會到場的旅客數量。這是帶有不確定性的預測。若賣出一百零四張票，預估四人缺席，並不代表每班機都剛好有四人未到。某些日子所有人都會出現。",
+        "ja": "オーバーブッキングとは座席数を超えて予約を受け付けることだ。航空会社は類似便の過去の記録、航空券の種類などを使い、実際に来る人数を推定することがある。不確実性を伴う予測だ。百四枚を販売し四人が来ないと予想しても、毎便ちょうど四人が来ないわけではない。全員が来る日もある。"
+      },
+      {
+        "en": "Consider two possible outcomes when the airline sells one extra ticket. In the first, at least one original passenger is absent and everyone who arrives gets a seat. Suppose the extra ticket brings in a hundred dollars after the additional cost of carrying the passenger. In the second, everyone arrives, and moving one passenger to another flight costs five hundred dollars beyond the revenue from that ticket. If the second outcome happens on one flight in ten, the average change in the airline's result is positive forty dollars: nine tenths of one hundred minus one tenth of five hundred.",
+        "zh": "假設航空公司多賣一張票，有兩種可能。第一種原本旅客至少有一人缺席，所有到場者都能入座。假設新增票款扣除載客增量成本後帶來一百美元。第二種所有人都來，將一名旅客改到別班機的淨損失（已扣除新增票款帶來的收入）為五百美元。如果第二種每十班發生一次，平均增加的營運成果為四十美元，即十分之九乘一百減十分之一乘五百。",
+        "ja": "航空会社が一枚多く売った場合の二つの結果を考えよう。一つは元の乗客のうち少なくとも一人が来ず、来た人は全員座れる場合だ。追加旅客を運ぶ費用を差し引いて百ドルの収入が得られるとする。もう一つは全員が来て、一人を別便に移す際に追加航空券の収入を考慮した後でも五百ドルの損失が出る場合だ。後者が十便に一便なら、収支の平均的な変化はプラス四十ドルになる。百ドルの十分の九から五百ドルの十分の一を引いた額だ。"
+      },
+      {
+        "en": "The same calculation can become unfavorable for a second or third extra ticket. The probability of running out of seats increases with each additional reservation. The cost also changes. Moving a passenger to a nearly empty flight an hour later may be fairly easy. Moving a family of four on the last flight before a holiday may require several hotel rooms and a long search for available seats the following day.",
+        "zh": "如果多賣第二、第三張票，同樣的計算可能變得不利。每新增一筆訂位，座位不足的機率就會提高，成本也會變動。把一名旅客調到一小時後幾乎空著的航班可能相當容易。但若是假日前最後一班，要調動一家四口可能需要數間飯店客房，還要在隔天費時找座位。",
+        "ja": "二枚目、三枚目の追加販売では同じ計算が不利になる場合もある。予約を増やすたびに席が足りなくなる確率は上がる。費用も変わる。一時間後の空いている便に一人移すのは比較的容易だろう。しかし連休前の最終便で四人家族を移すなら、複数のホテルの部屋を確保し、翌日の空席を長時間探す必要があるかもしれない。"
+      },
+      {
+        "en": "At a busy gate, the airline may invite volunteers to travel later in exchange for a benefit. Travelers have different needs. Someone attending a wedding might refuse even a large offer. Someone visiting a friend for the weekend might accept a later flight and spend the afternoon at a nearby cafe. Asking for volunteers allows the airline to discover some of those differences before assigning the burden of a delay to a passenger.",
+        "zh": "繁忙的登機門前，航空公司可能徵求願意晚點搭機的志願者，並提供回饋。旅客需求不同。要參加婚禮的人可能連高額回饋都拒絕。週末要拜訪朋友的人則可能接受晚一班，下午到附近咖啡店坐坐。徵求志願者讓航空公司在把延誤負擔分配給旅客之前，先了解部分需求差異。",
+        "ja": "混雑する搭乗口では、航空会社が特典と引き換えに後の便に変更してくれる希望者を募ることがある。旅客の事情はさまざまだ。結婚式に出席する人は大きな特典でも断るだろう。週末に友人を訪ねる人なら、後の便を受け入れて近くのカフェで午後を過ごすかもしれない。希望者を募れば、遅延の負担を乗客に割り当てる前に、こうした違いをある程度把握できる。"
+      },
+      {
+        "en": "Rules matter as well. The US Department of Transportation explains the distinction between volunteering to give up a seat and being denied boarding against one's wishes. It provides conditions for mandatory compensation in certain cases of involuntary denied boarding. The exact outcome depends on the applicable jurisdiction, eligibility, the reason for the seat shortage and the replacement journey. A reduction in aircraft size can also create a shortage even without deliberate overbooking.",
+        "zh": "規則也是重要因素。美國運輸部解釋了自願放棄座位與違反本人意願遭拒絕登機的差異，並說明某些非自願拒載情況下強制賠償的條件。具體結果取決於適用法域、資格、座位不足原因以及替代行程。即使航空公司並未刻意超賣，更換成較小的機型也可能造成座位不足。",
+        "ja": "規則も重要だ。米国運輸省は、自発的に席を譲ることと本人の意思に反して搭乗を拒否されることの違いを説明している。また、一定の非自発的搭乗拒否で補償が義務となる条件を示している。結果は適用される法域、対象要件、座席不足の理由、代替の旅程によって異なる。意図的な過剰予約がなくても、小さい機材への変更で席不足が起きる場合がある。"
+      },
+      {
+        "en": "A traveler who considers volunteering should ask when the next confirmed seat is available and whether the offered benefit has restrictions. Those details can matter more than the headline value of the offer.",
+        "zh": "考慮自願改班的旅客應詢問下一個已確認座位的時間及提供的回饋是否有限制。這些細節可能比回饋標示的金額更重要。",
+        "ja": "変更に応じることを考えている旅客は、次に確保できる便の時刻や特典に利用制限があるかを尋ねたい。表示された特典の金額よりも、こうした詳細が重要になる場合がある。"
+      },
+      {
+        "en": "An effective manager therefore looks beyond the percentage of seats occupied. She measures the money spent on changes, the number of involuntary cases, and the time passengers lose. She examines routes separately because an average across the whole network can hide a problem on a particular evening service. An almost full plane is a useful outcome only if the company can reliably deliver the journeys that customers purchased.",
+        "zh": "因此，有效的主管會看座位使用率以外的指標。她會衡量改班花費、非自願拒載件數以及旅客損失時間。她分別檢查各航線，因為整個網路的平均值可能掩蓋某班夜間航班的問題。飛機幾乎滿座要成為有價值的成果，還得建立在公司能可靠提供旅客購買的行程之上。",
+        "ja": "有能な責任者は座席の利用率以外にも目を向ける。変更にかかった費用、非自発的な事例の件数、旅客が失った時間を測る。全路線の平均では特定の夕方便の問題が隠れることがあるため、路線別に検証する。ほぼ満席という成果に意味があるのは、購入された旅程を航空会社が確実に提供できる場合だ。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 575,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–6 min",
+    "why": "從座位的固定容量與旅客到場機率，理解超賣、志願改班及賠償成本。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "absence",
+        "pos": "noun",
+        "ipa": "/ˈæbsəns/",
+        "zh": "缺席",
+        "ja": "不在",
+        "usage": "four absences"
+      },
+      {
+        "term": "reservation",
+        "pos": "noun",
+        "ipa": "/ˌrɛzɚˈveɪʃən/",
+        "zh": "訂位",
+        "ja": "予約",
+        "usage": "additional reservation"
+      },
+      {
+        "term": "uncertainty",
+        "pos": "noun",
+        "ipa": "/ʌnˈsɝtənti/",
+        "zh": "不確定性",
+        "ja": "不確実性",
+        "usage": "forecast with uncertainty"
+      },
+      {
+        "term": "unfavorable",
+        "pos": "adjective",
+        "ipa": "/ʌnˈfeɪvərəbəl/",
+        "zh": "不利的",
+        "ja": "不利な",
+        "usage": "become unfavorable"
+      },
+      {
+        "term": "volunteer",
+        "pos": "noun",
+        "ipa": "/ˌvɑlənˈtɪr/",
+        "zh": "志願者",
+        "ja": "希望者",
+        "usage": "invite volunteers"
+      },
+      {
+        "term": "burden",
+        "pos": "noun",
+        "ipa": "/ˈbɝdən/",
+        "zh": "負擔",
+        "ja": "負担",
+        "usage": "the burden of a delay"
+      },
+      {
+        "term": "jurisdiction",
+        "pos": "noun",
+        "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+        "zh": "法域",
+        "ja": "法域",
+        "usage": "applicable jurisdiction"
+      },
+      {
+        "term": "involuntary",
+        "pos": "adjective",
+        "ipa": "/ɪnˈvɑlənˌtɛri/",
+        "zh": "非自願的",
+        "ja": "非自発的な",
+        "usage": "involuntary denied boarding"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If the second outcome happens on one flight in ten, the average change ... is positive forty dollars.",
+        "body": "if 子句設定事件頻率，主句說明期望值。in ten 表每十個案例的比例。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "run out of seats",
+        "explanation": "座位用盡。"
+      },
+      {
+        "term": "in exchange for",
+        "explanation": "以某事物交換。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How long would the replacement journey take?",
+        "explanation": "替代行程需要多久？"
+      },
+      {
+        "term": "Could we review the cost by route?",
+        "explanation": "能否依航線檢查成本？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the expected gain in the example?",
+        "answer": "$40 per flight."
+      },
+      {
+        "question": "Why is the last flight before a holiday costly to overbook?",
+        "answer": "There may be few replacement seats and overnight accommodation may be necessary."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US DOT · Bumping & Oversales",
+        "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/bumping-oversales",
+        "note": "自願改班、非自願拒載及適用條件。"
+      }
+    ],
+    "quality": "數值與公司皆為假設。法律權益因管轄地和個案而異，本文不據此計算個別補償。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
