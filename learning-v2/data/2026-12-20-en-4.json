@@ -1,0 +1,202 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-20-4",
+    "date": "2026-12-20",
+    "title": "The Hidden Problem of Missing Data",
+    "level": "B2",
+    "contentType": "Deep Dive · Data Science",
+    "paragraphs": [
+      {
+        "en": "A chain of shops asks one hundred customers to report how much they spent last month. Sixty return the form, and their average reported spending is eighty dollars. The analyst enters eighty into a dashboard as average customer spending. A manager then multiplies it by one hundred and forecasts eight thousand dollars of sales from this group. Both calculations are correct given their inputs, but the manager has quietly made an assumption about the forty customers who did not respond. Their average spending is unknown.",
+        "zh": "一家連鎖商店請一百位顧客回報上個月的消費金額。六十人交回表格，回報的平均消費為八十美元。分析師把八十輸入儀表板當作平均顧客消費。經理再乘以一百，預估這群顧客帶來八千美元銷售額。給定輸入時兩項計算都正確，但主管不知不覺對未回覆的四十人做了一項假設。他們的平均消費未知。",
+        "ja": "あるチェーン店が百人の顧客に先月の購入額を尋ねた。六十人が回答し、その平均額は八十ドルだった。分析担当者は顧客の平均購入額として八十をダッシュボードに入力する。責任者は百を掛け、この集団から八千ドルの売上を見積もる。入力に基づけば計算は正しいが、責任者は回答しなかった四十人について暗黙の前提を置いている。その人たちの平均購入額は不明だ。"
+      },
+      {
+        "en": "Statisticians often distinguish three mechanisms for missing observations. In the simplest case, the chance of being missing is unrelated to both the observed and unobserved data. Imagine a printer randomly destroys some completed forms without anyone knowing their contents. This illustrates missing completely at random, or MCAR. Under such a mechanism, respondents can provide an unbiased estimate of the population mean in repeated sampling, although the loss of observations increases uncertainty.",
+        "zh": "統計學家常區分三種觀測值缺失機制。在最簡單的情況，缺失機率與觀測及未觀測資料都無關。想像印表機在無人知道內容的情況下隨機毀損一些填妥的表格。這示範完全隨機缺失，即 MCAR。在此機制下，反覆抽樣時回覆者可提供母體平均值的無偏估計，但觀測值損失會增加不確定性。",
+        "ja": "統計学では欠測を生む仕組みを三つに分けることが多い。最も単純な場合、欠測する確率は観測済みの情報にも未観測の情報にも関連しない。内容を誰も知らない状態でプリンターが回答済みの用紙を無作為に破損する場面を考えよう。完全にランダムな欠測、MCARの例だ。この仕組みなら回答者から母平均を反復標本抽出で偏りなく推定できるが、観測数が減るので不確実性は高まる。"
+      },
+      {
+        "en": "A more interesting case arises if response rates differ by membership type. Suppose all one hundred customers have a recorded membership category. Among fifty premium members, forty respond and report an average of ninety dollars. Among fifty regular members, twenty respond and report an average of sixty dollars. The overall respondent mean is eighty dollars, because there are twice as many premium responses as regular responses. However, the original group contains equal numbers of both types.",
+        "zh": "若回覆率因會員類型而異，就出現更有意思的情況。假設一百位顧客的會員類別都已記錄。五十位高級會員中四十人回覆，平均九十美元。五十位普通會員中二十人回覆，平均六十美元。整體回覆者平均為八十美元，因為高級會員的回覆數是一般會員兩倍。然而原本群體中兩類人數相同。",
+        "ja": "回答率が会員種別によって違う場合はもう少し興味深い。百人全員の会員区分が記録されているとする。上級会員五十人のうち四十人が回答し、平均九十ドルだった。一般会員五十人のうち二十人が回答し、平均六十ドルだった。上級会員の回答数が一般会員の二倍なので、回答者全体の平均は八十ドルだ。しかし元の集団では両区分とも同数である。"
+      },
+      {
+        "en": "If response within each membership category is independent of unreported spending, we can use the observed category means to estimate spending among the missing customers. Giving the two categories equal weight produces seventy five dollars. This illustrates missing at random, or MAR, under the stated assumptions. Despite its name, this mechanism allows an association between missingness and observed information. The key condition is that after accounting for the available information, the missing values themselves do not further influence the probability of missingness.",
+        "zh": "如果在各會員類別內，是否回覆與未回報消費額無關，就可使用觀測到的類別平均數估計缺失顧客的消費。給兩類相同權重可得到七十五美元。在上述假設下，這示範隨機缺失即 MAR。儘管名字這樣叫，此機制允許缺失與觀測資訊相關。關鍵條件是考慮可用資訊後，缺失值本身不再影響缺失機率。",
+        "ja": "各会員区分の中で回答するかどうかが未報告の購入額と無関係なら、観測された区分別平均から未回答者の購入額を推定できる。両区分に等しい重みを与えると七十五ドルになる。仮定の下ではランダムな欠測、MARの例だ。この仕組みでは名前に反して、欠測と観測済み情報に関連があってもよい。利用できる情報を考慮した後、欠測値そのものが欠測する確率にさらに影響しないことが重要だ。"
+      },
+      {
+        "en": "Now imagine that customers who spent very little are embarrassed by their answers and avoid returning the form even when they belong to the same membership category. If this influence remains after conditioning on all relevant observed variables, the mechanism is missing not at random, or MNAR. Correcting the membership weights alone will then leave a bias. A survey of responses cannot directly reveal the spending of the people who refused to respond. Several mechanisms could produce exactly the same observed dataset.",
+        "zh": "現在想像消費很少的顧客對答案感到不好意思，即使同一會員類別，也會避免交回問卷。如果在考慮所有相關觀測變數後仍有這種影響，此機制就是非隨機缺失，即 MNAR。僅修正會員權重就會殘留偏誤。調查已回覆資料不能直接揭露拒絕回覆者的消費。多種機制可能產生完全相同的觀測資料集。",
+        "ja": "今度は購入額が非常に少ない顧客が回答を恥ずかしく感じ、同じ会員区分でも用紙を返さないと想像しよう。関連する観測済み変数をすべて条件とした後にもその影響が残れば、非ランダムな欠測、MNARである。会員の重みだけを修正しても偏りが残る。回答済みの調査から、回答を拒んだ人の購入額を直接知ることはできない。異なる仕組みから全く同じ観測データが生じ得る。"
+      },
+      {
+        "en": "An analyst can respond by conducting a sensitivity analysis. Return to the original sixty responses. Their total spending is four thousand eight hundred dollars. If the other forty customers spent an average of twenty dollars, the estimated group total would be five thousand six hundred dollars. If they spent an average of one hundred dollars, the total would be eight thousand eight hundred dollars. These figures describe alternative assumptions about the missing group. They are not confidence intervals and do not indicate how probable either scenario is.",
+        "zh": "分析師可以進行敏感度分析。回到最初六十筆回覆，其消費總額為四千八百美元。若其他四十位平均消費二十美元，估計群體總額為五千六百美元。若平均消費一百美元，總額則為八千八百美元。這些數字描述缺失群體的替代假設，並非信賴區間，也沒有指出任一情境發生的機率。",
+        "ja": "分析担当者は感度分析を行うことができる。元の六十件に戻ろう。購入総額は四千八百ドルだ。残り四十人の平均が二十ドルなら、集団の推定総額は五千六百ドルになる。平均百ドルなら八千八百ドルだ。これらの数字は欠測集団についての別々の仮定を表す。信頼区間ではなく、各シナリオがどれほどあり得るかも示さない。"
+      },
+      {
+        "en": "There are practical ways to reduce the uncertainty. With appropriate permission and consistent identifiers, the shop could compare survey responses against transaction records for a sample of respondents and nonrespondents. It could offer a shorter questionnaire to a randomly selected group who have not replied. If the shorter form produces many new answers from people who spend very little, that evidence would challenge the original estimate. Even this follow up may leave some customers unobserved.",
+        "zh": "有些實務方法可降低不確定性。在適當權限和一致識別碼下，商店可抽樣回覆者及未回覆者，比較問卷與交易紀錄。也可向隨機抽取的未回覆者提供較短問卷。若短問卷取得許多低消費者的新回覆，這項證據就會挑戰原始估計。即使這樣追蹤，仍可能有些顧客未被觀測到。",
+        "ja": "不確実性を減らす実務的な方法もある。適切な許可と一貫した識別子があれば、回答者と未回答者から標本を取り、回答と取引記録を比較できる。未回答者から無作為に選んだ集団に短い質問票を提示してもよい。短い質問票で購入額の少ない人から多くの新しい回答が得られれば、元の推定を見直す根拠になる。この追跡でも一部の顧客は観測されないかもしれない。"
+      },
+      {
+        "en": "In the revised dashboard, the manager displays the respondent mean, the response rate for each observed category, and a scenario range. A note explains what would make the adjusted estimate valid. The goal is a number that can guide action while making its dependence on unavailable information visible to the people using it.",
+        "zh": "在修訂後的儀表板上，主管顯示回覆者平均、各觀測類別回覆率和情境範圍。註解說明調整後估計在何種情況才有效。目標是提供一個可指引行動的數字，同時讓使用者知道它如何依賴不可取得的資訊。",
+        "ja": "改訂したダッシュボードには回答者平均、各観測区分の回答率、シナリオの範囲を示す。調整後の推定が妥当になる条件も注記する。行動に役立つ数字を示しつつ、その数字が得られない情報にどのように依存しているかを利用者に見えるようにすることが目標だ。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 611,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "從問卷回收和銷售額的差異，練習辨識 MCAR、MAR、MNAR 並做敏感度分析。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "respondent",
+        "pos": "noun",
+        "ipa": "/rɪˈspɑndənt/",
+        "zh": "回覆者",
+        "ja": "回答者",
+        "usage": "respondent mean"
+      },
+      {
+        "term": "mechanism",
+        "pos": "noun",
+        "ipa": "/ˈmɛkəˌnɪzəm/",
+        "zh": "機制",
+        "ja": "仕組み",
+        "usage": "three mechanisms"
+      },
+      {
+        "term": "observation",
+        "pos": "noun",
+        "ipa": "/ˌɑbzɚˈveɪʃən/",
+        "zh": "觀測值",
+        "ja": "観測値",
+        "usage": "missing observations"
+      },
+      {
+        "term": "unbiased",
+        "pos": "adjective",
+        "ipa": "/ʌnˈbaɪəst/",
+        "zh": "無偏的",
+        "ja": "偏りのない",
+        "usage": "an unbiased estimate"
+      },
+      {
+        "term": "uncertainty",
+        "pos": "noun",
+        "ipa": "/ʌnˈsɝtənti/",
+        "zh": "不確定性",
+        "ja": "不確実性",
+        "usage": "increases uncertainty"
+      },
+      {
+        "term": "association",
+        "pos": "noun",
+        "ipa": "/əˌsoʊsiˈeɪʃən/",
+        "zh": "關聯",
+        "ja": "関連",
+        "usage": "an association"
+      },
+      {
+        "term": "conditioning",
+        "pos": "noun",
+        "ipa": "/kənˈdɪʃənɪŋ/",
+        "zh": "以…為條件",
+        "ja": "条件づけ",
+        "usage": "conditioning on"
+      },
+      {
+        "term": "bias",
+        "pos": "noun",
+        "ipa": "/ˈbaɪəs/",
+        "zh": "偏誤",
+        "ja": "偏り",
+        "usage": "leave a bias"
+      },
+      {
+        "term": "sensitivity",
+        "pos": "noun",
+        "ipa": "/ˌsɛnsəˈtɪvəti/",
+        "zh": "敏感度",
+        "ja": "感度",
+        "usage": "sensitivity analysis"
+      },
+      {
+        "term": "alternative",
+        "pos": "adjective",
+        "ipa": "/ɔlˈtɝnətɪv/",
+        "zh": "替代的",
+        "ja": "別の",
+        "usage": "alternative assumptions"
+      },
+      {
+        "term": "identifier",
+        "pos": "noun",
+        "ipa": "/aɪˈdɛntəˌfaɪɚ/",
+        "zh": "識別碼",
+        "ja": "識別子",
+        "usage": "consistent identifiers"
+      },
+      {
+        "term": "adjusted",
+        "pos": "adjective",
+        "ipa": "/əˈdʒʌstɪd/",
+        "zh": "調整後的",
+        "ja": "調整後の",
+        "usage": "adjusted estimate"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If this influence remains after conditioning on all relevant observed variables…",
+        "body": "if 設定 MNAR 的判斷條件，after + 動名詞表示先以所觀測變數為條件。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "account for",
+        "explanation": "將因素納入考量。"
+      },
+      {
+        "term": "under the stated assumptions",
+        "explanation": "在已說明的假設下。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Can we report the response rate by segment?",
+        "explanation": "能否依客群報告回覆率？"
+      },
+      {
+        "term": "What assumptions would reverse our conclusion?",
+        "explanation": "哪些假設會使結論反轉？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does equal weighting produce $75?",
+        "answer": "The two membership groups each contain fifty customers, so average $90 and $60."
+      },
+      {
+        "question": "Can observed responses prove that MAR holds?",
+        "answer": "No. The mechanism can depend on unobserved values."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Academies · Missing data mechanisms",
+        "url": "https://www.nationalacademies.org/read/12955/chapter/6",
+        "note": "MCAR、MAR、MNAR 及缺失時的分析假設。"
+      }
+    ],
+    "quality": "全數據皆為假設情境。MAR 條件下例中按組別回推仍要求正確的組別分母、足夠樣本及相應觀測條件。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
