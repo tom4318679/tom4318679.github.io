@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-20｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋車站問路與轉乘、航空超額訂位、海底網路電纜、缺失資料與分析偏誤、資訊不對稱經濟學；日文涵蓋商譽及減損會計、資料契約與品質責任分攤、日本錢湯文化與地方社群。兩篇英文深度閱讀聚焦缺失機制與逆向選擇等資訊經濟學問題。",
+  "parts": [
+    "2026-12-20-en-1.json",
+    "2026-12-20-en-2.json",
+    "2026-12-20-en-3.json",
+    "2026-12-20-en-4.json",
+    "2026-12-20-en-5.json",
+    "2026-12-20-ja-1.json",
+    "2026-12-20-ja-2.json",
+    "2026-12-20-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 325,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 575,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 578,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 611,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 912,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1069,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1048,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1052,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
