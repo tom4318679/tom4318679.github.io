@@ -1,0 +1,175 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-20-3",
+    "date": "2026-12-20",
+    "title": "How Undersea Internet Cables Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "When a musician in Japan sends a recording to a friend in another country, both people see little more than a progress bar. The recording may travel across an ocean along a fiber inside a cable resting on the seabed. To understand the journey, imagine that the application has divided the recording into small pieces of data. Network equipment sends these pieces toward their destination, possibly through several different networks before they reach the other person's device.",
+        "zh": "日本的音樂家把錄音傳給國外朋友時，兩人多半只看到進度條。錄音可能循著海床電纜中的光纖跨越海洋。要了解這段旅程，可想像應用程式已將錄音分成小塊資料。網路設備把這些資料送往目的地，可能經過好幾個不同網路才抵達對方裝置。",
+        "ja": "日本の音楽家が外国の友人に録音を送るとき、二人に見えるのは進捗バーくらいだ。その録音は海底に敷設されたケーブルの中の光ファイバーを通り、海を渡るかもしれない。仕組みを知るため、アプリが録音を小さなデータに分けたと考えよう。ネットワーク機器はそれらを目的地へ送り、相手の端末に届くまで複数のネットワークを経由することもある。"
+      },
+      {
+        "en": "At a landing station near the coast, equipment converts digital information into carefully controlled optical signals. A receiver at the far end measures changes in light and reconstructs the transmitted information. Different wavelengths of light can carry separate streams of data through the same fiber. This is rather like having several conversations on different radio frequencies, although the signals here share a guided path made from glass.",
+        "zh": "在沿海的電纜登陸站，設備將數位資訊轉成精確控制的光訊號。另一端的接收器測量光的變化，重建傳送的資訊。不同波長的光可以在同一條光纖上承載各自的資料流。有點像在不同無線電頻率進行數場對話，只不過這裡的訊號共用由玻璃製成的導引路徑。",
+        "ja": "海岸近くの陸揚げ局では、機器がデジタル情報を精密に制御された光信号に変える。反対側の受信機は光の変化を測り、送られた情報を復元する。異なる波長の光は同じファイバーの中で別々のデータの流れを運べる。異なる無線周波数で複数の会話をするのに似ているが、ここでは光はガラスでできた導波路を共有する。"
+      },
+      {
+        "en": "Light gradually becomes weaker as it travels through the fiber. For a long ocean crossing, engineers place devices called repeaters along the cable. In modern long distance optical systems, these typically include optical amplifiers that boost the light signals. The repeaters need power, supplied through a conductor in the cable from equipment on land. A cable thus combines an optical communication path with an electrical system intended to keep its underwater electronics working.",
+        "zh": "光沿光纖傳遞時會逐漸變弱。長距離跨洋線路中，工程師沿著電纜設置稱為中繼器的裝置。在現代長距離光通訊系統中，這些裝置通常含有提升光訊號的光放大器。中繼器所需電力由陸上設備經電纜中的導體提供。因此，電纜結合光通訊路徑和維持水下電子設備運作的電力系統。",
+        "ja": "光はファイバーを進むにつれて弱くなる。長距離の海洋横断では、技術者がケーブルに沿って中継器を配置する。現代の長距離光通信では通常、光信号を増幅する装置が含まれる。中継器に必要な電力は陸上の装置からケーブル内の導体を通じて供給される。つまりケーブルは光通信路と、水中の電子機器を動かす電力系統を組み合わせている。"
+      },
+      {
+        "en": "The design of the outer cable depends on where it will lie. Near a coast, anchors and fishing equipment can create hazards. Engineers may choose additional protective layers and bury the cable where the seabed and local conditions permit. In very deep water, other constraints become important, including pressure, the weight of cable handled by a ship, and the difficulty of reaching equipment that has failed. The protective structure must preserve the delicate fibers while remaining suitable for installation.",
+        "zh": "電纜外層設計取決於敷設位置。靠近海岸時，船錨與漁具可能造成危險。工程師可能選擇額外的保護層，並在海床與當地條件允許時將電纜埋入地下。在深海，壓力、船隻操作電纜的重量及接近故障設備的困難等限制變得重要。保護結構必須維護脆弱的光纖，也要適合敷設作業。",
+        "ja": "外側のケーブルの設計は敷設場所による。沿岸ではいかりや漁具が危険となる。技術者は保護層を追加し、海底や現地の条件が許す場所では埋設することがある。深海では水圧、船が扱うケーブルの重量、故障した機器に到達する難しさといった別の制約が重要になる。保護構造は繊細なファイバーを守りながら敷設にも適していなければならない。"
+      },
+      {
+        "en": "Imagine a fault that interrupts communication on one cable. The operators first need to determine approximately where the problem is. Depending on the system, measurements of signals and electrical conditions can help locate the fault. A repair ship may need to recover damaged cable, replace the affected section, and test the connection before the repaired cable is returned to the seabed. Weather and the time required to travel to the site can influence how quickly the work is completed.",
+        "zh": "假設某個故障中斷了一條電纜的通訊。營運者首先要判定問題大致在哪裡。視系統而定，量測訊號和電氣條件可能有助定位。修復船可能需要回收損壞電纜，替換受影響區段，測試連接後再將修好的電纜放回海床。天氣與前往現場所需時間都會影響完成速度。",
+        "ja": "あるケーブルで通信を中断させる故障が起きたとしよう。運用者はまず問題の位置をおおよそ特定する必要がある。システムによっては信号や電気的な状態を測定することで故障箇所を絞れる。修理船は損傷したケーブルを引き揚げ、該当区間を取り替え、接続を試験してから海底に戻す場合がある。天候や現場への移動時間で作業の完了時期は変わる。"
+      },
+      {
+        "en": "A network provider can prepare for this problem by arranging access to more than one route. An alternative cable is valuable only if spare capacity is available when the first one fails. There is another complication: two cables advertised as separate routes may arrive at neighboring landing stations or share equipment farther inland. A single incident at a shared location could interrupt both. A network planner therefore studies the physical paths as well as diagrams showing logical connections between computers.",
+        "zh": "網路業者可透過安排多條路線來應對此問題。替代電纜只有在第一條故障時具有可用餘裕容量才有價值。還有另一個複雜之處：宣稱是不同路線的兩條電纜，可能抵達相鄰登陸站，或在內陸共用設備。共用地點的一次事故可能同時中斷兩條線。因此網路規劃者除了看電腦間的邏輯連線圖，也會研究實際路徑。",
+        "ja": "ネットワーク事業者は複数経路を利用できるようにして備える。代替ケーブルが役立つのは一方が故障したときに余剰容量がある場合だ。さらに、別経路とされる二本が隣接する陸揚げ局に到達したり、内陸で設備を共有していたりすることもある。共有地点の一つの事故で両方が中断しかねない。計画担当者はコンピューター間の論理的な接続図に加え、物理的な経路も調べる。"
+      },
+      {
+        "en": "Even under ideal conditions, crossing the ocean takes time. Light moves more slowly in glass than in a vacuum. Using a rough speed of two hundred thousand kilometers per second, a six thousand kilometer optical path takes about thirty milliseconds in one direction just for propagation. Real applications also wait for equipment to process data, for return messages and sometimes for queues to clear. A fast cable can carry an enormous amount of information without eliminating that basic travel time.",
+        "zh": "即使在理想條件下，訊號跨越海洋也需時間。光在玻璃中比在真空中慢。以每秒約二十萬公里估算，六千公里光纖路徑單向光傳播約需三十毫秒。實際應用還要等待設備處理資料、回傳訊息，有時也要等候佇列清空。高速電纜能承載龐大資訊量，但無法消除基本傳輸時間。",
+        "ja": "理想的な条件でも海を渡るには時間がかかる。光は真空よりガラスの中で遅く進む。秒速約二十万キロとすると、六千キロの光路では片道の伝搬だけで約三十ミリ秒かかる。実際のアプリでは機器の処理、応答、時には待ち行列の解消も待つ。高速ケーブルは膨大な情報を運べても、基本的な移動時間をなくすことはできない。"
+      },
+      {
+        "en": "For the musician, this distinction explains why a large file may finish uploading quickly while a live conversation still feels slightly delayed. Capacity determines how much data can travel together, while distance places a lower limit on the waiting time for each exchange.",
+        "zh": "對音樂家而言，這項差異解釋了為何大型檔案可能很快就上傳完畢，但即時對話仍感到些許延遲。容量決定能同時傳送多少資料，距離則為每次往返等待時間設定下限。",
+        "ja": "音楽家にとって、この違いは大きなファイルのアップロードがすぐ終わっても、ライブ通話では少し遅れを感じる理由を説明する。容量は一緒に運べるデータ量を決め、距離は一回ごとのやり取りに必要な待ち時間の下限を決める。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 578,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–6 min",
+    "why": "從跨洋通訊的光纖、訊號放大、供電與修復理解海底網路的韌性。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "seabed",
+        "pos": "noun",
+        "ipa": "/ˈsiˌbɛd/",
+        "zh": "海床",
+        "ja": "海底",
+        "usage": "on the seabed"
+      },
+      {
+        "term": "optical",
+        "pos": "adjective",
+        "ipa": "/ˈɑptɪkəl/",
+        "zh": "光學的",
+        "ja": "光学の",
+        "usage": "optical signals"
+      },
+      {
+        "term": "wavelength",
+        "pos": "noun",
+        "ipa": "/ˈweɪvˌlɛŋθ/",
+        "zh": "波長",
+        "ja": "波長",
+        "usage": "Different wavelengths"
+      },
+      {
+        "term": "amplifier",
+        "pos": "noun",
+        "ipa": "/ˈæmpləˌfaɪɚ/",
+        "zh": "放大器",
+        "ja": "増幅器",
+        "usage": "optical amplifiers"
+      },
+      {
+        "term": "conductor",
+        "pos": "noun",
+        "ipa": "/kənˈdʌktɚ/",
+        "zh": "導體",
+        "ja": "導体",
+        "usage": "a conductor"
+      },
+      {
+        "term": "hazard",
+        "pos": "noun",
+        "ipa": "/ˈhæzɚd/",
+        "zh": "危害",
+        "ja": "危険",
+        "usage": "create hazards"
+      },
+      {
+        "term": "fault",
+        "pos": "noun",
+        "ipa": "/fɔlt/",
+        "zh": "故障",
+        "ja": "故障",
+        "usage": "locate the fault"
+      },
+      {
+        "term": "propagation",
+        "pos": "noun",
+        "ipa": "/ˌprɑpəˈɡeɪʃən/",
+        "zh": "傳播",
+        "ja": "伝搬",
+        "usage": "for propagation"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Even under ideal conditions, crossing the ocean takes time.",
+        "body": "Even 強調讓步。動名詞 crossing the ocean 為主詞。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at the far end",
+        "explanation": "在遠端。"
+      },
+      {
+        "term": "depending on the system",
+        "explanation": "視系統而定。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Do the two routes share any physical infrastructure?",
+        "explanation": "兩條路線是否共用實體基礎設施？"
+      },
+      {
+        "term": "Is spare capacity available during a fault?",
+        "explanation": "故障期間有可用餘裕容量嗎？"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What powers the repeaters?",
+        "answer": "Equipment on land supplies power through a conductor."
+      },
+      {
+        "question": "What is the estimated propagation delay?",
+        "answer": "Thirty milliseconds one way for 6,000 km."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ITU-T G.978 · Optical fibre submarine cables",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.978-202505-I%21%21PDF-E&lang=s&type=items#page=11",
+        "note": "電纜結構、光纖保護。"
+      },
+      {
+        "label": "ITU-T G.971 · Submarine cable systems",
+        "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-G.971-202412-I%21%21PDF-E&lang=f&type=items#page=16",
+        "note": "海纜系統及修復概念。"
+      }
+    ],
+    "quality": "距離與速度為教學近似值，不代表特定現役海纜實際時延。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
