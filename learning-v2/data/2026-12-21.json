@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-21｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋餐廳點餐與客製化需求、飯店收益管理、地震速報、辛普森悖論、公共財與搭便車；日文涵蓋現金轉換週期、AI 代理權限與稽核紀錄、日本車站站內商業。兩篇英文深度閱讀分別聚焦統計分組偏誤及公共財供給。",
+  "parts": [
+    "2026-12-21-en-1.json",
+    "2026-12-21-en-2.json",
+    "2026-12-21-en-3.json",
+    "2026-12-21-en-4.json",
+    "2026-12-21-en-5.json",
+    "2026-12-21-ja-1.json",
+    "2026-12-21-ja-2.json",
+    "2026-12-21-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 346,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 592,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 597,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 654,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 899,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1199,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1196,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1154,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
