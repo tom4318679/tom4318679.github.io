@@ -1,0 +1,218 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-22-4",
+    "date": "2026-12-22",
+    "title": "The Hidden Risks of Data Aggregation",
+    "level": "B2",
+    "contentType": "Data Analysis · Deep Dive",
+    "paragraphs": [
+      {
+        "en": "A retail manager opens a dashboard and sees that a small chain sold goods worth ten thousand dollars yesterday. Another dashboard, built from the same database, reports fifteen thousand dollars. Both reports look professional, and neither query contains an obvious error in its arithmetic. The difference may come from the level at which the data is stored and the way records have been joined. To understand such problems, analysts must look beyond the final total and examine the grain of the underlying data.",
+        "zh": "一位零售經理開啟儀表板，看見一家小型連鎖店昨天售出一萬美元商品。另一個使用相同資料庫建立的儀表板卻報告一萬五千美元。兩者看起來都很專業，查詢算術也沒有明顯錯誤。差異可能源自資料儲存層級及紀錄連接方式。要理解這類問題，分析師必須超越最終總額，檢視底層資料的粒度。",
+        "ja": "小売業の管理者がダッシュボードを開くと、小規模チェーンの昨日の売上高は1万ドルと表示される。同じデータベースから作った別の画面では1万5千ドルだ。どちらも立派なレポートに見え、計算式に明らかな算術ミスはない。この差は、データの保存単位やレコードの結合方法から生じているかもしれない。問題を理解するには、最終合計だけでなく元データの粒度を調べる必要がある。"
+      },
+      {
+        "en": "The grain describes what one row represents. An order table might contain one row per order, while an order line table contains one row per product purchased in an order. Imagine three orders worth one hundred, two hundred, and three hundred dollars respectively. The first order has one product line, the second has two, and the third has three. If an analyst joins the order table to the order line table and then sums the original order amounts, the amounts occur once, twice, and three times. The result becomes fourteen hundred dollars instead of six hundred.",
+        "zh": "粒度描述一列資料代表什麼。訂單表可能每筆訂單一列，訂單明細表則是每筆訂單中每個購買品項一列。假設三筆訂單金額分別為一百、兩百、三百美元。第一筆有一列明細，第二筆兩列，第三筆三列。若分析師把訂單與明細表連接後加總原訂單金額，三個金額分別出現一次、兩次及三次，結果是一千四百美元而非六百美元。",
+        "ja": "粒度とは一行が何を表すかということだ。注文テーブルは一注文につき一行、注文明細テーブルは注文内の商品明細ごとに一行かもしれない。金額がそれぞれ100、200、300ドルの三つの注文を想定する。明細は最初が一行、次が二行、最後が三行だ。注文テーブルと明細テーブルを結合して元の注文金額を合計すると、各金額が一回、二回、三回現れる。結果は600ドルではなく1400ドルとなる。"
+      },
+      {
+        "en": "Removing duplicate numeric values is not a reliable solution. Two different orders might legitimately have the same total. A function that adds only distinct amounts would then count them as one amount and understate sales. The correct approach depends on the business question. To calculate total order revenue, use one record per order. To analyze revenue by product, use valid line amounts with any order level discounts allocated consistently. Before writing a query, the analyst should define which table owns each measure and which relationships are expected to be unique.",
+        "zh": "去除重複的數值並不是可靠解法。兩筆不同訂單可能本來就有相同總金額。只加總相異金額的函數就會將它們算成一個金額，低估銷售。正確方式取決於商業問題。要計算訂單總營收，用每訂單一筆紀錄；分析商品營收，則用有效的明細金額，並一致分攤訂單層級折扣。撰寫查詢前，應定義每項指標由哪張表負責、哪些關聯應為唯一。",
+        "ja": "数値の重複を取り除くだけでは信頼できる解決策にならない。別々の注文がたまたま同じ合計金額になることもある。異なる金額だけを加える関数では、一つの金額として扱われ売上が過小になる。適切な方法は業務上の問いによって異なる。注文の総売上を求めるなら一注文につき一レコードを使う。商品別売上なら、有効な明細金額を用い、注文単位の割引を一貫した方法で配賦する。クエリーを書く前に、どのテーブルが各指標の正本となり、どの関係が一意であるべきかを定義したい。"
+      },
+      {
+        "en": "Even when a table has the right grain, not every measure can be added across every dimension. Sales in a common currency can generally be summed across separate transactions. An inventory balance is different. If a store has forty units of a product on Monday and thirty on Tuesday, adding those values gives seventy, which is not the stock available at the end of Tuesday. Inventory is often a semi-additive measure: it may be summed across locations at one point in time, but not across successive snapshots.",
+        "zh": "就算表格粒度正確，也不是每種度量都能跨所有維度相加。以同一貨幣表示的銷售額通常可以跨不同交易加總。庫存餘額不同。若店鋪週一有四十個商品、週二有三十個，加總得到七十，但這不是週二結束時的可用庫存。庫存常是半可加性指標：可在同一時間點跨不同地點加總，卻不能跨連續快照相加。",
+        "ja": "テーブルの粒度が正しくても、すべての指標をあらゆる次元にわたって加算できるわけではない。同じ通貨の売上は通常、別々の取引間で合計できる。在庫残高は異なる。月曜日に40個、火曜日に30個の商品があっても、合計の70個は火曜日終了時の在庫ではない。在庫は半加算可能な指標であることが多い。同一時点の複数拠点では合計できても、連続する時点のスナップショット同士は加算できない。"
+      },
+      {
+        "en": "Ratios create another kind of problem. Suppose two stores sell goods for one thousand and nine thousand dollars, earning gross profits of two hundred and nine hundred dollars respectively. Their gross margins are twenty percent and ten percent. Averaging these two percentages gives fifteen percent, whereas the combined margin is eleven percent: total gross profit of eleven hundred divided by total sales of ten thousand. Fifteen percent describes the average of the two store margins with equal weights. Eleven percent describes the company's overall gross margin. Neither computation should be labeled without stating what it actually measures.",
+        "zh": "比率造成另一種問題。假設兩家店銷售額分別一千與九千美元，毛利分別兩百與九百美元。毛利率為百分之二十與十。兩個百分比平均為百分之十五，公司合併毛利率卻是百分之十一：總毛利一千一百除以總銷售一萬。百分之十五描述兩店等權的平均毛利率；百分之十一描述公司的整體毛利率。兩者都必須正確標明實際衡量的內容。",
+        "ja": "比率には別の問題もある。二店舗の売上がそれぞれ1000ドルと9000ドル、売上総利益が200ドルと900ドルとしよう。粗利率は20％と10％だ。この二つの率を平均すると15％になるが、全体の粗利率は11％である。売上総利益1100ドルを総売上1万ドルで割った値だ。15％は二店舗を同じ重みで扱った粗利率の平均、11％は会社全体の粗利率である。どちらも実際に何を測っているのかを明示して表示すべきだ。"
+      },
+      {
+        "en": "A similar warning applies to distinct customer counts. If the same shopper buys from two stores, adding each store's unique customer count counts that shopper twice. A companywide distinct count requires customer identifiers that can be matched consistently across stores. That may introduce privacy and data quality concerns. If matching is unavailable, the report should identify its result as the sum of store level counts rather than pretend to know the number of unique people.",
+        "zh": "類似警告也適用不重複客戶數。若同一購物者在兩家店購買，將各店的唯一客戶數相加會重複計算。全公司不重複計數需要能跨店一致比對的客戶識別碼，可能引發隱私和資料品質問題。如果無法比對，報告應將結果識別為各店客戶數總和，而非假裝知道唯一人數。",
+        "ja": "同様の注意がユニーク顧客数にも当てはまる。同じ買い物客が二店舗で購入すると、店舗ごとのユニーク顧客数を合計した場合、その人を二回数えることになる。全社の重複なし顧客数には、店舗間で一貫して照合できる顧客識別子が必要だ。プライバシーやデータ品質上の問題が生じるかもしれない。照合できない場合、実人数を知っているかのように扱わず、店舗別顧客数の合計として報告すべきである。"
+      },
+      {
+        "en": "To prevent aggregation errors, a team can document each metric, its original grain, its allowed dimensions, and the rules for handling missing records. Automated tests should check keys for uniqueness and compare totals before and after joins where totals are supposed to stay unchanged. Test cases should include equal order amounts and customers who appear in multiple stores. A dashboard should also display the relevant reporting date for balances. These checks may seem less exciting than a new chart, but they make reported numbers reproducible. Reliable analytics begins by defining what a number means before deciding how to combine it.",
+        "zh": "為防止聚合錯誤，團隊可記錄各指標的定義、原始粒度、容許維度和遺漏紀錄的處理規則。自動測試應檢查鍵值唯一性，並在總額應維持不變時，比較連接前後的總額。測試案例應包含等額訂單與出現在多家店的客戶。儀表板也應標明餘額的相關報告日期。這些檢查可能不如新圖表令人興奮，卻能讓報告數字可重現。可靠分析從定義數字意義開始，然後才決定如何組合。",
+        "ja": "集計ミスを防ぐには、各指標の定義、元の粒度、許容される次元、欠損レコードの扱いを文書化するとよい。自動テストではキーの一意性や、合計が変わらないはずの結合前後の金額を確認する。同額の注文や複数店舗に現れる顧客もテストケースに含めたい。ダッシュボードには残高の基準日を表示する。こうした確認は新しいグラフほど魅力的ではないかもしれないが、報告数値の再現性を高める。信頼できる分析は、数字をどう組み合わせるかを決める前にその意味を定義することから始まる。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 628,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "學習資料粒度、重複加總、比率與快照指標的正確彙總。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "aggregation",
+        "pos": "noun",
+        "ipa": "/ˌæɡrəˈɡeɪʃən/",
+        "zh": "彙總、聚合",
+        "ja": "集計",
+        "usage": "aggregation errors"
+      },
+      {
+        "term": "grain",
+        "pos": "noun",
+        "ipa": "/ɡreɪn/",
+        "zh": "資料粒度",
+        "ja": "粒度",
+        "usage": "grain of the underlying data"
+      },
+      {
+        "term": "underlying",
+        "pos": "adjective",
+        "ipa": "/ˌʌndɚˈlaɪɪŋ/",
+        "zh": "底層的",
+        "ja": "基礎となる",
+        "usage": "underlying data"
+      },
+      {
+        "term": "distinct",
+        "pos": "adjective",
+        "ipa": "/dɪˈstɪŋkt/",
+        "zh": "相異、不重複",
+        "ja": "重複しない",
+        "usage": "distinct amounts"
+      },
+      {
+        "term": "understate",
+        "pos": "verb",
+        "ipa": "/ˌʌndɚˈsteɪt/",
+        "zh": "低估",
+        "ja": "過小に示す",
+        "usage": "understate sales"
+      },
+      {
+        "term": "allocate",
+        "pos": "verb",
+        "ipa": "/ˈæləˌkeɪt/",
+        "zh": "分攤",
+        "ja": "配賦する",
+        "usage": "discounts allocated consistently"
+      },
+      {
+        "term": "dimension",
+        "pos": "noun",
+        "ipa": "/dɪˈmɛnʃən/",
+        "zh": "維度",
+        "ja": "次元",
+        "usage": "across every dimension"
+      },
+      {
+        "term": "semi-additive",
+        "pos": "adjective",
+        "ipa": "/ˌsɛmi ˈædətɪv/",
+        "zh": "半可加性的",
+        "ja": "半加算可能な",
+        "usage": "semi-additive measure"
+      },
+      {
+        "term": "snapshot",
+        "pos": "noun",
+        "ipa": "/ˈsnæpˌʃɑt/",
+        "zh": "快照",
+        "ja": "スナップショット",
+        "usage": "successive snapshots"
+      },
+      {
+        "term": "gross margin",
+        "pos": "noun",
+        "ipa": "/ɡroʊs ˈmɑrdʒən/",
+        "zh": "毛利率",
+        "ja": "粗利率",
+        "usage": "combined margin"
+      },
+      {
+        "term": "uniqueness",
+        "pos": "noun",
+        "ipa": "/juˈniknəs/",
+        "zh": "唯一性",
+        "ja": "一意性",
+        "usage": "keys for uniqueness"
+      },
+      {
+        "term": "reproducible",
+        "pos": "adjective",
+        "ipa": "/ˌriprəˈdusəbəl/",
+        "zh": "可重現的",
+        "ja": "再現可能な",
+        "usage": "reported numbers reproducible"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Even when a table has the right grain, not every measure can be added",
+        "body": "even when 引導讓步；not every 表部分否定。"
+      },
+      {
+        "title": "where totals are supposed to stay unchanged",
+        "body": "where 指適用的情境；be supposed to 表預期應如此。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "one row per order",
+        "explanation": "每一筆訂單一列，明確定義資料粒度。"
+      },
+      {
+        "term": "at one point in time",
+        "explanation": "同一時點。"
+      },
+      {
+        "term": "rather than pretend to know",
+        "explanation": "而不是假裝知道。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Define the grain before joining fact tables.",
+        "explanation": "連接事實表前先定義資料粒度。"
+      },
+      {
+        "term": "Recalculate ratios from their underlying components.",
+        "explanation": "利用底層分子分母重算比率。"
+      },
+      {
+        "term": "Reconcile totals before and after the join.",
+        "explanation": "核對連接前後總額。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is adding distinct order amounts unreliable?",
+        "answer": "Different orders can have equal amounts."
+      },
+      {
+        "question": "What is the correct companywide margin in the example?",
+        "answer": "11 percent."
+      },
+      {
+        "question": "Can daily closing inventory balances be added to obtain Tuesday's stock?",
+        "answer": "No; use Tuesday's closing snapshot."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft Learn — Modeling fact tables",
+        "url": "https://learn.microsoft.com/fabric/data-warehouse/dimensional-modeling-fact-tables?WT.mc_id=studentamb_165290",
+        "note": "資料粒度與可加、半可加及非可加指標。"
+      },
+      {
+        "label": "Microsoft Learn — Dimensional modeling",
+        "url": "https://learn.microsoft.com/en-us/azure/databricks/ldp/best-practices/dimensional-modeling",
+        "note": "事實表及維度表的角色。"
+      }
+    ],
+    "quality": "所有數字為原創假設；100＋200×2＋300×3＝1400；原總額600；合併毛利率1100÷10000＝11%。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
