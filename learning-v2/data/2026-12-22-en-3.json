@@ -1,0 +1,178 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-22-3",
+    "date": "2026-12-22",
+    "title": "How Electronic Ink Displays Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "When you read a book on an electronic reader, the screen can look remarkably similar to printed paper. Unlike a typical phone display, it does not need to shine light directly toward your eyes in order to show text under ordinary lighting. Some readers can also keep displaying a page for a very long time without refreshing it. These features result from a different method of controlling the appearance of a surface, known as electrophoretic electronic ink.",
+        "zh": "用電子閱讀器讀書時，螢幕可能看起來非常接近印刷紙張。與一般手機螢幕不同，它在正常光線下顯示文字時不需要直接向眼睛發光。一些閱讀器也能長時間保留同一頁而不重新更新。這些特性源自控制表面外觀的另一種方式，稱為電泳式電子墨水。",
+        "ja": "電子書籍リーダーで本を読むと、画面が印刷された紙によく似て見えることがある。一般的なスマートフォンの画面とは異なり、通常の照明下で文字を表示するために目に向けて直接光を放つ必要がない。長時間、更新せずに同じページを表示できる機種もある。こうした特徴は、表面の見え方を制御する電気泳動式電子インクという別の仕組みから生まれる。"
+      },
+      {
+        "en": "Consider one common black and white electronic ink system. Its display contains extremely small capsules filled with liquid and tiny particles. White and black particles have opposite electrical charges. Electrodes create an electric field that moves the particles in different directions. When white particles are brought toward the visible surface, the area looks light. When black particles move toward the surface instead, it looks dark. By controlling many small areas independently, the electronics can draw letters, pictures, and lines.",
+        "zh": "以常見的黑白電子墨水系統為例。它的顯示器含有極小微膠囊，裡面充滿液體與微粒。白黑微粒帶有相反電荷。電極產生電場，使微粒向不同方向移動。當白色微粒移向可見表面，區域呈現明亮；黑色微粒移向表面時，則呈現深色。電子電路獨立控制許多小區域，就能繪出文字、圖片及線條。",
+        "ja": "一般的な白黒電子インクの仕組みを考えてみよう。表示部には液体と微小な粒子が入った極めて小さなカプセルがある。白と黒の粒子は反対の電荷を持つ。電極が電界を生み出し、粒子を異なる方向に動かす。白い粒子が見える表面側に移動すると明るく見え、黒い粒子が表面側に移動すると暗く見える。多くの小さな領域を独立して制御することで、電子回路は文字や絵、線を描ける。"
+      },
+      {
+        "en": "The display is reflective. Light from a window or lamp reaches the surface, and some of that light is reflected back to the reader. Printed paper works in a broadly similar way, although its pattern is fixed. In a dark room, an electronic ink screen without additional illumination is difficult to read, just like a paper book. Many electronic readers include a front light that guides light across the display from the side. This is different from relying on a conventional backlight shining through a liquid crystal display.",
+        "zh": "這是一種反射式顯示器。窗戶或檯燈的光到達表面，其中部分反射回讀者眼中。印刷紙張的方式大致相似，但圖案是固定的。在暗房裡，如果沒有額外照明，電子墨水螢幕和紙本書一樣難讀。許多電子閱讀器配備前光，從側面將光引導至顯示表面。這不同於依賴傳統背光穿過液晶面板。",
+        "ja": "この画面は反射型である。窓や照明からの光が表面に届き、その一部が読者の目に反射される。印刷された紙もおおむね同じだが、絵柄は固定されている。暗い部屋では、補助照明のない電子インク画面は紙の本と同じように読みにくい。多くの電子書籍リーダーには、側面から画面に沿って光を導くフロントライトが付いている。従来の液晶画面を背面から照らすバックライトに頼る方式とは異なる。"
+      },
+      {
+        "en": "An important property of many electronic ink displays is that the visible state can remain stable even after the driving voltage is removed. Engineers call this property bistability. Power is needed to change the picture, but maintaining an unchanged picture can require little or no power from the display itself. The rest of the device, including its processor, wireless connection, and front light, may still consume energy. Battery life therefore depends not only on the screen but also on the device and the reader's habits.",
+        "zh": "許多電子墨水顯示器的重要特性在於，即使移除驅動電壓，可見狀態仍能保持穩定。工程師稱此為雙穩態特性。改變圖像需要電力，但顯示器本身維持不變圖像所需電力可能很少或完全不需要。裝置的其他部分，包括處理器、無線連線及前光，仍可能耗能。因此電池續航不僅受螢幕影響，也取決於裝置和使用習慣。",
+        "ja": "多くの電子インク画面の重要な性質は、駆動電圧を取り除いても表示状態が安定して保たれることだ。技術者はこれを双安定性と呼ぶ。画像を変えるには電力が必要だが、同じ画像を維持するだけなら表示部自体の消費電力はごく少ないか、不要な場合がある。プロセッサー、無線接続、フロントライトなど、装置のほかの部分は電力を消費し得る。したがって電池の持ちは画面だけでなく、機器や読者の使い方にも左右される。"
+      },
+      {
+        "en": "There is a trade-off. Moving physical particles from one position to another takes time. Different sequences of electrical signals can improve the appearance of a new page or reduce traces of the previous page, but the refresh process remains a design challenge. A quick partial update may leave a faint image behind, a phenomenon often called ghosting. A more thorough refresh can clear these traces, sometimes with a noticeable flash. Faster modes may sacrifice contrast or image quality. This makes many electronic ink designs less suitable for smooth video than ordinary phone screens.",
+        "zh": "這裡存在取捨。讓實體微粒從一個位置移到另一個位置需要時間。不同的電訊號序列能改善新頁面外觀或降低上一頁的殘留，但更新程序仍是設計挑戰。快速局部更新可能留下淡淡的圖像，稱為殘影。較完整的更新能清除痕跡，有時伴隨明顯閃爍。較快模式可能犧牲對比度或影像品質。因此許多電子墨水設計不像一般手機螢幕那麼適合流暢影片。",
+        "ja": "一方でトレードオフがある。物理的な粒子を別の位置へ移動させるには時間がかかる。電気信号のパターンを工夫すれば、新しいページの見え方を改善したり、前のページの残りを減らしたりできるが、更新処理は依然として設計上の課題だ。高速な部分更新では薄い画像が残る場合があり、ゴーストと呼ばれる。より徹底した更新で残像を消せるが、目立つ点滅を伴うこともある。高速モードではコントラストや画質が犠牲になる場合がある。そのため、多くの電子インク方式は一般的なスマートフォン画面ほど滑らかな動画再生には適していない。"
+      },
+      {
+        "en": "Color electronic paper uses several approaches. Some systems place a color filter over a monochrome ink layer, while others use multiple colored particles that respond to carefully controlled electrical signals. These approaches differ in brightness, color range, resolution, and refresh speed. The word electronic paper therefore describes a family of technologies rather than one identical screen. A designer must choose a technology according to the information that people need to see and the frequency with which that information changes.",
+        "zh": "彩色電子紙採用多種方法。有些系統在單色墨水層上放置彩色濾光片；其他系統使用多種彩色微粒，對精密控制的電訊號作出反應。各方法在亮度、色域、解析度及更新速度方面都有差異。因此電子紙描述的是一系列技術，而非完全相同的單一螢幕。設計師必須根據人們需要查看的資訊以及資訊變更頻率來選擇技術。",
+        "ja": "カラー電子ペーパーには複数の方式がある。白黒のインク層にカラーフィルターを重ねる方式もあれば、精密に制御された電気信号に反応する複数色の粒子を使う方式もある。明るさ、色域、解像度、更新速度は方式によって異なる。電子ペーパーという言葉は単一の同じ画面ではなく、技術の一群を指す。設計者は、利用者が見る必要のある情報とその更新頻度に応じて技術を選ぶ必要がある。"
+      },
+      {
+        "en": "These characteristics explain why electronic ink is useful beyond books. A shelf label in a supermarket might show the same price for days and then receive a small update. A timetable sign might change only when a departure is approaching. For such applications, the ability to retain information and remain readable under appropriate ambient light matters more than showing moving pictures. The best display is not necessarily the one with the highest speed, but the one whose operating characteristics match its intended purpose.",
+        "zh": "這些特性解釋了電子墨水為何不只適用書籍。超市貨架標籤可能連續數日顯示相同價格，然後接收一次小更新。時刻表看板可能只在班次即將出發時變更。對這類應用，保留資訊並在適當環境光下保持可讀性，比播放動態圖像重要。最好的顯示器不一定速度最高，而是運作特性符合預定用途。",
+        "ja": "こうした特徴から、電子インクが書籍以外にも役立つ理由が分かる。スーパーの棚札なら何日も同じ価格を表示し、その後に小さな更新を受けるかもしれない。時刻表の案内板は出発時刻が近づいた時だけ変わることもある。こうした用途では動画を表示することより、情報を保持し適切な環境光の下で読みやすいことの方が重要だ。最適な画面とは必ずしも高速なものではなく、動作特性が目的に合ったものである。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 584,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "從帶電粒子、反射式顯示與耗電特性理解電子紙。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "electrophoretic",
+        "pos": "adjective",
+        "ipa": "/ɪˌlɛktroʊfəˈrɛtɪk/",
+        "zh": "電泳式的",
+        "ja": "電気泳動式の",
+        "usage": "electrophoretic electronic ink"
+      },
+      {
+        "term": "capsule",
+        "pos": "noun",
+        "ipa": "/ˈkæpsəl/",
+        "zh": "微膠囊",
+        "ja": "カプセル",
+        "usage": "small capsules"
+      },
+      {
+        "term": "electrode",
+        "pos": "noun",
+        "ipa": "/ɪˈlɛktroʊd/",
+        "zh": "電極",
+        "ja": "電極",
+        "usage": "Electrodes create an electric field"
+      },
+      {
+        "term": "reflective",
+        "pos": "adjective",
+        "ipa": "/rɪˈflɛktɪv/",
+        "zh": "反射式的",
+        "ja": "反射型の",
+        "usage": "display is reflective"
+      },
+      {
+        "term": "bistability",
+        "pos": "noun",
+        "ipa": "/ˌbaɪstəˈbɪləti/",
+        "zh": "雙穩態性",
+        "ja": "双安定性",
+        "usage": "property bistability"
+      },
+      {
+        "term": "voltage",
+        "pos": "noun",
+        "ipa": "/ˈvoʊltɪdʒ/",
+        "zh": "電壓",
+        "ja": "電圧",
+        "usage": "driving voltage"
+      },
+      {
+        "term": "ghosting",
+        "pos": "noun",
+        "ipa": "/ˈɡoʊstɪŋ/",
+        "zh": "殘影",
+        "ja": "残像",
+        "usage": "called ghosting"
+      },
+      {
+        "term": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪdˌɔf/",
+        "zh": "取捨",
+        "ja": "トレードオフ",
+        "usage": "There is a trade-off."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even after the driving voltage is removed",
+        "body": "even after 表即使在某事之後，強調狀態仍保持。"
+      },
+      {
+        "title": "rather than one identical screen",
+        "body": "rather than 表相較之下，而非。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "under ordinary lighting",
+        "explanation": "在一般照明環境下。"
+      },
+      {
+        "term": "sacrifice contrast",
+        "explanation": "犧牲對比度，以換取其他性能。"
+      },
+      {
+        "term": "according to",
+        "explanation": "依據指定條件選擇。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Choose the display according to refresh requirements.",
+        "explanation": "按照更新頻率需求選擇顯示器。"
+      },
+      {
+        "term": "Evaluate contrast under ambient light.",
+        "explanation": "在環境光下評估對比度。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can an unchanged image remain visible with little screen power?",
+        "answer": "Many electronic ink screens are bistable."
+      },
+      {
+        "question": "What is ghosting?",
+        "answer": "A faint trace of the previous image left after an update."
+      }
+    ],
+    "sources": [
+      {
+        "label": "E Ink — How it works",
+        "url": "https://www.eink.com/tech/detail/How_it_works",
+        "note": "電泳粒子及彩色電子墨水設計。"
+      },
+      {
+        "label": "E Ink — FAQ",
+        "url": "https://www.eink.com/tech/detail/FAQ",
+        "note": "電子墨水技術與應用背景。"
+      }
+    ],
+    "quality": "採常見電泳電子紙原理，不代表所有顯示器相同；續航與更新特性依設計和使用情境而異。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
