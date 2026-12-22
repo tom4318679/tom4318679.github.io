@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-20",
+  "latest": "2026-12-22",
   "issues": [
+    {
+      "id": "2026-12-22",
+      "descriptor": "data/2026-12-22.json",
+      "headline": "Mastercard 感應支付抽獎、EPOS 年末點數加倍"
+    },
     {
       "id": "2026-12-20",
       "descriptor": "data/2026-12-20.json",
