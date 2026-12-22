@@ -1,0 +1,178 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-22-2",
+    "date": "2026-12-22",
+    "title": "How Subscription Businesses Make Money",
+    "level": "B2",
+    "contentType": "Business & Economics",
+    "paragraphs": [
+      {
+        "en": "Imagine a company that sells language learning software. In the past, customers might have bought a program once and used it for years. Under a subscription model, they instead pay a monthly fee for access to lessons, exercises, and updates. The company does not have to persuade the same person to make a completely new purchase every month. However, it has to give customers a continuing reason to remain subscribed. This change affects how the company plans its spending, measures success, and designs its products.",
+        "zh": "想像一家銷售語言學習軟體的公司。過去顧客可能一次購買程式，使用多年。訂閱模式則是每月付費，取得課程、練習與更新。公司不用每個月重新說服同一個人下全新的訂單，但必須持續提供讓顧客保持訂閱的理由。這項改變影響公司的支出規劃、成功衡量及產品設計。",
+        "ja": "語学学習ソフトを販売する会社を想像してみよう。以前なら、顧客はソフトを一度購入して何年も使っていたかもしれない。サブスクリプション方式では、月額料金を支払ってレッスンや練習問題、更新機能を利用する。同じ顧客に毎月まったく新しい購入を促す必要はないが、契約を続ける理由を提供し続けなければならない。この変化は支出計画や成功の測り方、製品設計にも影響する。"
+      },
+      {
+        "en": "A useful starting point is monthly recurring revenue, or MRR. Suppose the software has one thousand paying subscribers, all on a plan that costs twelve dollars per month. Its MRR is twelve thousand dollars. If fifty customers cancel at the end of the month and eighty new customers join at the same price, the next month's starting subscriber count is one thousand and thirty. MRR increases to twelve thousand three hundred and sixty dollars, provided every customer pays as expected. This simplified calculation ignores discounts and changes between price plans.",
+        "zh": "有用的起點是每月經常性收入（MRR）。假設軟體有一千名付費訂戶，全部採每月十二美元方案，MRR 即一萬二千美元。如果月底五十人取消、八十人以相同價格加入，次月初訂戶變為一千零三十名；若每個人皆如預期付款，MRR 增至一萬二千三百六十美元。此簡化計算不考慮折扣及方案變更。",
+        "ja": "まず役立つのが月次経常収益（MRR）だ。月額12ドルのプランに加入する有料会員が千人いると仮定すると、MRRは1万2千ドルになる。月末に50人が解約し、同じ料金で80人が加入すれば、翌月初めの会員数は1030人になる。全員が想定どおりに支払うなら、MRRは1万2360ドルに増える。この簡略化した計算では割引や料金プランの変更を考慮していない。"
+      },
+      {
+        "en": "Revenue is not the same as profit. The business must pay for software development, servers, customer support, and marketing. Some expenses rise with the number of users, while others remain relatively stable over a range of customer numbers. Imagine that providing the service costs four dollars per customer per month before fixed expenses. The remaining eight dollars is a contribution toward those fixed expenses and eventual profit. A subscription service can grow rapidly and still lose money if its contribution does not cover its total operating costs.",
+        "zh": "收入不等於利潤。企業必須支付軟體開發、伺服器、客服與行銷費。有些費用隨使用者增加，有些在一定客戶數範圍內相對穩定。假設每位顧客服務成本每月四美元，尚未計入固定費用。剩餘八美元用於負擔固定費用並創造最終利潤。訂閱服務即使快速成長，若貢獻額不足以負擔總營運成本，仍可能虧損。",
+        "ja": "売上高は利益とは異なる。企業はソフトの開発費、サーバー費、顧客対応費、広告費を負担する。利用者数に応じて増える費用もあれば、一定の顧客数の範囲では比較的安定する費用もある。固定費を除いたサービス提供費用が一人当たり月4ドルなら、残る8ドルは固定費の回収や最終的な利益に充てられる。急成長していても、この貢献額で事業全体の運営費を賄えなければ赤字になり得る。"
+      },
+      {
+        "en": "Acquiring customers can be particularly expensive. A company might spend forty dollars on advertising and sales for each new paying subscriber. If that customer provides an eight dollar contribution every month, it takes five paid months to recover the acquisition cost on this simplified basis. Customers who cancel after two months have not yet generated enough contribution. Those who stay for several years may be much more valuable. This is why managers often compare customer acquisition cost with an estimate of customer lifetime value.",
+        "zh": "取得客戶尤其可能昂貴。公司或許為每位新付費訂戶投入四十美元廣告與銷售費。如果該客戶每月提供八美元貢獻額，依簡化假設需要五個付費月份收回取得成本。兩個月後解約者尚未提供足夠貢獻。持續數年的客戶可能價值更高。這就是管理者常比較客戶取得成本及估計客戶終身價值的原因。",
+        "ja": "顧客獲得には特に多くの費用がかかることがある。新規有料会員一人につき広告や販売に40ドルを投じる会社を考えよう。顧客が毎月8ドルの貢献額を生むなら、この単純化した条件では獲得費用の回収に5か月の有料利用が必要だ。2か月で解約した顧客からは十分な貢献額を得られていない。数年間継続する顧客はより価値が高い可能性がある。そこで経営者は顧客獲得費用と推定顧客生涯価値を比較することが多い。"
+      },
+      {
+        "en": "The percentage of customers who leave within a given period is called customer churn. In our example, fifty cancellations out of one thousand starting subscribers represent a monthly churn rate of five percent. But a single average can hide differences. Customers who joined during a holiday promotion may behave differently from those who joined through a recommendation. By following each group over time, the company can learn which acquisition channels bring people who genuinely benefit from the service.",
+        "zh": "在特定期間離開的顧客比率稱為客戶流失率。本例中，一千名期初訂戶有五十人取消，月流失率為百分之五。但單一平均數可能隱藏差異。節日促銷期間加入者的行為，可能不同於經推薦加入者。持續追蹤各群組，公司可以瞭解哪些取得管道帶來真正受益於服務的顧客。",
+        "ja": "一定期間に離脱した顧客の割合を解約率という。例では、月初の千人のうち50人が解約したので月次解約率は5％だ。ただし、一つの平均値では違いが見えなくなることがある。休暇シーズンの販促で加入した顧客と、紹介を通じて加入した顧客では行動が異なるかもしれない。各グループを継続的に追跡すれば、サービスから本当に価値を得る人々をどの獲得経路が呼び込んでいるかが分かる。"
+      },
+      {
+        "en": "Some companies offer annual subscriptions with a discount. Receiving a year's payment in advance can improve cash flow, but it does not mean the full payment is immediately earned revenue. The company generally recognizes revenue as it provides the promised service under the applicable accounting rules. It must also keep enough resources to serve customers during the entire subscription period. A healthy bank balance today can therefore coexist with significant future obligations.",
+        "zh": "有些公司提供折扣年訂方案。預收全年款項能改善現金流，但並不表示全部款項立刻成為已賺取收入。公司通常依適用會計規則，在提供約定服務的過程中認列收入。也必須保留足夠資源，在整個訂閱期間服務顧客。因此今天的良好銀行餘額可與重大未來義務同時存在。",
+        "ja": "割引付きの年間契約を提供する企業もある。一年分の料金を前払いで受け取れば資金繰りは改善し得るが、受領額の全額がすぐに収益になるわけではない。企業は適用される会計ルールに従い、通常は約束したサービスを提供するにつれて収益を認識する。契約期間を通じて顧客にサービスを提供できるだけの資源も確保しなければならない。今の預金残高が良好でも、将来の義務が大きい場合がある。"
+      },
+      {
+        "en": "Ultimately, a good subscription business does more than collect regular payments. It needs a product that solves an ongoing problem, clear prices, reliable service, and a straightforward cancellation process. Making cancellation difficult may improve reported retention temporarily, yet damage trust. A sustainable company measures not only how many customers stay, but also why they stay. Repeat revenue is valuable when it reflects a relationship that customers willingly choose to continue.",
+        "zh": "最終，良好的訂閱企業不只是定期收錢。它需要解決持續性問題的產品、清楚的價格、可靠服務與簡單的取消流程。讓解約變困難可能暫時提升帳面留存率，卻損害信任。永續經營的公司不只衡量多少客戶留下，也衡量為何留下。重複取得收入的價值，在於它反映顧客自願維持的關係。",
+        "ja": "結局のところ、良いサブスクリプション事業は定期的に料金を受け取るだけではない。継続的な課題を解決する製品、明確な料金、信頼できるサービス、分かりやすい解約手続きが必要だ。解約を難しくすると、見かけ上の継続率は一時的に向上しても信頼を損なう可能性がある。持続可能な会社は顧客が何人残るかだけでなく、なぜ残るのかも測る。継続収益は、顧客が自ら続けることを選ぶ関係を反映してこそ価値がある。"
+      }
+    ],
+    "deepDive": false,
+    "wordCount": 566,
+    "translationMode": "fullTranslation",
+    "readingTime": "5–7 min",
+    "why": "理解訂閱收入、留存率、客戶取得成本與現金流。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "subscription",
+        "pos": "noun",
+        "ipa": "/səbˈskrɪpʃən/",
+        "zh": "訂閱",
+        "ja": "定期契約",
+        "usage": "subscription model"
+      },
+      {
+        "term": "recurring",
+        "pos": "adjective",
+        "ipa": "/rɪˈkɝɪŋ/",
+        "zh": "經常性的",
+        "ja": "継続的な",
+        "usage": "monthly recurring revenue"
+      },
+      {
+        "term": "contribution",
+        "pos": "noun",
+        "ipa": "/ˌkɑntrəˈbjuʃən/",
+        "zh": "貢獻額",
+        "ja": "貢献額",
+        "usage": "an eight dollar contribution"
+      },
+      {
+        "term": "acquisition",
+        "pos": "noun",
+        "ipa": "/ˌækwəˈzɪʃən/",
+        "zh": "取得",
+        "ja": "獲得",
+        "usage": "acquisition cost"
+      },
+      {
+        "term": "churn",
+        "pos": "noun",
+        "ipa": "/tʃɝn/",
+        "zh": "客戶流失",
+        "ja": "解約・離脱",
+        "usage": "customer churn"
+      },
+      {
+        "term": "in advance",
+        "pos": "adverbial phrase",
+        "ipa": "/ɪn ədˈvæns/",
+        "zh": "預先",
+        "ja": "前もって",
+        "usage": "payment in advance"
+      },
+      {
+        "term": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtɛnʃən/",
+        "zh": "留存",
+        "ja": "継続率",
+        "usage": "reported retention"
+      },
+      {
+        "term": "obligation",
+        "pos": "noun",
+        "ipa": "/ˌɑbləˈɡeɪʃən/",
+        "zh": "義務",
+        "ja": "義務",
+        "usage": "future obligations"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while others remain relatively stable",
+        "body": "while 表對照前後兩種費用。"
+      },
+      {
+        "title": "not only how many customers stay, but also why they stay",
+        "body": "not only A but also B 並列兩種關注面向。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "provided every customer pays as expected",
+        "explanation": "Provided 表條件：前提是每個客戶按預期付款。"
+      },
+      {
+        "term": "recover the acquisition cost",
+        "explanation": "收回客戶取得成本。"
+      },
+      {
+        "term": "coexist with",
+        "explanation": "與另一事物同時存在。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Track MRR and churn by cohort.",
+        "explanation": "按客群追蹤每月經常性收入及流失率。"
+      },
+      {
+        "term": "Compare contribution with acquisition cost.",
+        "explanation": "比較貢獻額與客戶取得成本。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the new MRR in the example?",
+        "answer": "12,360 dollars."
+      },
+      {
+        "question": "How long is the simplified acquisition-cost payback?",
+        "answer": "Five paid months."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe — Subscription business models",
+        "url": "https://stripe.com/en-jp/resources/more/subscription-business-models-101-types-of-models-how-they-work-and-how-to-choose-one",
+        "note": "訂閱模式及經常性收入。"
+      },
+      {
+        "label": "Stripe — Subscription business challenges",
+        "url": "https://stripe.com/resources/more/subscription-business-challenges-in-japan",
+        "note": "取得成本與回收期。"
+      }
+    ],
+    "quality": "原創假想案例；MRR、流失率與取得成本回收期依文中條件重算，未將現金收款等同會計收入。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
