@@ -1,0 +1,244 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-22-5",
+    "date": "2026-12-22",
+    "title": "The Economics of Moral Hazard",
+    "level": "C1/C2",
+    "contentType": "Economics · Deep Dive",
+    "paragraphs": [
+      {
+        "en": "A company provides delivery bicycles to its employees. It agrees to pay for every repair, whether the damage results from normal wear or a preventable accident. This arrangement makes sense at first: the employees do not own the bicycles, and expensive repairs could impose an unreasonable burden on them. Yet the company soon notices that some bicycles are left outside in poor weather rather than being stored carefully. The arrangement has changed the consequences of neglect. The company must now decide how to protect workers against unexpected expenses without removing every incentive to take care of shared equipment.",
+        "zh": "一家公司為員工提供送貨自行車，同意負擔所有維修費，不論損害源自正常磨損或可避免的事故。乍看很合理：員工並不擁有自行車，昂貴維修可能對他們造成不合理負擔。不過，公司很快發現有些自行車在惡劣天氣下被留在戶外，而非仔細收妥。制度改變了疏忽的後果。公司如今必須思考如何保護員工免於意外費用，又不消除照顧共用設備的所有誘因。",
+        "ja": "ある会社が従業員に配達用の自転車を提供している。通常の摩耗によるものでも、回避できた事故によるものでも、修理費はすべて会社が負担すると決めた。一見合理的だ。自転車は従業員の所有物ではなく、高額な修理費を負わせるのは無理がある。しかし会社は間もなく、一部の自転車が悪天候の中で丁寧に保管されず屋外に放置されていることに気づく。この取り決めが不注意の結果を変えたのだ。会社は予想外の費用から従業員を守りつつ、共用設備を大切にする動機を失わせない方法を考える必要がある。"
+      },
+      {
+        "en": "Economists use the term moral hazard to describe a change in incentives that can arise when a person or organization is partly protected from the consequences of its decisions. The protection may come from insurance, a guarantee, or a contract that shifts costs to another party. The term does not necessarily imply dishonesty. Someone may respond quite predictably to the incentives created by an agreement without deliberately deceiving anyone. The problem becomes particularly relevant when the protected party can influence the probability or size of a loss, but the party bearing the loss cannot fully observe that behavior or adjust the agreement to account for it.",
+        "zh": "經濟學家以道德風險描述個人或組織部分受到決策後果保障時，可能發生的誘因變化。保障可能來自保險、保證，或將成本轉給另一方的契約。這個詞不必然意味不誠實。某人可能只是可預期地回應契約創造的誘因，並未故意欺騙。當受保障方能影響損失機率或規模，而負擔損失的一方無法完全觀察行為或無法據此調整契約，問題尤其重要。",
+        "ja": "経済学では、個人や組織が自らの意思決定の結果から部分的に守られるときに生じ得る誘因の変化をモラルハザードと呼ぶ。保護は保険や保証、費用を他者に移す契約から生じることがある。この言葉は必ずしも不正直さを意味しない。意図的に誰かをだますことなく、契約によって作られた誘因に予測可能な形で反応する場合もある。保護される側が損失の確率や規模に影響を与えられる一方、損失を負担する側がその行動を十分に観察できない、あるいは契約条件に反映できない場合に、特に重要な問題となる。"
+      },
+      {
+        "en": "A simple numerical model illustrates the mechanism. Suppose a business faces a ten percent probability of a loss of one thousand dollars each year. It can spend forty dollars on preventive maintenance that reduces the probability to four percent. Without insurance, its expected loss falls from one hundred dollars to forty dollars. The expected saving is sixty dollars, which exceeds the maintenance cost by twenty dollars. Under the assumptions of this model, a risk neutral decision maker would therefore undertake the maintenance. The calculation does not predict whether an accident will actually happen; it compares average consequences across possible outcomes.",
+        "zh": "簡單數值模型能說明機制。假設一家企業每年有百分之十機率損失一千美元。它能花四十美元進行預防性維護，將機率降到百分之四。無保險時，預期損失由一百美元降為四十美元，預期節省六十美元，比維護費多二十美元。在此模型假設下，風險中性的決策者會執行維護。這並非預測事故是否真的發生，而是比較可能結果的平均後果。",
+        "ja": "単純な数値モデルで仕組みを説明できる。ある事業者には毎年10％の確率で1000ドルの損失が発生すると仮定する。40ドルを予防保全に使えば、その確率を4％まで下げられる。保険がなければ期待損失は100ドルから40ドルに減る。期待節約額は60ドルで、保全費用を20ドル上回る。このモデルの仮定では、リスク中立的な意思決定者は保全を行う。計算は実際に事故が起きるかを予測しているのではなく、起こり得る結果の平均的な影響を比較している。"
+      },
+      {
+        "en": "Now suppose an insurer promises to cover the entire loss, charging a fixed premium that does not depend on the business's maintenance decisions. If maintenance produces no other private benefit, the business bears the forty dollar cost of prevention but receives none of the financial saving when the expected claim falls. It may choose not to maintain the equipment. The insurer then faces a higher expected payment than it would if maintenance took place. This outcome is not caused simply by a bad personality. It follows from the separation of the cost of prevention and the benefit produced by prevention.",
+        "zh": "現在假設保險公司承諾承擔全部損失，收取固定保費，不受企業維護決策影響。若維護沒有其他私人效益，企業承擔四十美元預防費，卻無法在預期理賠降低時得到任何財務節省。它可能選擇不維護設備。保險公司因而面臨比實施維護時更高的預期給付。這並非單純由性格不良造成，而是預防成本與預防效益分離的結果。",
+        "ja": "次に、保険者が損失の全額を補償し、事業者の保全判断とは無関係な固定保険料を徴収すると仮定する。保全によるほかの私的便益がなければ、事業者は40ドルの予防費用を負担するものの、期待保険金が下がっても金銭的な節約分は得られない。設備を保全しない選択をするかもしれない。保険者の期待支払額は保全が行われる場合より大きくなる。これは単に性格が悪いことによって生じるのではない。予防の費用と予防が生む便益が分離しているからである。"
+      },
+      {
+        "en": "One response is a deductible, the amount that the insured party must bear when a covered loss occurs. In the numerical model, suppose the business bears the first two hundred dollars of each loss. Maintenance would reduce its expected deductible payments from twenty dollars to eight dollars, a saving of twelve dollars. That is still less than the forty dollar maintenance cost. A deductible can strengthen the incentive to prevent losses, but this example shows that it need not restore the original incentive completely. It also increases the amount of risk that the insured party must retain.",
+        "zh": "一種應對方式是自負額，也就是承保損失發生時被保險人必須負擔的金額。數值模型中，假設企業負擔每次損失前兩百美元。維護能將預期自負額由二十美元降到八美元，節省十二美元，仍小於四十美元維護費。自負額能強化預防損失的誘因，但此例說明不必然完全恢復原始誘因。它也提高受保障方必須自行保留的風險。",
+        "ja": "対策の一つは免責金額、つまり補償対象の損失が生じた際に被保険者が負担する金額である。数値モデルで、事業者が各損失の最初の200ドルを負担するとしよう。保全によって期待自己負担額は20ドルから8ドルに下がり、12ドルの節約になる。しかし40ドルの保全費用には及ばない。免責金額は損失予防の誘因を強め得るが、元の誘因を完全に回復するとは限らない。この仕組みは被保険者が引き受けるリスクの量も増やす。"
+      },
+      {
+        "en": "This tension explains why complete exposure to risk is not automatically the best arrangement. Insurance exists because uncertain losses can be difficult for households and firms to bear. A person might prefer a predictable expense to a small chance of a devastating loss, even if the predictable expense exceeds the average loss. The economic value of risk sharing must be weighed against the behavioral effects of protection. A well designed contract might combine a moderate deductible with discounts for verified maintenance, provided that verification is feasible and its costs are justified. The appropriate balance depends on the risks and the parties' circumstances.",
+        "zh": "這個張力說明了為何完全暴露於風險不一定最好。保險存在，是因為不確定的損失對家庭與企業可能難以承擔。即使可預測費用高於平均損失，人仍可能偏好可預測支出，而非小機率的毀滅性損失。風險分攤的經濟價值必須與保障造成的行為效果權衡。設計良好的契約或許採適中自負額並提供經核實維護的折扣，前提是核實可行且成本合理。適當平衡取決於風險及當事人處境。",
+        "ja": "この緊張関係から、全面的にリスクを負うことが必ずしも最良でない理由が分かる。保険が存在するのは、不確実な損失を家計や企業が負担することが難しい場合があるからだ。予測可能な費用が平均損失を超えても、壊滅的な損失の小さな確率より予測可能な支出を好む人もいる。リスク分担の経済的価値と、保護が行動に与える影響を比較衡量する必要がある。確認が実行可能でその費用も妥当なら、適度な免責金額と保全実施を確認した上での割引を組み合わせる契約も考えられる。適切な均衡はリスクや当事者の事情によって異なる。"
+      },
+      {
+        "en": "Moral hazard can also arise inside corporations through principal-agent relationships. Shareholders, as principals, delegate important decisions to managers, who act as agents. A manager rewarded only for short term revenue may launch projects that produce immediate sales but leave maintenance costs or customer complaints for the future. The shareholders cannot perfectly observe the quality of every decision. Longer evaluation periods, independent review, and measures of service quality may help align incentives. Nevertheless, no performance indicator completely captures an organization's objectives, and poorly designed monitoring may discourage sensible experimentation.",
+        "zh": "道德風險也可能在公司內透過委託代理關係產生。股東是委託人，將重要決策交由管理者代理。若管理者只按短期營收獲獎勵，可能推動創造當下銷售的專案，將維護費或顧客抱怨留給未來。股東無法完美觀察每個決策的品質。延長評估期間、獨立審查及服務品質度量，或能使誘因一致。然而沒有任何績效指標能完整涵蓋組織目標，設計不良的監督也可能阻礙合理試驗。",
+        "ja": "モラルハザードは、企業内部のプリンシパル・エージェント関係でも生じ得る。株主は依頼人として、重要な意思決定を代理人である経営者に委ねる。短期売上だけで評価される経営者は、即時の売上を生む一方で、保全費用や顧客からの苦情を将来に残す事業を始めるかもしれない。株主は個々の判断の質を完全に観察できない。評価期間の長期化、独立した審査、サービス品質の指標は誘因をそろえるのに役立ち得る。しかし、どんな業績指標も組織の目標すべてを捉えられるわけではなく、不適切な監視は合理的な試行を妨げる可能性がある。"
+      },
+      {
+        "en": "It is important to distinguish moral hazard from adverse selection. Before an insurance contract is signed, people who privately know they are more likely to experience a loss may be especially interested in coverage. That is adverse selection, a problem of hidden characteristics affecting who enters the contract. Moral hazard focuses on how incentives under the arrangement affect behavior, including preventive effort or choices about claiming benefits. Both can exist together. An insurer that notices high losses cannot infer moral hazard merely from the observation that insured people experience more losses than uninsured people; their initial risk profiles may differ.",
+        "zh": "區分道德風險與逆向選擇很重要。簽署保險契約前，私下知道自己較可能遭受損失的人可能特別想投保。那是逆向選擇，即隱藏特徵影響誰進入契約的問題。道德風險著重契約中的誘因如何影響行為，包括預防努力或請求給付的選擇。兩者可同時存在。保險人發現高損失，不能僅因投保者比未投保者損失更多，就推論道德風險；他們初始風險特徵可能不同。",
+        "ja": "モラルハザードと逆選択を区別することが重要だ。保険契約を結ぶ前に、自分の損失発生確率が高いと私的に知っている人ほど、加入に強い関心を持つ場合がある。これが逆選択であり、隠れた属性が誰が契約に入るかに影響する問題である。モラルハザードは、契約下の誘因が予防努力や給付請求の選択などの行動にどう影響するかに着目する。両方が同時に存在することもある。保険者は、加入者の損失が非加入者より多いと観察しただけでモラルハザードを推論できない。当初のリスク特性が異なる可能性があるためだ。"
+      },
+      {
+        "en": "For an analyst evaluating a proposed policy, the practical task is to identify whose behavior can change, who pays for that behavior, what information can be observed, and what alternative explanations might exist. A comparison before and after a contract change may reveal an interesting pattern, but other changes during the same period can distort the conclusion. A carefully designed comparison, with attention to baseline differences and unintended consequences, is more credible. The purpose is not to eliminate protection or blame people for using it. It is to build arrangements that preserve beneficial risk sharing while making responsible behavior worthwhile.",
+        "zh": "分析師評估擬議政策時，實際任務是識別誰的行為會改變、誰承擔成本、哪些資訊能被觀察，以及還有哪些替代解釋。比較契約變更前後可能發現有趣趨勢，但同一期間其他改變也可能扭曲結論。細心設計比較、注意基準差異及非預期後果，會更可信。目的不是消滅保障或責怪使用保障的人，而是建立能保留有益風險分攤、同時讓負責任行為值得付出的制度。",
+        "ja": "政策案を評価する分析者の実務は、誰の行動が変化し得るのか、誰がその費用を負担するのか、何が観察可能か、どのような別の説明があり得るのかを特定することである。契約変更前後の比較から興味深い傾向が見えるかもしれないが、同時期の別の変化が結論をゆがめることもある。当初の違いや意図せざる影響を考慮した、慎重に設計された比較の方が信頼できる。目的は保護をなくすことでも、それを利用する人を責めることでもない。有益なリスク分担を維持しながら、責任ある行動が報われる仕組みを構築することである。"
+      }
+    ],
+    "deepDive": true,
+    "wordCount": 891,
+    "translationMode": "fullTranslation",
+    "readingTime": "7–10 min",
+    "why": "理解風險分攤如何改變行為誘因，以及制度如何平衡保障與效率。",
+    "author": "AI 原創學習文章",
+    "vocabulary": [
+      {
+        "term": "moral hazard",
+        "pos": "noun",
+        "ipa": "/ˈmɔrəl ˈhæzɚd/",
+        "zh": "道德風險",
+        "ja": "モラルハザード",
+        "usage": "term moral hazard"
+      },
+      {
+        "term": "incentive",
+        "pos": "noun",
+        "ipa": "/ɪnˈsɛntɪv/",
+        "zh": "誘因",
+        "ja": "誘因",
+        "usage": "every incentive"
+      },
+      {
+        "term": "neglect",
+        "pos": "noun",
+        "ipa": "/nɪˈɡlɛkt/",
+        "zh": "疏忽",
+        "ja": "不注意",
+        "usage": "consequences of neglect"
+      },
+      {
+        "term": "preventive maintenance",
+        "pos": "noun",
+        "ipa": "/prɪˈvɛntɪv ˈmeɪntənəns/",
+        "zh": "預防性維護",
+        "ja": "予防保全",
+        "usage": "preventive maintenance"
+      },
+      {
+        "term": "expected loss",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɛktɪd lɔs/",
+        "zh": "預期損失",
+        "ja": "期待損失",
+        "usage": "expected loss falls"
+      },
+      {
+        "term": "risk neutral",
+        "pos": "adjective",
+        "ipa": "/rɪsk ˈnutrəl/",
+        "zh": "風險中性的",
+        "ja": "リスク中立的な",
+        "usage": "risk neutral decision maker"
+      },
+      {
+        "term": "premium",
+        "pos": "noun",
+        "ipa": "/ˈprimiəm/",
+        "zh": "保費",
+        "ja": "保険料",
+        "usage": "fixed premium"
+      },
+      {
+        "term": "deductible",
+        "pos": "noun",
+        "ipa": "/dɪˈdʌktəbəl/",
+        "zh": "自負額",
+        "ja": "免責金額",
+        "usage": "a deductible"
+      },
+      {
+        "term": "retain",
+        "pos": "verb",
+        "ipa": "/rɪˈteɪn/",
+        "zh": "保留",
+        "ja": "引き受ける",
+        "usage": "must retain"
+      },
+      {
+        "term": "delegate",
+        "pos": "verb",
+        "ipa": "/ˈdɛləˌɡeɪt/",
+        "zh": "委託",
+        "ja": "委ねる",
+        "usage": "delegate important decisions"
+      },
+      {
+        "term": "adverse selection",
+        "pos": "noun",
+        "ipa": "/ædˈvɝs səˈlɛkʃən/",
+        "zh": "逆向選擇",
+        "ja": "逆選択",
+        "usage": "from adverse selection"
+      },
+      {
+        "term": "infer",
+        "pos": "verb",
+        "ipa": "/ɪnˈfɝ/",
+        "zh": "推論",
+        "ja": "推論する",
+        "usage": "infer moral hazard"
+      },
+      {
+        "term": "unintended",
+        "pos": "adjective",
+        "ipa": "/ˌʌnɪnˈtɛndɪd/",
+        "zh": "非預期的",
+        "ja": "意図せざる",
+        "usage": "unintended consequences"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "whether the damage results from normal wear or a preventable accident",
+        "body": "whether A or B 表不論起因為何。"
+      },
+      {
+        "title": "It is important to distinguish moral hazard from adverse selection.",
+        "body": "distinguish A from B 表辨別兩種概念。"
+      },
+      {
+        "title": "The purpose is not to eliminate protection or blame people for using it.",
+        "body": "not to A or B 表兩者都不是目的。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "bear the consequences",
+        "explanation": "承擔後果，本文亦用 bears the cost、bearing the loss。"
+      },
+      {
+        "term": "weigh against",
+        "explanation": "在不同效益或成本間權衡；本文為 must be weighed against。"
+      },
+      {
+        "term": "align incentives",
+        "explanation": "使不同角色誘因朝一致目標。"
+      },
+      {
+        "term": "baseline differences",
+        "explanation": "初始狀態的差異。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Assess who bears the cost and who receives the benefit.",
+        "explanation": "評估誰負擔成本、誰取得效益。"
+      },
+      {
+        "term": "Design safeguards that preserve risk sharing.",
+        "explanation": "設計仍保留風險分攤效益的保障機制。"
+      },
+      {
+        "term": "Evaluate behavioral changes against a credible baseline.",
+        "explanation": "依可信基準評估行為變化。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the net expected benefit of maintenance without insurance?",
+        "answer": "60 dollars saved minus 40 dollars cost, or 20 dollars."
+      },
+      {
+        "question": "How much expected deductible payment does maintenance save?",
+        "answer": "12 dollars."
+      },
+      {
+        "question": "Why does higher loss among insured people not prove moral hazard?",
+        "answer": "Initial risk profiles may differ due to adverse selection."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMF Working Paper — Does IMF Financing Result in Moral Hazard?",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2000/168/article-A001-en.xml",
+        "note": "風險分攤與預防誘因的經濟學背景。"
+      },
+      {
+        "label": "IMF — Moral hazard and official financing",
+        "url": "https://www.imf.org/_next/data/EpnxHCnVQm0tS7VzM-X4o/en/-/media/websites/imf/imported-full-text-pdf/external/np/pp/2007/eng/_030207.pdf.json#page=3",
+        "note": "自負額與監督等機制的概念背景。"
+      }
+    ],
+    "quality": "所有數值是原創假設；無保險損失期望由100降至40，自負額期望由20降至8；不推論真實保險行為，不提供個別投保建議。",
+    "status": "target",
+    "minimumLineUsed": false
+  }
+}
