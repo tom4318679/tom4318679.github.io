@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 22 日更新",
+      "items": [
+        {
+          "text": "45 項有效或已公告的優惠與票價情報，新增收錄 Mastercard 感應支付抽獎與 EPOS 年末加倍。尚待複核的兩項 Amex 舊優惠未計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期新增",
+      "refs": [
+        {
+          "section": "networks",
+          "id": "mc-apple-pay-jp-202612-round3"
+        },
+        {
+          "section": "offers",
+          "id": "epos-pointup-big-dream-202612"
+        }
+      ]
+    }
+  ]
+}
