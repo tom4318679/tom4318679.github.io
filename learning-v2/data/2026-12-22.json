@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-22｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋機場報到與行李托運、訂閱制企業獲利模式、電子墨水顯示技術、資料聚合與分析粒度、道德風險與誘因設計；日文涵蓋租賃會計與財務結構、資料管線冪等性與重新處理、日本喫茶店文化與都市生活。兩篇英文深度閱讀著重指標彙總與風險分攤的設計原理。",
+  "parts": [
+    "2026-12-22-en-1.json",
+    "2026-12-22-en-2.json",
+    "2026-12-22-en-3.json",
+    "2026-12-22-en-4.json",
+    "2026-12-22-en-5.json",
+    "2026-12-22-ja-1.json",
+    "2026-12-22-ja-2.json",
+    "2026-12-22-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 327,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 566,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 584,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 628,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 891,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1179,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1200,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1169,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
