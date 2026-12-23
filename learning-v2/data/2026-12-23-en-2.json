@@ -56,7 +56,7 @@
         "ipa": "/kənˈsɛʃən/",
         "zh": "特許經營權",
         "ja": "営業権",
-        "usage": "airport concession"
+        "usage": "win a concession"
       },
       {
         "term": "inventory",
@@ -64,7 +64,7 @@
         "ipa": "/ˈɪnvənˌtɔri/",
         "zh": "庫存",
         "ja": "在庫",
-        "usage": "manage inventory"
+        "usage": "acquires inventory"
       },
       {
         "term": "eligible",
@@ -72,7 +72,7 @@
         "ipa": "/ˈɛlɪdʒəbəl/",
         "zh": "符合資格的",
         "ja": "対象となる",
-        "usage": "eligible passenger"
+        "usage": "eligible passengers"
       },
       {
         "term": "guaranteed minimum",
@@ -88,7 +88,7 @@
         "ipa": "/ˈbaɪndɪŋ/",
         "zh": "具實際約束力的",
         "ja": "制約となる",
-        "usage": "the minimum becomes binding"
+        "usage": "the minimum fee becomes binding"
       },
       {
         "term": "conversion",
@@ -104,7 +104,7 @@
         "ipa": "/əˈsɔrtmənt/",
         "zh": "商品組合",
         "ja": "品ぞろえ",
-        "usage": "match the assortment"
+        "usage": "match their assortment"
       },
       {
         "term": "allowance",
@@ -112,23 +112,7 @@
         "ipa": "/əˈlaʊəns/",
         "zh": "容許額度",
         "ja": "免税範囲",
-        "usage": "customs allowance"
-      },
-      {
-        "term": "retain",
-        "pos": "verb",
-        "ipa": "/rɪˈteɪn/",
-        "zh": "保留",
-        "ja": "保持する",
-        "usage": "retain revenue"
-      },
-      {
-        "term": "incentive",
-        "pos": "noun",
-        "ipa": "/ɪnˈsɛntɪv/",
-        "zh": "誘因",
-        "ja": "インセンティブ",
-        "usage": "understand incentives"
+        "usage": "customs allowances"
       }
     ],
     "grammar": [
