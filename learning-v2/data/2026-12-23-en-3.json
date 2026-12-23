@@ -1,0 +1,182 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-23-3",
+    "date": "2026-12-23",
+    "title": "How Noise-Cancelling Headphones Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "When a train enters a tunnel, the low rumble can make a quiet conversation surprisingly difficult to follow. A pair of noise-cancelling headphones seems to solve the problem with a small electronic switch. Yet the switch does not shut off the sound outside the train. Instead, it changes what reaches the listener's ears. To see why this works, we need to distinguish between physically blocking sound and producing another sound that reduces the original disturbance.",
+        "zh": "電車進入隧道時，低沉噪音會讓原本安靜的談話變得出乎意料地難以聽清。降噪耳機似乎只需一個小小的電子開關就能解決問題。不過，它不會消除列車外的聲音，而是改變傳入聽者耳朵的聲音。要理解原理，需要區分物理阻隔聲音與製造另一種聲音來減弱原本干擾。",
+        "ja": "電車がトンネルに入ると、低い走行音のために静かな会話が意外なほど聞き取りにくくなる。ノイズキャンセリングヘッドホンは小さな電子スイッチ一つでこの問題を解決するように見える。しかし外の音そのものを止めるわけではなく、耳に届く音を変える。仕組みを理解するには、物理的に音を遮ることと、別の音を作って元の騒音を弱めることを区別する必要がある。"
+      },
+      {
+        "en": "Sound travels through air as variations in pressure. If two sound waves reach the same point at the same moment, their pressure variations add together. When their peaks align, the combined variation may become larger. When the peak of one wave coincides with the trough of another of equal size, the combined variation can become much smaller. Engineers call this destructive interference. Noise cancellation takes advantage of this principle near the ear rather than attempting to silence an entire room.",
+        "zh": "聲音以空氣壓力的變化傳播。兩道聲波同時到達同一點時，壓力變化會相加。波峰對齊時，合成變化可能變大；一道波的波峰與另一道等幅波的波谷重合時，合成變化可能大幅縮小。工程師稱此為破壞性干涉。降噪是在耳朵附近利用這個原理，而非讓整個房間安靜。",
+        "ja": "音は空気の圧力変化として伝わる。二つの音波が同時に同じ地点に到達すると、圧力変化が加わる。山が重なると変化が大きくなることがある。片方の山が同じ大きさの別の波の谷と重なれば、合成された変化は大幅に小さくなり得る。これを逆位相による打ち消し、すなわち破壊的干渉と呼ぶ。降噪は部屋全体を無音にするのではなく、耳の近くでこの原理を利用する。"
+      },
+      {
+        "en": "An active noise cancellation system uses microphones to detect surrounding sound. A processor estimates how much unwanted sound will reach the ear and calculates a corrective signal. The headphones play that signal through their speakers along with the music. Some designs measure noise outside the ear cup, while others measure the residual sound inside it. A hybrid design combines both approaches. Each arrangement brings different challenges in predicting noise and correcting mistakes in the prediction.",
+        "zh": "主動降噪系統使用麥克風偵測環境聲。處理器估計多少不需要的聲音會到達耳朵，並計算修正訊號。耳機透過揚聲器將訊號與音樂一起播放。有些設計測量耳罩外的噪音，有些測量內部殘餘聲音，混合式設計則結合兩者。各種配置在預測噪音與修正預測誤差方面各有挑戰。",
+        "ja": "アクティブノイズキャンセリングではマイクで周囲の音を検出する。プロセッサーは耳に到達する不要な音を推定し、補正信号を計算する。ヘッドホンは楽曲とともにその信号をスピーカーから出す。イヤーカップ外側の騒音を測る方式も、内側に残った音を測る方式もあり、両者を組み合わせたハイブリッド方式もある。それぞれ予測や予測誤差の補正に異なる課題がある。"
+      },
+      {
+        "en": "Timing is crucial. A steady engine hum changes relatively slowly, giving a controller more opportunity to produce an appropriate response. A sharp clap, by contrast, contains rapid changes and may reach the ear before the system can adequately respond. Even a small delay can shift the corrective wave away from its intended alignment. This is one reason that active systems often work especially well against low frequency noise, while their performance against sudden, irregular sounds can be less consistent.",
+        "zh": "時序至關重要。穩定的引擎低鳴改變較慢，控制器較有機會作出適當回應；相較之下，尖銳的拍手聲包含快速變化，可能在系統充分反應前即抵達耳朵。即使短暫延遲也可能使修正波偏離預期的對齊狀態。因此主動系統對低頻噪音通常特別有效，而對突發不規則聲音的效果可能不那麼穩定。",
+        "ja": "タイミングが極めて重要だ。一定のエンジン音は比較的ゆっくり変化するので、制御回路が適切に応答する余地が大きい。一方、鋭い拍手には急激な変化が含まれ、十分な補正が間に合わないことがある。わずかな遅れでも補正波は狙った位置からずれる。アクティブ方式が低周波騒音に特に有効で、突発的で不規則な音に対する性能が安定しにくい理由の一つだ。"
+      },
+      {
+        "en": "The physical fit also matters. Soft cushions and sealed ear tips create passive isolation even when the electronics are switched off. A gap caused by glasses, hair, or a poorly fitted ear tip can allow more sound to enter. The processor must then operate under conditions that differ from those assumed during design. Headphone makers therefore have to optimize the shape, material, acoustic chambers, and electronic controls together. Excellent software cannot automatically compensate for every physical leak.",
+        "zh": "物理貼合度也很重要。柔軟耳墊和密合耳塞即使在關閉電子功能時也能產生被動隔音。眼鏡、頭髮或未戴好的耳塞造成的縫隙可能讓更多聲音進入，處理器就必須在不同於設計假設的條件下運作。因此耳機製造商須共同最佳化形狀、材質、聲學腔體及電子控制。優秀軟體無法自動補償所有物理漏音。",
+        "ja": "装着状態も重要だ。柔らかいクッションや密閉性の高いイヤーピースは電子回路を切っていても受動的な遮音効果を生む。眼鏡や髪、合わないイヤーピースが隙間を作ると音が入りやすくなる。プロセッサーは設計時の想定とは異なる条件で働くことになる。そのため形状、素材、音響室、電子制御を一体で最適化する必要がある。優れたソフトウェアでもすべての音漏れを補えるわけではない。"
+      },
+      {
+        "en": "For a fair test, a listener can compare the same recording at the same playback level in a stationary, safe environment. Changing several settings at once makes it harder to identify the contribution of the cancellation system.",
+        "zh": "為了公平測試，聽者可以在靜止且安全的環境中以相同音量比較同一段錄音。同時改變多個設定會使降噪系統的貢獻難以辨識。",
+        "ja": "公平な試験を行うには、安全で静止した環境で同じ録音を同じ再生音量で比較するとよい。複数の設定を同時に変えると、降噪機能の寄与を見極めにくくなる。"
+      },
+      {
+        "en": "There is also a trade-off between quietness and awareness. On a long flight, reducing continuous cabin noise may help a passenger concentrate without raising the volume of a podcast. At a station or near traffic, however, the ability to hear a warning or announcement can be more important. Transparency modes use microphones to reproduce some external sounds, but they do not guarantee that every relevant sound will be heard. The setting should suit the environment rather than simply remain at maximum cancellation.",
+        "zh": "安靜與環境感知之間也存在取捨。長途飛行中，減少持續的機艙噪音可能讓旅客不必提高播客音量就能專注。但在車站或車流附近，能聽到警告或廣播可能更重要。通透模式利用麥克風重現部分外界聲音，卻不保證每個重要聲音都聽得到。設定應配合環境，而非一律維持最大降噪。",
+        "ja": "静けさと周囲への注意の間にはトレードオフもある。長距離便では機内の連続音を減らし、ポッドキャストの音量を上げずに集中できることがある。しかし駅や交通量の多い場所では警告音や放送を聞くことの方が重要な場合もある。外音取り込みモードはマイクで外の音の一部を再現するが、必要な音がすべて聞こえるとは限らない。常に最大にするのではなく環境に合わせるべきだ。"
+      },
+      {
+        "en": "A meaningful comparison of headphones therefore requires more than one number printed on a box. Tests should examine different frequencies, changing noise, realistic wearing conditions, comfort, and battery consumption. The best design for a commuter may not be the best design for someone working in a quiet office. Noise cancellation is a carefully controlled interaction between electronics, acoustics, and human needs, not a magical removal of every unwanted sound.",
+        "zh": "因此比較耳機不能只看盒子上的單一數字。測試應涵蓋不同頻率、變動噪音、真實配戴狀況、舒適度及耗電量。最適合通勤族的設計未必適合安靜辦公室的工作者。降噪是電子、聲學與人類需求之間的精密控制互動，而非神奇地消除所有不想聽到的聲音。",
+        "ja": "したがって、ヘッドホンを比較するには箱に書かれた一つの数字だけでは不十分だ。異なる周波数、変動する騒音、現実的な装着条件、快適さ、電池消費を調べるべきだ。通勤者に最適な設計が静かなオフィスで働く人にも最適とは限らない。ノイズキャンセリングは電子技術、音響、人間の要求を精密に調整する仕組みであり、不要な音を魔法のようにすべて消すことではない。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "why": "理解通勤與旅行常用裝置背後的聲學、控制與設計取捨。",
+    "author": "AI 原創學習文章",
+    "grammar": [
+      {
+        "title": "rather than + -ing",
+        "body": "表示選擇或對比：rather than attempting to silence an entire room。"
+      },
+      {
+        "title": "may not be",
+        "body": "限制判斷範圍，表示可能不適用而非絕對否定。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sony: What is Noise-Cancellation?",
+        "url": "https://www.sony.com/electronics/support/articles/00203389",
+        "note": "技術原理及實際限制參考。"
+      }
+    ],
+    "quality": "原創技術說明；不將消費型降噪耳機等同專業聽力防護。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "rumble",
+        "pos": "noun",
+        "ipa": "/ˈrʌmbəl/",
+        "zh": "低沉隆隆聲",
+        "ja": "低い響き",
+        "usage": "low rumble"
+      },
+      {
+        "term": "disturbance",
+        "pos": "noun",
+        "ipa": "/dɪˈstɝːbəns/",
+        "zh": "干擾",
+        "ja": "外乱",
+        "usage": "original disturbance"
+      },
+      {
+        "term": "trough",
+        "pos": "noun",
+        "ipa": "/trɔːf/",
+        "zh": "波谷",
+        "ja": "波の谷",
+        "usage": "trough of another"
+      },
+      {
+        "term": "destructive interference",
+        "pos": "noun",
+        "ipa": "/dɪˈstrʌktɪv ˌɪntərˈfɪrəns/",
+        "zh": "破壞性干涉",
+        "ja": "破壊的干渉",
+        "usage": "destructive interference"
+      },
+      {
+        "term": "residual",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪdʒuəl/",
+        "zh": "殘餘的",
+        "ja": "残留した",
+        "usage": "residual sound"
+      },
+      {
+        "term": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "zh": "對齊",
+        "ja": "整合",
+        "usage": "intended alignment"
+      },
+      {
+        "term": "isolation",
+        "pos": "noun",
+        "ipa": "/ˌaɪsəˈleɪʃən/",
+        "zh": "隔離",
+        "ja": "遮音",
+        "usage": "passive isolation"
+      },
+      {
+        "term": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "zh": "取捨",
+        "ja": "両立困難な関係",
+        "usage": "trade-off between quietness and awareness"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "take advantage of",
+        "explanation": "利用某個原理或機會"
+      },
+      {
+        "term": "by contrast",
+        "explanation": "相較之下"
+      },
+      {
+        "term": "compensate for",
+        "explanation": "補償、彌補"
+      }
+    ],
+    "business": [
+      {
+        "term": "optimize together",
+        "explanation": "整體最佳化而非各元件獨立最佳化"
+      },
+      {
+        "term": "realistic wearing conditions",
+        "explanation": "產品驗證需涵蓋真實使用條件"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does fit matter?",
+        "answer": "Gaps can admit noise and change the acoustic conditions."
+      },
+      {
+        "question": "Why is steady noise easier to reduce?",
+        "answer": "Its slower changes allow a controller to respond more accurately."
+      },
+      {
+        "question": "Does transparency guarantee awareness?",
+        "answer": "No; relevant sounds may still be missed."
+      }
+    ],
+    "wordCount": 574
+  }
+}
