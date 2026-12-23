@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-24｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋商店退換貨、航空超額訂位、數位影像感測器、技術債的隱藏成本與資訊不對稱經濟學；日文涵蓋自社株買い與股東還元、資料血緣與變更影響分析，以及日本年末年始的返鄉文化。兩篇英文 Deep Dive 著重軟體維護與市場資訊機制。",
+  "parts": [
+    "2026-12-24-en-1.json",
+    "2026-12-24-en-2.json",
+    "2026-12-24-en-3.json",
+    "2026-12-24-en-4.json",
+    "2026-12-24-en-5.json",
+    "2026-12-24-ja-1.json",
+    "2026-12-24-ja-2.json",
+    "2026-12-24-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 332,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 575,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 573,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 592,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 960,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1140,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1188,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1128,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
