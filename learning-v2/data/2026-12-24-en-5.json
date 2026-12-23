@@ -1,0 +1,269 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-24-5",
+    "date": "2026-12-24",
+    "title": "The Economics of Information Asymmetry",
+    "level": "C1",
+    "contentType": "Economics & Strategy",
+    "paragraphs": [
+      {
+        "en": "Two people are negotiating the sale of a secondhand laptop. The seller knows that the machine occasionally shuts down because of a fault that is difficult to reproduce. The buyer can examine its appearance and run a short test, but has no reliable way to discover the hidden problem. If both parties possessed the same information, they might agree on a price reflecting the true condition of the device. When they possess different information, however, the negotiation may produce a very different outcome. This unequal distribution of knowledge is known as information asymmetry.",
+        "zh": "兩個人正在協商二手筆記型電腦的買賣。賣方知道電腦有一個難以重現的故障，偶爾會突然關機。買方可以檢查外觀並進行短暫測試，卻沒有可靠方式發現隱藏問題。如果雙方擁有相同資訊，或許能同意反映裝置真實狀態的價格。然而，當彼此掌握不同資訊時，協商可能產生完全不同的結果。這種知識分配不均稱為資訊不對稱。",
+        "ja": "二人が中古ノートパソコンの売買価格を交渉している。売り手は再現しにくい故障のため時々電源が落ちることを知っている。買い手は外観を確認し短時間のテストもできるが、隠れた問題を確実に発見する手段がない。双方が同じ情報を持っていれば、実際の状態を反映した価格で合意できるかもしれない。しかし保有する情報が異なれば、交渉の結果も大きく変わり得る。この知識の偏りを情報の非対称性という。"
+      },
+      {
+        "en": "The conventional picture of a competitive market assumes that participants can evaluate the goods and services being traded sufficiently well to make meaningful choices. This does not require everyone to know everything. It does require some mechanism through which relevant differences in quality, risk, or future performance can influence the terms of exchange. When information is private, expensive to verify, or strategically withheld, prices may cease to reflect these differences accurately. The resulting distortion can affect not only the division of benefits between buyer and seller but also whether mutually beneficial transactions occur at all.",
+        "zh": "競爭市場的傳統圖像假設參與者能充分評估交易的商品與服務，以作出有意義的選擇。這不要求每個人知道一切，卻需要某種機制讓品質、風險或未來表現的相關差異影響交易條件。當資訊屬於私人、驗證昂貴或被策略性隱瞞時，價格可能不再準確反映這些差異。結果的扭曲不只影響買賣雙方如何分配利益，也影響原本對雙方有利的交易究竟是否發生。",
+        "ja": "競争市場の一般的なモデルでは、参加者が取引対象の商品やサービスを十分に評価し、意味のある選択ができると想定する。全員がすべてを知る必要はない。しかし品質、リスク、将来の成果の重要な違いを取引条件に反映する仕組みは必要である。情報が私的で、確認に費用がかかり、戦略的に隠されれば、価格がそれらの違いを正確に反映しなくなることがある。その歪みは、売り手と買い手の便益配分だけでなく、双方に有益な取引がそもそも成立するかにも影響する。"
+      },
+      {
+        "en": "An illustrative market contains two equally common types of used laptops. Buyers would pay six hundred dollars for a reliable one and two hundred dollars for a defective one if they knew the condition with certainty. Owners of reliable machines require at least five hundred dollars to sell, while owners of defective machines are willing to accept one hundred and fifty dollars. With complete information, there is room for a beneficial transaction in both cases. Suppose instead that buyers cannot distinguish the two types before purchase and are risk neutral. Initially, they value a randomly selected laptop at four hundred dollars, the average of the two possible values.",
+        "zh": "示例市場有兩類數量相同的二手電腦。若確知狀況，買方願意為可靠電腦支付六百美元、有缺陷電腦支付兩百美元。可靠電腦的所有者至少要五百美元才賣，有缺陷電腦的所有者願意接受一百五十美元。資訊完全時兩類交易都有互利空間。改假設買方購買前無法區分兩類、且為風險中立。最初他們將隨機選中的電腦估價為四百美元，即兩種價值平均。",
+        "ja": "中古パソコン市場に二種類の製品が同数存在する例を考えよう。状態を確実に知っていれば、買い手は正常品に六百ドル、不良品に二百ドルを払う意思がある。正常品の所有者は最低五百ドルを求め、不良品の所有者は百五十ドルでも売却する。完全情報の下では両方に互恵的な取引の余地がある。購入前に種類を区別できず、買い手はリスク中立だと仮定しよう。当初、無作為に選んだ製品の価値を、二種類の平均である四百ドルと評価する。"
+      },
+      {
+        "en": "At that price, owners of reliable laptops will withdraw, because four hundred dollars falls below their minimum acceptable price. Owners of defective devices will remain. A buyer who understands this incentive cannot continue to assume that the available machines are evenly divided between high and low quality. The average quality of the products on offer deteriorates as high quality sellers leave the market. In this simplified example, buyers revise their willingness to pay toward two hundred dollars, and transactions involving reliable machines disappear. This is adverse selection: the terms of exchange influence which types of participant remain.",
+        "zh": "在該價格下，可靠電腦的所有者會退出，因四百美元低於最低可接受價格。有缺陷電腦的所有者則留下。理解這項誘因的買方不能繼續假設在售電腦高低品質各半。高品質賣家離開後，供售商品平均品質下降。在簡化例子中，買方將支付意願調整至接近兩百美元，可靠電腦的交易消失。這就是逆向選擇：交易條件影響哪類參與者留在市場。",
+        "ja": "その価格では正常品の所有者は、四百ドルが最低売却価格を下回るため撤退する。不良品の所有者は残る。この誘因を理解する買い手は、出品中の商品が高品質と低品質で半々だとは想定できなくなる。高品質の売り手が去るにつれ、出品物の平均品質は悪化する。単純化したこの例では、買い手は支払意思額を二百ドルに近づけ、正常品の取引は消える。これが逆選択であり、取引条件が市場に残る参加者のタイプを左右する。"
+      },
+      {
+        "en": "Information problems are not necessarily permanent. A seller might offer an independent diagnostic report, a verified repair history, or a warranty supported by a trustworthy organization. These arrangements give buyers evidence that was unavailable in the original negotiation. A signal is effective when it conveys credible information about underlying quality. If a reliable laptop is much less likely to require warranty service than a defective one, the expected cost of offering the same warranty may be lower for the reliable seller. Under appropriate conditions, the cost difference makes the signal harder for the lower quality seller to imitate.",
+        "zh": "資訊問題未必永遠存在。賣方可提供獨立檢測報告、可驗證的維修紀錄，或由可信組織支持的保固。這些安排提供買方原先協商中無法取得的證據。當訊號能傳達可信的內在品質資訊時才有效。如果可靠電腦比有缺陷電腦需要保固服務的機率低很多，可靠賣方提供相同保固的預期成本可能較低。在適當條件下，成本差異使低品質賣方更難模仿該訊號。",
+        "ja": "情報の問題は永久に続くとは限らない。売り手は独立した診断報告、検証可能な修理履歴、信頼できる組織による保証を提供できる。こうした仕組みは当初の交渉にはなかった証拠を買い手に与える。潜在的な品質に関する信頼できる情報を伝えるシグナルは有効である。正常品は不良品より保証修理を必要とする確率が低ければ、同じ保証を提供する期待費用は正常品の売り手の方が低い可能性がある。適切な条件ではこの費用差により、低品質品の売り手はシグナルを模倣しにくくなる。"
+      },
+      {
+        "en": "The less informed party may also design a mechanism to reveal information, a practice known as screening. An insurer, for example, may offer two contracts with different premiums and deductibles rather than one uniform contract. Individuals choose between paying more in advance for greater protection and retaining a larger portion of potential losses themselves. Under certain assumptions about risk preferences and risk types, the choices provide clues about otherwise private information. Screening is imperfect, however, because people with similar risk profiles can have different financial circumstances, preferences, and expectations.",
+        "zh": "資訊較少的一方也可設計機制揭露資訊，這稱為篩選。例如保險公司可以提供兩種具有不同保費及自負額的契約，而非單一統一契約。個人選擇預先支付較多費用而取得更多保障，或自行承擔較大部分的潛在損失。在關於風險偏好及風險類型的特定假設下，選擇能提供原本私人資訊的線索。然而篩選不完美，因風險概況相似的人仍可能有不同財務情況、偏好及預期。",
+        "ja": "情報の少ない側も、情報を明らかにする仕組みを設計できる。これをスクリーニングという。例えば保険会社は一律の契約ではなく、保険料と免責金額の異なる二つの契約を提供できる。個人は事前に多く支払って手厚い保障を得るか、潜在的損失のより大きな部分を自己負担するかを選ぶ。リスク選好とリスクタイプに関する一定の仮定の下では、その選択から私的情報の手掛かりを得られる。ただし同じようなリスクの人でも経済状況、好み、予想が違うため、完全な方法ではない。"
+      },
+      {
+        "en": "A related but distinct difficulty is moral hazard. Whereas adverse selection concerns hidden characteristics or information influencing entry into a transaction, moral hazard concerns actions taken after an agreement that cannot be fully observed or controlled by the other party. Consider a company that hires a contractor to maintain its computer systems for a fixed annual fee. If the quality of preventive maintenance is hard to observe, the contractor might have an incentive to reduce effort once the agreement is signed. The term does not necessarily imply immoral conduct; it identifies an incentive problem arising from incomplete observability.",
+        "zh": "相關但不同的困難是道德風險。逆向選擇涉及影響交易進入的隱藏特徵或資訊，道德風險則涉及協議達成之後、另一方無法完全觀察或控制的行動。假設公司聘用承包商以固定年費維護電腦系統。若預防性維護品質難以觀察，簽約後承包商可能有減少努力的誘因。這個詞不必然指不道德行為，而是指出源自觀察不完全的誘因問題。",
+        "ja": "関連するが異なる問題がモラルハザードである。逆選択は取引への参加を左右する隠れた特性や情報に関係し、モラルハザードは契約後に相手が十分に観察・管理できない行動に関係する。企業が固定の年額料金でコンピューターシステムの保守を業者に委託したとしよう。予防保守の質が見えにくければ、契約後に業者が努力を減らす誘因が生じ得る。この言葉は必ずしも非道徳的行為を意味せず、観察可能性の不完全さから生じる誘因の問題を指す。"
+      },
+      {
+        "en": "Contracts, audits, reputation systems, and professional certifications can mitigate such problems, but they introduce costs of their own. A detailed audit consumes resources; a rating platform may be vulnerable to manipulation; a credential might measure test performance more effectively than actual ability. Moreover, excessive reliance on a single indicator can distort behavior when participants optimize the indicator itself rather than the outcome it was intended to represent. In an organization, a dashboard full of favorable numbers is not equivalent to reliable evidence if the underlying definitions, sources, and measurement procedures are poorly understood.",
+        "zh": "契約、稽核、聲譽系統與專業認證可減輕這些問題，卻也帶來成本。詳細稽核耗用資源；評分平台可能易受操弄；一項資格證明可能更能衡量考試表現而非實際能力。此外，過度依賴單一指標可能讓行為扭曲，因為參與者會最佳化指標本身而非指標原意代表的結果。在組織中，若底層定義、來源、測量程序未被充分理解，滿是好看數字的儀表板並不等於可靠證據。",
+        "ja": "契約、監査、評判システム、専門資格はこうした問題を緩和するが、独自の費用を伴う。詳細な監査は資源を消費し、評価プラットフォームは操作に弱いことがあり、資格は実力より試験成績をよく測っているかもしれない。さらに単一の指標に過度に頼ると、参加者は指標が表すべき成果ではなく指標自体を最適化して行動を歪めることがある。組織では、基礎となる定義、情報源、測定手順を十分理解していなければ、良好な数値が並ぶダッシュボードも信頼できる証拠とはいえない。"
+      },
+      {
+        "en": "The practical challenge is to improve the allocation of resources without making verification so burdensome that worthwhile transactions are discouraged. A marketplace might require sellers to disclose a small set of verifiable facts, allow independent inspections for expensive products, and maintain a credible process for resolving disputes. It need not eliminate every uncertainty. The optimal amount of verification depends on the likely damage from hidden information, the cost of discovering it, and the ability of participants to respond. A low value purchase may justify less elaborate checks than a long-term commercial contract.",
+        "zh": "實務挑戰在於改善資源配置，而不使驗證繁重到阻礙值得進行的交易。市場平台可以要求賣家揭露少數可驗證事實、允許昂貴商品採獨立檢驗，並維持可信的爭議解決程序。它不必消除每個不確定因素。最佳驗證程度取決於隱藏資訊可能造成的損害、查明資訊的成本、參與者應對能力。低價購買所需檢查可能比長期商業契約簡單。",
+        "ja": "実務上の課題は、確認作業が重過ぎて有益な取引を妨げない範囲で資源配分を改善することだ。市場運営者は売り手に検証可能な少数の事実を開示させ、高額品では独立した検査を認め、信頼できる紛争解決手続を整備できる。すべての不確実性をなくす必要はない。最適な確認の程度は、隠れた情報がもたらし得る損害、発見費用、参加者の対応能力による。低価格の商品なら長期的な商取引契約ほど念入りな確認は不要かもしれない。"
+      },
+      {
+        "en": "The economic significance of information asymmetry is that the market outcome depends on the institutions surrounding exchange, not merely on the supply of goods and demand for them. George Akerlof, Michael Spence, and Joseph Stiglitz were jointly awarded the 2001 economics prize for work examining markets characterized by asymmetrically distributed information. Their insights encourage us to ask a question whenever a price, contract, or performance measure seems puzzling: who knows what, when do they know it, and what incentives shape the information they reveal? Often the answer explains why an apparently attractive transaction is difficult to complete.",
+        "zh": "資訊不對稱的經濟意義是市場結果取決於交易周圍的制度，而不僅是商品供給及需求。George Akerlof、Michael Spence 和 Joseph Stiglitz 因研究具有資訊不對稱特徵的市場，共同獲得二〇〇一年經濟學獎。他們的見解鼓勵我們在價格、契約或績效指標顯得難以理解時提出問題：誰知道什麼、何時知道、哪些誘因塑造他們揭露的資訊？答案常能解釋為何看似有吸引力的交易難以完成。",
+        "ja": "情報の非対称性の経済的な重要性は、市場の結果が財の供給と需要だけでなく、取引を取り巻く制度にも左右されることにある。ジョージ・アカロフ、マイケル・スペンス、ジョセフ・スティグリッツは、情報が非対称に分布する市場の研究により二〇〇一年の経済学賞を共同受賞した。彼らの知見は、価格、契約、業績指標が不可解に思えるとき、誰が何をいつ知り、開示する情報にどんな誘因が作用するのかと問うことを促す。その答えが、一見魅力的な取引がなぜ成立しにくいのかを説明することは多い。"
+      }
+    ],
+    "readingTime": "8–10 min",
+    "author": "AI 原創學習文章",
+    "why": "以二手商品數值例拆解逆向選擇、訊號傳遞、篩選、道德風險與制度設計。",
+    "vocabulary": [
+      {
+        "term": "asymmetry",
+        "pos": "noun",
+        "ipa": "/eɪˈsɪmətri/",
+        "zh": "不對稱",
+        "ja": "非対称性",
+        "usage": "information asymmetry"
+      },
+      {
+        "term": "reproduce",
+        "pos": "verb",
+        "ipa": "/ˌriprəˈdus/",
+        "zh": "重現",
+        "ja": "再現する",
+        "usage": "difficult to reproduce"
+      },
+      {
+        "term": "withhold",
+        "pos": "verb",
+        "ipa": "/wɪðˈhoʊld/",
+        "zh": "保留不揭露",
+        "ja": "開示しない",
+        "usage": "strategically withheld"
+      },
+      {
+        "term": "distortion",
+        "pos": "noun",
+        "ipa": "/dɪˈstɔrʃən/",
+        "zh": "扭曲",
+        "ja": "歪み",
+        "usage": "resulting distortion"
+      },
+      {
+        "term": "risk neutral",
+        "pos": "adjective phrase",
+        "ipa": "/rɪsk ˈnutrəl/",
+        "zh": "風險中立的",
+        "ja": "リスク中立の",
+        "usage": "are risk neutral"
+      },
+      {
+        "term": "withdraw",
+        "pos": "verb",
+        "ipa": "/wɪðˈdrɔ/",
+        "zh": "退出",
+        "ja": "撤退する",
+        "usage": "owners ... will withdraw"
+      },
+      {
+        "term": "adverse selection",
+        "pos": "noun phrase",
+        "ipa": "/ædˈvɝs səˈlɛkʃən/",
+        "zh": "逆向選擇",
+        "ja": "逆選択",
+        "usage": "This is adverse selection"
+      },
+      {
+        "term": "warranty",
+        "pos": "noun",
+        "ipa": "/ˈwɔrənti/",
+        "zh": "保固",
+        "ja": "保証",
+        "usage": "a warranty supported by"
+      },
+      {
+        "term": "credible",
+        "pos": "adjective",
+        "ipa": "/ˈkrɛdəbəl/",
+        "zh": "可信的",
+        "ja": "信頼できる",
+        "usage": "credible information"
+      },
+      {
+        "term": "imitate",
+        "pos": "verb",
+        "ipa": "/ˈɪməˌteɪt/",
+        "zh": "模仿",
+        "ja": "模倣する",
+        "usage": "harder ... to imitate"
+      },
+      {
+        "term": "screening",
+        "pos": "noun",
+        "ipa": "/ˈskrinɪŋ/",
+        "zh": "篩選",
+        "ja": "スクリーニング",
+        "usage": "known as screening"
+      },
+      {
+        "term": "deductible",
+        "pos": "noun",
+        "ipa": "/dɪˈdʌktəbəl/",
+        "zh": "自負額",
+        "ja": "免責金額",
+        "usage": "premiums and deductibles"
+      },
+      {
+        "term": "moral hazard",
+        "pos": "noun phrase",
+        "ipa": "/ˈmɔrəl ˈhæzərd/",
+        "zh": "道德風險",
+        "ja": "モラルハザード",
+        "usage": "difficulty is moral hazard"
+      },
+      {
+        "term": "mitigate",
+        "pos": "verb",
+        "ipa": "/ˈmɪtəˌɡeɪt/",
+        "zh": "減輕",
+        "ja": "緩和する",
+        "usage": "mitigate such problems"
+      },
+      {
+        "term": "allocation",
+        "pos": "noun",
+        "ipa": "/ˌæləˈkeɪʃən/",
+        "zh": "配置",
+        "ja": "配分",
+        "usage": "allocation of resources"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Whereas ... , ...",
+        "body": "以 whereas 對照逆向選擇與道德風險的成因。"
+      },
+      {
+        "title": "If both parties possessed ... they might ...",
+        "body": "假設與當下事實不同的條件句。"
+      },
+      {
+        "title": "so burdensome that ...",
+        "body": "so + 形容詞 + that 表程度造成的後果。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "fall below",
+        "explanation": "低於"
+      },
+      {
+        "term": "on offer",
+        "explanation": "供售中"
+      },
+      {
+        "term": "willingness to pay",
+        "explanation": "支付意願"
+      },
+      {
+        "term": "be vulnerable to",
+        "explanation": "易受到……影響"
+      }
+    ],
+    "business": [
+      {
+        "term": "Make the underlying assumptions explicit.",
+        "explanation": "明確揭露底層假設。"
+      },
+      {
+        "term": "Design incentives that align with the desired outcome.",
+        "explanation": "設計與目標成果一致的誘因。"
+      },
+      {
+        "term": "Use independent evidence to validate the claim.",
+        "explanation": "利用獨立證據驗證主張。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why do reliable laptop sellers leave at $400?",
+        "answer": "Their minimum acceptable price is $500."
+      },
+      {
+        "question": "What makes a warranty a potentially credible signal?",
+        "answer": "It may be less costly for sellers of reliable products to offer."
+      },
+      {
+        "question": "How does moral hazard differ from adverse selection?",
+        "answer": "It concerns hidden actions after agreement rather than hidden characteristics influencing participation."
+      },
+      {
+        "question": "Why should an institution avoid excessive verification?",
+        "answer": "Verification costs may discourage worthwhile transactions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Michael Spence — Nobel Lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf",
+        "note": "不完全資訊市場、訊號及逆向選擇之背景。"
+      },
+      {
+        "label": "Nobel Prize — Advanced Information, Economic Sciences 2016",
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2016-1.pdf",
+        "note": "資訊不對稱與契約誘因的學術背景及 2001 年獎項。"
+      }
+    ],
+    "quality": "二手電腦價格為原創簡化算例；假設風險中立及買方無法直接辨識品質，不是所有真實市場皆如此。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "wordCount": 960
+  }
+}
