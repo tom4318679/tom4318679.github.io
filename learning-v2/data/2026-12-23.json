@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-23｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "英文涵蓋藥局購藥、免稅商店商業模式、主動降噪技術、相關性與因果關係、選擇權價值與不可逆決策；日文涵蓋資本成本與企業價值、資料倉儲增量與全量重算、日本聖誕文化與消費行為。兩篇英文深度閱讀著重因果識別及投資決策彈性。",
+  "parts": [
+    "2026-12-23-en-1.json",
+    "2026-12-23-en-2.json",
+    "2026-12-23-en-3.json",
+    "2026-12-23-en-4.json",
+    "2026-12-23-en-5.json",
+    "2026-12-23-ja-1.json",
+    "2026-12-23-ja-2.json",
+    "2026-12-23-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 319,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 603,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 574,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 573,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 943,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1156,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1166,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1136,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
