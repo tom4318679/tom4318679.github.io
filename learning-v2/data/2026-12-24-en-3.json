@@ -1,0 +1,181 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-24-3",
+    "date": "2026-12-24",
+    "title": "How Digital Image Sensors Work",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "Taking a photograph with a phone seems almost effortless. You point the camera at a scene, press a button, and see a picture on the screen. Behind this simple action, however, a complex system converts light into electronic measurements and then into a digital image. The lens is responsible for focusing light, but the image sensor is the component that records it. Understanding the sensor helps explain why two cameras with the same resolution may produce noticeably different results.",
+        "zh": "用手機拍照似乎毫不費力。你將鏡頭對準場景、按下按鈕，就能在螢幕上看到照片。然而，這個簡單動作背後有複雜系統將光轉換為電子測量值，再形成數位影像。鏡頭負責聚焦光線，但影像感測器才是記錄光線的元件。了解感測器有助於解釋為何解析度相同的兩部相機可能拍出明顯不同的結果。",
+        "ja": "スマートフォンで写真を撮るのは実に簡単に思える。カメラを被写体に向け、ボタンを押すと画面に写真が現れる。しかし、その裏には光を電気的な測定値に変え、さらにデジタル画像に変換する複雑な仕組みがある。レンズは光を集める役割を担い、光を記録する部品がイメージセンサーである。この仕組みを理解すると、同じ解像度のカメラでも画像が大きく異なる理由が分かる。"
+      },
+      {
+        "en": "A typical image sensor contains millions of tiny light-sensitive locations arranged in a grid. At each location, a photodiode converts some of the incoming photons into electrical charge. During an exposure, charge accumulates in response to the light reaching that location. A brighter area generally produces a greater signal than a darker one under otherwise similar conditions. Once the exposure ends, the camera reads the signal and converts it into numerical values that a computer can process.",
+        "zh": "典型影像感測器有數百萬個排列成網格的微小感光位置。在每個位置，光電二極體將部分入射光子轉換為電荷。曝光期間，電荷隨到達該位置的光而累積。在其他條件相似時，較亮區域通常產生比暗區更大的訊號。曝光結束後，相機讀取訊號並轉換成電腦可處理的數值。",
+        "ja": "一般的なイメージセンサーには、格子状に並んだ何百万もの微小な受光部がある。各位置のフォトダイオードは、入射する光子の一部を電荷に変換する。露光中、そこに届く光に応じて電荷が蓄積する。他の条件が同じなら、明るい部分では暗い部分より大きな信号が得られる。露光終了後、カメラは信号を読み出し、コンピューターで処理できる数値に変換する。"
+      },
+      {
+        "en": "There is an important distinction between measuring brightness and capturing color. A common design places a pattern of tiny color filters over the sensor. Each filtered location mainly measures light in a particular region of the visible spectrum, such as red, green, or blue. In a common Bayer pattern, green filters occur more frequently than the other two colors. Software estimates the missing color components from neighboring measurements in a process called demosaicing. The full color photograph is therefore reconstructed from measurements rather than directly recorded as complete color values at every location.",
+        "zh": "測量亮度與擷取色彩有重要區別。常見設計是在感測器上覆蓋微小彩色濾光片圖案。每個濾光位置主要測量可見光譜中特定區域，例如紅、綠或藍。一般的 Bayer 排列中，綠色濾鏡比其他兩種更常出現。軟體從鄰近測量值推估缺少的色彩成分，這個過程稱為去馬賽克。因此完整彩色照片是由測量值重建，而非每個位置都直接記錄完整色彩值。",
+        "ja": "明るさを測定することと色を捉えることには重要な違いがある。一般的な設計では微小なカラーフィルターを規則的にセンサー上へ配置する。各位置は赤、緑、青など可視光スペクトルの特定範囲の光を主に測る。よく使われるベイヤー配列では緑のフィルターが他の二色より多い。ソフトウェアは周囲の測定値から不足する色成分を推定する。この処理はデモザイクと呼ばれる。つまりカラー写真は、各位置で完全な色を直接記録するのではなく、測定値から再構成される。"
+      },
+      {
+        "en": "The amount of light collected also affects image quality. Light arrives in individual photons, and the number detected during a given interval naturally fluctuates. With very little light, the fluctuation can be large compared with the average signal. Electronic components introduce additional noise. A photograph taken in a dark room may consequently contain grainy or colored patterns even when the subject itself is perfectly smooth. Increasing electronic gain can make a weak signal appear brighter, but it cannot create photons that were never collected.",
+        "zh": "收集到的光量也影響影像品質。光以個別光子的形式到達，在特定期間偵測到的數量自然會波動。光量很少時，相對於平均訊號的波動可能很大。電子元件還會引入額外雜訊。因此在暗室拍出的照片可能有顆粒或彩色斑紋，即使被攝物體本身十分平滑。增加電子增益能使微弱訊號看起來更亮，但不能憑空產生未收集的光子。",
+        "ja": "集められる光量も画質を左右する。光は個々の光子として到達し、一定時間内に検出される数には自然なばらつきがある。光量が少ないと、平均信号に比べてばらつきが大きくなる。電子部品も追加のノイズをもたらす。そのため、暗い部屋で撮影すると、被写体が滑らかでも粒状感や色むらが現れることがある。電子的なゲインを高めれば弱い信号は明るく見えるが、捉えられなかった光子を作り出すことはできない。"
+      },
+      {
+        "en": "A related limitation is dynamic range, which describes how much difference there can be between the darkest useful signal and the brightest signal the sensor can represent. Each light-sensitive location can hold only a finite amount of charge. Once that capacity has been exceeded, additional light cannot be distinguished through that measurement. Bright clouds may become featureless white, while deep shadows may contain too much noise to reveal detail. Some cameras combine several exposures or use specialized readout designs to preserve a wider range of brightness.",
+        "zh": "相關限制是動態範圍，描述最暗的可用訊號與感測器能表示的最亮訊號之間可以有多大差異。每個感光位置只能容納有限電荷。一旦超出容量，便無法透過該測量區分額外光量。明亮的雲可能變成毫無細節的白色，深處陰影可能因雜訊過多而無法呈現細節。有些相機結合多次曝光或採用特殊讀出設計，以保留更廣的亮度範圍。",
+        "ja": "これと関連する制約がダイナミックレンジであり、利用可能な最も暗い信号と表現可能な最も明るい信号の差を示す。各受光部が保持できる電荷量は有限である。限界を超えると、その測定から追加の光量を区別できない。明るい雲が模様のない白になったり、深い影はノイズが多く細部が見えなかったりする。複数回の露光を合成したり、特殊な読み出し方式を採用したりして、明るさの範囲を広げるカメラもある。"
+      },
+      {
+        "en": "More pixels can capture finer spatial detail if the lens and shooting conditions support that detail. However, on sensors of the same physical size, increasing the pixel count generally reduces the area available to each individual pixel. This relationship is only one part of the engineering problem. Sensor architecture, optical efficiency, exposure time, image processing, and the way an image is resized all influence the final result. Comparing megapixels alone is like comparing cars only by the number of gears.",
+        "zh": "如果鏡頭與拍攝條件能支援細節，更多像素可擷取更精細的空間細節。然而，在實體尺寸相同的感測器上，提高像素數通常會縮小個別像素的可用面積。這項關係只是工程問題的一部分。感測器架構、光學效率、曝光時間、影像處理和影像縮放方式都影響結果。只比較百萬像素數，就像只用檔位數比較汽車。",
+        "ja": "レンズと撮影条件が対応していれば、画素数が多いほど細かな空間情報を捉えられる。しかし、同じ物理サイズのセンサーでは画素数が増えるほど、一般に一画素当たりの面積は小さくなる。この関係は設計上の課題の一部にすぎない。センサーの構造、光学効率、露光時間、画像処理、画像の拡大縮小方法も最終結果に影響する。画素数だけで比べるのは、変速段数だけで自動車を比較するようなものである。"
+      },
+      {
+        "en": "Modern photography is thus a partnership between optics, electronics, and computation. When choosing a camera, examine images made in conditions that resemble your actual use: indoor portraits, moving subjects, or landscapes with deep shadows. The most useful specifications are those connected to a real task. Knowing how a sensor works makes it easier to interpret those specifications and to understand why a physically limited measurement may require intelligent software to become a convincing photograph.",
+        "zh": "因此現代攝影是光學、電子學與運算的合作。選擇相機時，可觀察與實際用途類似條件下拍攝的影像，例如室內人像、移動物體或有深色陰影的風景。最有用的規格是與實際任務有關的規格。了解感測器運作方式更容易解讀規格，理解為何物理有限的測量需要智慧軟體才能成為令人信服的照片。",
+        "ja": "現代の写真撮影は光学、電子工学、計算処理の協働である。カメラを選ぶ際には、室内の人物、動く被写体、深い影のある風景など、実際に使う条件に近い画像を確認するとよい。最も役立つ仕様とは、具体的な用途に結び付くものである。センサーの仕組みを知れば仕様を解釈しやすくなり、物理的な制約を持つ測定値から説得力のある写真を作るために高度なソフトウェアが必要となる理由も理解できる。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "從光電轉換、Bayer 色彩重建到雜訊與動態範圍，理解相機規格背後的技術。",
+    "vocabulary": [
+      {
+        "term": "sensor",
+        "pos": "noun",
+        "ipa": "/ˈsɛnsər/",
+        "zh": "感測器",
+        "ja": "センサー",
+        "usage": "image sensor"
+      },
+      {
+        "term": "photodiode",
+        "pos": "noun",
+        "ipa": "/ˌfoʊtoʊˈdaɪoʊd/",
+        "zh": "光電二極體",
+        "ja": "フォトダイオード",
+        "usage": "a photodiode converts"
+      },
+      {
+        "term": "photon",
+        "pos": "noun",
+        "ipa": "/ˈfoʊtɑn/",
+        "zh": "光子",
+        "ja": "光子",
+        "usage": "incoming photons"
+      },
+      {
+        "term": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "zh": "曝光",
+        "ja": "露光",
+        "usage": "during an exposure"
+      },
+      {
+        "term": "spectrum",
+        "pos": "noun",
+        "ipa": "/ˈspɛktrəm/",
+        "zh": "光譜",
+        "ja": "スペクトル",
+        "usage": "visible spectrum"
+      },
+      {
+        "term": "demosaicing",
+        "pos": "noun",
+        "ipa": "/diˈmoʊzeɪɪŋ/",
+        "zh": "去馬賽克",
+        "ja": "デモザイク",
+        "usage": "process called demosaicing"
+      },
+      {
+        "term": "fluctuate",
+        "pos": "verb",
+        "ipa": "/ˈflʌktʃuˌeɪt/",
+        "zh": "波動",
+        "ja": "変動する",
+        "usage": "naturally fluctuates"
+      },
+      {
+        "term": "dynamic range",
+        "pos": "noun phrase",
+        "ipa": "/daɪˈnæmɪk reɪndʒ/",
+        "zh": "動態範圍",
+        "ja": "ダイナミックレンジ",
+        "usage": "A related limitation is dynamic range"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than + 過去分詞",
+        "body": "rather than directly recorded：對比重建與直接記錄。"
+      },
+      {
+        "title": "Once + 現在完成式被動",
+        "body": "Once that capacity has been exceeded：一旦容量被超越。"
+      },
+      {
+        "title": "if ... support that detail",
+        "body": "用 if 限定像素數增加可改善細節的條件。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "under otherwise similar conditions",
+        "explanation": "在其他條件相似時"
+      },
+      {
+        "term": "in response to",
+        "explanation": "因應／隨著"
+      },
+      {
+        "term": "take a photograph",
+        "explanation": "拍攝照片"
+      }
+    ],
+    "business": [
+      {
+        "term": "Compare performance under representative conditions.",
+        "explanation": "在代表性條件下比較表現。"
+      },
+      {
+        "term": "The specification alone does not determine image quality.",
+        "explanation": "單一規格不能決定畫質。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does a Bayer-filter sensor need demosaicing?",
+        "answer": "Each location measures a limited color range, so other color components are estimated."
+      },
+      {
+        "question": "Can gain recover photons that were never collected?",
+        "answer": "No."
+      },
+      {
+        "question": "What happens when a sensor location reaches its capacity?",
+        "answer": "Additional light can no longer be differentiated by that measurement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Edmund Optics — Cameras",
+        "url": "https://www.edmundoptics.com/knowledge-center/application-notes/imaging/camera-types-and-interfaces-for-machine-vision-applications/",
+        "note": "單感測器、Bayer 濾色與相機系統概念。"
+      }
+    ],
+    "quality": "原創概念說明；不同感測器架構並非皆採 Bayer 濾色或相同讀出方法。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "wordCount": 573
+  }
+}
