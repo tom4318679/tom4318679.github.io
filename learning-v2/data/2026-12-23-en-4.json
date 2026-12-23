@@ -1,0 +1,227 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-23-4",
+    "date": "2026-12-23",
+    "title": "Why Correlation Does Not Establish Causation",
+    "level": "C1",
+    "contentType": "Critical Thinking & Data Analysis",
+    "paragraphs": [
+      {
+        "en": "A company introduces an optional training course for its sales team and notices that employees who complete the course tend to sell more than those who do not. The manager is delighted and proposes making the course compulsory. But has the course improved performance, or are the strongest salespeople simply more willing to enroll? This distinction matters because a decision based on a mistaken causal explanation may waste money even when the original statistical observation is perfectly accurate.",
+        "zh": "某公司推出業務團隊自選培訓課程，發現完成課程的員工通常比未完成者賣得更多。主管十分高興，提議將課程列為必修。但究竟課程提高了績效，還是最優秀的業務本來就比較願意報名？這個區別很重要，因為即使原始統計觀察完全正確，基於錯誤因果解釋的決策仍可能浪費金錢。",
+        "ja": "ある会社が営業チームに任意の研修を導入すると、受講者の売上が非受講者より高い傾向にあった。喜んだ管理職は必修化を提案する。しかし研修が成果を高めたのか、それとも優秀な営業担当者ほど自主的に参加しやすかったのか。この区別は重要である。統計的な観察自体が正しくても、誤った因果説明に基づく意思決定は費用の無駄につながり得る。"
+      },
+      {
+        "en": "Correlation describes how two measured variables move together. A positive correlation indicates that higher values of one variable tend to accompany higher values of another. A negative correlation indicates the opposite tendency. A coefficient close to zero shows little linear association, but it does not rule out a nonlinear relationship. None of these descriptions identifies the mechanism by which a change in one variable would produce a change in the other.",
+        "zh": "相關性描述兩個測量變數如何共同變動。正相關表示某一變數的較高數值通常伴隨另一變數的較高數值；負相關則相反。接近零的係數表示線性關聯很弱，但不能排除非線性關係。這些描述都無法識別某一變數的改變會如何造成另一變數的改變。",
+        "ja": "相関とは二つの測定変数がどのように連動するかを表す。正の相関では一方の値が高いほど他方も高い傾向があり、負の相関では逆になる。係数がゼロに近ければ線形の関連は弱いが、非線形の関係まで否定することはできない。いずれの記述からも、一方の変化が他方の変化を生む仕組みは特定できない。"
+      },
+      {
+        "en": "Consider a hypothetical shop that compares sales of cold drinks with the number of customers buying umbrellas. On some days both products sell well, but buying an umbrella does not necessarily create thirst. A third variable, such as weather conditions during a humid rainy season, may influence both outcomes. In the training example, previous ability or motivation may play a similar role. When a factor affects both participation and performance, it can create a confounding effect that obscures the true impact of the course.",
+        "zh": "想像一間商店比較冷飲銷量與購買雨傘的客人數量。有些日子兩類商品都很好賣，但買雨傘不一定使人口渴。潮濕雨季的天氣等第三個變數可能影響兩種結果。在培訓案例中，既有能力或動機也可能有同樣角色。某個因素同時影響參與和績效時，可能形成混雜效應，掩蓋課程的真實影響。",
+        "ja": "冷たい飲み物の売上と傘を購入する客の数を比較する架空の店を考えよう。両方がよく売れる日があっても、傘を買うことが喉の渇きを引き起こすとは限らない。蒸し暑い雨季の天候など第三の変数が両方に影響している可能性がある。研修の例では既存の能力や意欲が同じ役割を果たし得る。参加と成果の双方に影響する要因は交絡を生じさせ、研修の真の効果を見えにくくする。"
+      },
+      {
+        "en": "Another difficulty is reverse causality. A survey might find that companies using sophisticated analytics tools have higher profits. The tools could contribute to profitability, but profitable companies may also have more money to invest in those tools. Both mechanisms might operate simultaneously. Collecting the data at a single point in time cannot reliably establish which process occurred first, let alone quantify the magnitude of either effect.",
+        "zh": "另一困難是反向因果。調查可能發現使用先進分析工具的公司利潤較高。工具可能促進獲利，但獲利公司也可能有更多錢投資這些工具。兩種機制甚至可能同時存在。單一時間點的資料無法可靠確定哪個過程先發生，更不用說量化兩者效果。",
+        "ja": "もう一つの難しさは逆因果である。高度な分析ツールを使う企業ほど利益が高いという調査結果が得られることがある。ツールが収益性を高めた可能性もあるが、利益の高い企業ほどツールに投資する余裕があるかもしれない。双方の仕組みが同時に働く可能性もある。一時点のデータではどちらが先に起こったかを確実に判定できず、まして効果の大きさを測ることは難しい。"
+      },
+      {
+        "en": "An experiment addresses some of these difficulties by assigning participants to different conditions at random. Suppose eligible employees are randomly offered training immediately or placed on a waiting list. If the groups are sufficiently comparable, a difference in subsequent average sales provides evidence about the effect of the offer. Analysts must still account for missing outcomes, employees who decline the offer, and possible spillover effects when colleagues share what they learn. Randomization strengthens the design; it does not remove the need for careful measurement.",
+        "zh": "實驗透過隨機分配參與者至不同條件來處理部分困難。假設符合資格的員工被隨機安排立即受訓或列入等候名單。如果兩組具有足夠可比性，之後的平均銷售差異可提供課程邀請效果的證據。分析者仍須考慮遺失結果、拒絕邀請者，以及同事互相分享所學時的外溢效應。隨機化強化研究設計，但不能免除仔細測量的需要。",
+        "ja": "実験では参加者を無作為に異なる条件へ割り付けることで問題の一部に対処できる。対象社員をすぐ研修に招く群と待機リストに入れる群に無作為に分けたとする。両群が十分比較可能なら、その後の平均売上の差は研修への招待の効果に関する証拠となる。ただし欠測、招待を辞退した社員、同僚間の知識共有による波及効果も考慮しなければならない。無作為化は設計を強化するが、慎重な測定の必要性はなくならない。"
+      },
+      {
+        "en": "When experiments are impractical, observational research can still be useful. A team might compare employees with similar prior sales records and work experience, then examine their performance before and after training. Such a comparison is more informative than an unadjusted average, but unmeasured differences in motivation may remain. The investigator should state the assumptions required for a causal interpretation and consider whether alternative explanations fit the same observations.",
+        "zh": "無法實驗時，觀察研究仍有價值。團隊可以比較過去銷售紀錄及經驗相似的員工，再檢視受訓前後績效。這樣的比較比未調整平均值更有資訊量，但可能仍有未測量的動機差異。研究者應說明因果解釋所需假設，並考慮其他解釋是否也符合觀察結果。",
+        "ja": "実験が難しい場合でも観察研究には価値がある。過去の売上実績や経験が似た社員を比較し、研修前後の成果を調べることができる。単純な平均より有益だが、測定されていない意欲の違いは残り得る。研究者は因果解釈に必要な仮定を明示し、別の説明でも同じ観察結果が成り立つかを検討すべきだ。"
+      },
+      {
+        "en": "A useful report also distinguishes statistical uncertainty from uncertainty about the research design. A very narrow confidence interval around a biased estimate cannot repair a systematic difference between the groups being compared.",
+        "zh": "有用的報告也會區分統計不確定性與研究設計本身的不確定性。有偏估計值周圍非常狹窄的信賴區間，無法修復比較組間的系統性差異。",
+        "ja": "有益な報告書は統計的不確実性と研究設計に関する不確実性も区別する。偏った推定値の周囲に非常に狭い信頼区間があっても、比較群間の系統的な差は解消できない。"
+      },
+      {
+        "en": "Finally, prediction and intervention are different goals. A variable can predict an outcome without being a suitable lever for changing it. An effective forecasting model could use umbrella sales to anticipate demand for cold drinks under particular weather patterns, yet giving away umbrellas might not increase drink sales. Likewise, a dashboard ranking employees by their association with strong results is not necessarily a roadmap for improving those results. Responsible analysis begins by asking what would happen under an actual intervention, what evidence supports that prediction, and how much uncertainty remains.",
+        "zh": "最後，預測與介入是不同目標。一個變數能預測結果，不代表它適合用來改變結果。有效的預測模型或許能利用雨傘銷量，在特定天氣型態下預測冷飲需求，但免費送雨傘可能不會提升冷飲銷量。同樣地，依與良好結果的關聯度排列員工的儀表板，不一定是改善結果的指南。負責任的分析首先問：真實介入後會發生什麼、哪些證據支持該預測、還有多少不確定性。",
+        "ja": "最後に予測と介入は異なる目的である。ある変数が結果を予測できても、結果を変えるための手段として適切とは限らない。特定の天候条件では傘の売上から冷たい飲み物の需要を予測できても、傘を無料で配れば飲み物の売上が伸びるとは限らない。同様に成果との関連で社員を並べたダッシュボードが、成果改善の道筋になるとは限らない。責任ある分析は、実際に介入すると何が起こるか、その予測を支える証拠は何か、どれほど不確実性が残るかを問うことから始まる。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "why": "用具體數據案例區分相關、混雜因素、因果識別及實驗。",
+    "author": "AI 原創學習文章",
+    "grammar": [
+      {
+        "title": "let alone + verb",
+        "body": "表示前者尚且困難，更不用說後者。"
+      },
+      {
+        "title": "If + clause, outcome",
+        "body": "使用條件句明示推論依賴假設。"
+      },
+      {
+        "title": "without + -ing",
+        "body": "表示有能力做某事，不等於能做另一件事。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax: Correlation coefficient",
+        "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+        "note": "相關性的定義與限制。"
+      },
+      {
+        "label": "OpenStax: Analyzing findings",
+        "url": "https://openstax.org/books/psychology/pages/2-3-analyzing-findings",
+        "note": "混雜變數的背景。"
+      }
+    ],
+    "quality": "案例為原創虛構示例；隨機邀請效果不直接等於實際受訓效果。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "causal",
+        "pos": "adjective",
+        "ipa": "/ˈkɔːzəl/",
+        "zh": "因果的",
+        "ja": "因果の",
+        "usage": "causal explanation"
+      },
+      {
+        "term": "compulsory",
+        "pos": "adjective",
+        "ipa": "/kəmˈpʌlsəri/",
+        "zh": "強制的",
+        "ja": "必修の",
+        "usage": "course compulsory"
+      },
+      {
+        "term": "coefficient",
+        "pos": "noun",
+        "ipa": "/ˌkoʊəˈfɪʃənt/",
+        "zh": "係數",
+        "ja": "係数",
+        "usage": "coefficient close to zero"
+      },
+      {
+        "term": "nonlinear",
+        "pos": "adjective",
+        "ipa": "/ˌnɑːnˈlɪniər/",
+        "zh": "非線性的",
+        "ja": "非線形の",
+        "usage": "nonlinear relationship"
+      },
+      {
+        "term": "confounding",
+        "pos": "adjective",
+        "ipa": "/kənˈfaʊndɪŋ/",
+        "zh": "混雜的",
+        "ja": "交絡の",
+        "usage": "confounding effect"
+      },
+      {
+        "term": "obscure",
+        "pos": "verb",
+        "ipa": "/əbˈskjʊr/",
+        "zh": "使模糊",
+        "ja": "見えにくくする",
+        "usage": "obscures the true impact"
+      },
+      {
+        "term": "reverse causality",
+        "pos": "noun",
+        "ipa": "/rɪˈvɝːs kɔːˈzæləti/",
+        "zh": "反向因果",
+        "ja": "逆因果",
+        "usage": "reverse causality"
+      },
+      {
+        "term": "magnitude",
+        "pos": "noun",
+        "ipa": "/ˈmæɡnɪtuːd/",
+        "zh": "程度",
+        "ja": "大きさ",
+        "usage": "magnitude of either effect"
+      },
+      {
+        "term": "spillover",
+        "pos": "noun",
+        "ipa": "/ˈspɪloʊvər/",
+        "zh": "外溢",
+        "ja": "波及",
+        "usage": "spillover effects"
+      },
+      {
+        "term": "randomization",
+        "pos": "noun",
+        "ipa": "/ˌrændəməˈzeɪʃən/",
+        "zh": "隨機化",
+        "ja": "無作為化",
+        "usage": "Randomization strengthens"
+      },
+      {
+        "term": "unadjusted",
+        "pos": "adjective",
+        "ipa": "/ˌʌnəˈdʒʌstɪd/",
+        "zh": "未調整的",
+        "ja": "未調整の",
+        "usage": "unadjusted average"
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvenʃən/",
+        "zh": "介入",
+        "ja": "介入",
+        "usage": "actual intervention"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "rule out",
+        "explanation": "排除"
+      },
+      {
+        "term": "account for",
+        "explanation": "考慮或解釋"
+      },
+      {
+        "term": "at a single point in time",
+        "explanation": "於單一時間點"
+      }
+    ],
+    "business": [
+      {
+        "term": "causal interpretation",
+        "explanation": "因果解讀需要研究設計及可辯護假設"
+      },
+      {
+        "term": "observational research",
+        "explanation": "觀察研究"
+      },
+      {
+        "term": "forecasting model",
+        "explanation": "預測模型可有效但不必然識別因果"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can selection distort a training comparison?",
+        "answer": "Motivated or skilled employees may choose training and perform well independently of training."
+      },
+      {
+        "question": "What does a correlation near zero mean?",
+        "answer": "Little linear association, not necessarily no relationship."
+      },
+      {
+        "question": "Why distinguish prediction from intervention?",
+        "answer": "A predictor need not be a cause that can be manipulated."
+      }
+    ],
+    "wordCount": 573
+  }
+}
