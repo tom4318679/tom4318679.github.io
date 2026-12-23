@@ -1,0 +1,181 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-24-2",
+    "date": "2026-12-24",
+    "title": "How Airline Overbooking Works",
+    "level": "B2",
+    "contentType": "Business & Travel",
+    "paragraphs": [
+      {
+        "en": "Imagine that you have paid for a flight, arrived at the airport, and checked in on time. You then hear an announcement asking passengers whether anyone is willing to take a later flight in return for a travel voucher. There are more customers ready to travel than there are available seats. You may wonder why an airline would ever sell tickets for seats it does not have. The answer involves an economic problem that airlines face every day: a seat that flies empty can never be sold again.",
+        "zh": "想像你已付清機票、抵達機場並準時辦理登機手續。接著聽見廣播詢問是否有人願意搭乘較晚的航班，以換取旅行抵用券。準備搭乘的旅客多於可用座位。你可能想知道航空公司為何會出售沒有的座位。答案涉及航空公司每天面臨的經濟問題：空著飛走的座位永遠無法再出售。",
+        "ja": "航空券の代金を支払い、空港に到着し、時間どおりにチェックインしたとしよう。すると、旅行券と引き換えに後の便に変更してくれる乗客を募集するアナウンスが聞こえる。搭乗希望者が空席数を上回っているのだ。なぜ航空会社は存在しない座席の航空券を売るのかと思うだろう。答えは、空席のまま飛び立った座席は二度と売れないという、航空会社が日々直面する経済的課題にある。"
+      },
+      {
+        "en": "Not every passenger who makes a reservation actually gets on the plane. Some people miss a connection, become ill, change their plans, or cancel too late for the airline to find another buyer. Airlines refer to passengers who fail to appear without using their booking as no-shows. The number varies by route, departure date, ticket conditions, and many other factors. An airline can study past booking data to estimate how many people are likely to appear, but no estimate is perfect.",
+        "zh": "並非每位訂位的旅客最後都登機。有些人錯過轉機、生病、改變計畫，或太晚取消使航空公司來不及找到其他買家。航空公司稱沒有出現、也沒使用訂位的旅客為未到旅客。人數因航線、出發日、票券條件與許多其他因素而異。航空公司能研究歷史訂位資料來估計到場人數，但沒有完美的預測。",
+        "ja": "予約した乗客全員が実際に搭乗するわけではない。乗り継ぎに間に合わない人、病気になる人、予定を変える人、航空会社が代わりの客を見つけられないほど遅く取り消す人もいる。予約を利用せず現れない乗客をノーショーと呼ぶ。その人数は路線、出発日、航空券の条件などによって異なる。過去の予約データから搭乗者数を推定できるが、完全な予測はない。"
+      },
+      {
+        "en": "Consider a simplified flight with one hundred seats. Suppose the airline accepts one hundred and three reservations because its model predicts that three or four passengers will not appear. If four passengers fail to show up, ninety-nine people can fly and one seat remains empty. If only one passenger fails to appear, one hundred and two people want to fly and two cannot be accommodated on that aircraft. Overbooking turns an uncertain arrival pattern into a decision about how much risk the airline is prepared to accept.",
+        "zh": "假設一班飛機有一百個座位。航空公司因模型預測三至四名旅客不會出現，接受一百零三筆訂位。若四人未到，九十九人可搭乘，剩下一個空位；若只有一人未到，一百零二人希望搭乘，其中兩人無法安排在這架飛機上。超額訂位將不確定的到場模式轉變為航空公司願意承受多少風險的決策。",
+        "ja": "百席の便を単純な例として考えよう。三、四人が現れないとモデルが予測したため、航空会社は百三件の予約を受け付けたとする。四人が現れなければ九十九人が搭乗でき、一席が余る。一人しか現れなければ百二人が搭乗を希望し、そのうち二人はその機体に乗れない。オーバーブッキングは、不確かな到着状況を、航空会社がどこまでリスクを許容するかという意思決定に変える。"
+      },
+      {
+        "en": "The expected benefit is not simply the price of the three additional tickets. The airline must consider possible refunds, compensation, hotel arrangements, meals, staff workload, and the loss of customer trust. Imagine that taking one more reservation generates a contribution of two hundred dollars if an unused seat becomes available. If handling a shortage costs considerably more, even a small chance of a shortage could change the decision. Companies therefore aim for a balance rather than automatically accepting as many reservations as possible.",
+        "zh": "預期收益並非只是三張額外機票的價格。航空公司必須考慮可能的退款、補償、住宿、餐食、員工工作量與客戶信任的流失。假設有空座位時多接受一筆訂位能帶來兩百美元的貢獻，若處理座位不足的成本高得多，即使座位不足的機率不大也可能改變決策。因此企業會尋求平衡，而非自動接受越多訂位越好。",
+        "ja": "期待便益は単に追加の三枚の航空券の価格ではない。返金、補償、宿泊手配、食事、従業員の負担、顧客の信頼低下も考える必要がある。余った座席が生じた場合、一件追加で予約を受け付ければ二百ドルの利益貢献があるとしよう。座席不足への対応費用がはるかに高ければ、その確率が小さくても判断が変わり得る。そのため、企業は予約を無制限に増やすのではなく、均衡を目指す。"
+      },
+      {
+        "en": "When the number of passengers exceeds capacity, airlines may seek volunteers who are flexible about their arrival time. One traveler might be happy to receive a voucher and spend a few more hours at the airport, while another might have an important meeting and cannot afford the delay. The value of a seat is different for different people. A voluntary offer can help identify travelers for whom changing flights is less costly, although an alternative flight still needs to be available.",
+        "zh": "旅客人數超出容量時，航空公司可能尋找抵達時間有彈性的自願者。一位旅客可能樂於領取抵用券並在機場多待幾小時，另一位可能有重要會議而無法承受延誤。座位價值因人而異。自願改搭方案有助於辨識改航班成本較低的旅客，不過仍需要有替代航班。",
+        "ja": "乗客数が定員を超える場合、航空会社は到着時間に融通が利く協力者を募ることがある。旅行券を受け取って空港で数時間余分に過ごしてもよい人もいれば、重要な会議があって遅れるわけにいかない人もいる。座席の価値は人によって違う。自発的な申し出により便を変更する負担が小さい乗客を見つけられるが、代替便の空きも必要である。"
+      },
+      {
+        "en": "If too few people volunteer, some travelers may be denied boarding against their wishes. Rules governing this situation vary depending on the jurisdiction, airline, reason for the denial, and eligibility conditions. For example, the United States Department of Transportation describes a process in which airlines first look for voluntary participants in an oversale situation before choosing passengers involuntarily. A traveler should ask for the reason, the proposed replacement flight, the available assistance, and the written conditions of any offer before agreeing to it.",
+        "zh": "若志願者太少，可能有旅客非自願遭拒絕登機。各地的規定因管轄區、航空公司、拒載理由與適用條件而異。例如，美國運輸部說明在超售情況下，航空公司先尋找自願者，再非自願選擇旅客的程序。旅客在同意方案前，可詢問理由、替代航班、可提供的協助以及方案書面條件。",
+        "ja": "協力者が不足すると、本人の意思に反して搭乗を拒否される人が出る場合がある。適用される規則は管轄地域、航空会社、拒否の理由、適用条件によって異なる。米国運輸省は、売り越しが生じた際、まず自発的な協力者を探し、その後に非自発的な対象者を選ぶ手順を説明している。提案に同意する前に、理由、代替便、利用できる支援、提案の書面条件を確認するとよい。"
+      },
+      {
+        "en": "Overbooking is therefore a useful example of revenue management under uncertainty. A successful policy does more than fill seats. It takes account of the quality of predictions, the cost of mistakes, the ability to move passengers to other flights, and the importance of long-term relationships. What looks like a simple problem of selling tickets is really a problem of designing a system that remains workable when predictions turn out to be wrong.",
+        "zh": "因此，超額訂位是理解不確定性下收益管理的良好例子。成功的政策不只是填滿座位，也考慮預測品質、犯錯成本、重新安排旅客的能力與長期關係的重要性。看似簡單的售票問題，其實是設計一套在預測失準時仍能運作的系統。",
+        "ja": "このように、オーバーブッキングは不確実性の下での収益管理を理解する好例である。優れた方針は座席を埋めるだけではない。予測の質、誤りの費用、他便へ振り替える能力、長期的な関係の重要性を考慮する。単純な航空券販売の問題に見えて、実は予測が外れても機能する仕組みを設計する問題なのである。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "理解航空業的超售邏輯、成本風險與訂位管理。",
+    "vocabulary": [
+      {
+        "term": "overbooking",
+        "pos": "noun",
+        "ipa": "/ˌoʊvərˈbʊkɪŋ/",
+        "zh": "超額訂位",
+        "ja": "予約超過",
+        "usage": "Overbooking turns an uncertain arrival pattern"
+      },
+      {
+        "term": "reservation",
+        "pos": "noun",
+        "ipa": "/ˌrɛzərˈveɪʃən/",
+        "zh": "訂位",
+        "ja": "予約",
+        "usage": "accepts one hundred and three reservations"
+      },
+      {
+        "term": "no-show",
+        "pos": "noun",
+        "ipa": "/ˈnoʊ ˌʃoʊ/",
+        "zh": "未到旅客",
+        "ja": "ノーショー",
+        "usage": "as no-shows"
+      },
+      {
+        "term": "accommodate",
+        "pos": "verb",
+        "ipa": "/əˈkɑməˌdeɪt/",
+        "zh": "容納",
+        "ja": "収容する",
+        "usage": "cannot be accommodated"
+      },
+      {
+        "term": "compensation",
+        "pos": "noun",
+        "ipa": "/ˌkɑmpənˈseɪʃən/",
+        "zh": "補償",
+        "ja": "補償",
+        "usage": "refunds, compensation"
+      },
+      {
+        "term": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "zh": "容量",
+        "ja": "定員",
+        "usage": "exceeds capacity"
+      },
+      {
+        "term": "involuntarily",
+        "pos": "adverb",
+        "ipa": "/ɪnˈvɑlənˌtɛrəli/",
+        "zh": "非自願地",
+        "ja": "非自発的に",
+        "usage": "choosing passengers involuntarily"
+      },
+      {
+        "term": "jurisdiction",
+        "pos": "noun",
+        "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+        "zh": "管轄區",
+        "ja": "管轄区域",
+        "usage": "depending on the jurisdiction"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "in return for",
+        "body": "表示交換條件：改搭較晚航班以換取抵用券。"
+      },
+      {
+        "title": "If only one ...",
+        "body": "only 修飾數量；條件句比較不同到場結果。"
+      },
+      {
+        "title": "for whom",
+        "body": "介系詞＋關係代名詞，描述改搭航班的人。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "fail to show up",
+        "explanation": "沒有到場"
+      },
+      {
+        "term": "take account of",
+        "explanation": "將某因素納入考量"
+      },
+      {
+        "term": "turn out to be wrong",
+        "explanation": "結果證明是錯的"
+      }
+    ],
+    "business": [
+      {
+        "term": "What replacement flight is available?",
+        "explanation": "詢問可搭乘的替代航班。"
+      },
+      {
+        "term": "What are the written conditions of this offer?",
+        "explanation": "詢問補償方案的書面條件。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many passengers want to fly if one of 103 reservations is a no-show?",
+        "answer": "102 passengers."
+      },
+      {
+        "question": "Why might an airline seek volunteers first?",
+        "answer": "To identify travelers for whom changing flights is less costly."
+      },
+      {
+        "question": "What costs should revenue management consider?",
+        "answer": "Compensation, assistance, staff work and trust as well as lost or gained revenue."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US DOT — Bumping & Oversales",
+        "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/bumping-oversales",
+        "note": "超售與美國拒絕登機程序背景。"
+      }
+    ],
+    "quality": "數字為假設例；權利和補償依實際航線與適用規則，不概括為全球共同規定。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "wordCount": 575
+  }
+}
