@@ -1,0 +1,261 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-23-5",
+    "date": "2026-12-23",
+    "title": "The Economics of Option Value and Irreversible Decisions",
+    "level": "C1",
+    "contentType": "Economics & Strategy",
+    "paragraphs": [
+      {
+        "en": "A manufacturer is considering a new production line for a product whose market is still developing. The equipment is expensive, cannot easily be adapted to other products, and would lose much of its resale value once installed. Management has estimated the future cash flows and concluded that their expected present value exceeds the purchase price. At first glance, the project looks attractive. Yet investing immediately involves giving up something that may never appear on an ordinary spreadsheet: the opportunity to wait until the market becomes clearer before making a commitment.",
+        "zh": "製造商正在考慮為一個市場尚在發展的產品建造新產線。設備昂貴、不易改作其他產品用途，安裝後轉售價值也會大幅降低。管理層估計未來現金流後，認為預期現值超過購買價格。乍看之下，專案很有吸引力。然而立即投資意味著放棄一般試算表可能未呈現的事物：等到市場更加明朗再作承諾的機會。",
+        "ja": "ある製造業者が、市場が発展途上にある製品の新しい生産ラインを検討している。設備は高価で他の製品に転用しにくく、設置後は中古売却価値の大半が失われる。経営陣は将来キャッシュフローを推定し、その期待現在価値が購入価格を上回ると判断した。一見魅力的な案件だが、即座に投資すれば通常の表計算に表れないかもしれないものを手放すことになる。市場が明確になってから投資を確約できる機会である。"
+      },
+      {
+        "en": "An irreversible investment is an expenditure that cannot be fully recovered if circumstances change. Irreversibility is a matter of degree rather than an absolute category. An office lease might be transferred to another tenant, a standard computer might be sold, and a specialized machine might have little value outside its original use. The harder it is to recover the expenditure, the more important it becomes to examine what management learns before committing resources. Uncertainty alone does not make every delay valuable; it matters particularly when decisions can be postponed and information can change the eventual choice.",
+        "zh": "不可逆投資是環境變化時無法完全收回的支出。不可逆性是程度差異，而非絕對分類。辦公室租約或許能轉給其他承租人，標準電腦或許能轉售，專用機器在原用途外可能幾乎沒有價值。支出越難收回，就越需要檢視管理層在承諾資源前能取得什麼資訊。不確定性本身不代表所有延遲都有價值；當決策可延後且資訊能改變最終選擇時，它才特別重要。",
+        "ja": "不可逆投資とは状況が変わっても支出を完全には回収できない投資である。不可逆性は絶対的な分類ではなく程度の問題だ。事務所の賃貸契約は他の借り手に譲渡できるかもしれず、一般的なコンピューターは売却できる一方、専用機械は本来の用途以外ではほとんど価値を持たない場合がある。回収が難しいほど、資源を投入する前にどんな情報を得られるかの検討が重要になる。不確実性だけであらゆる延期に価値が生まれるわけではない。決定を延期でき、情報によって最終的な選択を変えられるときに特に重要になる。"
+      },
+      {
+        "en": "Consider a simplified numerical example. A machine costs one hundred units today. There are two equally likely market outcomes. In a favorable market, the present value of the operating cash flows will be one hundred and sixty units. In an unfavorable market, it will be sixty units. Investing now therefore produces an expected net present value of ten units: the average benefit is one hundred and ten, less the initial cost of one hundred. An ordinary decision rule based solely on this expected value would accept the project.",
+        "zh": "來看簡化數字例子。一部機器今天成本為一百單位。有兩種機率相同的市場結果。市場有利時，營運現金流現值為一百六十單位；不利時為六十單位。現在投資的預期淨現值為十單位：平均收益一百一十減初始成本一百。僅依這個期望值的一般決策規則會接受專案。",
+        "ja": "単純化した数値例を考えよう。機械の価格は今日百単位で、同じ確率で起こる二つの市場結果がある。好調なら営業キャッシュフローの現在価値は百六十、不調なら六十単位となる。今投資した場合の期待正味現在価値は十単位、つまり平均便益百十から初期費用百を引いた値だ。この期待値だけに基づく一般的な判断基準では投資が採択される。"
+      },
+      {
+        "en": "Now suppose the company can wait for a short period, learn which market outcome will occur, and still buy the machine at the same price. For this illustration, ignore discounting over that interval and assume the operating values are unchanged. If the market is favorable, the company invests and earns a net value of sixty. If it is unfavorable, the company declines to invest and earns zero from the project rather than losing forty. The expected value of the waiting strategy is consequently thirty units. The difference between thirty and ten, or twenty units, is the gross incremental value of flexibility under these particular assumptions.",
+        "zh": "現在假設公司可以短暫等待，知道市場會出現哪種結果，仍能以同樣價格購機。為了示例，忽略該期間折現並假設營運價值不變。市場有利時，公司投資並取得六十單位淨值；不利時，公司拒絕投資，專案收益為零而非虧損四十。因此等待策略的期望價值為三十單位。三十與十的差額即二十單位，是這些特定假設下彈性的毛增量價值。",
+        "ja": "会社が短期間待ってどちらの市場結果になるかを知り、同じ価格で機械を購入できると仮定する。ここではその期間の割引を無視し、営業価値も不変とする。好調なら投資して六十の正味価値を得る。不調なら投資を見送り、四十の損失ではなくゼロとなる。したがって待機戦略の期待価値は三十単位だ。三十と十の差である二十は、この特定の仮定の下での柔軟性の増分総価値である。"
+      },
+      {
+        "en": "Waiting is rarely free. Suppose holding the opportunity open costs eight units through reservation fees, administrative work, or lost benefits during the delay, with no other changes to the example. The net expected value of waiting falls to twenty-two, which remains higher than ten. If the total incremental cost of delaying exceeds twenty, immediate investment becomes preferable within this simplified comparison. In practice, future cash flows and equipment prices would also need to be discounted and reassessed. The calculation is not an instruction to postpone every profitable investment; it is a way to identify the value of having a choice.",
+        "zh": "等待很少免費。假設保留機會須支付八單位，包括預約費、行政工作或延遲所失利益，其他條件不變。等待的淨期望價值降至二十二，仍高於十。若延後的總增量成本超過二十，在這個簡化比較中立即投資較佳。實務上也須重新折現及評估未來現金流和設備價格。這項計算並非要求延後每個獲利投資，而是衡量保有選擇權的價值。",
+        "ja": "待機には通常費用がかかる。予約料や事務作業、延期による便益の逸失などで機会を維持する費用が八単位かかり、他の条件は変わらないとする。待機の期待正味価値は二十二に下がるが、なお十より高い。延期の増分費用が二十を超えれば、この単純化した比較では即時投資が有利になる。実務では将来キャッシュフローや設備価格も割り引き、再評価する必要がある。これは利益が見込める投資をすべて延期する指示ではなく、選択できることの価値を把握する方法だ。"
+      },
+      {
+        "en": "Economists often describe this flexibility as a real option. A financial option grants its holder a right, subject to specified terms, without requiring the holder to exercise that right. A business opportunity can resemble such an option when a company can choose whether to launch, expand, abandon, or postpone a project. Unlike a standardized traded option, however, the business opportunity may have no observable market price, clear expiration date, or enforceable contractual terms. Its value must often be estimated from assumptions about demand, costs, competition, and the company's actual freedom to act.",
+        "zh": "經濟學家常將此彈性稱為實質選擇權。金融選擇權依特定條件授予持有人一項權利，但不要求行使。當公司可以選擇啟動、擴張、放棄或延後專案時，商業機會便類似選擇權。然而有別於標準化交易選擇權，商業機會可能沒有可觀察市場價格、明確到期日或可執行的合約條款。其價值常須依需求、成本、競爭及公司實際行動自由的假設估計。",
+        "ja": "経済学ではこの柔軟性をリアルオプションと呼ぶことが多い。金融オプションは一定の条件の下で保有者に権利を与えるが、その行使を義務付けない。企業が案件の開始、拡張、撤退、延期を選択できるなら、事業機会もオプションに似た性質を持つ。ただし標準化された取引オプションと違い、観測可能な市場価格や明確な満期、法的に強制できる契約条件がない場合もある。その価値は需要、費用、競争、企業が実際に行動できる自由度に関する仮定から推定することになる。"
+      },
+      {
+        "en": "Information has to be useful enough to change a decision. In the numerical example, waiting reveals the market outcome with complete accuracy. That is a demanding assumption. A pilot study might merely indicate that demand is more likely to be favorable, without resolving the uncertainty entirely. Management would then need to estimate how reliable the signal is and update the distribution of outcomes after receiving it. A research report that never affects the investment decision has little decision value, even if it contains fascinating details about the market.",
+        "zh": "資訊必須足以改變決策才有價值。數字示例中，等待能完全準確地揭示市場結果，這是很強的假設。試行研究也許只指出需求較可能有利，卻沒有完全消除不確定性。管理層須估計訊號可靠度，並在取得訊號後更新結果分布。永遠不會影響投資決策的研究報告，即使包含令人著迷的市場細節，也沒有太大的決策價值。",
+        "ja": "情報には意思決定を変えられるだけの有用性が必要だ。数値例では待つことで市場結果を完全に正確に知ることができるが、これは厳しい仮定である。試験導入で需要が好調である可能性が高いと分かっても、不確実性が完全に解消されるとは限らない。経営陣は信号の信頼性を推定し、受け取った後に結果の分布を更新する必要がある。投資判断に全く影響しない調査報告は、市場について興味深い情報を含んでいても意思決定上の価値は小さい。"
+      },
+      {
+        "en": "A staged investment can create flexibility where a simple choice between action and delay would be too restrictive. Instead of building an entire factory, the manufacturer could rent temporary capacity, purchase a smaller machine, or negotiate a contract that allows later expansion. These approaches may sacrifice some economies of scale and introduce additional coordination costs. Nevertheless, they can protect the company against committing too much capital before the technology and market have been tested. The goal is not to minimize the first expenditure mechanically, but to choose a sequence of decisions whose combined expected value is attractive.",
+        "zh": "分階段投資能創造彈性，避免立即行動或延後之間過度受限的二選一。製造商可先租用暫時產能、購買小型機器，或協商允許日後擴張的合約，而非直接建整座工廠。這些方法可能犧牲部分規模經濟並增加協調成本，但能避免公司在技術與市場驗證前承諾過多資本。目標不是機械地降低第一筆支出，而是選擇整體期望價值有吸引力的決策序列。",
+        "ja": "段階的な投資は、即時実行か延期かという二択では制約が強すぎる場合に柔軟性を生む。工場全体を建てる代わりに仮の生産能力を借りたり、小型機械を購入したり、後の拡張を認める契約を交渉したりできる。規模の経済の一部を失い、調整費用が増えるかもしれないが、技術と市場の検証前に過剰な資本を投入することを防ぎ得る。目的は初期支出を機械的に減らすことではなく、意思決定の連鎖全体で魅力的な期待価値を得ることである。"
+      },
+      {
+        "en": "Competitive pressure can shift the balance in the opposite direction. If another firm is likely to secure a scarce site or sign an exclusive distribution agreement, waiting may eliminate the opportunity altogether. Early investment can itself create valuable options by allowing the company to acquire skills, build relationships, or learn through actual operations. A model that treats the investment opportunity as permanently available may therefore substantially overstate the value of delay. Management has to ask not only what it can learn by waiting, but also what it can learn only by acting.",
+        "zh": "競爭壓力可能將平衡推往相反方向。若其他公司可能搶先取得稀缺地點或簽訂獨家經銷協議，等待或使機會完全消失。提早投資本身也能創造有價值的選擇權，例如累積技能、建立關係或透過營運學習。因此假設投資機會永遠可得的模型可能大幅高估延後的價值。管理層不只應問等待能學到什麼，也要問哪些事只有採取行動才能學到。",
+        "ja": "競争圧力は逆方向に判断を傾けることがある。他社が希少な立地を確保したり独占販売契約を結んだりする可能性が高ければ、待つことで機会そのものを失いかねない。早期投資も、技能獲得、関係構築、実際の操業を通じた学習によって価値ある選択肢を生む。投資機会が永遠に利用可能だとするモデルは延期の価値を大きく過大評価し得る。待つことで何を学べるかだけでなく、行動して初めて学べることは何かも問う必要がある。"
+      },
+      {
+        "en": "A well designed investment proposal should consequently describe the decision calendar as carefully as the expected return. It should identify which expenditures are recoverable, which assumptions are uncertain, what evidence would trigger the next commitment, and the cost of keeping alternatives available. This makes a proposal easier to challenge and revise. The central insight is that flexibility can be an economically meaningful asset. Its value is not unlimited, and it does not replace disciplined valuation. Rather, it expands valuation to include the opportunity costs and future choices that a single immediate investment calculation can overlook.",
+        "zh": "因此設計良好的投資提案應像描述預期報酬那樣仔細描述決策時程，指出哪些支出可回收、哪些假設不確定、哪些證據會觸發下一次承諾，以及保留替代方案的成本。這使提案更容易受到質疑並修訂。核心洞見是彈性可以是具有經濟意義的資產。它的價值並非無限，也不取代嚴謹估值；而是擴展估值，納入單一次立即投資計算可能忽略的機會成本和未來選擇。",
+        "ja": "したがって優れた投資提案では期待収益と同じように意思決定の日程も丁寧に記述すべきだ。回収可能な支出、不確実な仮定、次の資金投入を決める証拠、代替案を残す費用を明示する。これによって提案を検証し、修正しやすくなる。核心は柔軟性が経済的な価値を持つ資産になり得るという点である。その価値は無制限ではなく、厳密な評価に取って代わるものでもない。むしろ、即時投資だけの計算では見落とし得る機会費用や将来の選択を評価に組み込むのである。"
+      }
+    ],
+    "readingTime": "8–10 min",
+    "why": "透過企業投資算例學習等待權、不可逆成本、資訊價值與分階段投資。",
+    "author": "AI 原創學習文章",
+    "grammar": [
+      {
+        "title": "rather than + -ing",
+        "body": "強調替代結果：rather than losing forty。"
+      },
+      {
+        "title": "If + hypothetical clause",
+        "body": "用假設條件清楚界定模型。"
+      },
+      {
+        "title": "not only ... but also ...",
+        "body": "並列兩種不可忽略的考量。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pindyck: Irreversibility, Uncertainty, and Investment",
+        "url": "https://www.nber.org/papers/w3307",
+        "note": "不可逆投資及等待資訊的理論背景。"
+      },
+      {
+        "label": "Pindyck: Sunk Costs and Real Options in Antitrust",
+        "url": "https://www.nber.org/papers/w11430",
+        "note": "承諾資源時放棄等待選擇的機會成本。"
+      }
+    ],
+    "quality": "原創企業決策算例；忽略短期間折現且假設資訊完全揭露、成本不變，並非個別投資建議。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "irreversible",
+        "pos": "adjective",
+        "ipa": "/ˌɪrɪˈvɝːsəbəl/",
+        "zh": "不可逆的",
+        "ja": "不可逆の",
+        "usage": "irreversible investment"
+      },
+      {
+        "term": "expenditure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspendɪtʃər/",
+        "zh": "支出",
+        "ja": "支出",
+        "usage": "recover the expenditure"
+      },
+      {
+        "term": "commitment",
+        "pos": "noun",
+        "ipa": "/kəˈmɪtmənt/",
+        "zh": "承諾",
+        "ja": "確約",
+        "usage": "making a commitment"
+      },
+      {
+        "term": "net present value",
+        "pos": "noun",
+        "ipa": "/net ˈprezənt ˈvæljuː/",
+        "zh": "淨現值",
+        "ja": "正味現在価値",
+        "usage": "expected net present value"
+      },
+      {
+        "term": "postpone",
+        "pos": "verb",
+        "ipa": "/poʊstˈpoʊn/",
+        "zh": "延後",
+        "ja": "延期する",
+        "usage": "postpone every profitable investment"
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmentəl/",
+        "zh": "增量的",
+        "ja": "増分の",
+        "usage": "gross incremental value"
+      },
+      {
+        "term": "discounting",
+        "pos": "noun",
+        "ipa": "/ˈdɪskaʊntɪŋ/",
+        "zh": "折現",
+        "ja": "割引",
+        "usage": "ignore discounting"
+      },
+      {
+        "term": "real option",
+        "pos": "noun",
+        "ipa": "/ˈriːəl ˈɑːpʃən/",
+        "zh": "實質選擇權",
+        "ja": "リアルオプション",
+        "usage": "a real option"
+      },
+      {
+        "term": "enforceable",
+        "pos": "adjective",
+        "ipa": "/ɪnˈfɔːrsəbəl/",
+        "zh": "可強制執行的",
+        "ja": "強制執行可能な",
+        "usage": "enforceable contractual terms"
+      },
+      {
+        "term": "distribution",
+        "pos": "noun",
+        "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+        "zh": "分布",
+        "ja": "分布",
+        "usage": "distribution of outcomes"
+      },
+      {
+        "term": "restrictive",
+        "pos": "adjective",
+        "ipa": "/rɪˈstrɪktɪv/",
+        "zh": "限制性的",
+        "ja": "制約の強い",
+        "usage": "too restrictive"
+      },
+      {
+        "term": "economies of scale",
+        "pos": "noun",
+        "ipa": "/ɪˈkɑːnəmiz əv skeɪl/",
+        "zh": "規模經濟",
+        "ja": "規模の経済",
+        "usage": "economies of scale"
+      },
+      {
+        "term": "overstate",
+        "pos": "verb",
+        "ipa": "/ˌoʊvərˈsteɪt/",
+        "zh": "高估",
+        "ja": "過大評価する",
+        "usage": "overstate the value"
+      },
+      {
+        "term": "recoverable",
+        "pos": "adjective",
+        "ipa": "/rɪˈkʌvərəbəl/",
+        "zh": "可回收的",
+        "ja": "回収可能な",
+        "usage": "expenditures are recoverable"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "give up",
+        "explanation": "放棄"
+      },
+      {
+        "term": "hold an opportunity open",
+        "explanation": "保留機會"
+      },
+      {
+        "term": "shift the balance",
+        "explanation": "改變權衡結果"
+      },
+      {
+        "term": "trigger a commitment",
+        "explanation": "觸發資源承諾"
+      }
+    ],
+    "business": [
+      {
+        "term": "staged investment",
+        "explanation": "分階段投入資源，保留後續擴張或退出選擇"
+      },
+      {
+        "term": "decision calendar",
+        "explanation": "明確標示決策點、必要資訊與承諾時程"
+      },
+      {
+        "term": "opportunity cost",
+        "explanation": "因選擇一項方案而放棄的最佳替代價值"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is immediate investment NPV in the example?",
+        "answer": "Ten units."
+      },
+      {
+        "question": "What is the expected value of waiting before fees?",
+        "answer": "Thirty units."
+      },
+      {
+        "question": "What is the incremental value before costs?",
+        "answer": "Twenty units relative to investing immediately."
+      },
+      {
+        "question": "Why might immediate investment still be preferable?",
+        "answer": "Delay costs, lost access, or learning through action may outweigh waiting benefits."
+      }
+    ],
+    "wordCount": 943
+  }
+}
