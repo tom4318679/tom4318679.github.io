@@ -1,0 +1,225 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-24-4",
+    "date": "2026-12-24",
+    "title": "The Hidden Costs of Technical Debt",
+    "level": "B2",
+    "contentType": "Technology & Management",
+    "paragraphs": [
+      {
+        "en": "A small software team once built an application that handled customer orders. In its first year, every change was easy because the application had only a few functions. When management requested a new shipping method, the team copied an existing function and modified it slightly. The new feature worked and the deadline was met. Several years later, however, there were five nearly identical shipping functions, each with different assumptions. A simple change in the way shipping fees were calculated now required a careful search through the entire application.",
+        "zh": "一個小型軟體團隊曾建立處理客戶訂單的應用程式。第一年時，因功能不多，每項修改都很容易。管理層要求新的配送方式時，團隊複製既有函式並稍作修改，新功能正常運作，也如期完成。幾年後，卻有五個近乎相同的配送函式，各自有不同假設。如今配送費計算方式的小改動就需要仔細搜尋整個應用程式。",
+        "ja": "ある小規模なソフトウェアチームが顧客注文を処理するアプリを作った。初年度は機能が少なく、変更も容易だった。経営陣から新しい配送方法を求められると、既存の関数をコピーして少し変更した。新機能は動作し、期限にも間に合った。しかし数年後、異なる前提を持つほぼ同じ配送関数が五つも存在した。送料の計算方法を少し変えるにも、アプリ全体を慎重に調べる必要が生じた。"
+      },
+      {
+        "en": "This situation illustrates what software engineers call technical debt. The metaphor compares a compromise in the internal design of software to borrowing resources from the future. A shortcut may deliver a valuable result today, but it can make subsequent changes more expensive. The additional effort required because of the compromise resembles interest, while the work of improving the design resembles paying down the principal. Not every shortcut is irresponsible. A temporary solution can be rational when a genuine deadline matters and the team knows how it will manage the consequences.",
+        "zh": "這種情況說明軟體工程師所稱的技術債。這項比喻將軟體內部設計的妥協比作向未來借入資源。捷徑今天可能交付有價值的結果，卻使後續修改更昂貴。因妥協而增加的工作類似利息，改善設計的工作則類似償還本金。並非每條捷徑都不負責任：在確有時限且團隊知道如何處理後果時，臨時解法可能合理。",
+        "ja": "この状況はソフトウェア技術者が技術的負債と呼ぶものを示している。この比喩では、内部設計上の妥協を将来から資源を借りることになぞらえる。近道は今日価値を生む一方、その後の変更を高くつかせることがある。妥協による追加作業は利息に、設計を改善する作業は元本の返済に似ている。すべての近道が無責任とは限らない。重要な期限があり、結果への対応方法が分かっていれば、暫定的な解決策は合理的になり得る。"
+      },
+      {
+        "en": "Technical debt becomes especially costly when responsibilities are duplicated or unclear. Suppose the order application stores a discount rule in both the checkout screen and the service that creates invoices. If a developer updates only one copy, the displayed price may disagree with the invoice. Engineers may add another correction to hide the inconsistency, but that correction creates yet another place where the rule must be understood. Each workaround increases the mental effort needed to predict what the system will do.",
+        "zh": "權責重複或不明確時，技術債特別昂貴。假設訂單系統在結帳畫面與建立發票的服務中都保存折扣規則。若開發者只更新其中一份，顯示價格可能與發票不同。工程師可能再加入另一個修正來掩蓋不一致，但修正又創造了一個需要理解規則的位置。每項權宜措施都增加預測系統行為所需的心力。",
+        "ja": "責務が重複したり不明確だったりすると技術的負債は特に高くつく。注文アプリが割引ルールを決済画面と請求書作成サービスの両方に保持しているとしよう。一方だけ更新すると表示価格と請求額が食い違う可能性がある。不一致を隠すためさらに修正を加えても、ルールを理解する必要のある場所が増える。暫定対応のたび、システムの挙動を予測するための認知的な負担が増す。"
+      },
+      {
+        "en": "Consider a hypothetical team that changes its shipping rules eight times per year. Under a clear design, each change would require two engineering hours. Under the current design, each requires five hours because the team must examine several copies, reconcile differences, and run additional tests. The recurring excess is twenty-four hours per year. If consolidating the rules takes twelve hours and future demand remains similar, the investment could recover its initial effort within six months. Actual results will be affected by changing requirements, testing costs, and the risk of introducing defects.",
+        "zh": "假設團隊每年修改配送規則八次。清晰設計下每次需要兩個工程工時，現行設計則需五小時，因必須檢查多份規則、調和差異並執行額外測試。每年反覆多花二十四小時。若整合規則需十二小時且未來需求維持相似，這項投入可能在半年內收回初始工時。實際結果受需求變化、測試成本及引入缺陷風險影響。",
+        "ja": "配送ルールを年八回変更する架空のチームを考えよう。明確な設計なら変更に二時間、現状では複数のコピーを確認し、差異を調整し、追加テストをするため五時間を要する。年間で余分に二十四時間を費やす。ルールの統合に十二時間かかり、将来の需要も同様なら、半年で初期作業を回収できる可能性がある。実際の結果は要件の変化、テスト費用、不具合を導入するリスクに左右される。"
+      },
+      {
+        "en": "The burden does not appear only in development estimates. New employees take longer to learn the system, experienced employees become essential because they remember undocumented exceptions, and managers receive less reliable delivery forecasts. The company may hesitate to improve a product because every modification appears risky. In this way, technical debt can reduce strategic flexibility. Yet the most complicated-looking code is not always the most urgent problem. A stable component that rarely changes may generate little recurring cost despite its awkward design.",
+        "zh": "負擔不只反映在開發工時估算。新進員工需要更久學習系統，資深員工因記得 undocumented（未記錄的）例外而變得不可或缺，管理者得到的交付預測也更不可靠。公司可能因每項修改都顯得危險而不願改善產品。技術債因此降低策略彈性。然而，看起來最複雜的程式不總是最急迫的問題。一個很少修改的穩定元件即使設計不佳，也可能只產生少量反覆成本。",
+        "ja": "負担は開発見積もりだけに表れるわけではない。新入社員は習得に時間がかかり、記録されていない例外を覚えているベテランは欠かせない存在となり、経営者が受け取る納期予測の信頼性は低下する。変更のたびにリスクがあるように見えれば、製品改善もためらう。このように技術的負債は戦略上の柔軟性を損ない得る。ただし、複雑に見えるコードが最優先とは限らない。めったに変更しない安定した部品なら、設計が不格好でも継続費用はわずかかもしれない。"
+      },
+      {
+        "en": "Refactoring means improving the internal structure while preserving the behavior that users depend on. Before replacing duplicated shipping logic, a team can identify which component should own the rule, document the expected behavior, and build tests around real and unusual orders. Then it can redirect callers to the common function and retire redundant implementations. If the existing behavior contains defects, changing that behavior should be a separate, explicit decision rather than an accidental side effect of the restructuring.",
+        "zh": "重構是改善內部結構，同時維持使用者依賴的行為。替換重複配送邏輯之前，團隊可確定由哪個元件擁有規則，記錄預期行為，並針對實際與特殊訂單建立測試。接著可將呼叫者轉向共用函式，淘汰冗餘實作。若既有行為包含缺陷，改變行為應是獨立且明確的決策，而非重整結構時的意外副作用。",
+        "ja": "リファクタリングとは、利用者が依存する挙動を保ちながら内部構造を改善することだ。重複する配送ロジックを置き換える前に、誰がルールの責務を持つべきかを決め、期待する挙動を文書化し、通常の注文と例外的な注文のテストを作る。その後、呼び出し元を共通関数へ移し、冗長な実装を廃止する。現状に不具合があるなら、挙動変更は構造改善の偶然の副作用ではなく、独立した明示的な判断とするべきだ。"
+      },
+      {
+        "en": "Management can make technical debt visible by tracking recurring maintenance effort, failure rates, and the features delayed by structural problems. A useful backlog describes the affected business process, proposed improvement, expected benefit, and evidence needed to verify success. Instead of promising a complete rewrite, teams can prioritize the debt that repeatedly slows important changes and measure results after each improvement. The objective is not to make every line of code elegant. It is to keep the application adaptable at a sustainable cost.",
+        "zh": "管理層可透過追蹤反覆維護工時、失敗率，以及因結構問題延誤的功能，使技術債可見。實用的待辦項目會描述受影響流程、改善方案、預期收益及驗證成功所需證據。團隊不必承諾全面重寫，而能優先處理反覆拖慢重要改動的債務，並在每次改善後衡量結果。目標不是讓每行程式都優雅，而是讓應用程式以可持續成本保持適應能力。",
+        "ja": "経営側は繰り返し発生する保守工数、障害率、構造上の問題で遅れた機能を追跡することで技術的負債を可視化できる。役に立つバックログには、影響を受ける業務、改善案、期待効果、成功を検証するための証拠を記す。全面的な書き直しを約束する代わりに、重要な変更を繰り返し遅らせる負債を優先し、改善ごとに結果を測る。目標は全行を美しくすることではなく、持続可能な費用でアプリの適応力を保つことだ。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "用重複權責、維護成本算例與測試重構流程理解技術債的真正成本。",
+    "vocabulary": [
+      {
+        "term": "technical debt",
+        "pos": "noun phrase",
+        "ipa": "/ˈtɛknɪkəl dɛt/",
+        "zh": "技術債",
+        "ja": "技術的負債",
+        "usage": "call technical debt"
+      },
+      {
+        "term": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑmprəˌmaɪz/",
+        "zh": "妥協",
+        "ja": "妥協",
+        "usage": "a compromise in the internal design"
+      },
+      {
+        "term": "subsequent",
+        "pos": "adjective",
+        "ipa": "/ˈsʌbsəkwənt/",
+        "zh": "後續的",
+        "ja": "その後の",
+        "usage": "subsequent changes"
+      },
+      {
+        "term": "principal",
+        "pos": "noun",
+        "ipa": "/ˈprɪnsəpəl/",
+        "zh": "本金",
+        "ja": "元本",
+        "usage": "paying down the principal"
+      },
+      {
+        "term": "duplicate",
+        "pos": "verb",
+        "ipa": "/ˈdupləˌkeɪt/",
+        "zh": "重複",
+        "ja": "重複させる",
+        "usage": "responsibilities are duplicated"
+      },
+      {
+        "term": "inconsistency",
+        "pos": "noun",
+        "ipa": "/ˌɪnkənˈsɪstənsi/",
+        "zh": "不一致",
+        "ja": "不整合",
+        "usage": "hide the inconsistency"
+      },
+      {
+        "term": "workaround",
+        "pos": "noun",
+        "ipa": "/ˈwɝkəˌraʊnd/",
+        "zh": "權宜解法",
+        "ja": "暫定対応",
+        "usage": "Each workaround"
+      },
+      {
+        "term": "reconcile",
+        "pos": "verb",
+        "ipa": "/ˈrɛkənˌsaɪl/",
+        "zh": "調和／核對",
+        "ja": "整合させる",
+        "usage": "reconcile differences"
+      },
+      {
+        "term": "recurring",
+        "pos": "adjective",
+        "ipa": "/rɪˈkɝɪŋ/",
+        "zh": "反覆發生的",
+        "ja": "繰り返し発生する",
+        "usage": "recurring excess"
+      },
+      {
+        "term": "refactoring",
+        "pos": "noun",
+        "ipa": "/riˈfæktərɪŋ/",
+        "zh": "重構",
+        "ja": "リファクタリング",
+        "usage": "Refactoring means improving"
+      },
+      {
+        "term": "redundant",
+        "pos": "adjective",
+        "ipa": "/rɪˈdʌndənt/",
+        "zh": "冗餘的",
+        "ja": "冗長な",
+        "usage": "redundant implementations"
+      },
+      {
+        "term": "sustainable",
+        "pos": "adjective",
+        "ipa": "/səˈsteɪnəbəl/",
+        "zh": "可持續的",
+        "ja": "持続可能な",
+        "usage": "a sustainable cost"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while preserving + 名詞",
+        "body": "表示改善結構之際仍保存既有行為。"
+      },
+      {
+        "title": "Under a clear design ... Under the current design ...",
+        "body": "以平行對比凸顯條件和工時差異。"
+      },
+      {
+        "title": "rather than an accidental side effect",
+        "body": "rather than 引出應避免的替代結果。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "meet a deadline",
+        "explanation": "趕上期限"
+      },
+      {
+        "term": "pay down the principal",
+        "explanation": "逐步還本金"
+      },
+      {
+        "term": "generate recurring cost",
+        "explanation": "產生反覆成本"
+      },
+      {
+        "term": "retire redundant implementations",
+        "explanation": "淘汰冗餘實作"
+      }
+    ],
+    "business": [
+      {
+        "term": "Identify a single owner for the business rule.",
+        "explanation": "確立業務規則的唯一權責。"
+      },
+      {
+        "term": "Quantify the recurring maintenance burden.",
+        "explanation": "量化反覆維護負擔。"
+      },
+      {
+        "term": "Separate behavior changes from structural changes.",
+        "explanation": "分離行為變更與結構變更。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the recurring excess in the example?",
+        "answer": "24 hours per year."
+      },
+      {
+        "question": "Why can duplicated responsibilities cause defects?",
+        "answer": "Copies can be updated inconsistently."
+      },
+      {
+        "question": "What is the purpose of a behavior-preserving refactor?",
+        "answer": "To improve structure without unexpectedly changing user-visible behavior."
+      },
+      {
+        "question": "Why is not all awkward code urgent debt?",
+        "answer": "Rarely changed components may have low recurring cost."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Martin Fowler — Technical Debt",
+        "url": "https://martinfowler.com/bliki/TechnicalDebt.html",
+        "note": "技術債比喻、利息和改善結構的決策框架。"
+      }
+    ],
+    "quality": "原創案例與假設工時，並非所有程式的實證成本估算。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "wordCount": 592
+  }
+}
