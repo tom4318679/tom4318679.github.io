@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 24 日更新",
+      "items": [
+        {
+          "text": "本期 45 項有效或已公告優惠與票價。新增收錄 3 項，修正 JCB Gold Apple Store 回饋上限為 ¥10,000。兩項待複核 Amex 優惠未計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期重點",
+      "refs": [
+        {
+          "section": "offers",
+          "id": "smbc-ana-winter-202611"
+        },
+        {
+          "section": "offers",
+          "id": "smbc-ana-home-202611"
+        },
+        {
+          "section": "offers",
+          "id": "jcb-apple-0pct-202607"
+        },
+        {
+          "section": "signup",
+          "id": "jcb-gold-202612-signup"
+        }
+      ]
+    }
+  ]
+}
