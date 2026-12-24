@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-22",
+  "latest": "2026-12-24",
   "issues": [
+    {
+      "id": "2026-12-24",
+      "descriptor": "data/2026-12-24.json",
+      "headline": "JCB Apple 回饋上限與免息分期、ANA 卡年末抽哩程"
+    },
     {
       "id": "2026-12-22",
       "descriptor": "data/2026-12-22.json",
