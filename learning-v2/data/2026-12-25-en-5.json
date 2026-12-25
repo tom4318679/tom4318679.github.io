@@ -1,0 +1,269 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-25-5",
+    "date": "2026-12-25",
+    "title": "The Limits of Prediction in Complex Systems",
+    "level": "C1",
+    "contentType": "Science & Economics · Deep Dive",
+    "paragraphs": [
+      {
+        "en": "When a weather service predicts a storm several days in advance, the forecast may appear to be a straightforward description of the future. In fact, it is the result of a complicated process involving observations, physical equations, numerical approximations, and assumptions about processes that cannot be measured directly. The forecast may accurately identify the broad movement of a weather system while remaining uncertain about the precise location of its heaviest rainfall. This combination of useful knowledge and unavoidable uncertainty is characteristic of many complex systems, not just the atmosphere.",
+        "zh": "當氣象服務提前數天預測一場風暴時，預報可能看似對未來的直接描述。實際上，它是一項複雜流程的結果，涉及觀測、物理方程式、數值近似和無法直接測量之過程的假設。預報可能準確辨識氣象系統的大致移動方向，卻無法確定最大降雨的確切地點。這種有用知識與不可避免不確定性的結合，是許多複雜系統而不只是大氣的特徵。",
+        "ja": "気象機関が数日前に嵐を予測すると、予報は未来をそのまま描写しているように見える。実際には観測、物理方程式、数値的な近似、直接測定できない過程についての仮定を含む複雑な作業の結果である。気象システムの大まかな動きは正しく把握できても、最も強い雨が降る正確な場所には不確実性が残る。役立つ知識と避けられない不確実性の組み合わせは、大気だけでなく多くの複雑系に特徴的である。"
+      },
+      {
+        "en": "A linear relationship is relatively easy to understand because the effect of an additional unit of input does not depend on the level of that input in the same way as a nonlinear relationship does. Consider a delivery company operating under light traffic. Adding one more vehicle may have little effect on the speed of existing vehicles. However, when a road is already operating close to its capacity, a similar addition can contribute to congestion that affects many travelers. The same intervention can therefore have different consequences depending on the state of the system.",
+        "zh": "線性關係相對容易理解，因為增加一單位輸入的效果不會如非線性關係般取決於輸入水準。想像一家配送公司在交通順暢時營運，多加一輛車可能對既有車輛速度影響不大。然而當道路已接近容量極限，類似增加可能促成影響大量旅客的壅塞。因此同樣的干預可能因系統狀態不同而造成不同後果。",
+        "ja": "線形の関係は比較的理解しやすい。入力を一単位増やしたときの効果が、非線形の関係のように入力水準に依存しないためである。交通量が少ない状況で営業する配送会社を考えよう。車両を一台追加しても既存車両の速度にはほとんど影響しないかもしれない。しかし道路が容量の限界に近い場合、同じ追加が多数の移動者に影響する渋滞を引き起こす一因になり得る。同じ介入でもシステムの状態によって結果が異なる。"
+      },
+      {
+        "en": "Nonlinearity is not identical to chaos. Some nonlinear systems settle into stable patterns and can be predicted quite well. In certain deterministic chaotic systems, however, tiny differences in the initial conditions can grow until two trajectories become substantially different. Imagine two hypothetical model runs that begin with nearly identical measurements. Their outputs may remain close for a short time and then diverge as the simulations continue. Even if the underlying mathematical rules are known, obtaining perfectly accurate initial measurements is generally impossible. Better observations can extend a useful prediction horizon without making it unlimited.",
+        "zh": "非線性並不等同混沌。有些非線性系統會穩定於固定模式，因此可相當準確地預測。然而在某些確定性混沌系統中，初始條件的微小差異會擴大，直到兩條軌跡大幅不同。想像兩次假設模型運算以幾乎相同的測量開始，短時間內輸出可能接近，之後隨模擬繼續而分歧。即使已知底層數學規則，取得完全精確初始測量通常仍不可能。更佳觀測可以延長有用的預測期限，卻不能使其無限延長。",
+        "ja": "非線形性はカオスと同じではない。安定したパターンに収束し、かなり正確に予測できる非線形系もある。しかし一部の決定論的カオス系では初期条件の小さな違いが増幅し、二つの軌道が大きく異なるようになる。ほぼ同じ測定値から始める二回の架空のモデル計算を想像しよう。短時間は出力が接近していても、計算を進めると乖離することがある。基礎となる数学的規則を知っていても、完全に正確な初期測定は一般に不可能である。観測の改善は有用な予測期間を延ばせるが、無限にはできない。"
+      },
+      {
+        "en": "Another limitation arises because a model is a representation of a system rather than the system itself. Every model selects certain variables and relationships while omitting others. A transport model may represent the total number of passengers traveling between two stations but ignore the different reasons for their journeys. This simplification can be entirely appropriate when the aim is to estimate daily demand. It may become problematic when a new policy affects commuters and tourists differently. A model that worked well for an earlier question can fail when applied to a different one.",
+        "zh": "另一項限制源自模型是系統的表徵，而非系統本身。每個模型選取某些變數與關係，同時忽略其他。交通模型可能表示兩站間乘客總數，卻忽略旅程目的差異。若目標是估計每日需求，這項簡化可能完全合理；當新政策對通勤者與遊客造成不同影響時，問題便可能出現。適用於先前問題的模型可能無法處理不同問題。",
+        "ja": "別の制約は、モデルがシステムそのものではなく、その表現であることから生じる。どのモデルも特定の変数と関係を選び、他を省略する。交通モデルは二駅間を移動する乗客の総数を表しても、移動目的の違いは無視するかもしれない。日々の需要を推定する目的なら、その簡略化は十分に妥当である。しかし新しい政策が通勤者と観光客に異なる影響を与えると問題になり得る。以前の問いに有効なモデルでも、別の問いに当てはめると失敗し得る。"
+      },
+      {
+        "en": "Complex systems may also contain feedback loops. When a company receives unexpectedly high demand for a product, it may increase production. If many competitors react in the same manner, the resulting expansion of supply can eventually reduce prices and profits. The original increase in demand produces actions that alter the conditions on which subsequent decisions depend. A model that treats supply and demand as fixed inputs might miss this adjustment. Feedback can sometimes stabilize a system, and in other circumstances it can amplify disruptions or generate oscillations.",
+        "zh": "複雜系統也可能包含回饋迴路。當公司遇到超出預期的產品需求時，可能增加生產。若許多競爭者採相同方式反應，供給擴張最終可能降低價格和利潤。原本的需求增加產生行動，改變後續決策所依據的條件。將供需視為固定輸入的模型可能遺漏這種調整。回饋有時能穩定系統，在其他情況則可能放大干擾或產生振盪。",
+        "ja": "複雑系にはフィードバックループも存在し得る。製品需要が予想を超えた企業は生産を増やすかもしれない。多くの競合企業も同様に反応すると、供給の拡大によって最終的に価格や利益が低下することがある。最初の需要増加が行動を引き起こし、その後の意思決定の前提を変える。供給と需要を固定的な入力とするモデルは、この調整を見落としかねない。フィードバックは安定化をもたらすこともあれば、混乱を増幅したり振動を生じさせたりすることもある。"
+      },
+      {
+        "en": "Human behavior introduces a further complication: a prediction can become part of the system it describes. If commuters hear that a particular railway line will be crowded tomorrow, some may change their departure time or choose another route. Their responses can reduce the congestion that the prediction originally anticipated. In financial markets, expectations about future prices can influence current buying and selling decisions. Predicting an outcome may be harder when the people being modeled can observe the prediction and modify their own behavior in response to it.",
+        "zh": "人類行為帶來另一層複雜性：預測本身能成為其描述的系統之一部分。若通勤者聽說某鐵路線明天會壅擠，有些可能改變出發時間或選擇其他路線。他們的反應可能減輕原本預測的壅塞。在金融市場中，對未來價格的預期會影響現在的買賣決策。當被模型描述的人能觀察預測並改變自身行為時，預測結果可能更困難。",
+        "ja": "人間の行動にはさらに難しい点がある。予測そのものが、予測対象のシステムの一部になり得るのだ。ある鉄道路線が明日混雑すると通勤者が聞けば、出発時間や経路を変える人がいる。その反応によって当初予測された混雑が減るかもしれない。金融市場では将来の価格への予想が現在の売買判断に影響を与え得る。モデルの対象となる人々が予測を見て自分の行動を変えられる場合、結果の予測はより難しくなる。"
+      },
+      {
+        "en": "Machine learning introduces related difficulties. A model trained on extensive historical records can learn patterns that are stable within those records without learning causal mechanisms that remain valid in a new environment. Imagine a sales forecasting model trained when a retailer operated during consistent opening hours. After the hours change, the historical relationship between time of day and demand may no longer hold. The algorithm may still produce a precise numerical forecast, but numerical precision is not the same as justified confidence. Evaluation on representative recent data is essential.",
+        "zh": "機器學習帶來相關難題。以大量歷史紀錄訓練的模型能學到在這些資料內穩定的模式，卻未必學到在新環境仍有效的因果機制。想像銷售預測模型在零售商營業時間一致時訓練。營業時間更改後，時段與需求的歷史關係可能不再成立。演算法仍可能產出精確數字預報，但數值精確不等於合理信心。使用具代表性的近期資料評估至關重要。",
+        "ja": "機械学習にも関連する難しさがある。膨大な過去の記録で学習したモデルは、その記録内で安定したパターンを学んでも、新しい環境でも成り立つ因果の仕組みを学んでいるとは限らない。小売店の営業時間が一定だった時期のデータで売上予測モデルを学習したとしよう。営業時間が変われば、時間帯と需要の歴史的関係が成立しなくなるかもしれない。アルゴリズムは精密な数値予測を出せても、数値の精密さと根拠のある確信は別である。代表性のある最近のデータでの評価が不可欠だ。"
+      },
+      {
+        "en": "One response to uncertainty is to produce an ensemble of forecasts rather than a single prediction. Meteorologists do this by running multiple simulations that vary aspects of the initial state or the numerical model. The resulting distribution reflects the range of outcomes represented by those simulations, not necessarily every possible outcome. For example, if thirty members out of a hypothetical ensemble of one hundred predict rainfall above a specified threshold, the proportion is thirty percent. Interpreting it as a probability requires attention to model calibration and the quality of the ensemble.",
+        "zh": "因應不確定性的一種方式是生成集成預測，而非單一預測。氣象學家執行多次模擬，改變初始狀態或數值模型的某些面向。結果分布反映這些模擬所代表的可能結果範圍，未必涵蓋全部可能。舉例來說，假設一百個集成成員中有三十個預測降雨超過指定門檻，比例是百分之三十。將其解讀為機率需注意模型校準與集成品質。",
+        "ja": "不確実性への対応の一つが、単一の予測ではなくアンサンブル予測を作ることである。気象学では初期状態や数値モデルの一部を変え、複数のシミュレーションを行う。得られる分布はそれらの計算で表現された結果の範囲を示し、すべての可能な結果を必ず網羅するわけではない。架空の百個のメンバーのうち三十個が降水量の所定の閾値超過を予測したなら、割合は三十％である。確率として解釈するにはモデルの較正とアンサンブルの質に注意が必要だ。"
+      },
+      {
+        "en": "For practical decisions, the consequences of forecast errors may matter more than the accuracy of a central estimate. A warehouse manager deciding how much inventory to hold faces different costs when demand is underestimated and when demand is overestimated. Missing a valuable order and paying for unused storage are not equivalent consequences. Instead of choosing a forecast and treating it as certain, the manager can compare several actions across plausible demand scenarios. The resulting choice should depend on the company's capacity to absorb losses, the ability to obtain additional stock quickly, and the consequences of shortages.",
+        "zh": "對實務決策而言，預測錯誤的後果可能比中央估計的準確性更重要。決定庫存數量的倉庫管理者，在需求低估及高估時面臨不同成本。錯失高價值訂單和支付未使用倉儲成本不是等同的後果。與其選擇預測並視為確定，管理者可以在可能需求情境下比較多種行動。最後選擇應取決於公司吸收損失的能力、快速取得額外存貨的能力，以及缺貨後果。",
+        "ja": "実務上の意思決定では、中心的な推定値の精度より、予測が外れた場合の結果が重要なことがある。在庫量を決める倉庫管理者は、需要の過小推定と過大推定で異なる費用に直面する。価値のある注文を逃すことと、使わない保管場所に費用を払うことは同等の結果ではない。一つの予測を確実とみなすのではなく、もっともらしい需要シナリオごとに複数の行動を比較できる。その選択は損失への耐性、追加在庫を迅速に調達する能力、欠品による結果に応じて決めるべきだ。"
+      },
+      {
+        "en": "The central lesson is not that prediction is useless. On the contrary, even an imperfect forecast can improve decisions substantially when its limitations are understood. The more responsible question is what can be predicted, with what degree of uncertainty, over what period, and for what purpose. Organizations that continually measure forecast errors, revise their assumptions, and prepare responses to unexpected outcomes are better positioned to use models effectively. A mature approach to complex systems combines the ambition to learn about the future with the humility to recognize what remains unknown.",
+        "zh": "核心教訓不是預測毫無用處。相反，只要了解其限制，即使不完美的預報也能大幅改善決策。更負責任的問題是：能預測什麼、不確定性程度為何、在何種期間內，以及為何種目的。持續測量預測錯誤、修正假設並準備意外情境應對方案的組織，更能有效使用模型。成熟的複雜系統方法會結合探索未來的企圖心，以及承認仍未知事物的謙遜。",
+        "ja": "中心的な教訓は予測が無意味だということではない。むしろ限界を理解していれば、不完全な予測でも意思決定を大きく改善できる。より責任ある問いは、何を、どれほどの不確実性を伴って、どの期間にわたり、何のために予測できるかである。予測誤差を継続的に測定し、仮定を見直し、予想外の結果に備える組織は、モデルをより効果的に活用できる立場にある。複雑系への成熟した姿勢は、未来を知ろうとする意欲と、未知を認める謙虚さを併せ持つ。"
+      }
+    ],
+    "readingTime": "8–10 min",
+    "author": "AI 原創學習文章",
+    "why": "以氣象、交通、AI 與庫存決策解析非線性、混沌、模型誤差、回饋及集成預測。",
+    "vocabulary": [
+      {
+        "term": "approximation",
+        "pos": "noun",
+        "ipa": "/əˌprɑksəˈmeɪʃən/",
+        "zh": "近似",
+        "ja": "近似",
+        "usage": "numerical approximations"
+      },
+      {
+        "term": "nonlinear",
+        "pos": "adjective",
+        "ipa": "/nɑnˈlɪniər/",
+        "zh": "非線性的",
+        "ja": "非線形の",
+        "usage": "nonlinear relationship"
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvɛnʃən/",
+        "zh": "干預",
+        "ja": "介入",
+        "usage": "the same intervention"
+      },
+      {
+        "term": "deterministic",
+        "pos": "adjective",
+        "ipa": "/dɪˌtɝməˈnɪstɪk/",
+        "zh": "確定性的",
+        "ja": "決定論的な",
+        "usage": "deterministic chaotic systems"
+      },
+      {
+        "term": "trajectory",
+        "pos": "noun",
+        "ipa": "/trəˈdʒɛktəri/",
+        "zh": "軌跡",
+        "ja": "軌道",
+        "usage": "two trajectories"
+      },
+      {
+        "term": "diverge",
+        "pos": "verb",
+        "ipa": "/daɪˈvɝdʒ/",
+        "zh": "分歧",
+        "ja": "乖離する",
+        "usage": "then diverge"
+      },
+      {
+        "term": "horizon",
+        "pos": "noun",
+        "ipa": "/həˈraɪzən/",
+        "zh": "時間範圍",
+        "ja": "期間",
+        "usage": "prediction horizon"
+      },
+      {
+        "term": "representation",
+        "pos": "noun",
+        "ipa": "/ˌrɛprɪzɛnˈteɪʃən/",
+        "zh": "表徵",
+        "ja": "表現",
+        "usage": "a representation of a system"
+      },
+      {
+        "term": "oscillation",
+        "pos": "noun",
+        "ipa": "/ˌɑsəˈleɪʃən/",
+        "zh": "振盪",
+        "ja": "振動",
+        "usage": "generate oscillations"
+      },
+      {
+        "term": "causal",
+        "pos": "adjective",
+        "ipa": "/ˈkɔzəl/",
+        "zh": "因果的",
+        "ja": "因果的な",
+        "usage": "causal mechanisms"
+      },
+      {
+        "term": "ensemble",
+        "pos": "noun",
+        "ipa": "/ɑnˈsɑmbəl/",
+        "zh": "集成",
+        "ja": "アンサンブル",
+        "usage": "ensemble of forecasts"
+      },
+      {
+        "term": "threshold",
+        "pos": "noun",
+        "ipa": "/ˈθrɛʃˌhoʊld/",
+        "zh": "門檻",
+        "ja": "閾値",
+        "usage": "specified threshold"
+      },
+      {
+        "term": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkælɪˈbreɪʃən/",
+        "zh": "校準",
+        "ja": "較正",
+        "usage": "model calibration"
+      },
+      {
+        "term": "plausible",
+        "pos": "adjective",
+        "ipa": "/ˈplɔzəbəl/",
+        "zh": "合理可能的",
+        "ja": "もっともらしい",
+        "usage": "plausible demand scenarios"
+      },
+      {
+        "term": "humility",
+        "pos": "noun",
+        "ipa": "/hjuˈmɪləti/",
+        "zh": "謙遜",
+        "ja": "謙虚さ",
+        "usage": "humility to recognize"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than the system itself",
+        "body": "以 rather than 對比模型與現實。"
+      },
+      {
+        "title": "not necessarily every possible outcome",
+        "body": "not necessarily 表示不一定，避免絕對化。"
+      },
+      {
+        "title": "with what degree ... over what period ... for what purpose",
+        "body": "平行疑問結構搭配不同介系詞表達評估面向。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "settle into stable patterns",
+        "explanation": "趨於穩定模式"
+      },
+      {
+        "term": "initial conditions",
+        "explanation": "初始條件"
+      },
+      {
+        "term": "amplify disruptions",
+        "explanation": "放大干擾"
+      },
+      {
+        "term": "treat it as certain",
+        "explanation": "視為確定"
+      }
+    ],
+    "business": [
+      {
+        "term": "Evaluate forecast errors by decision consequence.",
+        "explanation": "按決策後果評估預測誤差。"
+      },
+      {
+        "term": "Compare actions across plausible scenarios.",
+        "explanation": "在不同合理情境中比較行動。"
+      },
+      {
+        "term": "Reassess assumptions as the environment changes.",
+        "explanation": "環境變動時重新檢驗假設。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Does every nonlinear system exhibit chaos?",
+        "answer": "No."
+      },
+      {
+        "question": "What is a feedback loop?",
+        "answer": "An outcome produces actions that affect later conditions of the system."
+      },
+      {
+        "question": "What does thirty out of a hundred ensemble members show?",
+        "answer": "A 30% member proportion, whose probability interpretation depends on calibration."
+      },
+      {
+        "question": "Why can precise-looking numbers be misleading?",
+        "answer": "A model can output numerical precision despite inadequate assumptions or changed conditions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ECMWF — Ensemble weather forecasting",
+        "url": "https://www.ecmwf.int/en/about/media-centre/focus/2017/fact-sheet-ensemble-weather-forecasting",
+        "note": "初始條件、模型近似和集成預測。"
+      },
+      {
+        "label": "ECMWF — Quantifying forecast uncertainty",
+        "url": "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "note": "預測期間與不確定性定量化。"
+      }
+    ],
+    "quality": "原創跨領域解說與架空算例；集成比例非無條件保證的事件機率。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "wordCount": 910
+  }
+}
