@@ -1,0 +1,225 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-25-4",
+    "date": "2026-12-25",
+    "title": "The Economics of Switching Costs",
+    "level": "B2",
+    "contentType": "Economics & Business · Deep Dive",
+    "paragraphs": [
+      {
+        "en": "A small consulting company has used the same accounting software for five years. A competing provider now offers a subscription with similar functions at a lower monthly price. On paper, switching appears to be an obvious decision. In practice, the company must transfer historical records, train employees, update its procedures, and verify that the new system produces correct reports. It might even have to pay for both subscriptions during the transition. The difference between the monthly prices is only one part of the real economic comparison.",
+        "zh": "一家小型顧問公司使用同一套會計軟體五年。競爭者如今提供功能相似、月費更低的訂閱。表面上，轉換顯然是合理決策。實際上，公司必須轉移歷史資料、培訓員工、更新程序並確認新系統產出正確報告。轉換期間甚至可能同時支付兩份訂閱。月費差異只是實際經濟比較的一部分。",
+        "ja": "ある小さなコンサルティング会社が同じ会計ソフトを五年間使っている。競合会社が同様の機能を持つ安い月額プランを提供し始めた。表面的には乗り換えが当然のように見える。実際には過去の記録を移し、社員に使い方を教え、手順を更新し、新システムが正しい報告書を作るか確かめなければならない。移行期間中は両方の契約料が必要かもしれない。月額料金の差は経済的な比較の一部にすぎない。"
+      },
+      {
+        "en": "Economists call the additional effort or expense associated with changing providers a switching cost. Some costs are financial, such as an early termination charge or a fee for new equipment. Others arise from learning, administrative work, uncertainty, or lost benefits. A traveler who changes loyalty programs might give up the future value of benefits that depend on continuing to use one airline. A company that changes software may lose productivity while employees become familiar with a different interface and workflow.",
+        "zh": "經濟學家將更換供應商相關的額外努力或費用稱為轉換成本。有些成本是財務性的，例如提前終止費用或新設備費用。其他源自學習、行政工作、不確定性或失去的福利。更換會員計畫的旅客可能放棄須持續使用某航空公司才能取得的未來福利。更換軟體的公司可能在員工熟悉不同介面及工作流程時降低生產力。",
+        "ja": "経済学では、提供事業者を変更するために必要な追加の労力や費用をスイッチングコストという。違約金や新機器の料金など金銭的なものもあれば、学習、事務作業、不確実性、失われる特典に由来するものもある。ロイヤルティープログラムを変更する旅行者は、同じ航空会社を使い続けて得られる将来の特典の価値を手放すかもしれない。ソフトを変更する企業では、社員が新しい画面や業務手順に慣れる間に生産性が低下し得る。"
+      },
+      {
+        "en": "Consider a simplified example. An old service costs eighty dollars a month and a new one costs fifty. The new service creates a monthly saving of thirty dollars. Suppose that migration, training, and overlapping subscriptions together cost three hundred and sixty dollars, with no other differences in service quality or contract terms. The company needs twelve months of savings to recover its transition cost. If it plans to close the business after six months, changing providers is unlikely to be worthwhile under these assumptions.",
+        "zh": "來看簡化例子。舊服務每月八十美元，新服務五十美元。新服務每月節省三十美元。假設遷移、培訓及重疊訂閱合計三百六十美元，除此之外服務品質或契約條件沒有差異。公司需要十二個月的節省才能收回轉換成本。在這些假設下，若公司計畫六個月後停止營業，更換供應商不太划算。",
+        "ja": "単純な例を考えよう。従来のサービスは月八十ドル、新サービスは五十ドルだ。毎月三十ドルを節約できる。移行、研修、契約の重複で合計三百六十ドルかかり、他にサービス品質や契約条件の差はないとする。移行費用を回収するには十二カ月の節約が必要だ。六カ月後に事業を閉じる予定なら、この前提の下では乗り換える価値は低い。"
+      },
+      {
+        "en": "Switching costs affect competition as well as individual decisions. A company that has attracted many customers may expect some of them to remain even if another provider offers a better price. This makes an existing customer base more valuable. Providers may therefore compete aggressively to attract new customers, for example through an introductory discount, and later offer a higher regular price. The strategy can succeed if customers find it too inconvenient or expensive to move again, but competition and reputation may constrain what providers can charge.",
+        "zh": "轉換成本不只影響個人決策，也影響競爭。吸引大量顧客的企業可能預期即使其他供應商提供更優惠價格，部分人仍會留下。這使既有客戶群更有價值。因此供應商可能透過入門折扣等方式積極競爭新客戶，之後提高至正常價格。如果顧客認為再次轉換太麻煩或昂貴，策略可能成功，但競爭和商譽可能限制價格。",
+        "ja": "乗り換え費用は個人の判断だけでなく競争にも影響する。多くの顧客を獲得した企業は、競合が安い価格を提示しても一部が残ると見込める。これにより既存顧客基盤の価値が高まる。事業者は初回割引などで積極的に新規顧客を獲得し、その後通常価格を高く設定することがある。再び乗り換えるのが面倒または高価ならこの戦略は成功し得るが、競争や評判によって価格設定が制約されることもある。"
+      },
+      {
+        "en": "It is important to distinguish a switching cost from a sunk cost. Suppose you paid one hundred dollars for a membership last year and cannot recover that payment. The past expense is sunk, whether you continue with the service or not. It should not by itself determine your future decision. If continuing the membership will bring valuable benefits next month that would be lost upon leaving, however, those future benefits are relevant. The distinction is between money already spent and consequences that still depend on the choice being made today.",
+        "zh": "轉換成本與沉沒成本必須區分。假設你去年為會員資格支付一百美元，無法收回款項。無論是否繼續服務，過去支出都已沉沒，其本身不應決定未來選擇。然而若下個月繼續會員資格將帶來有價值福利，離開後會失去，那些未來福利就相關。差異在於已支出的錢，以及仍取決於今天選擇的後果。",
+        "ja": "乗り換え費用と埋没費用を区別することが重要だ。昨年の会員費として百ドルを支払い、返金されないとしよう。継続するかどうかにかかわらず、その過去の支出は埋没費用である。それだけで将来の判断を決めるべきではない。ただし、継続すれば翌月に価値のある特典が得られ、退会すると失うのであれば、その将来の特典は判断に関係する。すでに使った金額と、今日の選択で変わる結果の違いである。"
+      },
+      {
+        "en": "Organizations can reduce switching costs before any migration becomes necessary. They can store data in documented formats, establish clear contractual rights to export records, and train employees in procedures rather than in one vendor's unique interface alone. These arrangements may require time and money today, but they preserve the ability to choose later. In some markets, standardized interfaces and data portability can also help new providers compete because customers no longer need to abandon all of their accumulated information when they move.",
+        "zh": "企業可在遷移尚未必要之前就降低轉換成本。可採用有文件說明的資料格式、確立匯出資料的契約權利，並培訓員工掌握流程，而非只熟悉單一供應商特有介面。這些安排今天可能耗費時間金錢，但能保留日後選擇能力。在某些市場，標準化介面及資料可攜性也能協助新供應商競爭，因為顧客離開時不必放棄所有累積資訊。",
+        "ja": "企業は移行が必要になる前に乗り換え費用を減らせる。文書化された形式でデータを保管し、記録を出力する契約上の権利を明確にし、一社独自の画面だけでなく業務手順を社員に教えることができる。これには今の労力や費用が必要だが、後の選択肢を保てる。市場によっては標準化されたインターフェースやデータポータビリティーにより、顧客が蓄積情報をすべて失わずに移動でき、新規事業者の競争を助ける。"
+      },
+      {
+        "en": "The goal is not to eliminate every cost associated with changing services. A long relationship can create genuine value through trust, familiar procedures, or useful integrations. Instead, decision makers should identify which costs reflect a real benefit of staying and which simply restrict their options. Comparing expected future costs and benefits over a meaningful period gives a clearer answer than comparing today's list prices alone.",
+        "zh": "目標並非消除所有改換服務相關成本。長期關係能透過信任、熟悉程序或有用整合產生真正價值。決策者應辨識哪些成本反映留任的真實利益、哪些只是限制選擇。在有意義期間內比較預期未來成本與利益，比只比較今日牌價更清楚。",
+        "ja": "目標はサービス変更に伴うあらゆる費用をなくすことではない。長期の取引関係が信頼、慣れた手順、有用な連携を通じて実際の価値を生むこともある。意思決定者は、どの費用が継続の実質的な便益を反映し、どれが単に選択肢を制限するかを見極めるべきだ。意味のある期間について将来の費用と便益を比較すれば、今日の表示価格だけを比べるより明確になる。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "用訂閱轉換、忠誠計畫與資料可攜性案例，拆解轉換成本與沉沒成本。",
+    "vocabulary": [
+      {
+        "term": "switching cost",
+        "pos": "noun phrase",
+        "ipa": "/ˈswɪtʃɪŋ kɔst/",
+        "zh": "轉換成本",
+        "ja": "乗り換え費用",
+        "usage": "a switching cost"
+      },
+      {
+        "term": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "zh": "轉換期",
+        "ja": "移行",
+        "usage": "during the transition"
+      },
+      {
+        "term": "termination",
+        "pos": "noun",
+        "ipa": "/ˌtɝməˈneɪʃən/",
+        "zh": "終止",
+        "ja": "解約",
+        "usage": "early termination charge"
+      },
+      {
+        "term": "loyalty",
+        "pos": "noun",
+        "ipa": "/ˈlɔɪəlti/",
+        "zh": "忠誠度",
+        "ja": "ロイヤルティー",
+        "usage": "loyalty programs"
+      },
+      {
+        "term": "productivity",
+        "pos": "noun",
+        "ipa": "/ˌproʊdʌkˈtɪvəti/",
+        "zh": "生產力",
+        "ja": "生産性",
+        "usage": "lose productivity"
+      },
+      {
+        "term": "migration",
+        "pos": "noun",
+        "ipa": "/maɪˈɡreɪʃən/",
+        "zh": "遷移",
+        "ja": "移行",
+        "usage": "migration, training"
+      },
+      {
+        "term": "introductory",
+        "pos": "adjective",
+        "ipa": "/ˌɪntrəˈdʌktəri/",
+        "zh": "入門的／初期的",
+        "ja": "初回の",
+        "usage": "introductory discount"
+      },
+      {
+        "term": "constrain",
+        "pos": "verb",
+        "ipa": "/kənˈstreɪn/",
+        "zh": "限制",
+        "ja": "制約する",
+        "usage": "may constrain"
+      },
+      {
+        "term": "sunk cost",
+        "pos": "noun phrase",
+        "ipa": "/sʌŋk kɔst/",
+        "zh": "沉沒成本",
+        "ja": "埋没費用",
+        "usage": "a sunk cost"
+      },
+      {
+        "term": "recover",
+        "pos": "verb",
+        "ipa": "/rɪˈkʌvər/",
+        "zh": "回收",
+        "ja": "回収する",
+        "usage": "recover its transition cost"
+      },
+      {
+        "term": "portability",
+        "pos": "noun",
+        "ipa": "/ˌpɔrtəˈbɪləti/",
+        "zh": "可攜性",
+        "ja": "ポータビリティー",
+        "usage": "data portability"
+      },
+      {
+        "term": "accumulated",
+        "pos": "adjective",
+        "ipa": "/əˈkjumjəˌleɪtɪd/",
+        "zh": "累積的",
+        "ja": "蓄積された",
+        "usage": "accumulated information"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "whether ... or not",
+        "body": "無論是否成立，後果相同。"
+      },
+      {
+        "title": "with no other differences",
+        "body": "with + 名詞描述算例的限定條件。"
+      },
+      {
+        "title": "which ... and which ...",
+        "body": "兩個並列間接疑問句區分不同成本。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "on paper",
+        "explanation": "表面上／理論上"
+      },
+      {
+        "term": "give up future benefits",
+        "explanation": "放棄未來福利"
+      },
+      {
+        "term": "recover the transition cost",
+        "explanation": "回收轉換成本"
+      },
+      {
+        "term": "preserve the ability to choose",
+        "explanation": "保留選擇能力"
+      }
+    ],
+    "business": [
+      {
+        "term": "Estimate the migration effort before signing.",
+        "explanation": "簽約前估計遷移工作量。"
+      },
+      {
+        "term": "Distinguish sunk expenditure from future benefits.",
+        "explanation": "區分沉沒支出與未來利益。"
+      },
+      {
+        "term": "Clarify the contractual right to export data.",
+        "explanation": "明確匯出資料的契約權利。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How long is the payback period in the example?",
+        "answer": "Twelve months."
+      },
+      {
+        "question": "Why might a provider offer an introductory discount?",
+        "answer": "To attract customers whose future switching costs may make them stay."
+      },
+      {
+        "question": "Is a nonrefundable past fee relevant by itself?",
+        "answer": "No. It is sunk."
+      },
+      {
+        "question": "What can reduce future switching costs?",
+        "answer": "Documented formats, export rights and standardized interfaces."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paul Klemperer — Competition When Consumers Have Switching Costs: An Overview",
+        "url": "https://cepr.org/publications/dp704",
+        "note": "轉換成本、初期價格競爭及既有客戶基礎。"
+      }
+    ],
+    "quality": "金額為原創假設例，未納入折現及其他服務差異。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "wordCount": 573
+  }
+}
