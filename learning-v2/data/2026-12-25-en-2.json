@@ -1,0 +1,182 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-25-2",
+    "date": "2026-12-25",
+    "title": "Why Exchange Rates Change",
+    "level": "B2",
+    "contentType": "Economics & Travel",
+    "paragraphs": [
+      {
+        "en": "Imagine that you live in Japan and are planning a holiday abroad. A hotel room costs one hundred dollars per night. When one dollar buys one hundred and forty yen, the room costs fourteen thousand yen before any fees. If the exchange rate moves to one hundred and fifty yen per dollar, the same room now costs fifteen thousand yen. Nothing about the hotel has changed, yet your travel budget must be adjusted. An exchange rate is simply the price of one currency expressed in another currency.",
+        "zh": "想像你住在日本，正規劃海外假期。飯店房價每晚一百美元。當一美元兌一百四十日圓時，未計手續費的房費是一萬四千日圓。若匯率變為一美元兌一百五十日圓，同一客房就需要一萬五千日圓。飯店本身毫無變化，但旅行預算必須調整。匯率就是用另一種貨幣表示一種貨幣的價格。",
+        "ja": "日本に住んでいて海外旅行を計画しているとしよう。ホテル代は一泊百ドルだ。一ドルが百四十円なら手数料を除き一万四千円だが、一ドル百五十円になれば同じ部屋が一万五千円になる。ホテル自体は何も変わっていないのに、旅行予算は調整する必要がある。為替レートとは、一つの通貨の価格を別の通貨で表したものである。"
+      },
+      {
+        "en": "In a floating exchange rate system, currencies are bought and sold by businesses, financial institutions, investors, and individuals. A Japanese importer that must pay an overseas supplier may sell yen to obtain dollars. An overseas company receiving payment in dollars may exchange some of that money for yen to finance operations in Japan. Each transaction contributes to the demand for and supply of currencies. The prevailing price changes as participants revise the quantities they are willing to buy and sell.",
+        "zh": "在浮動匯率制度中，企業、金融機構、投資者與個人買賣貨幣。需要支付海外供應商的日本進口商可能出售日圓取得美元；收到美元收入的海外企業可能將部分款項兌成日圓，以支付日本業務。每筆交易都影響貨幣供給與需求，市場參與者調整願意買賣的數量時，現行價格也隨之改變。",
+        "ja": "変動相場制では、企業、金融機関、投資家、個人が通貨を売買する。海外の仕入先に支払う日本の輸入業者は円を売ってドルを得るかもしれない。ドルで代金を受け取った海外企業は日本での事業資金のため一部を円に交換することがある。それぞれの取引が通貨の需要と供給に関わり、参加者が売買したい量を見直すと市場価格も変わる。"
+      },
+      {
+        "en": "Interest rates are one important influence. Suppose that deposits or government bonds in country A offer a higher interest rate than similar investments in country B. Investors might become more interested in holding the currency of country A to buy those assets. However, their final return also depends on future exchange rates, inflation, credit risk, and the cost of converting or protecting their money. A higher nominal interest rate does not automatically make a currency rise, nor does it guarantee a higher return for foreign investors.",
+        "zh": "利率是一項重要影響因素。假設 A 國存款或政府債券利率高於 B 國類似投資，投資者可能更有興趣持有 A 國貨幣以購入這些資產。然而最終報酬也取決於未來匯率、通膨、信用風險以及資金兌換或避險成本。較高的名目利率不會自動推升貨幣，也不保證外國投資者獲得較高報酬。",
+        "ja": "金利は重要な要因の一つだ。A国の預金や国債の金利がB国の類似の投資より高いとしよう。投資家はその資産を買うためA国通貨の保有に関心を持つかもしれない。ただし最終的な収益は将来の為替レート、インフレ、信用リスク、交換や為替リスクを抑える費用にも左右される。名目金利が高いからといって通貨が必ず上昇するわけではなく、外国投資家の高い収益も保証されない。"
+      },
+      {
+        "en": "Expectations matter as much as current conditions. If market participants already expect a central bank to raise interest rates, they may adjust their positions before the announcement. When the decision finally arrives, the exchange rate may barely move because the new information is largely consistent with what the market expected. Conversely, an unexpected change in the bank's language about future policy can produce a substantial movement even when the current interest rate remains unchanged. Markets respond to surprises, not just headlines.",
+        "zh": "預期和目前條件同樣重要。如果市場參與者早已預期央行升息，可能在公告前就調整部位。當決策終於公布時，匯率可能幾乎不變，因為新資訊大致符合市場預期。反之，即使現行利率不變，央行對未來政策的表述若意外改變，也可能引發大幅波動。市場對意外資訊反應，而不僅是新聞標題。",
+        "ja": "現状だけでなく予想も重要である。中央銀行が利上げすると市場がすでに見込んでいれば、発表前に持ち高を調整することがある。決定が発表されても予想とおおむね一致していれば、為替はほとんど動かないかもしれない。反対に、現在の金利が変わらなくても、今後の政策に関する中央銀行の表現が予想外に変われば大きく動くことがある。市場は見出しだけでなく、予想との差に反応する。"
+      },
+      {
+        "en": "Economic events outside the currency market can change expectations too. A country that imports large quantities of energy may need more foreign currency to pay for imports when energy prices increase. Global investors may move money between markets when political uncertainty rises or when they become more concerned about financial losses. The relationship is rarely simple because several forces are often operating at the same time. An increase in import costs can coexist with capital inflows that support the domestic currency.",
+        "zh": "外匯市場之外的經濟事件也可能改變預期。大量進口能源的國家，能源價格上升時可能需要更多外幣支付進口。全球投資者可能在政治不確定性增加或更擔心金融損失時，在不同市場間轉移資金。這種關係很少單純，因為多種力量往往同時作用。進口成本上升可能與支撐本國貨幣的資金流入同時發生。",
+        "ja": "為替市場以外の経済事象も予想を変え得る。エネルギーを大量に輸入する国では価格上昇時に輸入の支払いに必要な外貨が増えるかもしれない。政治的不確実性が高まったり、投資損失を心配したりすれば、世界の投資家は市場間で資金を移すことがある。複数の力が同時に働くため関係は単純ではない。輸入費用の増加と自国通貨を支える資本流入は同時に起こり得る。"
+      },
+      {
+        "en": "Not every country allows its currency to move freely. Some governments or central banks maintain a fixed rate or manage the extent of exchange rate movements. They may use foreign exchange reserves or policy instruments to influence market conditions. Maintaining a particular rate may require significant resources and policy adjustments. A comparison of two currencies should therefore consider the exchange rate regime rather than assuming that every market operates under identical rules and responds to economic news in the same way.",
+        "zh": "並非每個國家都允許貨幣自由浮動。有些政府或央行維持固定匯率，或管理匯率波動的程度。它們可能用外匯存底或政策工具影響市場條件。維持特定匯率可能需要大量資源與政策調整。因此比較兩種貨幣時應考慮匯率制度，而不是假設每個市場以相同規則運作，且對經濟新聞反應相同。",
+        "ja": "すべての国が通貨の自由な変動を認めているわけではない。固定相場を維持したり、変動幅を管理したりする政府や中央銀行もある。外貨準備や政策手段によって市場環境に影響を与える場合もある。特定の相場を維持するには大きな資源や政策調整が必要となり得る。通貨を比較する際には、すべての市場が同じ規則や反応を持つと考えず、為替制度を考慮すべきである。"
+      },
+      {
+        "en": "For travelers, the main lesson is to distinguish the quoted exchange rate from the total cost of a purchase. A card issuer or currency exchange service may apply a different rate, a conversion charge, or both. A useful budget can include a range of possible exchange rates instead of relying on a single forecast. Understanding the forces behind currency prices helps explain changes after they occur, but it does not provide a reliable formula for predicting every future movement.",
+        "zh": "對旅客而言，主要教訓是區分報價匯率與實際購買總成本。發卡行或換匯服務可能使用不同匯率、收取兌換費用，或兩者皆有。實用預算應納入一系列可能匯率，而非依賴單一預測。了解貨幣價格背後的力量有助於解釋已發生的變化，但不會提供可靠公式預測每次未來波動。",
+        "ja": "旅行者にとって大切なのは、表示された為替レートと買い物の総費用を区別することだ。カード会社や両替サービスでは異なるレートや換算手数料、または両方が適用されることがある。一つの予測に頼らず、複数の為替レートを想定して予算を作るとよい。通貨価格の背景を理解すると変動後の説明には役立つが、将来のすべての動きを予測する確かな公式は得られない。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "掌握外匯供需、利率、預期、匯率制度與旅行費用的關係。",
+    "vocabulary": [
+      {
+        "term": "exchange rate",
+        "pos": "noun phrase",
+        "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+        "zh": "匯率",
+        "ja": "為替レート",
+        "usage": "the exchange rate moves"
+      },
+      {
+        "term": "prevailing",
+        "pos": "adjective",
+        "ipa": "/prɪˈveɪlɪŋ/",
+        "zh": "現行的",
+        "ja": "現在の",
+        "usage": "prevailing price"
+      },
+      {
+        "term": "nominal",
+        "pos": "adjective",
+        "ipa": "/ˈnɑmənəl/",
+        "zh": "名目的",
+        "ja": "名目の",
+        "usage": "nominal interest rate"
+      },
+      {
+        "term": "revise",
+        "pos": "verb",
+        "ipa": "/rɪˈvaɪz/",
+        "zh": "修正",
+        "ja": "見直す",
+        "usage": "revise the quantities"
+      },
+      {
+        "term": "position",
+        "pos": "noun",
+        "ipa": "/pəˈzɪʃən/",
+        "zh": "持倉部位",
+        "ja": "持ち高",
+        "usage": "adjust their positions"
+      },
+      {
+        "term": "inflow",
+        "pos": "noun",
+        "ipa": "/ˈɪnˌfloʊ/",
+        "zh": "流入",
+        "ja": "流入",
+        "usage": "capital inflows"
+      },
+      {
+        "term": "regime",
+        "pos": "noun",
+        "ipa": "/reɪˈʒim/",
+        "zh": "制度",
+        "ja": "制度",
+        "usage": "exchange rate regime"
+      },
+      {
+        "term": "conversion",
+        "pos": "noun",
+        "ipa": "/kənˈvɝʒən/",
+        "zh": "兌換",
+        "ja": "換算",
+        "usage": "a conversion charge"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "nor does it guarantee",
+        "body": "nor 引導倒裝，承接前面的否定句。"
+      },
+      {
+        "title": "even when ...",
+        "body": "即使某條件仍然成立，另一結果也可能發生。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "be consistent with",
+        "explanation": "與……一致"
+      },
+      {
+        "term": "expressed in another currency",
+        "explanation": "用另一種貨幣表示"
+      },
+      {
+        "term": "rely on a single forecast",
+        "explanation": "依賴單一預測"
+      }
+    ],
+    "business": [
+      {
+        "term": "Calculate the total cost after conversion charges.",
+        "explanation": "計算加上換匯費後的總成本。"
+      },
+      {
+        "term": "Build alternative exchange rate scenarios.",
+        "explanation": "建立不同匯率情境。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How much does a $100 room cost at ¥150 per dollar before fees?",
+        "answer": "¥15,000."
+      },
+      {
+        "question": "Why may an expected rate announcement cause little movement?",
+        "answer": "Its outcome was already anticipated in market positions."
+      },
+      {
+        "question": "Does a high interest rate guarantee appreciation?",
+        "answer": "No. Many other factors affect returns and exchange rates."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMF — Exchange Rates: Money Around the World",
+        "url": "https://www.imf.org/external/np/exr/center/students/hs/think/lesson8.pdf",
+        "note": "匯率定義及影響因素。"
+      },
+      {
+        "label": "IMF — Exchange Rate Policy",
+        "url": "https://www.elibrary.imf.org/view/book/9781557753038/ch04.xml",
+        "note": "浮動匯率與制度背景。"
+      }
+    ],
+    "quality": "匯率及房價均為虛構算例，不預測真實市場、不提供個人投資建議。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "wordCount": 575
+  }
+}
