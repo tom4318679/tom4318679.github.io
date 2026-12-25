@@ -1,0 +1,182 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-25-3",
+    "date": "2026-12-25",
+    "title": "Why Noise Cancellation Is Different for Every Listener",
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "paragraphs": [
+      {
+        "en": "A reviewer tests two pairs of headphones in a laboratory and announces that the first pair is clearly better at reducing outside noise. A customer tries both pairs in a shop and comes to the opposite conclusion. Neither person is necessarily wrong. Noise cancellation is not a fixed property of a product in the way that its weight is. It is the result of an interaction between the headphones, the surrounding sound, the shape of the listener's head and ears, and the way the device is worn.",
+        "zh": "一位評論者在實驗室測試兩副耳機，宣布第一副明顯更能降低外部噪音。顧客在商店試戴兩副，卻得出相反結論。兩人未必有誰錯了。降噪效果不像重量那樣是產品的固定屬性，而是耳機、周圍聲音、聽者頭部與耳朵形狀，以及配戴方式相互作用的結果。",
+        "ja": "あるレビュアーが実験室で二組のヘッドホンを試し、第一の製品の方が外部騒音を明らかによく減らすと発表した。店頭で両方を試した客は反対の結論に達する。どちらかが間違っているとは限らない。ノイズキャンセルは重量のような固定的な製品特性ではない。ヘッドホン、周囲の音、耳と頭の形、装着方法の相互作用による結果なのだ。"
+      },
+      {
+        "en": "Engineers often distinguish between the sound that reaches the ear from the environment and the sound produced by a small speaker inside the headphones. Each travels along a different acoustic path. The paths affect the intensity and timing of the signals. An electronic controller may be designed around measurements obtained from an artificial ear, but the acoustic properties of a real listener can differ from those measurements. Even moving the device slightly can change the relationship between its microphone, speaker, and the listener's ear.",
+        "zh": "工程師通常區分來自環境而抵達耳朵的聲音，與耳機內部小喇叭產生的聲音。兩者經過不同的聲學路徑，而路徑會影響訊號的強度及時間。電子控制器可能是依據人造耳測量結果設計，但真實聽者的聲學特性可能不同。即使稍微移動耳機，也可能改變麥克風、喇叭與聽者耳朵之間的關係。",
+        "ja": "技術者は、環境から耳へ届く音と、ヘッドホン内部の小さなスピーカーが出す音を区別する。両者は異なる音響経路を通る。経路は信号の強さやタイミングに影響する。電子制御装置は人工耳による測定を基に設計されることがあるが、実際の利用者の音響特性は測定結果と異なることがある。装置が少しずれるだけでも、マイク、スピーカー、耳の関係が変化し得る。"
+      },
+      {
+        "en": "A design with an internal microphone can measure some of the residual sound inside the ear cup. This measurement allows a feedback controller to adjust its output in response to the sound that remains. Other designs combine internal and external microphones. Manufacturers must consider the stability of the controller as well as the amount of noise reduction achieved. If the relationship between its output and the measured signal changes substantially, a controller designed to remove noise across a wide range may no longer behave as intended.",
+        "zh": "內部麥克風的設計可測量耳罩內部分殘餘聲音。這項測量讓回饋控制器依據剩餘聲音調整輸出。其他設計則結合內外麥克風。製造商不僅要考量降噪幅度，也必須考慮控制器穩定性。若輸出與測量訊號之間的關係大幅改變，原本設計用於消除廣泛噪音的控制器可能不再如預期運作。",
+        "ja": "内部マイクのある設計では、イヤーカップ内に残った音の一部を測定できる。その測定を使い、フィードバック制御装置が残留音に応じて出力を調整する。他には内外のマイクを組み合わせる設計もある。メーカーは騒音低減量だけでなく制御の安定性も考慮する必要がある。出力と測定信号の関係が大きく変われば、広い範囲の騒音を低減するよう設計した制御装置が意図どおり動作しなくなることもある。"
+      },
+      {
+        "en": "This explains why repeated measurements are useful. A laboratory might place a pair of headphones on a standardized test fixture, measure sound levels with noise control disabled, and repeat the measurement with the function enabled. It might then reposition the headphones several times and calculate an average. Performing these tests separately at different frequencies provides much more information than an overall reduction figure. A product with a remarkable reduction at a low frequency may achieve fairly modest results at a higher one.",
+        "zh": "這解釋了為何重複測量很有用。實驗室可能將耳機置於標準化測試裝置上，測量關閉降噪時的音量，再於開啟功能時重複測量。接著反覆重新配戴幾次，計算平均值。分別於不同頻率測試，比單一整體降噪數字提供更多資訊。在低頻降噪卓越的產品，高頻效果可能平平。",
+        "ja": "繰り返し測定が有用なのはこのためだ。実験室では標準化された測定治具にヘッドホンを装着し、騒音制御をオフにして音圧を測り、オンにして測定を繰り返すことがある。その後、装着し直す作業を数回行い、平均値を求めることもできる。周波数ごとに測定すれば、全体の低減量だけよりも多くの情報が得られる。低い周波数で優れた低減を示した製品でも、高い周波数では効果が比較的小さい場合がある。"
+      },
+      {
+        "en": "There is also a difference between a numerical measurement and a listener's subjective experience. A person who wears glasses may have a small gap between the cushion and the side of the head. Another person may hear a particular narrow band of sound as especially irritating. Some users value a comfortable fit over the maximum achievable attenuation. Because people have different priorities, a score that combines several measurements necessarily reflects choices about how much weight to give each kind of performance.",
+        "zh": "數值測量與聽者主觀體驗也有所不同。戴眼鏡的人可能在耳墊與頭側之間出現小縫隙；另一個人可能覺得特定狹窄頻帶的聲音特別煩人。有些使用者比起可達最大衰減值，更重視配戴舒適。由於各人優先事項不同，綜合多種測量的分數必然反映如何對各類性能賦予權重的選擇。",
+        "ja": "数値測定と利用者の主観的な体験にも違いがある。眼鏡をかける人はクッションと頭の側面に小さな隙間ができることがある。特定の狭い周波数帯域の音を特に不快に感じる人もいる。最大限の減衰より装着感を重視する利用者もいる。優先事項が人によって違うため、複数の測定値をまとめた点数には、性能の種類ごとにどの程度の重みを付けるかという判断が反映される。"
+      },
+      {
+        "en": "Adaptive noise control attempts to respond to changes in the listening environment or acoustic conditions. It may adjust its parameters as a user moves from a quiet office to a noisy street, although implementations differ across products. Such a system is not always preferable in every situation: users may value predictable behavior or an awareness mode that deliberately preserves some outside sound. A measurement made under one stable setting may not reveal how smoothly a device responds when conditions change.",
+        "zh": "適應式降噪嘗試因應聆聽環境或聲學條件的改變。使用者從安靜辦公室移至喧鬧街道時，系統可能調整參數，但各產品實作不同。這類系統並非在所有情況都較佳：使用者可能更重視可預測的行為，或刻意保留部分外部聲音的環境感知模式。在一個穩定設定下的測試，可能無法顯示裝置在條件改變時反應的順暢程度。",
+        "ja": "適応型の騒音制御は聴取環境や音響条件の変化に対応しようとする。利用者が静かなオフィスから騒がしい通りへ移るとパラメーターが調整される場合があるが、実装は製品によって異なる。こうしたシステムが常に望ましいとは限らない。予測しやすい挙動や、あえて外部の音を一部残す外音取り込みモードを重視する人もいる。一つの安定した条件での測定だけでは、条件の変化にどれほど滑らかに対応できるか分からない。"
+      },
+      {
+        "en": "A sensible evaluation therefore begins with a question about the task. Is the priority a comfortable long flight, a focused afternoon at a desk, or listening without losing awareness of the surroundings? Compare measurements that correspond to that use and, when possible, try the device in a safe environment using the settings and fit you would normally choose. Laboratory tests remain valuable because they provide a common reference, but the final experience belongs to the person wearing the headphones.",
+        "zh": "因此合理的評估從詢問實際任務開始。優先目標是舒適的長途航班、在辦公桌專注一下午，還是聆聽時仍能察覺周遭？比較與該用途對應的測量結果，若可能，於安全環境用平時會選的設定與配戴方式試戴。實驗室測試仍有價值，因為它提供共同參照，但最終體驗屬於配戴者。",
+        "ja": "したがって妥当な評価は用途についての問いから始まる。長距離便での快適さ、机で午後の作業に集中すること、周囲への注意を失わずに聴くことのどれが優先だろうか。その用途に対応する測定結果を比較し、可能なら安全な環境で普段の設定や装着方法を試す。実験室の測定は共通の比較基準になるため有用だが、最終的な体験は装着する本人に属する。"
+      }
+    ],
+    "readingTime": "5–7 min",
+    "author": "AI 原創學習文章",
+    "why": "承接降噪原理，深入探討聲學路徑、回饋控制、測試方法及個人差異。",
+    "vocabulary": [
+      {
+        "term": "acoustic",
+        "pos": "adjective",
+        "ipa": "/əˈkustɪk/",
+        "zh": "聲學的",
+        "ja": "音響の",
+        "usage": "acoustic path"
+      },
+      {
+        "term": "residual",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪdʒuəl/",
+        "zh": "殘餘的",
+        "ja": "残留した",
+        "usage": "residual sound"
+      },
+      {
+        "term": "feedback",
+        "pos": "noun",
+        "ipa": "/ˈfidˌbæk/",
+        "zh": "回饋",
+        "ja": "フィードバック",
+        "usage": "feedback controller"
+      },
+      {
+        "term": "stability",
+        "pos": "noun",
+        "ipa": "/stəˈbɪləti/",
+        "zh": "穩定性",
+        "ja": "安定性",
+        "usage": "stability of the controller"
+      },
+      {
+        "term": "fixture",
+        "pos": "noun",
+        "ipa": "/ˈfɪkstʃər/",
+        "zh": "固定測試裝置",
+        "ja": "測定治具",
+        "usage": "standardized test fixture"
+      },
+      {
+        "term": "attenuation",
+        "pos": "noun",
+        "ipa": "/əˌtɛnjuˈeɪʃən/",
+        "zh": "衰減",
+        "ja": "減衰",
+        "usage": "achievable attenuation"
+      },
+      {
+        "term": "subjective",
+        "pos": "adjective",
+        "ipa": "/səbˈdʒɛktɪv/",
+        "zh": "主觀的",
+        "ja": "主観的な",
+        "usage": "subjective experience"
+      },
+      {
+        "term": "adaptive",
+        "pos": "adjective",
+        "ipa": "/əˈdæptɪv/",
+        "zh": "適應式的",
+        "ja": "適応型の",
+        "usage": "Adaptive noise control"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "in the way that ...",
+        "body": "以某種方式比較兩者性質。"
+      },
+      {
+        "title": "If ... changes substantially, ... may no longer ...",
+        "body": "條件改變可能使原本成立的行為不再成立。"
+      }
+    ],
+    "phrases": [
+      {
+        "term": "come to the opposite conclusion",
+        "explanation": "得出相反結論"
+      },
+      {
+        "term": "behave as intended",
+        "explanation": "如預期運作"
+      },
+      {
+        "term": "give weight to",
+        "explanation": "賦予權重"
+      }
+    ],
+    "business": [
+      {
+        "term": "Repeat measurements under representative conditions.",
+        "explanation": "在具代表性的條件下重複測量。"
+      },
+      {
+        "term": "Separate objective measurements from subjective assessments.",
+        "explanation": "區分客觀測量與主觀評估。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can different listeners report different results?",
+        "answer": "Their fit, acoustic paths, surroundings and preferences differ."
+      },
+      {
+        "question": "Why reposition the device during testing?",
+        "answer": "To examine variability from different fittings."
+      },
+      {
+        "question": "What does adaptive control respond to?",
+        "answer": "Changes in listening environment or acoustic conditions."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AES — The Effect of Active Noise Cancellation on the Acoustic Impedance of Headphones",
+        "url": "https://aes.org/publications/elibrary/elibrary-page/?id=20498",
+        "note": "ANC 與耳機聲學特性的研究背景。"
+      },
+      {
+        "label": "Noise Cancellation for Headphones",
+        "url": "https://www.marshallplan.at/images/All-Papers/MP-2013/Guldenschuh.pdf",
+        "note": "回饋降噪與聲學路徑控制背景。"
+      }
+    ],
+    "quality": "原創技術說明；測試方法為示例，並非宣稱所有廠商採同一標準。",
+    "status": "target",
+    "minimumLineUsed": false,
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "wordCount": 579
+  }
+}
