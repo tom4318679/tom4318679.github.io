@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-27｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "I Left My Bag on the Train、Where Does the Rain Go After It Hits a City?、When Two Scales Disagree、Why Your Shopping Basket Has Its Own Inflation Rate、Who Is Missing from the Final Survey?、減価償却と耐用年数の見直し、前処理をどこで学習するか――標準化と検証の落とし穴、白味噌の中にあん餅？　香川の雑煮からたどる家の味。",
+  "parts": [
+    "2026-12-27-en-1.json",
+    "2026-12-27-en-2.json",
+    "2026-12-27-en-3.json",
+    "2026-12-27-en-4.json",
+    "2026-12-27-en-5.json",
+    "2026-12-27-ja-1.json",
+    "2026-12-27-ja-2.json",
+    "2026-12-27-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 314,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 555,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 569,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 563,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 899,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1031,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1024,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1018,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
