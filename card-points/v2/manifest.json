@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-24",
+  "latest": "2026-12-26",
   "issues": [
+    {
+      "id": "2026-12-26",
+      "descriptor": "data/2026-12-26.json",
+      "headline": "東京地下鐵與東急 Visa 回饋 30%、PayPay 年末活動、JCB Platinum 入會比較"
+    },
     {
       "id": "2026-12-24",
       "descriptor": "data/2026-12-24.json",
