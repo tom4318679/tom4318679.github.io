@@ -1,0 +1,158 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-26-2",
+    "date": "2026-12-26",
+    "title": "Why Batteries Lose Capacity Over Time",
+    "why": "區分電量、容量和輸出功率，讀懂續航測試。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "US Department of Energy｜Energy Storage",
+        "url": "https://www.energy.gov/sites/default/files/2022-10/Chapter_4-Technology.pdf#page=23",
+        "note": "區分電量、容量和輸出功率，讀懂續航測試。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Feature",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "On the morning of a long train journey, Tom charges his old phone until the display says one hundred percent. He remembers making the same trip two years earlier and arriving with enough power to call a taxi. This time he needs a charger before lunch. Has the display made a mistake? To answer that question, it helps to ask what the percentage actually describes and what it leaves out.",
+        "zh": "長途火車旅程當天早晨，湯姆把舊手機充到顯示百分之百。他記得兩年前搭同一班車，到站還能叫車。這回午餐前就要找充電器。顯示錯了嗎？回答之前，先看百分比表達什麼，又省略了什麼。",
+        "ja": "長い列車の旅に出る朝、トムは古いスマホを表示が百％になるまで充電した。二年前に同じ旅をした際は到着後にタクシーを呼ぶ余裕があった。今回は昼食前に充電器が必要だ。表示が間違ったのか。まず割合が示すものと示さないものを考えよう。"
+      },
+      {
+        "en": "Imagine a water bottle that slowly becomes smaller with use. You can still fill it to the top each morning, but it will hold less water than it did when you bought it. A battery does not physically shrink in this way. The bottle simply illustrates how the present level of charge can be high even when the maximum amount of charge the battery can hold has fallen.",
+        "zh": "想像一個水壺越用越小。每天仍能裝滿，水量卻比剛買時少。電池並不會這樣縮小。水壺只用來說明，即使最大蓄電量下降，目前的充電比例仍可很高。",
+        "ja": "使うにつれ小さくなる水筒を想像してみよう。毎朝いっぱいにしても購入時ほど水は入らない。電池の寸法がこうして縮むわけではない。蓄えられる電荷の上限が下がっても、現在の充電率は高くなり得ることを示す例だ。"
+      },
+      {
+        "en": "Inside a typical rechargeable lithium battery, charged particles move between two electrodes as the battery charges and discharges. During ordinary operation, some of the materials also take part in chemical reactions that do not fully reverse when the direction of the current changes. Over time these reactions can leave less lithium available to carry charge between the electrodes. They can also change the surfaces through which the particles must travel.",
+        "zh": "典型可充電鋰電池充放電時，帶電粒子在兩電極間移動。正常使用中，部分材料也會參與電流反向時無法完全逆轉的化學反應。久而久之，能在電極間傳遞電荷的鋰可能減少，粒子必經的表面也會改變。",
+        "ja": "一般的な充電式リチウム電池では充放電に伴い荷電粒子が両電極間を移動する。通常の使用中にも材料の一部は電流の向きが変わっても完全には元に戻らない化学反応に加わる。次第に電荷を運べるリチウムが減り、粒子が通る表面も変化し得る。"
+      },
+      {
+        "en": "Capacity is only part of the story. Think about the difference between running a small reading light for hours and operating a powerful camera for a few seconds. The camera may demand a large current in a short period. As internal resistance increases, the voltage available to the device can fall more sharply under a heavy load. A battery may therefore struggle with the camera while still being able to run the light.",
+        "zh": "容量只是其中一環。比較小閱讀燈亮幾小時和高功率相機運作幾秒。相機短時間可能需要大電流。內阻增加時，重負載下裝置可用電壓可能下降得更快。因此電池可能難以帶動相機，卻仍能點燈。",
+        "ja": "容量以外の要素もある。読書灯を数時間ともす場合と高出力のカメラを数秒使う場合を比べよう。カメラは短時間に大電流を必要とすることがある。内部抵抗が増えると高負荷時に機器が使える電圧が大きく下がり得る。照明には使えてもカメラの動作には苦労することがある。"
+      },
+      {
+        "en": "Two batteries bought on the same day may age at different rates. One might spend most of its life in a warm room connected to a power supply. The other might travel in a bag and go through frequent cycles of charging and use. Both the passage of time and the work a battery performs matter. Their effects depend on temperature, the chemistry of the cell and the range of charge levels it experiences.",
+        "zh": "同日購買的電池老化速度可能不同。一顆長期接電放在暖房，另一顆隨身攜帶，頻繁充放電。時間和使用量都有影響，程度取決於溫度、電芯化學特性及經歷的電量範圍。",
+        "ja": "同じ日に買った電池でも劣化の速さは異なる。一方は暖かい部屋で電源につなぎ、もう一方はかばんに入れて頻繁に充放電するかもしれない。経過時間と使用量の両方が関係し、その影響は温度、セルの化学特性、充電率の変動範囲による。"
+      },
+      {
+        "en": "Tom now remembers an important detail about his first journey. He spent most of it reading a paper book. Today he has been watching videos on a bright screen while the phone searches for a signal between tunnels. Even a brand new phone would use energy at a different rate under these conditions. A comparison of two journeys tells him about his experience, but it cannot measure the loss of capacity on its own.",
+        "zh": "湯姆想起上次大半時間都在讀紙本書。今天卻用亮螢幕看影片，手機還在隧道間搜尋訊號。即使新機也會因條件不同而改變耗電速度。比較兩趟旅程能描述體驗，卻無法單獨測出容量損失。",
+        "ja": "トムは前回の旅の大半を紙の本を読んで過ごしたと思い出す。今日は明るい画面で動画を見て、端末はトンネルの間で電波を探している。新品でも消費の速さは条件で異なる。二回の旅の比較は体験を示すが、それだけで容量低下は測れない。"
+      },
+      {
+        "en": "For a more useful comparison, he could play the same saved video at the same screen brightness and room temperature on several occasions. He would start at the same indicated charge and record the time taken to reach a chosen lower level. This would give him a more consistent measure of running time. It would still be a test of the whole phone, including its software and screen, rather than a direct laboratory measurement of the cell.",
+        "zh": "若要更有用的比較，可多次在同樣亮度和室溫播放同一段已下載的影片。從相同顯示電量開始，記錄降至指定值所需時間。這樣的續航測試更一致，但仍測到包含軟體和螢幕的整部手機，與實驗室直接測量電芯有別。",
+        "ja": "よりよい比較には、同じ明るさと室温で保存済みの同じ動画を何度か再生できる。同じ表示残量から一定水準まで下がる時間を記録すれば、駆動時間をより一貫して測れる。それでもソフトや画面を含む端末全体の試験であり、実験室でセルを直接測る試験とは異なる。"
+      },
+      {
+        "en": "When Tom finally reaches the station, he writes down two separate questions. How much energy can the battery still store under a defined set of conditions? How long will the phone last on his next journey if he uses it in the same way? The first question concerns a physical component. The second concerns a plan for a day away from home. Each calls for a different kind of evidence.",
+        "zh": "抵達車站後，湯姆分開寫下兩個問題。特定條件下電池還能儲存多少能量？下次旅程若同樣使用，手機能撐多久？第一題關於實體元件，第二題關於外出計畫，各自需要不同證據。",
+        "ja": "駅に着いたトムは二つの問いを書いた。一定条件で電池にどれほどエネルギーを蓄えられるか。次の旅で同じ使い方をするとスマホはどれだけ持つか。前者は部品、後者は外出の計画に関わる。それぞれ必要な証拠が異なる。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "charge",
+        "pos": "verb",
+        "ipa": "/tʃɑrdʒ/",
+        "zh": "充電",
+        "ja": "充電する",
+        "usage": "On the morning of a long train journey, Tom charges his old phone until the display says one hundred percent."
+      },
+      {
+        "term": "electrodes",
+        "pos": "noun",
+        "ipa": "/ɪˈlɛktroʊdz/",
+        "zh": "電極",
+        "ja": "電極",
+        "usage": "Inside a typical rechargeable lithium battery, charged particles move between two electrodes as the battery charges and discharges."
+      },
+      {
+        "term": "current",
+        "pos": "noun",
+        "ipa": "/ˈkɝənt/",
+        "zh": "電流",
+        "ja": "電流",
+        "usage": "During ordinary operation, some of the materials also take part in chemical reactions that do not fully reverse when the direction of the current changes."
+      },
+      {
+        "term": "resistance",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪstəns/",
+        "zh": "電阻",
+        "ja": "抵抗",
+        "usage": "As internal resistance increases, the voltage available to the device can fall more sharply under a heavy load."
+      },
+      {
+        "term": "voltage",
+        "pos": "noun",
+        "ipa": "/ˈvoʊltɪdʒ/",
+        "zh": "電壓",
+        "ja": "電圧",
+        "usage": "As internal resistance increases, the voltage available to the device can fall more sharply under a heavy load."
+      },
+      {
+        "term": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "zh": "容量",
+        "ja": "容量",
+        "usage": "Capacity is only part of the story."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "under a heavy load",
+        "explanation": "高負載下。"
+      },
+      {
+        "term": "on its own",
+        "explanation": "單靠自身。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Keep the brightness constant.",
+        "explanation": "要求固定亮度。"
+      },
+      {
+        "term": "Record the starting level.",
+        "explanation": "記下初始值。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even when",
+        "body": "引入即使容量下降也能充滿的情況。"
+      },
+      {
+        "title": "time taken to reach",
+        "body": "taken 是過去分詞，修飾所需的時間。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What changed between trips?",
+        "answer": "Tom switched from reading to streaming video."
+      },
+      {
+        "question": "What does the video test measure?",
+        "answer": "The running time of the phone as a whole."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 576
+  }
+}
