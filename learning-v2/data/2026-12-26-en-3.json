@@ -1,0 +1,158 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-26-3",
+    "date": "2026-12-26",
+    "title": "How Museums Preserve Ancient Paintings",
+    "why": "從展覽借件決策理解古畫保存與狀況紀錄。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Canadian Conservation Institute｜Basic care of paintings",
+        "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/fine-art/basic-care-paintings.html",
+        "note": "從展覽借件決策理解古畫保存與狀況紀錄。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Feature",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A museum receives a request to lend a painting on a wooden panel to an exhibition in another city. The exhibition will bring together three works that once hung in the same building. Visitors would have a rare chance to see how the pictures relate to one another. Before the director can answer, however, a conservator has to answer a more practical question. Can this particular painting make the journey and return in the same condition?",
+        "zh": "博物館收到外地展覽借用木板畫的請求。三幅曾掛在同一建築的作品將重聚，觀眾難得能看出彼此關聯。館長答覆前，修護師得先回答一個實際問題。這幅畫能否完好往返？",
+        "ja": "博物館に他都市の展覧会から板絵の貸出依頼が届いた。同じ建物にあった三作品が集まり、観客は作品間の関係を見られる貴重な機会を得る。館長が答える前に、修復担当者はこの絵が同じ状態で往復できるかという実務上の問いに答える。"
+      },
+      {
+        "en": "The first step is to look carefully at what the painting is made of. From a distance the visitor sees a single image. From the edge a specialist may see several layers of material. There is the wooden support, a prepared surface for the artist to work on, the paint itself and perhaps a clear coating added at a later date. Each layer has its own history and responds to changes in its surroundings in a different way.",
+        "zh": "先細看材料。觀眾遠看只見一幅圖，專家從邊緣可能看出木質底板、作畫底層、顏料和後來加的透明塗層。每層歷史不同，對環境變化的反應也不同。",
+        "ja": "まず材料を調べる。遠くからは一枚の絵だが、専門家が端を見ると木の支持体、下地、絵の具、後で加えた透明な塗膜など何層も見えることがある。各層はそれぞれの歴史を持ち、環境変化への反応も違う。"
+      },
+      {
+        "en": "Wood takes up moisture from the air and releases it as conditions change. Imagine trying to keep a thin sheet of dry paint attached to a board that expands and contracts beneath it. If the materials cannot move together, stress can develop where they meet. The effect may be especially important near an old repair. A piece of wood added centuries later may respond differently from the original panel even if the two look similar.",
+        "zh": "木材隨環境吸收和釋放水氣。想像薄薄的乾顏料附在伸縮的木板上。材料無法同步移動時，接面可能產生應力，舊修補處尤其值得注意。幾世紀後補上的木料即使外觀相似，反應也可能有別。",
+        "ja": "木は環境に応じて空気中の水分を吸収、放出する。伸縮する板に乾いた薄い絵の具の層を付けておく場面を考えよう。一緒に動けない材料の境界には応力が生じ得る。古い補修箇所では特に重要だ。数世紀後に足した木は元の板と似ていても反応が違う場合がある。"
+      },
+      {
+        "en": "The conservator brings out a photograph taken when the museum acquired the work. A fine line across the painted sky appears in both the photograph and the picture in front of her. That is useful evidence. A crack that has remained unchanged for decades calls for a different discussion from one that has appeared since the last examination. She also notices a small area where the paint appears to be lifting. The old photograph is too dark to settle that question.",
+        "zh": "修護師取出入藏時的照片。天空中的細線在照片與原畫上都存在，這是有用證據。數十年沒變的裂縫和上次檢查後冒出的裂縫需要不同討論。她也發現一小塊顏料似乎翹起，舊照片太暗，無法判斷。",
+        "ja": "収蔵時の写真を出すと、空を横切る細い線が写真にも実物にもある。有用な証拠だ。数十年変わらない亀裂と前回の検査後に生じた亀裂では検討点が違う。絵の具が浮いて見える箇所もあるが、古い写真は暗すぎて判断できない。"
+      },
+      {
+        "en": "Light presents another problem. People need enough of it to appreciate the painting, yet some colors slowly fade as they absorb light. Both the amount of light reaching the surface and the length of the exhibition matter. A curator who wants to display a sensitive work for more weeks might consider reducing the hours during which it is lit. The team also examines where daylight enters the gallery and how that changes during the afternoon.",
+        "zh": "光線也是難題。欣賞畫作需要光，有些顏色吸光卻會逐漸褪色。到達畫面的光量和展期都重要。若敏感作品想多展幾週，策展人可考慮縮短每日照明時間。團隊也觀察日光從何處進入及午後變化。",
+        "ja": "光も問題になる。鑑賞には光が必要だが、吸光に伴い徐々に退色する色もある。表面に届く光量と展示期間の両方が重要だ。敏感な作品を長く展示したければ一日の照明時間を減らす案がある。自然光の入り口や午後の変化も調べる。"
+      },
+      {
+        "en": "Even a carefully managed gallery is only one stop on the journey. The painting will pass through doors, loading areas and a vehicle before it reaches the wall. The two museums compare their records of temperature and relative humidity. They discuss how the work will be supported inside its case and who will examine it when the case is opened. A written condition report with detailed photographs gives both teams a common record to consult if a question arises.",
+        "zh": "管理完善的展廳也只是旅程一站。掛牆前畫要經過門口、裝卸區與車輛。兩館比較溫度和相對濕度紀錄，討論箱內支撐和開箱檢查人選。附細節照片的書面狀況報告讓雙方有共同查考依據。",
+        "ja": "管理された展示室も道中の一地点だ。壁に掛かるまでに扉、搬入口、車両を通る。両館は温湿度記録を比較し、箱内での支え方と開封時の確認担当者を相談する。詳細写真付きの状態調書があれば疑問が生じた時に双方が参照できる。"
+      },
+      {
+        "en": "In our example the team decides to delay the loan until it understands the loose area better. The exhibition opens with a large photograph and a note explaining why the original stayed at home. A visitor who reads the note can see something that would otherwise have been invisible. The empty space in a group of paintings records a decision about how much risk to accept so that future visitors can enjoy the original work too.",
+        "zh": "例中團隊決定暫緩外借，等釐清鬆動區域。展覽先用大幅照片和說明交代原作留館原因。讀者因此看到原來隱而未見的考量。組畫中空缺的位置記錄了為讓後人也能欣賞原作，今天願承擔多少風險的決定。",
+        "ja": "この例では浮きの状態が分かるまで貸出を延期する。展示には大きな写真と原作を残した理由が添えられた。説明を読むと普段見えない事情が分かる。組作品の空白は将来の観客も原作を楽しめるよう、どこまでリスクを許容するかを決めた記録である。"
+      },
+      {
+        "en": "The museums agree to meet again after the next examination. Both keep a copy of the new photographs and the date of the decision.",
+        "zh": "兩館約好下次檢查後再談，並各自保存新照片與決策日期。",
+        "ja": "両館は次回の検査後に再協議することにし、新しい写真と決定の日付をそれぞれ保管する。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "panel",
+        "pos": "noun",
+        "ipa": "/ˈpænəl/",
+        "zh": "畫板",
+        "ja": "板",
+        "usage": "A museum receives a request to lend a painting on a wooden panel to an exhibition in another city."
+      },
+      {
+        "term": "conservator",
+        "pos": "noun",
+        "ipa": "/kənˈsɝvətər/",
+        "zh": "修護師",
+        "ja": "修復担当者",
+        "usage": "Before the director can answer, however, a conservator has to answer a more practical question."
+      },
+      {
+        "term": "coating",
+        "pos": "noun",
+        "ipa": "/ˈkoʊtɪŋ/",
+        "zh": "塗層",
+        "ja": "塗膜",
+        "usage": "There is the wooden support, a prepared surface for the artist to work on, the paint itself and perhaps a clear coating added at a later date."
+      },
+      {
+        "term": "moisture",
+        "pos": "noun",
+        "ipa": "/ˈmɔɪstʃər/",
+        "zh": "水分",
+        "ja": "水分",
+        "usage": "Wood takes up moisture from the air and releases it as conditions change."
+      },
+      {
+        "term": "crack",
+        "pos": "noun",
+        "ipa": "/kræk/",
+        "zh": "裂縫",
+        "ja": "亀裂",
+        "usage": "A crack that has remained unchanged for decades calls for a different discussion from one that has appeared since the last examination."
+      },
+      {
+        "term": "humidity",
+        "pos": "noun",
+        "ipa": "/hjuˈmɪdəti/",
+        "zh": "濕度",
+        "ja": "湿度",
+        "usage": "The two museums compare their records of temperature and relative humidity."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "take up moisture",
+        "explanation": "吸收水氣。"
+      },
+      {
+        "term": "in the same condition",
+        "explanation": "維持原狀。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Could we review the condition report?",
+        "explanation": "請求查閱狀況報告。"
+      },
+      {
+        "term": "We need to delay the loan.",
+        "explanation": "告知對方需延後借件。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "too dark to settle",
+        "body": "太暗以致無法判定，to 接結果。"
+      },
+      {
+        "title": "where they meet",
+        "body": "where 引出材料相接的位置。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why compare photographs?",
+        "answer": "To identify changes over time."
+      },
+      {
+        "question": "Why postpone the loan?",
+        "answer": "The team needs to investigate lifting paint."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 564
+  }
+}
