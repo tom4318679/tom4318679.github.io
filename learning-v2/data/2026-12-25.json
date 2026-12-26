@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-25｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Buying and Using a SIM Card、Why Exchange Rates Change、Why Noise Cancellation Is Different for Every Listener、The Economics of Switching Costs、The Limits of Prediction in Complex Systems、企業の運転資本と資金繰り、機械学習モデルにおけるデータドリフト、日本におけるクリスマス文化の変遷。",
+  "parts": [
+    "2026-12-25-en-1.json",
+    "2026-12-25-en-2.json",
+    "2026-12-25-en-3.json",
+    "2026-12-25-en-4.json",
+    "2026-12-25-en-5.json",
+    "2026-12-25-ja-1.json",
+    "2026-12-25-ja-2.json",
+    "2026-12-25-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 329,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 575,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 579,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 573,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 910,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1006,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1001,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1052,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
