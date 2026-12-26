@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 26 日更新",
+      "items": [
+        {
+          "text": "53 項有效或已公告優惠與票價。新增收錄 7 項，另將已開跑的 PayPay 送禮活動納入統計。ANA 新期燃油費依兩家日本媒體交叉核對，費率公告、歷史比較及兩項待複核 Amex 均不計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期重點",
+      "refs": [
+        {
+          "section": "networks",
+          "id": "visa-metro-winter-202611"
+        },
+        {
+          "section": "networks",
+          "id": "visa-tokyu-winter-202611"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-seven-202612"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-gu-202612"
+        },
+        {
+          "section": "signup",
+          "id": "jcb-platinum-202604-signup"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-fuel-jp-202701"
+        }
+      ]
+    }
+  ]
+}
