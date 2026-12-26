@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "section": "payment",
+  "title": "電子支付",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "PayPay｜年末與海外支付",
+      "items": [
+        {
+          "id": "paypay-seven-202612",
+          "title": "日本 7-Eleven 新年祭",
+          "provider": "PayPay",
+          "category": "電子支付",
+          "reward": "抽 PayPay 點數 100%、5% 或 0.5%",
+          "start": "2026-12-26",
+          "end": "2027-01-03",
+          "deadline": "付款",
+          "summary": "單筆扣掉菸品後含稅滿 ¥700 即自動中一個獎等，須同意購買資料使用。",
+          "eligibility": "PayPay App 或已連結的 7-Eleven App 內使用 PayPay 餘額、點數或 PayPay Credit。",
+          "rules": [
+            "每筆及整期各上限 100,000 點。與超 PayPay 祭重疊期間可併用，同筆合計仍限 100,000 點。",
+            "排除商品券、PayPay Debit、其他卡利用券與直接刷信用卡。通常付款完成次日起 30 天發點。"
+          ],
+          "tip": "原有採買滿額再用，不必湊單。",
+          "url": "https://paypay.ne.jp/event/seven-eleven-20261226/",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "id": "paypay-gu-202612",
+          "title": "GU 門市與網路商店刮刮樂",
+          "provider": "PayPay",
+          "category": "電子支付",
+          "reward": "抽 PayPay 點數 100%、5% 或 0.5%",
+          "start": "2026-12-25",
+          "end": "2027-01-07",
+          "deadline": "付款",
+          "summary": "日本 GU 單筆含稅 ¥3,000 起自動發券，每筆中獎機率 1/2。領券後第 30 天 23:59 前須在日本刮開。",
+          "eligibility": "PayPay 餘額、點數、PayPay Credit 或 PayPay Debit。",
+          "rules": [
+            "每筆及整期各上限 100,000 點。與超 PayPay 祭重疊期間可併用，同筆合計仍限 100,000 點。",
+            "排除直接刷信用卡、商品券、餘額卡及其他卡利用券。通常刮獎次日起 30 天發點。"
+          ],
+          "tip": "按原購衣計畫消費，兩次也不保證中獎。",
+          "url": "https://paypay.ne.jp/event/gu-20261225/",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "id": "paypay-matsuri-202611",
+          "title": "超 PayPay 祭刮刮樂",
+          "provider": "PayPay",
+          "category": "電子支付",
+          "reward": "抽 PayPay 點數 100%、5% 或 0.5%",
+          "start": "2026-11-20",
+          "end": "2026-12-27",
+          "deadline": "付款",
+          "summary": "指定日本門市或網店每筆含稅 ¥200 起。餘額一般 1/4，符合餘額連結條件、PayPay Credit 或指定 PayPay 卡為 1/2。",
+          "eligibility": "已完成本人驗證，PayPay 卡須設定 PayPay Credit。",
+          "rules": [
+            "指定 PayPay 卡 Apple Pay 或店頭 Google Pay 感應可中一獎。每筆及整期上限各 100,000 點。",
+            "排除純點數、期間限定點數、商品券、海外實體店及指定商家。餘額卡限網購。付款後自動發券，取得後第 30 天 23:59 前限日本、韓國或台灣刮開。"
+          ],
+          "tip": "已有券先看個別到期日。",
+          "url": "https://paypay.ne.jp/event/matsuri202611-paypay-scratch/",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "id": "paypay-abroad-202603",
+          "title": "海外實體店刮刮樂",
+          "provider": "PayPay",
+          "category": "電子支付",
+          "reward": "抽 PayPay 點數 100%、5% 或 0.5%",
+          "start": "2026-03-31",
+          "end": "未公告截止",
+          "deadline": "付款",
+          "summary": "海外合資格實體店每筆 ¥200 起，餘額中獎率 1/4，PayPay Credit 或合資格 PayPay 卡 1/2。每次及每月合計上限各 100,000 點。",
+          "eligibility": "出國前已在日本完成本人驗證。App 海外模式限韓國與台灣指定商家，已設定 PayPay Credit 的 PayPay 卡可用海外指定 Visa、Mastercard、JCB 實體店。",
+          "rules": [
+            "限實體卡或指定手機感應、App 海外付款，排除網購、全點數及部分交通交易。指定 SoftBank、Y!mobile、LINEMO 用戶須事先於日本完成連結並確認活動顯示，才適用必中。",
+            "自動發券，取得後第 60 天 23:59 前限日本、韓國、台灣刮開。一般於刮獎或付款完成後約 30 天入點。",
+            "適用地區 https://paypay.ne.jp/help/c0478/"
+          ],
+          "tip": "先比較匯兌成本，勿為抽獎改用成本更高的付款方式。",
+          "url": "https://paypay.ne.jp/event/overseas-scratch-20260331/",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "支付活動",
+      "items": [
+        {
+          "id": "paypay-first-gift-202612",
+          "title": "首次送 PayPay 禮物",
+          "reward": "100 點",
+          "category": "電子支付",
+          "provider": "PayPay",
+          "start": "2026-12-18",
+          "end": "2027-01-17",
+          "deadline": "23:59 前送禮",
+          "eligibility": "完成本人驗證，活動開始前未曾送過 PayPay 禮物。",
+          "summary": "首次單筆送出 ¥500 以上，適用所有 PayPay Gift 品項。",
+          "rules": [
+            "官方未列另行登錄。每人限一次，整期上限 100 點，原則上付款次日起 30 天發點。"
+          ],
+          "tip": "已有送禮需求才使用。",
+          "url": "https://paypay.ne.jp/notice/20261120/cp-paypaygift/",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "id": "paypay-shiseido-retail-202612",
+          "category": "電子支付",
+          "provider": "PayPay",
+          "title": "資生堂指定護膚彩妝門市回饋",
+          "reward": "最高 10% PayPay 點數",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "deadline": "到店購買",
+          "summary": "指定門市同筆購買 ELIXIR、MAQuillAGE、Avène 合資格商品滿含稅 ¥5,000，使用 PayPay 付款。",
+          "eligibility": "付款人截至 2027/1/5 須同意購買情報利用設定，指定門市及商品請核對官方列表。",
+          "rules": [
+            "整期上限 20,000 點，每筆整體回饋另受 PayPay 實付 66.5% 限制。折價券計算依店家。",
+            "店員掃描付款條碼才適用，自掃店家 QR、網購、第三方境外支付及退貨取消不計。預計 2027/2 月底前陸續發點。"
+          ],
+          "tip": "若正要補貨，先比藥妝店實付與網購總價並核對商品條碼。",
+          "url": "https://paypay.ne.jp/event/retail-shiseido-20261201/",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "id": "jal-pay-fx-202612",
+          "category": "電子支付",
+          "provider": "JAL Pay",
+          "title": "海外外幣支付",
+          "reward": "最高 3% 哩程（含原回饋）",
+          "summary": "外幣支付累計 ¥100,000 至未滿 ¥300,000 加 500 哩；達 ¥300,000 加 3,000 哩。",
+          "start": "2026-12-01",
+          "end": "2027-01-15",
+          "deadline": "登錄及消費",
+          "eligibility": "日本地區會員，須登錄；需設定購物專用或購物＋ATM 方案。",
+          "rules": [
+            "最高 3% 以 ¥300,000 消費且原回饋達 2% 為前提。",
+            "Android 海外不能使用 Google Pay，須準備實體卡。",
+            "加碼預定 2027 年 3 月底。"
+          ],
+          "url": "https://www.jal.co.jp/jp/ja/jmb/jalpay/pay/campaign/2612-abroad/",
+          "checkedAt": "2026-12-06"
+        },
+        {
+          "id": "paypay-linemanga-202612",
+          "title": "LINE マンガ買幣 PayPay 刮刮樂",
+          "reward": "抽 100%、5% 或 0.5% 點數",
+          "summary": "每筆含稅 ¥200 起，用 PayPay 於指定網頁或 iOS 外部商店購買漫畫幣。",
+          "start": "2026-12-04",
+          "end": "2026-12-27",
+          "deadline": "付款（日本時間 23:59）",
+          "eligibility": "已完成 PayPay 本人驗證。",
+          "rules": [
+            "App 內買幣及在網頁版購買作品不適用。19 歲以上每筆中獎率 1/2，18 歲以下必得一獎。",
+            "每筆及整期各上限 100,000 點，須於取得後 30 天內在日本刮獎，約刮獎後 30 天發點。"
+          ],
+          "tip": "原本有購買漫畫幣計畫再用。",
+          "provider": "PayPay",
+          "category": "電子支付",
+          "url": "https://paypay.ne.jp/notice/20261202/cp-linemanga/",
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "type": "notes",
+      "title": "日本發行卡的儲值與積立規則",
+      "items": [
+        {
+          "id": "ana-pay-gold-charge",
+          "title": "ANA Pay｜ANA Gold 儲值",
+          "text": "合資格 ANA Gold 每次儲值每滿 ¥1,000 得 6 哩，尾數捨去，約 1～2 個月入帳。家族卡歸主卡，海外卡、指定法人卡與官網列明的提攜卡除外。先核對卡別。",
+          "url": "https://www.ana.co.jp/ja/jp/amc/ana-pay/usage/charge/",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "revolut-jp-topup",
+          "title": "Revolut 日本｜卡片儲值",
+          "text": "首次卡片儲值免手續費。其後日本個人 Mastercard 信用卡或簽帳金融卡、Visa 簽帳金融卡屬免收範圍，Visa 信用卡、商務卡與海外卡須注意費用。Apple Pay 等同規則，發卡行另計。卡片入金限購物，每 24 小時最多 10 次，轉帳或提款請用銀行入金。",
+          "url": "https://help.revolut.com/ja-JP/help/adding-money/card-deposit-limits-and-fees/",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "id": "rakuten-gold-fund",
+          "title": "楽天證券｜Gold 投信積立",
+          "text": "基金代行手續費年率含稅未滿 0.4% 時，Gold 回饋 0.75%，達 0.4% 時為 1%。2027/1 起最高 3.2% 僅限符合年消費條件的 Black。請查當月基金清單。 楽天卡投信定期扣款每月 ¥100～¥100,000，可用於 NISA；積立金額上限官方說明 https://www.rakuten-sec.co.jp/web/rfund/guide/creditcard.html 。",
+          "url": "https://www.rakuten-sec.co.jp/smartphone/rfund/guide/creditcard/list.html",
+          "date": "2026-12-08",
+          "checkedAt": "2026-12-20"
+        },
+        {
+          "text": "每月合計 ¥100～¥100,000，欲變更次月訂單須在當月 12 日前完成設定（含當日）。家族卡、商務卡、ETC、簽帳金融卡、未成年與法人帳戶、楽ラップ及 iDeCo 不適用。",
+          "url": "https://www.rakuten-sec.co.jp/web/rfund/guide/creditcard.html"
+        }
+      ]
+    }
+  ]
+}
