@@ -1,0 +1,200 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-26-5",
+    "date": "2026-12-26",
+    "title": "The Paradox of Efficiency and Resilience",
+    "why": "以配送中心停工推演備援價值、共同風險與復原時間。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OECD｜Supply Chain Resilience Review",
+        "url": "https://www.oecd.org/en/publications/oecd-supply-chain-resilience-review_94e3a8ea-en/full-report/policies-can-balance-sustainability-efficiency-and-resilience_be521327.html",
+        "note": "以配送中心停工推演備援價值、共同風險與復原時間。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "At the end of a successful year, the director of a regional distribution business receives a proposal to close one of its two warehouses. The figures are persuasive. Both buildings contain many of the same products, both require managers and maintenance staff, and neither is ever completely full. By concentrating the inventory in a single building, the company could reduce rent and send out more trucks with full loads. The proposed savings are easy to identify in the accounts. The service provided by the second building on an exceptionally bad day is considerably harder to price.",
+        "zh": "區域配送企業在豐收年末收到關閉兩座倉庫之一的提案。兩倉商品多有重疊，都需要主管和維修人員，也從未滿倉。集中存貨可省租金，讓更多貨車滿載出發。帳上節省很容易辨認，第二座倉庫在極不順利的一天能提供多少服務卻難以定價。",
+        "ja": "好調な年の暮れ、地域配送会社の責任者に二倉庫の一方を閉じる提案が届く。数字は説得力がある。商品は重複し、双方に管理者と保守員が必要で、満杯にもならない。集約すれば家賃が減り満載で出る車も増える。帳簿で節約額は分かるが、非常時に第二倉庫が果たす役割の値付けは難しい。"
+      },
+      {
+        "en": "Efficiency usually involves comparing the resources consumed by a process with the useful output it produces. If the company can deliver the same number of parcels with fewer paid hours, it has improved one important measure of efficiency. Yet the phrase “the same number of parcels” conceals a choice about time. A business might deliver exactly as many parcels over a year while missing thousands of promised delivery dates during a single difficult week. Customers waiting for parts to repair essential equipment may care far more about that week than about the annual total.",
+        "zh": "效率通常比較流程消耗的資源與有效產出。用較少工時送同量包裹，確實改善一項效率指標。但「同量」暗含時間範圍的選擇。年度件數一樣，仍可能在某個困難星期讓數千件逾期。等零件修復重要設備的客戶，更在意那一週的表現。",
+        "ja": "効率は通常、消費した資源と有用な成果を比べる。同じ荷物数を少ない有給労働時間で届ければ重要な効率指標は改善する。ただし同じ件数という表現には期間の選択が隠れている。年間件数が同じでもある一週間に数千件の納期を逃すことはある。重要設備の修理部品を待つ顧客にはその週の方が年間合計より重要かもしれない。"
+      },
+      {
+        "en": "Resilience concerns the ability to withstand a disturbance, adapt to changing circumstances and recover an acceptable level of service. Those three abilities can lead to quite different investments. A stronger roof might allow a warehouse to continue operating through a storm. An agreement with a nearby carrier could allow orders to travel by a different route. A reliable copy of the inventory records could shorten the time required to resume work after an interruption. Treating all three as interchangeable forms of protection would obscure the particular problem each one addresses.",
+        "zh": "韌性涵蓋承受干擾、適應變局與恢復可接受服務，三者對應不同投資。堅固屋頂讓倉庫能在風暴中運作，鄰近運輸商協議能讓訂單改道，可靠的庫存副本能縮短中斷後的復工時間。把這些保護視為可互換會掩蓋各自解決的問題。",
+        "ja": "レジリエンスには混乱に耐え、状況に適応し、許容できるサービス水準を取り戻す力が含まれる。三つは異なる投資につながる。強い屋根なら嵐でも営業でき、近隣業者との契約なら経路を変えられ、信頼できる在庫記録の写しなら再開を早められる。互いに代替できると考えると個々の課題を見失う。"
+      },
+      {
+        "en": "Consider an exercise in which the remaining warehouse becomes unavailable for three working days. Under normal conditions, ten thousand orders arrive each day and the warehouse can process twelve thousand. Assume that orders continue to arrive during the interruption and that none can be processed elsewhere. By the time operations resume, thirty thousand orders are waiting. The building is open again, but most of its capacity is immediately occupied by the ordinary flow of new orders. Only two thousand places a day are available to clear the accumulated work.",
+        "zh": "設想唯一倉庫停用三個工作天。平日每天進一萬單，能處理一萬兩千單。假設停工期間仍接單且無處代辦，復工時積壓三萬單。重新開門後，日常新單立即占去大部分產能，每天僅能額外清掉兩千單。",
+        "ja": "残った倉庫が三営業日使えない演習を考える。平日は一万件受注し一万二千件処理できる。停止中も注文が続き代替処理ができなければ、再開時には三万件が待つ。建物が開いても通常の新規注文で能力の大半が埋まり、滞留分に使えるのは一日二千件だけだ。"
+      },
+      {
+        "en": "Under these assumptions the backlog takes fifteen additional working days to disappear. An executive who reports that the interruption lasted three days is describing the availability of the building accurately. A customer service manager who reports that the business needed another three weeks to catch up is describing a different aspect of the same event, assuming a working week of five days. If the facility had been designed to handle exactly ten thousand orders a day, the backlog would persist indefinitely unless the company changed something about capacity or demand.",
+        "zh": "依此前提還需十五個工作天才清完。主管說中斷三天，準確描述建築可用性。若每週工作五天，客服主管說又花三週才追上，描述的是同一事件的另一面。若每日產能恰為一萬，除非改變產能或需求，積壓會一直存在。",
+        "ja": "この前提で解消にはさらに十五営業日かかる。停止三日という役員の報告は建物の稼働状況として正しい。週五日勤務なら追いつくのにさらに三週間という顧客対応責任者の報告も同じ出来事の別の面を表す。一日一万件ちょうどの能力なら需要か能力を変えない限り滞留は続く。"
+      },
+      {
+        "en": "Keeping a second warehouse might seem like an obvious solution until someone examines the dependencies shared by the two sites. Suppose that both receive their shipping instructions through a single central application. If that application fails, neither warehouse can reliably determine which orders have already been dispatched. A second set of shelves offers little protection against this particular interruption. The value of redundancy depends on whether the alternative remains usable under the conditions that disable the primary arrangement. Physical distance alone cannot establish that independence.",
+        "zh": "保留第二倉看似合理，直到有人檢查共同依賴。若兩倉都從同一中央應用程式接收出貨指示，程式故障時兩邊都難確認哪些已出貨。多一套貨架對此幫助很小。備援價值取決於主方案失效時替代方案能否運作。地理距離本身無法確保獨立。",
+        "ja": "第二倉庫を残す案は共通の依存先を調べるまで当然に思える。両方が中央の同じアプリで出荷指示を受けるなら、故障時にはどちらも発送済み注文を確実に判別できない。棚が二組あってもこの障害には役立ちにくい。冗長性の価値は主系を止める条件で代替手段が使えるかによる。距離だけでは独立性は分からない。"
+      },
+      {
+        "en": "The company could instead negotiate an agreement that gives it temporary access to space and staff at another firm. Such an agreement may cost less than maintaining an entire building throughout the year. It also creates a question that deserves an actual test. How many orders can the partner accept on the first morning, given that it must continue to serve its own customers? A regional storm might cause several businesses to request the same spare capacity simultaneously. A promise made under normal conditions may prove difficult to honor precisely when it becomes most valuable.",
+        "zh": "公司也可洽談臨時使用他社空間與人員的協議，可能比全年維持整棟樓便宜，卻需實測。夥伴仍須服務原客戶，第一個早晨能接多少單？區域風暴可能讓多家公司同時要求同一批閒置產能。平時的承諾可能在最有價值時最難履行。",
+        "ja": "他社の場所や人員を一時的に使う契約なら通年で建物を保つより安いかもしれない。だが実地確認が要る。相手も既存客を抱える中で初日の朝に何件引き受けられるか。地域の嵐で複数社が同時に同じ余力を求めることもある。平時の約束は最も価値を発揮する場面で履行が難しくなり得る。"
+      },
+      {
+        "en": "Some improvements benefit both efficiency and resilience. Standard labels that employees at either site can read reduce sorting errors during an ordinary shift. They also make it easier to transfer orders during an emergency. Training several people to perform a critical task can reduce delays when a colleague takes a short break and prevent a prolonged interruption when an experienced employee leaves. These opportunities are easily overlooked when managers assume that every gain in resilience must come at the expense of everyday performance.",
+        "zh": "有些改善兼顧效率與韌性。兩地員工都懂的標準標籤能減少日常分揀錯誤，也便於緊急轉單。培訓多人掌握關鍵工作既能減少同事短休造成的延誤，也能預防熟手離職帶來長期中斷。若主管認定韌性必以日常表現為代價，就容易忽略這些機會。",
+        "ja": "両方を改善する方法もある。どちらの拠点でも読める標準ラベルは平時の仕分けミスを減らし、緊急時の移管も容易にする。重要作業を複数人に教えれば休憩時の遅れも熟練者の退職による長期停止も防ぎやすい。強靱化は必ず平時の性能を犠牲にすると思い込むと見落としやすい。"
+      },
+      {
+        "en": "The director therefore asks for a revised proposal. For each option she wants to see the ordinary annual cost, the minimum service available during several plausible interruptions and the time required to restore normal delivery dates. She also wants to know which assumptions have been tested with actual orders. Where the probability of an event is particularly uncertain, she asks how severe or frequent the event would have to be before the preferred decision changed. This turns a disagreement about the future into a set of questions that the team can investigate.",
+        "zh": "主管請團隊修訂提案。每個方案都要列平常年度成本、數種合理中斷下的最低服務能力、恢復正常交期所需時間，並說明哪些假設已用實單測過。事件機率尤其難估時，她要求找出多嚴重或多頻繁才會改變首選。關於未來的爭論就變成能查證的問題。",
+        "ja": "責任者は修正案を求めた。各案の通常年費、想定される複数の障害下の最低サービス、納期正常化までの時間、実注文で試した前提を示す。確率が特に不確かな事象は、どの程度の深刻さや頻度なら選択が変わるかを問う。将来を巡る対立が調査可能な問いに変わる。"
+      },
+      {
+        "en": "Before leaving the meeting, the director writes one more line on the board. Who will receive the first shipment when the doors open again? To answer it, the company must decide which delays cause the greatest harm and communicate its priorities before a crisis begins. The answer may influence where it holds stock, how it assigns staff and what it promises in a contract. The apparently simple question of whether a building is worth its rent has become a much more precise discussion of the service the business intends to protect.",
+        "zh": "散會前主管再寫一行，重新開門時第一批貨要先送給誰？公司得決定哪些延誤傷害最大，並在危機前說明優先順序。答案可能影響備貨地點、人員配置和合約承諾。建築是否值得付租金的簡單問題，變成更精確地討論企業要維持哪種服務。",
+        "ja": "散会前に責任者は再開時の第一便を誰に届けるかと書いた。どの遅れが最も深刻かを決め、危機の前に優先順位を伝える必要がある。答えは在庫の場所、人員配置、契約上の約束に影響し得る。家賃に見合うかという問いが、守るべきサービスを具体的に議論する場へと変わった。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "persuasive",
+        "pos": "adjective",
+        "ipa": "/pərˈsweɪsɪv/",
+        "zh": "有說服力的",
+        "ja": "説得力のある",
+        "usage": "The figures are persuasive."
+      },
+      {
+        "term": "inventory",
+        "pos": "noun",
+        "ipa": "/ˈɪnvənˌtɔri/",
+        "zh": "存貨",
+        "ja": "在庫",
+        "usage": "By concentrating the inventory in a single building, the company could reduce rent and send out more trucks with full loads."
+      },
+      {
+        "term": "conceals",
+        "pos": "verb",
+        "ipa": "/kənˈsilz/",
+        "zh": "掩蓋",
+        "ja": "覆い隠す",
+        "usage": "Yet the phrase “the same number of parcels” conceals a choice about time."
+      },
+      {
+        "term": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪliəns/",
+        "zh": "韌性",
+        "ja": "回復力",
+        "usage": "Resilience concerns the ability to withstand a disturbance, adapt to changing circumstances and recover an acceptable level of service."
+      },
+      {
+        "term": "withstand",
+        "pos": "verb",
+        "ipa": "/wɪðˈstænd/",
+        "zh": "承受",
+        "ja": "耐える",
+        "usage": "Resilience concerns the ability to withstand a disturbance, adapt to changing circumstances and recover an acceptable level of service."
+      },
+      {
+        "term": "backlog",
+        "pos": "noun",
+        "ipa": "/ˈbækˌlɔɡ/",
+        "zh": "待處理積壓量",
+        "ja": "滞留分",
+        "usage": "Under these assumptions the backlog takes fifteen additional working days to disappear."
+      },
+      {
+        "term": "indefinitely",
+        "pos": "adverb",
+        "ipa": "/ɪnˈdɛfənətli/",
+        "zh": "無限期地",
+        "ja": "無期限に",
+        "usage": "If the facility had been designed to handle exactly ten thousand orders a day, the backlog would persist indefinitely unless the company changed something about capacity or demand."
+      },
+      {
+        "term": "redundancy",
+        "pos": "noun",
+        "ipa": "/rɪˈdʌndənsi/",
+        "zh": "備援",
+        "ja": "冗長性",
+        "usage": "The value of redundancy depends on whether the alternative remains usable under the conditions that disable the primary arrangement."
+      },
+      {
+        "term": "simultaneously",
+        "pos": "adverb",
+        "ipa": "/ˌsaɪməlˈteɪniəsli/",
+        "zh": "同時",
+        "ja": "同時に",
+        "usage": "A regional storm might cause several businesses to request the same spare capacity simultaneously."
+      },
+      {
+        "term": "restore",
+        "pos": "verb",
+        "ipa": "/rɪˈstɔr/",
+        "zh": "恢復",
+        "ja": "回復させる",
+        "usage": "For each option she wants to see the ordinary annual cost, the minimum service available during several plausible interruptions and the time required to restore normal delivery dates."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "catch up",
+        "explanation": "追上原定進度。"
+      },
+      {
+        "term": "at the expense of",
+        "explanation": "以犧牲某事為代價。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which assumptions have we tested?",
+        "explanation": "要求說明實測前提。"
+      },
+      {
+        "term": "Estimate the time to clear the backlog.",
+        "explanation": "請估算清理積壓所需時間。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If the facility had been designed",
+        "body": "過去完成被動表示假設過去採用不同設計，would persist 描述對現在的影響。"
+      },
+      {
+        "title": "given that",
+        "body": "引入合作方仍須服務自己客戶的限制。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why fifteen days?",
+        "answer": "Thirty thousand divided by two thousand spare slots per day."
+      },
+      {
+        "question": "What can disable both sites?",
+        "answer": "An outage of their shared dispatch application."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 905
+  }
+}
