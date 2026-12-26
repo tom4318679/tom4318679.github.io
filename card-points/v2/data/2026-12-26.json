@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-26",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-26-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-26"
+    },
+    "offers": {
+      "path": "data/2026-12-24-offers.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-26-signup.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-26-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-24-hotels.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-26-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-26-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2026-12-16-status-match.r2.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "部分核實，新增項目見各筆 checkedAt，未全面重核的分類保留舊日期。核對 Visa 鐵路條款及排除表、PayPay、楽天積立、JCB Platinum 與 Gold 部分條款、JAL 燃油費。抽查 EPOS、Hilton、Marriott × JAL、卡組織及權益公告。PP、其他入會史、租車匹配及個別帳戶未查。",
+    "sourceFailures": [
+      "ANA 官網公告轉維護頁，1～2 月燃油費採日本兩家媒體，未核實 ANA 特典票細則。",
+      "Amex 活動頁未能直讀，兩項待複核。"
+    ]
+  }
+}
