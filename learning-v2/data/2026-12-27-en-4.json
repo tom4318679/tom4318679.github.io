@@ -1,0 +1,190 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-27-4",
+    "date": "2026-12-27",
+    "title": "Why Your Shopping Basket Has Its Own Inflation Rate",
+    "why": "用兩戶固定購物籃拆解權重、物價與支出。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "US Bureau of Labor Statistics｜CPI FAQ",
+        "url": "https://www.bls.gov/cpi/questions-and-answers.htm",
+        "note": "用兩戶固定購物籃拆解權重、物價與支出。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "When the latest price figures appear in the morning newspaper, two neighbors have very different reactions. One says the published increase seems far too small. The other thinks prices have hardly changed since last winter. They shop on the same street and often buy the same brands. To understand how their experiences can differ, imagine giving each neighbor a pencil and asking them to divide a circle into sections according to where their money went last year.",
+        "zh": "晨報刊出物價數字，兩位鄰居反應不同。一人覺得公布漲幅太小，另一人覺得去年冬天至今幾乎沒變。他們在同一條街買相同品牌。要理解差異，可請兩人按去年支出去向把圓分區。",
+        "ja": "朝刊の物価統計を見た近所の二人は、一方が公表された上昇幅は小さすぎると感じ、もう一方は昨冬からほぼ変わらないと思う。同じ通りで同じ銘柄を買うことも多い。昨年のお金の使い道に応じて円を区切ってもらおう。"
+      },
+      {
+        "en": "In a simple price index, each section of the circle provides a weight. If food accounts for a quarter of the original budget, a change in food prices has roughly a quarter of the influence that the same percentage change in every price would have. The calculation becomes especially clear if we keep the quantities fixed and ask how much it would cost today to buy exactly what the household bought during the earlier period.",
+        "zh": "簡單物價指數中，圓的各區塊代表權重。食物若占原預算四分之一，食品漲價的影響約為所有項目同幅上漲的四分之一。固定數量，問今天重買上期相同物品要多少錢，算法就清楚了。",
+        "ja": "単純な物価指数では各区画がウエートになる。食費が当初予算の四分の一なら、食品の価格変化の影響は全品目が同率で変化した場合の約四分の一だ。数量を固定して前期と同じ物を今買う費用を考えると分かりやすい。"
+      },
+      {
+        "en": "Suppose the first household spent four hundred dollars on food and six hundred dollars on everything else in a typical month. The second spent two hundred dollars on food and eight hundred dollars on other items. Both started with a total of one thousand dollars. Now let food prices rise by ten percent while all other prices remain unchanged. We assume that both families face the same price changes for everything they buy.",
+        "zh": "假設第一戶一般月份食品四百美元，其餘六百。第二戶食品兩百，其他八百。起初合計都一千。現在食品漲一成，其他不變。假設每種商品兩戶面對相同漲幅。",
+        "ja": "一世帯目の月の食費は四百ドル、残りは六百ドル。二世帯目は食費二百、その他八百で、合計は共に千ドルだ。食品だけ一割上がり、ほかは変わらないとする。各品目の価格変化は両家に共通だ。"
+      },
+      {
+        "en": "The original basket now costs the first family forty dollars more, an increase of four percent. The second family needs only twenty dollars more, an increase of two percent. If we combine these two equally large budgets into one basket, the total cost rises from two thousand to two thousand and sixty dollars. The resulting increase of three percent is entirely accurate for that combined basket, although neither household experienced an increase of exactly three percent.",
+        "zh": "原購物籃第一戶多花四十美元，漲百分之四。第二戶多二十，漲百分之二。合併等額預算，總成本從兩千變兩千零六十美元。合計漲百分之三完全正確，兩戶卻都沒剛好漲百分之三。",
+        "ja": "同じ買い物で一世帯目は四十ドル増の四％上昇、二世帯目は二十ドル増の二％上昇。等額の予算を合わせると二千から二千六十ドルになる。全体の三％は正しいが、ちょうど三％上がった世帯はない。"
+      },
+      {
+        "en": "A real household has another option. It can respond to higher prices by buying different products or changing the quantity it consumes. Suppose the first family replaces a few expensive ingredients and keeps its monthly food bill at four hundred dollars. A bank statement would show no increase in food spending. Yet the family may have given up meals it particularly enjoyed. Looking at payments alone would miss the change in what those payments could buy.",
+        "zh": "真實家庭還能換商品或調整數量。若第一戶換掉昂貴食材，把月食品費維持四百美元，銀行對帳單看不出增加，但可能放棄了喜愛的菜餚。只看付款會漏掉購買力變化。",
+        "ja": "実際には商品や量を変えられる。一世帯目が高い食材を替えて食費を四百ドルに保てば、銀行明細に増加は出ない。だが好物を諦めたかもしれない。支払いだけでは買える内容の変化を見落とす。"
+      },
+      {
+        "en": "There is also a difference between the level of prices and the rate at which they change. If the price of a favorite loaf rises from two dollars to three in one year and stays at three the following year, the second year brings zero inflation for that loaf. It remains fifty percent more expensive than it was at the beginning. A slower increase in prices can therefore coexist with a strong memory of how affordable something used to be.",
+        "zh": "價格水準與變動率也有差別。麵包第一年從兩美元變三美元，第二年維持三美元。第二年該麵包通膨率為零，仍比最初貴五成。物價漲勢趨緩與記得以前多便宜可以並存。",
+        "ja": "価格水準と変化率にも違いがある。パンが一年で二ドルから三ドルに上がり翌年も三ドルなら、二年目の上昇率はゼロだ。最初より五割高いままである。上昇の鈍化と昔の安さの記憶は両立する。"
+      },
+      {
+        "en": "For a useful personal comparison, the neighbors decide to keep a short list of products they buy regularly. They record the package size, the actual amount paid and whether the purchase involved a temporary discount. They compare prices for the same quantity and keep separate notes about changes in their habits. The exercise will never reproduce an official index with its broader coverage and statistical methods, but it gives the neighbors a way to explain why their own experiences differ.",
+        "zh": "為方便比較，兩人列出常買商品，記下包裝大小、實付額與限時折扣，按相同數量比價，另記習慣改變。這無法重製涵蓋更廣、採統計方法的官方指數，卻能解釋個人體驗差異。",
+        "ja": "二人はよく買う品を絞り、内容量、実際の支払額、期間限定割引の有無を記す。同じ量で価格を比べ、習慣の変化は別に記録する。広い範囲と統計手法を持つ公的指数は再現できなくても、実感の違いを説明できる。"
+      },
+      {
+        "en": "A smaller box at the same price is another reason to look carefully at quantities. The label may look familiar even after the contents have changed.",
+        "zh": "原價縮小包裝也是注意數量的理由。即使內容量變了，標籤仍可能很眼熟。",
+        "ja": "同じ値段で箱が小さくなることも数量を見る理由だ。中身が変わっても表示は見慣れたままかもしれない。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "index",
+        "pos": "noun",
+        "ipa": "/ˈɪndɛks/",
+        "zh": "指數",
+        "ja": "指数",
+        "usage": "In a simple price index, each section of the circle provides a weight."
+      },
+      {
+        "term": "weight",
+        "pos": "noun",
+        "ipa": "/weɪt/",
+        "zh": "權重",
+        "ja": "重み",
+        "usage": "In a simple price index, each section of the circle provides a weight."
+      },
+      {
+        "term": "quarter",
+        "pos": "noun",
+        "ipa": "/ˈkwɔrtər/",
+        "zh": "四分之一",
+        "ja": "四分の一",
+        "usage": "If food accounts for a quarter of the original budget, a change in food prices has roughly a quarter of the influence that the same percentage change in every price would have."
+      },
+      {
+        "term": "quantities",
+        "pos": "noun",
+        "ipa": "/ˈkwɑntətiz/",
+        "zh": "數量",
+        "ja": "数量",
+        "usage": "The calculation becomes especially clear if we keep the quantities fixed and ask how much it would cost today to buy exactly what the household bought during the earlier period."
+      },
+      {
+        "term": "household",
+        "pos": "noun",
+        "ipa": "/ˈhaʊsˌhoʊld/",
+        "zh": "家庭戶",
+        "ja": "世帯",
+        "usage": "The calculation becomes especially clear if we keep the quantities fixed and ask how much it would cost today to buy exactly what the household bought during the earlier period."
+      },
+      {
+        "term": "basket",
+        "pos": "noun",
+        "ipa": "/ˈbæskət/",
+        "zh": "購物籃",
+        "ja": "買い物かご",
+        "usage": "The original basket now costs the first family forty dollars more, an increase of four percent."
+      },
+      {
+        "term": "ingredients",
+        "pos": "noun",
+        "ipa": "/ɪnˈɡridiənts/",
+        "zh": "食材",
+        "ja": "食材",
+        "usage": "Suppose the first family replaces a few expensive ingredients and keeps its monthly food bill at four hundred dollars."
+      },
+      {
+        "term": "statement",
+        "pos": "noun",
+        "ipa": "/ˈsteɪtmənt/",
+        "zh": "對帳單",
+        "ja": "明細書",
+        "usage": "A bank statement would show no increase in food spending."
+      },
+      {
+        "term": "loaf",
+        "pos": "noun",
+        "ipa": "/loʊf/",
+        "zh": "一條麵包",
+        "ja": "パン一個",
+        "usage": "If the price of a favorite loaf rises from two dollars to three in one year and stays at three the following year, the second year brings zero inflation for that loaf."
+      },
+      {
+        "term": "coverage",
+        "pos": "noun",
+        "ipa": "/ˈkʌvərɪdʒ/",
+        "zh": "涵蓋範圍",
+        "ja": "対象範囲",
+        "usage": "The exercise will never reproduce an official index with its broader coverage and statistical methods, but it gives the neighbors a way to explain why their own experiences differ."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "account for",
+        "explanation": "占有某比例。"
+      },
+      {
+        "term": "remain unchanged",
+        "explanation": "維持不變。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Hold quantities fixed.",
+        "explanation": "維持數量不變。"
+      },
+      {
+        "term": "Compare the price per unit.",
+        "explanation": "比較單位價格。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "although neither household",
+        "body": "although 帶出讓步，neither 指兩者都沒有。"
+      },
+      {
+        "title": "what those payments could buy",
+        "body": "what 引導名詞子句，表示能買到的內容。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the combined increase?",
+        "answer": "Three percent."
+      },
+      {
+        "question": "Why record package size?",
+        "answer": "To compare prices for equal quantities."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 563
+  }
+}
