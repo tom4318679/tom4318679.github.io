@@ -1,0 +1,208 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-27-5",
+    "date": "2026-12-27",
+    "title": "Who Is Missing from the Final Survey?",
+    "why": "用隨機分派的課程案例推算失訪造成的不確定範圍。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "World Bank DIME｜Selection Bias",
+        "url": "https://dimewiki.worldbank.org/Selection_Bias",
+        "note": "用隨機分派的課程案例推算失訪造成的不確定範圍。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "A library has enough money to offer a free writing workshop to half of the two hundred adults who have applied. To allocate places fairly, it draws a hundred names at random and puts the remaining applicants on a waiting list. Three months later the library sends everyone a short survey asking whether they have completed a piece of writing since the draw. The results look encouraging. Among those who reply, people offered a place are considerably more likely to report finishing a piece. The director prepares to announce the difference at a public meeting.",
+        "zh": "圖書館經費足夠讓兩百名成人申請者中的一半免費上寫作課。為公平分配，隨機抽一百人，其餘候補。三個月後向全員發簡短問卷，問抽籤後是否完成作品。結果令人鼓舞，回覆者中獲名額的人更常表示已完稿。館長準備在公開會議上宣布差異。",
+        "ja": "図書館は応募した成人二百人の半数に無料の作文講座を提供できる。公平に百人を抽選し残りは補欠にした。三カ月後、全員に抽選後の作品完成の有無を尋ねた。回答者のうち受講の機会を得た人の方が完成を報告する割合がかなり高い。館長は公開会議で差を発表しようとする。"
+      },
+      {
+        "en": "Before the meeting, a colleague asks to see the original list of names. She draws two columns on a sheet of paper and starts counting. Of the hundred people offered a place, eighty replied to the survey and forty eight reported completing a piece. Among the hundred people on the waiting list, only fifty replied and twenty reported success. The proportions among respondents are sixty percent and forty percent respectively. The difference of twenty percentage points is easy to calculate. Identifying the population to which it applies requires considerably more care.",
+        "zh": "會前同事索取原名單，畫兩欄點算。獲名額的一百人中八十人回覆，四十八人完稿。候補一百人僅五十人回覆，二十人完稿。回覆者完成率分別為百分之六十和四十。相差二十個百分點很容易算出，適用哪個群體則要仔細判斷。",
+        "ja": "会議前に同僚が元の名簿を求め、紙に二列を描いて数える。当選百人中八十人が回答し四十八人が完成、補欠百人中五十人が回答し二十人が完成した。回答者の完成率は順に六十％と四十％だ。二十ポイント差の計算は簡単だが、どの集団に当てはまるかは慎重に考える必要がある。"
+      },
+      {
+        "en": "Random assignment gave each applicant the same chance of receiving an offer. Across many repetitions of this procedure, we would expect the groups to be comparable on average with respect to characteristics such as motivation, previous experience and the amount of time available for writing. In any particular draw, chance differences will remain. The central advantage of the procedure is that the librarian who selects participants cannot systematically give the most promising writers access to the workshop while placing everyone else on the waiting list.",
+        "zh": "隨機分派讓每名申請者有同樣機會獲邀。重複多次，兩組的動機、經驗和寫作時間等特徵平均而言應可比較。單次抽籤仍有隨機差異。主要好處是館員無法系統性地挑選最有潛力者上課，讓其他人候補。",
+        "ja": "無作為割付により全応募者に同じ当選機会があった。繰り返せば意欲、経験、執筆可能時間などは平均的に比較可能になると期待される。一度の抽選では偶然の差が残る。主な利点は司書が有望な人ばかりを選び、残りを補欠に回すことを制度的に防げる点だ。"
+      },
+      {
+        "en": "The decision to answer a survey, however, was left to each individual. A participant who has spent several weeks getting to know the teacher might feel a personal obligation to respond even after abandoning a draft. Someone who never attended the workshop might open an email from the library only when there is good news to share. Alternatively, disappointed applicants might be particularly eager to express their frustration. Each explanation is plausible, and each implies a different relationship between the outcome of interest and the probability that it becomes visible to the researcher.",
+        "zh": "是否回覆由本人決定。熟悉老師的學員即使棄稿，也可能覺得有義務回答。沒上課的人可能只有好消息才打開來信。也可能失望的申請人尤其急於抱怨。這些解釋都有可能，卻各自意味著研究結果與其被觀察機率間的關係不同。",
+        "ja": "一方、回答は本人次第だ。講師と親しくなった人は草稿を断念しても義務を感じて答えるかもしれない。未受講者は良い知らせがある時だけメールを開くかもしれず、落選した人ほど不満を伝えたい可能性もある。どれもあり得るが、知りたい成果と観測される確率との関係はそれぞれ違う。"
+      },
+      {
+        "en": "Rather than choosing the most appealing explanation, the colleague begins by asking what the available numbers alone can establish. In the group offered places, forty eight people definitely reported success. If everyone who replied reported accurately, and none of the twenty people who failed to reply completed a piece, the completion rate for the entire group would be forty eight percent. If all twenty completed a piece, it would be sixty eight percent. Every value between these limits in steps of one percentage point is compatible with the observed counts.",
+        "zh": "同事先問現有數字本身能確定什麼。獲邀組確有四十八人回報成功。假設回覆屬實，未回覆二十人都沒完稿，全組完成率就是百分之四十八。若都完稿則為百分之六十八。其間每隔一個百分點都與觀察計數相容。",
+        "ja": "同僚は好みの説明を選ぶ前に数字だけで分かることを問う。当選組の四十八人が完成と答えた。回答が正確で未回答二十人が全員未完成なら全体の完成率は四十八％、全員完成なら六十八％だ。間の一ポイント刻みの値もすべて観測数と矛盾しない。"
+      },
+      {
+        "en": "The corresponding range for the waiting list extends from twenty to seventy percent. To find the smallest possible difference between the two complete groups, subtract the highest possible waiting list rate from the lowest possible rate among those offered a place. The result is negative twenty two percentage points. Reversing the extremes gives a maximum difference of positive forty eight percentage points. These limits describe uncertainty about missing outcomes in the two groups that were actually drawn. They do not provide a statistical confidence interval for the effect of the workshop in a wider population.",
+        "zh": "候補組範圍是百分之二十到七十。以獲邀組最低值減候補組最高值，完整兩組最小差為負二十二個百分點。反向取端點，最大差為正四十八個百分點。這些界限描述實際抽出兩組缺失結果的不確定性，並未給出更廣母體課程效果的統計信賴區間。",
+        "ja": "補欠組は二十から七十％だ。当選組の最低値から補欠組の最高値を引けば全員での差の下限はマイナス二十二ポイント、逆の端を使えば上限はプラス四十八ポイントとなる。実際に分けた二群の欠測結果に関する幅であり、より広い母集団での講座効果の統計的信頼区間ではない。"
+      },
+      {
+        "en": "The director is surprised that a seemingly clear advantage could change sign. She proposes recording every missing response as a failure, arguing that this would be conservative. The colleague points out that this rule would produce a difference of twenty eight percentage points in favor of the offer group, even larger than the original difference. The rule assigns more failures to the group with more missing responses. An assumption that lowers the estimated success rate in each group can increase the difference between them.",
+        "zh": "館長驚訝優勢竟可能反轉，提議把所有未回覆算失敗，認為較保守。同事指出這會讓獲邀組領先二十八個百分點，比原本更大。規則給未回覆較多的組別加上更多失敗。讓兩組估計成功率都降低的假設，反而可能拉大差距。",
+        "ja": "館長は優位の符号まで変わり得ることに驚き、保守的に未回答をすべて失敗とする案を出す。同僚はその場合当選組が二十八ポイント優位で元の差より大きくなると指摘する。未回答の多い群ほど失敗が多く付くからだ。各群の推定成功率を下げる仮定でも群間差は広がり得る。"
+      },
+      {
+        "en": "A useful next step is to examine information collected before the draw. Did people who had previously finished a writing project respond more often in either group? Was the survey equally accessible to applicants who usually communicated with the library by telephone? Comparing response patterns can reveal practical obstacles and suggest improvements to future surveys. Statistical adjustments based on observed characteristics may also be informative, provided the assumptions behind them are made explicit. Similarity on recorded characteristics cannot guarantee similarity on characteristics nobody had the opportunity to measure.",
+        "zh": "下一步可查抽籤前資料。有完稿經驗的人在任一組是否更常回覆？平常用電話聯絡的人是否同樣方便作答？比較模式能找出障礙，改善未來問卷。明說假設後，依觀察特徵做統計調整也有幫助。但紀錄特徵相似無法保證未測特徵也相似。",
+        "ja": "抽選前の記録を調べるとよい。執筆を終えた経験者ほどどちらかの群で回答したか。普段電話で連絡する人にも答えやすかったか。回答傾向から障害や改善点が分かる。仮定を明示すれば観測特性に基づく統計調整も役立ち得る。記録された特性が似ても未測定の特性まで同様とは限らない。"
+      },
+      {
+        "en": "For the next workshop the library plans to ask applicants how they prefer to be contacted, obtain permission for a brief follow up and offer the same convenient ways of responding to both groups. It will distinguish being offered a place from actually attending a session. Comparing all those offered places with all those placed on the waiting list addresses the effect of offering access. Restricting the analysis to enthusiastic participants would introduce another choice made after the draw and change the question being investigated.",
+        "zh": "下次圖書館會詢問聯絡偏好，取得簡短追蹤同意，提供兩組同樣方便的回覆方式。也會區分獲邀與出席。比較所有獲邀與所有候補者，關注提供機會的效果。若只研究熱心參加者，便引入抽籤後的另一項選擇，改變研究問題。",
+        "ja": "次回は希望する連絡手段を聞き、簡単な追跡の許可を得て、両群に同じ便利な回答方法を用意する。当選と実際の出席も分ける。当選者全員と補欠者全員の比較が扱うのは機会を提供する効果だ。熱心な出席者に絞れば抽選後の選択が加わり、問いが変わる。"
+      },
+      {
+        "en": "At the meeting the director shows the original counts alongside the percentages and explains why the team wants to hear from more applicants. She still has good news to share. Forty eight writers who received an offer say they have finished something, and several have volunteered to read their work in public. The audience can celebrate those achievements while reserving judgment about how many of them the workshop caused. That distinction gives the library a clearer reason to improve its next evaluation and a more honest account of what the first one established.",
+        "zh": "會上館長並列人數與百分比，說明為何需更多回覆。仍有喜訊，四十八名獲邀作者表示完稿，數人願意公開朗讀。聽眾可以慶祝成果，同時保留對課程促成多少成果的判斷。這項區分說明下次評估為何要改善，也更誠實交代首次評估所能確定的事。",
+        "ja": "会議で館長は人数と割合を並べ、さらに回答が欲しい理由を説明する。良い知らせもある。当選者四十八人が完成を報告し、数人が公開朗読を申し出た。聴衆は成果を祝いながら講座で何人が完成できたかは判断を留保できる。この区別から次回の評価を改善する理由が明確になり、初回に分かったことも誠実に伝えられる。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "allocate",
+        "pos": "verb",
+        "ipa": "/ˈæləˌkeɪt/",
+        "zh": "分配",
+        "ja": "配分する",
+        "usage": "To allocate places fairly, it draws a hundred names at random and puts the remaining applicants on a waiting list."
+      },
+      {
+        "term": "applicants",
+        "pos": "noun",
+        "ipa": "/ˈæplɪkənts/",
+        "zh": "申請者",
+        "ja": "応募者",
+        "usage": "To allocate places fairly, it draws a hundred names at random and puts the remaining applicants on a waiting list."
+      },
+      {
+        "term": "respondents",
+        "pos": "noun",
+        "ipa": "/rɪˈspɑndənts/",
+        "zh": "回覆者",
+        "ja": "回答者",
+        "usage": "The proportions among respondents are sixty percent and forty percent respectively."
+      },
+      {
+        "term": "respectively",
+        "pos": "adverb",
+        "ipa": "/rɪˈspɛktɪvli/",
+        "zh": "依序各自",
+        "ja": "それぞれ",
+        "usage": "The proportions among respondents are sixty percent and forty percent respectively."
+      },
+      {
+        "term": "assignment",
+        "pos": "noun",
+        "ipa": "/əˈsaɪnmənt/",
+        "zh": "分派",
+        "ja": "割付",
+        "usage": "Random assignment gave each applicant the same chance of receiving an offer."
+      },
+      {
+        "term": "obligation",
+        "pos": "noun",
+        "ipa": "/ˌɑbləˈɡeɪʃən/",
+        "zh": "義務",
+        "ja": "義務",
+        "usage": "A participant who has spent several weeks getting to know the teacher might feel a personal obligation to respond even after abandoning a draft."
+      },
+      {
+        "term": "compatible",
+        "pos": "adjective",
+        "ipa": "/kəmˈpætəbəl/",
+        "zh": "相容的",
+        "ja": "矛盾しない",
+        "usage": "Every value between these limits in steps of one percentage point is compatible with the observed counts."
+      },
+      {
+        "term": "interval",
+        "pos": "noun",
+        "ipa": "/ˈɪntərvəl/",
+        "zh": "區間",
+        "ja": "区間",
+        "usage": "They do not provide a statistical confidence interval for the effect of the workshop in a wider population."
+      },
+      {
+        "term": "conservative",
+        "pos": "adjective",
+        "ipa": "/kənˈsɝvətɪv/",
+        "zh": "保守的",
+        "ja": "保守的な",
+        "usage": "She proposes recording every missing response as a failure, arguing that this would be conservative."
+      },
+      {
+        "term": "accessible",
+        "pos": "adjective",
+        "ipa": "/əkˈsɛsəbəl/",
+        "zh": "易於使用的",
+        "ja": "利用しやすい",
+        "usage": "Was the survey equally accessible to applicants who usually communicated with the library by telephone?"
+      },
+      {
+        "term": "explicit",
+        "pos": "adjective",
+        "ipa": "/ɪkˈsplɪsɪt/",
+        "zh": "明確的",
+        "ja": "明示的な",
+        "usage": "Statistical adjustments based on observed characteristics may also be informative, provided the assumptions behind them are made explicit."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at random",
+        "explanation": "隨機地。"
+      },
+      {
+        "term": "change sign",
+        "explanation": "正負號反轉。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Show the counts alongside the rates.",
+        "explanation": "要求同列人數與比率。"
+      },
+      {
+        "term": "State the assumptions behind the adjustment.",
+        "explanation": "交代調整依據。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "provided the assumptions ...",
+        "body": "provided 引出調整有用的前提，are made explicit 表被明說。"
+      },
+      {
+        "title": "how many of them the workshop caused",
+        "body": "間接問句以 how many of them 作受詞，其後主詞是 workshop。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What fraction of respondents in the offer group finished?",
+        "answer": "48 out of 80."
+      },
+      {
+        "question": "Why can treating missing replies as failures widen the gap?",
+        "answer": "The waiting list has more missing replies."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 899
+  }
+}
