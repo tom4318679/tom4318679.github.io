@@ -1,0 +1,148 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-27-1",
+    "date": "2026-12-27",
+    "title": "I Left My Bag on the Train",
+    "why": "練習提供搭車時間、座位及辨識物品的細節。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "JR Central｜Lost & Found",
+        "url": "https://global.jr-central.co.jp/en/lost-and-found/",
+        "note": "練習提供搭車時間、座位及辨識物品的細節。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "A1/A2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Everyday English",
+    "readingTime": "3–4 min",
+    "paragraphs": [
+      {
+        "en": "Nina is outside the station when her phone rings. It is her sister. “Can you bring my book to dinner tonight?” she asks. Nina looks down at her hands. She has her phone and a small shopping bag. Where is the blue bag with the book in it? Then she remembers. It is still on the train.",
+        "zh": "妮娜在車站外接到姊姊電話。「今晚吃飯可以帶我的書來嗎？」她低頭看看雙手，只有手機和小購物袋。裝書的藍袋在哪？她想起來了，還在車上。",
+        "ja": "駅の外でニナの携帯が鳴ります。姉です。「今夜の食事に私の本を持ってきてくれる？」手元には携帯と小さな買い物袋だけ。本の入った青いかばんはどこでしょう。列車に置いたままだと思い出します。"
+      },
+      {
+        "en": "She goes back inside and finds a member of staff. “Excuse me. I left a bag on the train. Can you help me?” The woman asks where Nina got on and where she got off. Nina shows her the ticket on her phone. “I got on at Central Station at ten past three. I got off here about five minutes ago.”",
+        "zh": "她回站找到工作人員。「不好意思，我把袋子忘在車上。能幫忙嗎？」對方問上下車地點。妮娜出示手機票。「我三點十分在中央站上車，約五分鐘前在這裡下車。」",
+        "ja": "駅に戻って係の人を見つけます。「すみません。列車にかばんを忘れました。手伝っていただけますか」。乗り降りした駅を聞かれ、携帯の切符を見せます。「三時十分に中央駅で乗り、五分ほど前にここで降りました」"
+      },
+      {
+        "en": "“Do you remember your seat number?” Nina looks at the ticket again. “I was in car four, in seat eight by the window. I put the bag on the shelf above my seat. There was a big black box next to it. The box was there when I got on. It does not belong to me.”",
+        "zh": "「記得座號嗎？」妮娜又看票。「我坐四號車靠窗的八號座。我把袋子放在座位上方的架子。旁邊有個黑色大箱子，上車時就有了，不是我的。」",
+        "ja": "「席の番号は覚えていますか」。ニナは切符を見直します。「四号車の窓側の八番です。席の上の棚に置きました。隣に大きな黒い箱がありました。乗った時からあった箱で、私の物ではありません」"
+      },
+      {
+        "en": "“What does your bag look like?” asks the woman. “It is dark blue with two short handles. There is a white bird on the front. Inside there is a book about gardens and a pair of red gloves.” The woman writes down the details. She asks Nina for a phone number and gives her a piece of paper with a number on it.",
+        "zh": "「袋子長怎樣？」「深藍色，有兩個短提把。正面有白鳥圖案。裡面有一本園藝書和一雙紅手套。」對方記下細節，詢問電話，交給妮娜一張寫著號碼的紙。",
+        "ja": "「どんなかばんですか」「紺色で短い持ち手が二つ。表に白い鳥が描かれています。中には庭の本と赤い手袋が入っています」。係の人は特徴を記録し、連絡先を聞いて番号の書かれた紙を渡します。"
+      },
+      {
+        "en": "“Please keep this number. We still need to check with the train staff.” Nina puts the paper in her pocket. “If you find my bag, where can I pick it up?” she asks. “We will tell you when we call.” Nina thanks her and calls her sister. “I may be a little late. Can we meet at the station instead?”",
+        "zh": "「請保留這個號碼。我們還要向列車人員確認。」妮娜將紙收入口袋。「找到的話，我去哪裡領？」「打電話時會告訴妳。」妮娜道謝後打給姊姊。「我可能晚一點。能改在車站見嗎？」",
+        "ja": "「この番号をお持ちください。まだ乗務員への確認が必要です」。ニナは紙をポケットに入れます。「見つかったらどこで受け取れますか」「電話でお伝えします」。お礼を言って姉に電話します。「少し遅れそう。代わりに駅で会える？」"
+      },
+      {
+        "en": "Her sister says yes. She will wait near the clock by the main door of the station.",
+        "zh": "姊姊答應在車站正門的鐘旁等她。",
+        "ja": "姉は駅の正面入り口の時計のそばで待つと答えます。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "left",
+        "pos": "verb",
+        "ipa": "/lɛft/",
+        "zh": "遺留了",
+        "ja": "置き忘れた",
+        "usage": "I left a bag on the train."
+      },
+      {
+        "term": "seat",
+        "pos": "noun",
+        "ipa": "/sit/",
+        "zh": "座位",
+        "ja": "座席",
+        "usage": "I got off here about five minutes ago.” “Do you remember your seat number?” Nina looks at the ticket again."
+      },
+      {
+        "term": "shelf",
+        "pos": "noun",
+        "ipa": "/ʃɛlf/",
+        "zh": "架子",
+        "ja": "棚",
+        "usage": "I put the bag on the shelf above my seat."
+      },
+      {
+        "term": "handles",
+        "pos": "noun",
+        "ipa": "/ˈhændəlz/",
+        "zh": "提把",
+        "ja": "持ち手",
+        "usage": "“It is dark blue with two short handles."
+      },
+      {
+        "term": "gloves",
+        "pos": "noun",
+        "ipa": "/ɡlʌvz/",
+        "zh": "手套",
+        "ja": "手袋",
+        "usage": "Inside there is a book about gardens and a pair of red gloves.” The woman writes down the details."
+      },
+      {
+        "term": "pocket",
+        "pos": "noun",
+        "ipa": "/ˈpɑkət/",
+        "zh": "口袋",
+        "ja": "ポケット",
+        "usage": "We still need to check with the train staff.” Nina puts the paper in her pocket."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "get off",
+        "explanation": "下車。"
+      },
+      {
+        "term": "belong to",
+        "explanation": "屬於。"
+      }
+    ],
+    "business": [
+      {
+        "term": "I left my bag on the train.",
+        "explanation": "向站務員說明遺失地點。"
+      },
+      {
+        "term": "Where can I pick it up?",
+        "explanation": "詢問領取處。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "What does it look like?",
+        "body": "用來問外觀，回答顏色與形狀。"
+      },
+      {
+        "title": "If you find my bag",
+        "body": "未來可能發生的事，在 if 子句用現在式。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where was the bag?",
+        "answer": "On the shelf above her seat."
+      },
+      {
+        "question": "What mark was on it?",
+        "answer": "A white bird."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 314
+  }
+}
