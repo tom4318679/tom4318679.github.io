@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-26｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Asking for a Late Hotel Checkout、Why Batteries Lose Capacity Over Time、How Museums Preserve Ancient Paintings、The Economics of Economies of Scale、The Paradox of Efficiency and Resilience、運転資本と企業の資金繰り――現金化までの五十日、データ契約による品質管理、日本の年末大掃除とその文化的背景。",
+  "parts": [
+    "2026-12-26-en-1.json",
+    "2026-12-26-en-2.json",
+    "2026-12-26-en-3.json",
+    "2026-12-26-en-4.json",
+    "2026-12-26-en-5.json",
+    "2026-12-26-ja-1.json",
+    "2026-12-26-ja-2.json",
+    "2026-12-26-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 305,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 576,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 564,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 560,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 905,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1036,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1005,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1028,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
