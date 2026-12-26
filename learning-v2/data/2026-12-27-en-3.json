@@ -1,0 +1,166 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-27-3",
+    "date": "2026-12-27",
+    "title": "When Two Scales Disagree",
+    "why": "用秤重差異辨認重複性、偏差與校準鏈。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "NIST｜Metrological traceability",
+        "url": "https://csrc.nist.gov/glossary/term/traceability_metrological",
+        "note": "用秤重差異辨認重複性、偏差與校準鏈。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Feature",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A coffee shop has two digital scales. Every morning the owner uses one to weigh beans for sale and the other to prepare samples for customers. One day she puts the same unopened bag on both scales and finds that the readings differ by four grams. She tries again and gets the same result. One employee suggests trusting the newer machine. Another suggests taking the average. The owner decides to find out what evidence would support either suggestion.",
+        "zh": "咖啡店有兩台電子秤。店主每天用一台秤出售的豆子，另一台準備試飲樣品。某天同一包未拆封豆子在兩秤讀數差四克，重試結果相同。一人建議信新秤，一人提議取平均。店主決定找證據檢驗兩個建議。",
+        "ja": "コーヒー店に電子はかりが二台ある。店主は毎朝、販売用の豆と試飲用の豆を別々のはかりで量る。ある日同じ未開封の袋を載せると四グラム違い、再び試しても同じだ。新しい方を信じる案と平均を取る案が出た。店主は両案の根拠を調べる。"
+      },
+      {
+        "en": "First she places each scale on the same firm table in turn, checks that the display returns to zero and weighs the bag several times. She removes it completely between readings and places it back in the center. This simple exercise tells her how closely the readings agree when the procedure stays the same. Engineers call this property repeatability. A scale can be highly repeatable and still give a result that is consistently too high.",
+        "zh": "她輪流把秤放上同一張穩固桌子，確認歸零，重複秤重，每次完全移除後放回正中。這能看出程序不變時讀數多一致，工程師稱為重複性。即使重複性高，讀數仍可能持續偏高。",
+        "ja": "二台を順に同じ安定した台に置き、ゼロに戻ることを確認して何度か量る。毎回袋を完全に下ろして中央に載せ直す。同じ手順で測定値がどれほど一致するかが分かる。この性質を反復性と呼ぶ。反復性が高くても常に高めの値を示すことはある。"
+      },
+      {
+        "en": "To investigate the difference, she needs an independent reference. A technician brings a weight with a certificate that gives its measured mass and the uncertainty associated with that value. For a simple example, suppose the reference value is exactly five hundred grams for the purposes of calculation. The first scale reads five hundred and three grams, while the second reads four hundred and ninety nine. Their average is five hundred and one grams, still one gram above the reference.",
+        "zh": "為查明差異，她需要獨立基準。技師帶來砝碼，證書載明測得的質量和相關不確定度。為方便計算，假設參考值正好五百克。第一台讀五百零三克，第二台四百九十九克。平均五百零一克，仍高一克。",
+        "ja": "違いを調べるには独立した基準が要る。技術者は測定質量と不確かさが証明書に記された分銅を持参する。計算上、参照値をちょうど五百グラムとする。一台目は五百三、二台目は四百九十九。平均は五百一で基準より一グラム高い。"
+      },
+      {
+        "en": "The technician then repeats the comparison with several different weights. Why bother when the first test has already revealed an error? Imagine that the first scale reads three grams too high at every point in its working range. Now imagine a different scale whose error grows as heavier objects are added. Both could show exactly the same reading at five hundred grams. A single comparison cannot tell the owner which pattern to expect when she weighs a much smaller sample.",
+        "zh": "技師再用多種砝碼比較。既然已發現誤差，為何還要試？假設一台全量程偏高三克，另一台誤差隨重量增加。兩者在五百克處可讀出相同數字。只比一次無法得知秤較小樣品時會呈現哪種模式。",
+        "ja": "技術者は重さを変えて比較する。誤差が分かったのになぜ続けるのか。全範囲で三グラム高いはかりと、重くなるほど誤差が増すはかりを考えよう。五百グラムでは同じ値を示し得る。一度の比較では軽い試料でどうなるか分からない。"
+      },
+      {
+        "en": "This process of establishing a relationship between reference values and instrument readings under specified conditions is part of calibration. Adjusting a machine so that it gives a different reading is a separate operation. A laboratory can provide useful information about the performance of an instrument without turning a single screw. If someone does make an adjustment, a further comparison can show how the instrument behaves after the change and whether any important differences remain.",
+        "zh": "在指定條件下建立參考值與儀器讀數的關係，是校準的一環。調整機器使讀數改變是另一項操作。實驗室無須轉動任何螺絲也能提供儀器表現資訊。若做了調整，再比較可確認調整後表現和剩餘差異。",
+        "ja": "指定条件で参照値と機器の指示値の関係を求めるのが校正の一部だ。値を変える調整は別の作業である。ねじ一本回さずに試験所は性能の情報を提供できる。調整した場合は再度比較して変更後の挙動と残る差を確認できる。"
+      },
+      {
+        "en": "The owner asks how the laboratory knows the mass of its own weights. The answer leads to a chain of documented comparisons with other references. Each link contributes some uncertainty to the final result. When the chain is complete and connects the measurement result to a stated reference, the result has a property known as metrological traceability. Someone examining the records can follow the comparisons back through the chain and understand the basis of the reported value.",
+        "zh": "店主問實驗室如何得知砝碼質量。答案牽涉一連串有紀錄的基準比較，各環節都為結果引入不確定度。完整鏈條把測量結果連到指定基準時，該結果具計量追溯性。查閱者能沿紀錄回溯，理解報告數值的依據。",
+        "ja": "店主は試験所の分銅の質量はどう分かるのかと尋ねる。ほかの基準との記録された比較が連なり、各段階が最終結果の不確かさに寄与する。切れ目なく指定の基準につながる測定結果には計量トレーサビリティがある。記録をたどれば報告値の根拠が分かる。"
+      },
+      {
+        "en": "The last question belongs to the shop. How large a difference would affect the way the owner uses the result? A difference that barely changes the amount of coffee in a large storage container could noticeably change a small sample used to compare recipes. She writes down the quantities that matter for each task and asks the technician to report results near those quantities. Now she has a reason for choosing a scale that goes beyond its age or the number of digits on its display.",
+        "zh": "最後店主得問，多大差異會影響用途？大桶咖啡幾乎無感的差額，可能明顯改變試配方的小樣。她列出各任務的重要重量，請技師提供附近的測試結果。選秤時她就有了機齡和顯示位數以外的依據。",
+        "ja": "最後は店側の問いだ。どれほどの差なら使い方に響くのか。大容器では無視できる差でもレシピ比較用の少量の試料には響く。用途別に大切な重さを書き、近い値での結果を依頼した。年式や表示桁数以外の根拠で選べるようになった。"
+      },
+      {
+        "en": "She keeps the dated report beside the instructions for the scales so that the next employee can understand the decision.",
+        "zh": "她把註明日期的報告放在操作說明旁，讓接手者看懂決策。",
+        "ja": "日付入りの報告書を説明書の横に置き、次の担当者にも判断の経緯が分かるようにする。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "scales",
+        "pos": "noun",
+        "ipa": "/skeɪlz/",
+        "zh": "秤",
+        "ja": "はかり",
+        "usage": "A coffee shop has two digital scales."
+      },
+      {
+        "term": "readings",
+        "pos": "noun",
+        "ipa": "/ˈridɪŋz/",
+        "zh": "讀數",
+        "ja": "指示値",
+        "usage": "One day she puts the same unopened bag on both scales and finds that the readings differ by four grams."
+      },
+      {
+        "term": "repeatability",
+        "pos": "noun",
+        "ipa": "/rɪˌpitəˈbɪləti/",
+        "zh": "重複性",
+        "ja": "反復性",
+        "usage": "Engineers call this property repeatability."
+      },
+      {
+        "term": "reference",
+        "pos": "noun",
+        "ipa": "/ˈrɛfərəns/",
+        "zh": "基準",
+        "ja": "基準",
+        "usage": "To investigate the difference, she needs an independent reference."
+      },
+      {
+        "term": "uncertainty",
+        "pos": "noun",
+        "ipa": "/ʌnˈsɝtənti/",
+        "zh": "不確定度",
+        "ja": "不確かさ",
+        "usage": "A technician brings a weight with a certificate that gives its measured mass and the uncertainty associated with that value."
+      },
+      {
+        "term": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkæləˈbreɪʃən/",
+        "zh": "校準",
+        "ja": "校正",
+        "usage": "This process of establishing a relationship between reference values and instrument readings under specified conditions is part of calibration."
+      },
+      {
+        "term": "traceability",
+        "pos": "noun",
+        "ipa": "/ˌtreɪsəˈbɪləti/",
+        "zh": "追溯性",
+        "ja": "トレーサビリティ",
+        "usage": "When the chain is complete and connects the measurement result to a stated reference, the result has a property known as metrological traceability."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in turn",
+        "explanation": "輪流。"
+      },
+      {
+        "term": "working range",
+        "explanation": "工作範圍。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Please record the uncertainty.",
+        "explanation": "請記錄不確定度。"
+      },
+      {
+        "term": "Repeat the comparison after adjustment.",
+        "explanation": "調整後再次比較。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "without turning",
+        "body": "介系詞後接動名詞，表示未轉動。"
+      },
+      {
+        "title": "whose error grows",
+        "body": "whose 指秤本身的誤差。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the mean reading?",
+        "answer": "501 grams."
+      },
+      {
+        "question": "Why test more weights?",
+        "answer": "Errors can vary across the range."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 569
+  }
+}
