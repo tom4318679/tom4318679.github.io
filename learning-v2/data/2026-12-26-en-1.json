@@ -1,0 +1,148 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-26-1",
+    "date": "2026-12-26",
+    "title": "Asking for a Late Hotel Checkout",
+    "why": "練習詢問延遲退房、費用和寄放行李。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Grand Hyatt Singapore｜FAQ",
+        "url": "https://www.hyatt.com/grand-hyatt/en-US/sinrs-grand-hyatt-singapore/faqs",
+        "note": "練習詢問延遲退房、費用和寄放行李。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "A1/A2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Everyday English",
+    "readingTime": "3–4 min",
+    "paragraphs": [
+      {
+        "en": "At breakfast, May looks at her train ticket. Her train leaves at six in the evening, but she must leave her hotel room by eleven in the morning. It is raining outside. She wants to spend a little more time in her room before she goes out for lunch. She walks over to the front desk.",
+        "zh": "早餐時，梅看了車票。火車傍晚六點開，但上午十一點前就得退房。外面在下雨，她想在出門吃午餐前多待一會兒，便走到櫃檯。",
+        "ja": "朝食の時、メイは切符を見ます。列車は夕方六時発ですが、朝十一時までに部屋を出なければなりません。外は雨です。昼食に出るまでもう少し部屋にいたいので、フロントに向かいます。"
+      },
+      {
+        "en": "“Good morning. Is it possible to check out late today?” she asks. “What time would you like to leave?” asks the man at the desk. “Around two, if possible. I have a train to catch this evening.” He asks for her room number and checks the list of people who are coming to the hotel today.",
+        "zh": "她問：「早安，今天可以晚點退房嗎？」櫃檯人員問：「您想幾點離開？」「可以的話兩點左右。我傍晚要搭火車。」他詢問房號，查看今天的入住名單。",
+        "ja": "「おはようございます。今日は遅めにチェックアウトできますか」「何時をご希望ですか」「できれば二時ごろです。夕方の列車に乗るんです」。係の人は部屋番号を聞き、今日の宿泊予定者の一覧を確認します。"
+      },
+      {
+        "en": "“We need your room for a family this afternoon. You can stay until noon at no extra cost. We also have a small room on the first floor where you can sit and read.” May thinks for a moment. “Thank you. Noon is fine. Can I leave my bags here after I check out?”",
+        "zh": "「下午有一家人要住您的房間。您可以免費住到中午。一樓還有間小房間能坐下看書。」梅想了想。「謝謝，中午就好。退房後能把行李寄放在這裡嗎？」",
+        "ja": "「午後はご家族がその部屋を使います。正午までなら無料で延長できます。一階には座って本を読める小部屋もあります」。メイは少し考えます。「ありがとうございます。正午で結構です。チェックアウト後に荷物を預けられますか」"
+      },
+      {
+        "en": "“Yes. Bring your bags to this desk when you leave your room. We will give you a ticket. Please show it to us when you come back for your bags.” May has one more question. “Will my key still work after eleven?” The man asks her to give him the key card so he can change the time on it.",
+        "zh": "「可以。離開房間時把行李拿到這個櫃檯。我們會給您一張領取單，回來拿行李時請出示。」梅還想問：「十一點後房卡還能用嗎？」他請梅拿出房卡，好調整有效時間。",
+        "ja": "「はい。部屋を出る時にここに荷物をお持ちください。引換券をお渡しします。お戻りの際にお見せください」。メイはもう一つ尋ねます。「十一時を過ぎても鍵は使えますか」。係の人は時間を変更するためにカードキーを預かります。"
+      },
+      {
+        "en": "At ten to twelve, May takes her bags downstairs. She pays for breakfast and gets her luggage ticket. The rain has stopped, so she goes for a walk by the river. At four she returns to the hotel, picks up her bags, and takes a bus to the station. She has plenty of time to buy a sandwich for the trip.",
+        "zh": "十一點五十分，梅把行李拿下樓，付了早餐費，拿到行李領取單。雨停了，她到河邊散步。四點她回飯店取行李，搭公車到車站。還有充裕時間買個三明治在車上吃。",
+        "ja": "十一時五十分、メイは荷物を下へ運び、朝食代を払って引換券を受け取ります。雨がやんだので川沿いを散歩します。四時にホテルへ戻り、荷物を受け取ってバスで駅に向かいます。車内で食べるサンドイッチを買う時間も十分あります。"
+      },
+      {
+        "en": "May puts the ticket in her wallet. Now she knows where to find it when she comes back.",
+        "zh": "梅把領取單放進皮夾，回來就知道去哪裡找。",
+        "ja": "メイは引換券を財布に入れます。戻った時にどこにあるか分かります。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "ticket",
+        "pos": "noun",
+        "ipa": "/ˈtɪkət/",
+        "zh": "票券",
+        "ja": "券",
+        "usage": "At breakfast, May looks at her train ticket."
+      },
+      {
+        "term": "desk",
+        "pos": "noun",
+        "ipa": "/dɛsk/",
+        "zh": "服務櫃檯",
+        "ja": "受付",
+        "usage": "She walks over to the front desk."
+      },
+      {
+        "term": "noon",
+        "pos": "noun",
+        "ipa": "/nun/",
+        "zh": "正午",
+        "ja": "正午",
+        "usage": "“We need your room for a family this afternoon."
+      },
+      {
+        "term": "extra",
+        "pos": "adjective",
+        "ipa": "/ˈɛkstrə/",
+        "zh": "額外的",
+        "ja": "追加の",
+        "usage": "You can stay until noon at no extra cost."
+      },
+      {
+        "term": "leave",
+        "pos": "verb",
+        "ipa": "/liv/",
+        "zh": "留下或離開",
+        "ja": "預ける・出る",
+        "usage": "Her train leaves at six in the evening, but she must leave her hotel room by eleven in the morning."
+      },
+      {
+        "term": "luggage",
+        "pos": "noun",
+        "ipa": "/ˈlʌɡɪdʒ/",
+        "zh": "行李",
+        "ja": "荷物",
+        "usage": "She pays for breakfast and gets her luggage ticket."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at ten to twelve",
+        "explanation": "差十分十二點，即 11:50。"
+      },
+      {
+        "term": "plenty of time",
+        "explanation": "時間很充裕。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Could I stay until noon?",
+        "explanation": "希望延到正午時提出請求。"
+      },
+      {
+        "term": "Is there an extra charge?",
+        "explanation": "詢問是否加收費用。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "by eleven / until noon",
+        "body": "by 表示須在此之前完成，until 表示狀態持續到此時。"
+      },
+      {
+        "title": "when you come back",
+        "body": "談未來的時間子句用現在式 come。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What time did May ask for?",
+        "answer": "Two in the afternoon."
+      },
+      {
+        "question": "Why does the clerk take her card?",
+        "answer": "To extend its validity."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 305
+  }
+}
