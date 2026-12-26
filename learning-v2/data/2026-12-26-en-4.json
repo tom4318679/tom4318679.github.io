@@ -1,0 +1,190 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-26-4",
+    "date": "2026-12-26",
+    "title": "The Economics of Economies of Scale",
+    "why": "用印刷廠報價拆解固定成本、設備選擇和規模經濟。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OpenStax｜Costs in the Long Run",
+        "url": "https://openstax.org/books/principles-microeconomics-2e/pages/7-5-costs-in-the-long-run",
+        "note": "用印刷廠報價拆解固定成本、設備選擇和規模經濟。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "When a neighborhood theater asks for a price for five hundred programs, the printer offers to supply a thousand for only a little more money. The theater manager wonders how the second batch can be so cheap. The printer invites her to watch the first few minutes of a job. Before a single useful program comes out of the machine, someone has to check the file, prepare the equipment and make sure the colors match the sample.",
+        "zh": "社區劇場詢價五百份節目冊，印刷商說多付一點就能印一千份。經理好奇第二批怎麼這麼便宜。印刷商請她看開工的頭幾分鐘。印出可用成品前，要先檢查檔案、準備設備、核對樣本顏色。",
+        "ja": "地域の劇場が五百部の見積もりを頼むと少しの追加料金で千部刷れると言われた。後半が安い理由を知りたい支配人は作業の最初を見せてもらう。一部目の完成前にファイル確認、機械の準備、見本との色合わせが必要だ。"
+      },
+      {
+        "en": "Suppose the cost of preparing a job is two hundred dollars and each additional copy costs twenty cents for paper, ink and labor. Five hundred copies cost three hundred dollars in total, or sixty cents each. A thousand copies cost four hundred dollars, or forty cents each. The printer spends more in total on the larger order, but the cost per copy falls because the same preparation expense is spread over twice as many copies.",
+        "zh": "假設準備費兩百美元，每份紙墨人工二十美分。五百份共三百美元，每份六十美分。一千份共四百美元，每份四十美分。大單總支出較高，但相同準備費分攤到兩倍份數，每份成本下降。",
+        "ja": "準備に二百ドル、紙やインク、人件費に一部二十セントかかるとする。五百部は計三百ドルで単価六十セント。千部は計四百ドルで単価四十セント。総費用は増えるが同じ準備費を倍の部数で分けるため単価は下がる。"
+      },
+      {
+        "en": "This example shows what happens when a firm uses its existing equipment more intensively. To study economies of scale in the long run, economists ask a wider question. If the business could choose its equipment, premises and staff again for each target level of output, how would the lowest achievable average cost change as production increased? The distinction matters because a machine that works well for short jobs may be a poor choice for a national newspaper.",
+        "zh": "這是提高現有設備使用程度的例子。研究長期規模經濟要再問，若企業可按各產量目標重選設備、廠房與人手，隨產量增加，最低可達平均成本如何變化？適合短單的機器可能不適合全國性報紙，因此區分很重要。",
+        "ja": "この例は既存設備をより多く使う効果を示す。長期の規模の経済では、目標生産量ごとに設備、施設、人員を選び直すと、増産につれ実現可能な最低平均費用はどう変わるかを問う。小口向けの機械が全国紙には向かない場合があるからだ。"
+      },
+      {
+        "en": "Consider a second machine that costs eight hundred dollars to prepare but only five cents for each copy. At four thousand copies both machines cost exactly one thousand dollars per job under our assumptions. Above that volume the second machine becomes cheaper. Below it the original machine wins. A printer expecting many large orders might choose the faster process, while a shop serving local clubs might reasonably keep the simpler equipment and spend less on preparation.",
+        "zh": "第二台機器準備費八百美元，每份僅五美分。依假設印四千份，兩台每單都花一千美元。超過時第二台省，低於時原機省。大單多的廠商可能選較快流程，服務社團的店則可合理保留簡單設備來節省準備費。",
+        "ja": "二台目は準備八百ドル、一部五セントとする。四千部なら両方とも一件千ドルだ。それ以上なら二台目、未満なら元の機械が安い。大口が多ければ速い工程を選び、地元のクラブが顧客なら簡単な機械で準備費を抑えるのも合理的だ。"
+      },
+      {
+        "en": "Scale can change the organization of work as well. In a small shop one employee may answer the telephone, check designs, run the press and arrange delivery. A larger operation may employ a specialist who can spot problems in digital files before they interrupt production. The benefit comes partly from practice and partly from avoiding repeated changes between tasks. It depends on having enough work to keep that specialist busy throughout the week.",
+        "zh": "規模也會改變分工。小店一人可能接電話、查設計、操作印刷機、安排配送。大廠可聘專員，在數位檔問題干擾生產前發現。效益部分源於熟練，部分源於避免頻繁換工作，也取決於是否有足夠工作讓專員整週有事做。",
+        "ja": "規模は分業も変える。小店では一人が電話、デザイン確認、印刷、配送手配を兼ねる。大きな工場なら生産に影響する前にデータの問題を見つける専門家を雇える。熟練と作業切り替えの削減が効果を生むが、一週間を通して十分な仕事が必要だ。"
+      },
+      {
+        "en": "Further expansion may introduce coordination costs. If every change to an order has to pass through several departments, a small correction can take hours to reach the operator. A large facility may also be farther from its customers, increasing transport costs. Eventually the savings from specialized equipment may be smaller than the extra expense of managing a larger organization. When the minimum average cost rises as output expands over a range, economists describe that range as showing diseconomies of scale.",
+        "zh": "繼續擴張可能增加協調成本。每次改單都經過多部門，小修正可能幾小時才傳到操作員。大廠也可能離客戶更遠，增加運費。專用設備的節省最終可能抵不過管理支出。若在某區間最低平均成本隨產量上升，經濟學稱為規模不經濟。",
+        "ja": "拡大が進むと調整費用が生じる。変更が何部署も経由すると小さな修正の伝達にも数時間かかる。大型施設は顧客から遠く輸送費も増え得る。専門設備による節約が組織管理の追加費用を下回る場合がある。増産につれて最低平均費用が上がる範囲では規模の不経済が生じる。"
+      },
+      {
+        "en": "Back at the theater, the manager expects only five hundred visitors. Buying a thousand programs would reduce the cost per printed copy but raise the cost per visitor from sixty to eighty cents if half the copies went unused and the theater paid the production costs in our example. She orders five hundred. The printer has explained why making more can be efficient. The manager has remembered to ask how many copies will actually be useful.",
+        "zh": "回到劇場，經理預計僅五百名觀眾。若按例中成本付款又有一半印品沒用，印千份雖降低印刷單價，每名觀眾的成本卻由六十升至八十美分。她訂五百份。印刷商解釋了增產效率，經理則記得考慮實際用量。",
+        "ja": "劇場の予想来場者は五百人だ。例の製造費を払い半分が余れば、千部刷ると印刷単価は下がっても一人当たりの費用は六十から八十セントになる。支配人は五百部を注文した。印刷会社は増産の効率を説明し、支配人は実際に必要な部数を考えた。"
+      },
+      {
+        "en": "The comparison also assumes that both machines deliver acceptable quality on time. If one cannot meet the deadline, the theater has a different decision to make.",
+        "zh": "比較也假設兩機按時達標。若一台趕不上，決策就不同。",
+        "ja": "両機が期限内に品質を満たす前提だ。一方が間に合わなければ判断は変わる。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "batch",
+        "pos": "noun",
+        "ipa": "/bætʃ/",
+        "zh": "批次",
+        "ja": "一まとまり",
+        "usage": "The theater manager wonders how the second batch can be so cheap."
+      },
+      {
+        "term": "sample",
+        "pos": "noun",
+        "ipa": "/ˈsæmpəl/",
+        "zh": "樣本",
+        "ja": "見本",
+        "usage": "Before a single useful program comes out of the machine, someone has to check the file, prepare the equipment and make sure the colors match the sample."
+      },
+      {
+        "term": "expense",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɛns/",
+        "zh": "支出",
+        "ja": "費用",
+        "usage": "The printer spends more in total on the larger order, but the cost per copy falls because the same preparation expense is spread over twice as many copies."
+      },
+      {
+        "term": "premises",
+        "pos": "noun",
+        "ipa": "/ˈprɛməsɪz/",
+        "zh": "營業場所",
+        "ja": "事業所",
+        "usage": "If the business could choose its equipment, premises and staff again for each target level of output, how would the lowest achievable average cost change as production increased?"
+      },
+      {
+        "term": "output",
+        "pos": "noun",
+        "ipa": "/ˈaʊtpʊt/",
+        "zh": "產量",
+        "ja": "生産量",
+        "usage": "If the business could choose its equipment, premises and staff again for each target level of output, how would the lowest achievable average cost change as production increased?"
+      },
+      {
+        "term": "volume",
+        "pos": "noun",
+        "ipa": "/ˈvɑljum/",
+        "zh": "數量",
+        "ja": "数量",
+        "usage": "Above that volume the second machine becomes cheaper."
+      },
+      {
+        "term": "specialist",
+        "pos": "noun",
+        "ipa": "/ˈspɛʃəlɪst/",
+        "zh": "專員",
+        "ja": "専門家",
+        "usage": "A larger operation may employ a specialist who can spot problems in digital files before they interrupt production."
+      },
+      {
+        "term": "expansion",
+        "pos": "noun",
+        "ipa": "/ɪkˈspænʃən/",
+        "zh": "擴張",
+        "ja": "拡大",
+        "usage": "Further expansion may introduce coordination costs."
+      },
+      {
+        "term": "coordination",
+        "pos": "noun",
+        "ipa": "/koʊˌɔrdəˈneɪʃən/",
+        "zh": "協調",
+        "ja": "調整",
+        "usage": "Further expansion may introduce coordination costs."
+      },
+      {
+        "term": "facility",
+        "pos": "noun",
+        "ipa": "/fəˈsɪləti/",
+        "zh": "設施",
+        "ja": "施設",
+        "usage": "A large facility may also be farther from its customers, increasing transport costs."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "spread over",
+        "explanation": "分攤到。"
+      },
+      {
+        "term": "in the long run",
+        "explanation": "長期而言。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Quote both quantities separately.",
+        "explanation": "要求兩種數量分別報價。"
+      },
+      {
+        "term": "What is the cost per visitor?",
+        "explanation": "確認每位觀眾成本。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "twice as many",
+        "body": "數量為原來的兩倍，搭配可數名詞。"
+      },
+      {
+        "title": "If the business could choose",
+        "body": "假設能重選設備，主句用 would 詢問結果。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Where are costs equal?",
+        "answer": "At four thousand copies."
+      },
+      {
+        "question": "Why order fewer copies?",
+        "answer": "Unused copies raise spending per visitor."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 560
+  }
+}
