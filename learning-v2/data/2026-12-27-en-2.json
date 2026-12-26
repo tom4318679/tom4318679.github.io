@@ -1,0 +1,153 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-27-2",
+    "date": "2026-12-27",
+    "title": "Where Does the Rain Go After It Hits a City?",
+    "why": "從校園地圖追蹤雨水總量與尖峰流量。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "USGS｜Stormwater Runoff in Urban Watersheds",
+        "url": "https://www.usgs.gov/media/images/stormwater-runoff-urban-watersheds",
+        "note": "從校園地圖追蹤雨水總量與尖峰流量。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Feature",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "During a spring shower, two students stand by a classroom window and watch a narrow stream of water form along the edge of the playground. The grass beyond the fence is wet too, but there is no stream there. Their teacher gives them a map of the school grounds and asks them to draw the route that a drop of rain might follow from the roof of the library to the river at the bottom of the hill.",
+        "zh": "春雨中，兩個學生在教室窗邊看操場邊緣出現一條細流。圍欄外的草地也濕了，卻沒出現水流。老師給他們校園圖，請畫出雨滴從圖書館屋頂到坡下河流的可能路線。",
+        "ja": "春のにわか雨の日、生徒二人が教室の窓から校庭の端に細い流れができるのを見る。柵の向こうの芝生もぬれているが流れはない。先生は校内図を渡し、図書館の屋根から坂の下の川まで雨粒が通りそうな道を描くように言う。"
+      },
+      {
+        "en": "The first student draws a line straight across the map. The second points to a pipe running down the side of the building. Water from the roof enters this pipe and comes out beside a path covered with concrete. From there it follows a gentle slope toward a metal opening in the ground. The opening is connected to a network of underground pipes. Finding out where those pipes lead requires a different map from the one the students have.",
+        "zh": "第一人直接畫直線。第二人指向牆邊落水管。屋頂雨水沿管流到水泥路旁，再沿緩坡進入地面金屬排水口，接著進入地下管網。要追查管道通往何處，得另找一張圖。",
+        "ja": "一人は地図を直線で横切る線を引く。もう一人は壁の縦管を指す。屋根の水は管を通ってコンクリートの道の脇に出て、緩い傾斜に沿って地面の金属製の排水口へ流れ、地下管網に入る。行き先を知るには別の地図が必要だ。"
+      },
+      {
+        "en": "On the other side of the fence, some rain is caught by leaves and eventually returns to the air through evaporation. Some enters small spaces in the soil, a process called infiltration. Water may remain near the roots of plants or move deeper into the ground. The amount that enters the soil depends on its structure and how wet it was before the storm. Even a green field can produce considerable surface runoff after several days of rain.",
+        "zh": "圍欄另一邊，部分雨水留在葉上蒸發回到空氣。部分進入土壤孔隙，稱為入滲。水可留在根部附近或深入地下。入滲量取決於土壤結構和雨前濕度。連日降雨後，綠地也會出現大量地表逕流。",
+        "ja": "柵の反対側では葉にとどまり蒸発して空に戻る雨もある。土の隙間に入る現象を浸透と呼ぶ。水は根元に残ったり地中深く進んだりする。浸透量は土の構造や雨の前の湿り具合による。何日も降れば緑地でも大量の地表流出が起こり得る。"
+      },
+      {
+        "en": "To get a sense of the quantities involved, imagine a flat roof with an area of one thousand square meters. A layer of rain just one millimeter deep over one square meter amounts to one liter of water. A storm that brings ten millimeters of rain therefore delivers ten thousand liters to this roof. That is the amount that falls on it. A measurement at the bottom of the pipe may be smaller if some water stays on the roof.",
+        "zh": "假設平屋頂面積一千平方公尺。一平方公尺上一毫米深的雨量就是一公升。降雨十毫米，這屋頂共接到一萬公升。這是落下的總量。若部分水留在屋頂，管底量到的量會較少。",
+        "ja": "千平方メートルの平らな屋根を考える。一平方メートルに一ミリの雨は一リットルだ。十ミリ降れば屋根に一万リットル届く。これは降った量であり、一部が屋根に残れば管の下で測る量は少なくなる。"
+      },
+      {
+        "en": "Now imagine that all ten thousand liters reach a drain at a steady rate over one hundred minutes. The drain receives one hundred liters every minute. If the same quantity arrives in ten minutes, the average rate becomes one thousand liters per minute. A pipe capable of carrying five hundred liters a minute could handle the first flow easily but would struggle with the second. This difference helps explain why engineers study the timing of a storm as carefully as its total rainfall.",
+        "zh": "若一萬公升在一百分鐘內均勻抵達排水口，每分鐘一百公升。相同水量十分鐘內抵達，平均每分鐘一千公升。每分鐘可排五百公升的管能輕鬆處理前者，卻難負荷後者。這說明工程師為何也仔細研究降雨時序。",
+        "ja": "一万リットルが百分かけ一定に流れれば毎分百リットルだ。十分で届けば平均毎分千リットルになる。毎分五百リットルの管では前者は処理できても後者は難しい。技術者が総雨量と同じくらい降り方の時間変化を調べる理由だ。"
+      },
+      {
+        "en": "The school is considering a shallow garden beside the library where water could collect for a while before moving slowly into the soil or leaving through an outlet. Such a garden might reduce the highest rate of flow into a nearby drain. Its performance would depend on the available space, the soil and the route taken by water once the garden fills. An engineer would also want to know whether water from other buildings reaches that drain at exactly the same time.",
+        "zh": "學校考慮在圖書館旁建淺凹花園，暫存水後慢慢滲入土壤或經出口排走，或可降低附近排水口的峰值流量。效果取決於空間、土質與滿水後的流向。工程師也要知道其他建築的水是否同時到達。",
+        "ja": "学校は図書館脇に浅いくぼ地の庭を作り、水を一時ためて土に浸透させたり出口から流したりする案を検討している。近くの排水口への最大流量を抑え得る。効果は広さ、土壌、満水後の経路に左右される。他の建物の水も同時に届くか確認が必要だ。"
+      },
+      {
+        "en": "By the end of the lesson the students have drawn several routes in different colors. They add question marks wherever a pipe disappears underground and write the names of places where water can wait. Their map now tells a story about time as well as distance. Two drops of water may start a few steps apart and reach the same river hours apart, carrying traces of the very different surfaces they crossed along the way.",
+        "zh": "課末學生用不同顏色畫出幾條路，管道入地處標問號，也標出能暫存水的位置。地圖同時講述時間與距離。兩滴雨起點只差幾步，到達同一條河卻能相隔數小時，還帶著沿途不同地表的痕跡。",
+        "ja": "授業の終わりには複数の色で道を描き、管が地下に消える場所に疑問符を付け、水がとどまれる場所を書いた。地図は距離と時間を語る。数歩しか離れていなかった雨粒が、異なる地表の痕跡を運びながら何時間も違って同じ川に届くことがある。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "stream",
+        "pos": "noun",
+        "ipa": "/strim/",
+        "zh": "水流",
+        "ja": "流れ",
+        "usage": "During a spring shower, two students stand by a classroom window and watch a narrow stream of water form along the edge of the playground."
+      },
+      {
+        "term": "slope",
+        "pos": "noun",
+        "ipa": "/sloʊp/",
+        "zh": "斜坡",
+        "ja": "傾斜",
+        "usage": "From there it follows a gentle slope toward a metal opening in the ground."
+      },
+      {
+        "term": "evaporation",
+        "pos": "noun",
+        "ipa": "/ɪˌvæpəˈreɪʃən/",
+        "zh": "蒸發",
+        "ja": "蒸発",
+        "usage": "On the other side of the fence, some rain is caught by leaves and eventually returns to the air through evaporation."
+      },
+      {
+        "term": "infiltration",
+        "pos": "noun",
+        "ipa": "/ˌɪnfɪlˈtreɪʃən/",
+        "zh": "入滲",
+        "ja": "浸透",
+        "usage": "Some enters small spaces in the soil, a process called infiltration."
+      },
+      {
+        "term": "runoff",
+        "pos": "noun",
+        "ipa": "/ˈrʌnɔf/",
+        "zh": "逕流",
+        "ja": "流出水",
+        "usage": "Even a green field can produce considerable surface runoff after several days of rain."
+      },
+      {
+        "term": "outlet",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlɛt/",
+        "zh": "出口",
+        "ja": "流出口",
+        "usage": "The school is considering a shallow garden beside the library where water could collect for a while before moving slowly into the soil or leaving through an outlet."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at a steady rate",
+        "explanation": "以恆定速率。"
+      },
+      {
+        "term": "amount to",
+        "explanation": "合計為。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Where does this pipe lead?",
+        "explanation": "追問管道出口。"
+      },
+      {
+        "term": "Compare the peak rates.",
+        "explanation": "比較尖峰流量。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "once the garden fills",
+        "body": "once 表示一旦，後接現在式。"
+      },
+      {
+        "title": "wherever a pipe disappears",
+        "body": "表示凡管道消失之處。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How much rain falls on the roof?",
+        "answer": "Ten thousand liters."
+      },
+      {
+        "question": "Why does timing matter?",
+        "answer": "Shorter delivery times can produce flows beyond pipe capacity."
+      }
+    ],
+    "quality": "原創教學案例，人物與情境數據為示例。",
+    "wordCount": 555
+  }
+}
