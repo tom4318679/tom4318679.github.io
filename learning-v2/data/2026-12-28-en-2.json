@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-28-2",
+    "date": "2026-12-28",
+    "title": "How Undersea Cables Connect the World",
+    "why": "認識跨海光纖訊號、容量與修復。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "ITU-T G.971｜Optical fibre submarine cable systems",
+        "url": "https://www.itu.int/epublications/publication/itu-t-g-971-2024-12-general-features-of-optical-fibre-submarine-cable-systems/en",
+        "note": "認識跨海光纖訊號、容量與修復。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "When we speak to a friend on another continent, the conversation seems to travel through the air. We may be holding a wireless phone, but the wireless part of the journey usually ends at a nearby network connection. If the information needs to cross an ocean, it can travel through a long cable lying beneath the water. A cable landing station on each coast joins this underwater link to networks on land. The entire journey can happen without either speaker knowing which route was used.",
+        "zh": "當我們與另一洲的朋友談話時，對話似乎透過空氣傳輸。我們可能拿著無線手機，但無線旅程通常止於附近的網路連接點。如果資訊需要跨洋，可以透過海底長纜傳輸。兩岸各有海纜登陸站，把水下連線接到陸地網路。整段過程中，兩位說話者都可能不知道用了哪條路線。",
+        "ja": "別の大陸にいる友人と話すと、会話が空中を伝わるように感じられる。無線の携帯電話を持っていても、無線区間は通常、近くのネットワーク接続地点で終わる。海を越える情報は海底の長いケーブルを通ることができる。両岸の陸揚局が海底の回線を陸上網につなぐ。話し手が経路を知らないまま通信は完了する。"
+      },
+      {
+        "en": "At the heart of a modern cable are thin optical fibres made of glass. Equipment at the sending end changes digital information into patterns of light. The structure of each fibre guides that light along its length. At the receiving end, equipment detects the optical signal and turns it back into useful information. Engineers can send several different wavelengths of light through a single fibre at the same time. Each wavelength can carry a separate stream, which allows a small bundle of fibres to support enormous amounts of traffic.",
+        "zh": "現代纜線核心是細玻璃光纖。傳送端設備把數位資訊轉為光的模式。各光纖結構引導光沿長度前進。接收端偵測光訊號並還原資訊。工程師可在單條光纖同時傳送多種波長，每個波長承載不同資料流，因此一小束光纖可支援大量流量。",
+        "ja": "現代のケーブルの中心には細いガラス製の光ファイバーがある。送信側の装置がデジタル情報を光のパターンに変える。ファイバーの構造が光を長手方向に導く。受信側は光信号を検出して情報に戻す。一本に異なる波長の光を同時に送り、それぞれに別のデータの流れを載せれば、小さな束でも膨大な通信を支えられる。"
+      },
+      {
+        "en": "Even high quality glass does not guide light perfectly forever. The signal gradually becomes weaker as it travels. On very long routes, optical amplifiers are placed along the cable to strengthen the signal. These devices need electrical power supplied through the cable system. Their design must take account of the difficult environment, because replacing a component in the middle of an ocean is much more complicated than replacing equipment in a city office. Engineers therefore consider maintenance long before the first commercial message is sent.",
+        "zh": "即使高品質玻璃也無法永遠完美導光。訊號沿途逐漸變弱。極長路線會沿纜線設置光放大器來增強訊號。這些裝置需要纜線系統供電。設計須考量嚴苛環境，因為在大洋中央更換零件遠比在都市辦公室更換設備困難。因此工程師在第一則商業訊息送出之前很久便考慮維護。",
+        "ja": "高品質のガラスでも永久に完全に光を導くことはできず、信号は進むにつれて弱くなる。非常に長い経路では光増幅器を配置し、信号を強める。装置にはケーブル系統からの電力が必要だ。海の真ん中で部品を交換するのは都市の事務所で機器を交換するより複雑なので、設計時から厳しい環境を考慮する。最初の商用通信を送るずっと前から保守を検討する。"
+      },
+      {
+        "en": "The outside of a cable has a different job from the fibres inside it. It must protect them from water, pressure and mechanical damage. The conditions change along a route. Near the coast, there may be fishing activity and ships using anchors, so protection against physical disturbance is especially important. In deep water, other environmental and installation challenges matter. Before construction, teams study the seabed and choose a suitable path. In some shallow areas, they may bury the cable to reduce the chance of damage.",
+        "zh": "纜線外層工作不同於內部光纖，它必須保護光纖免於水、壓力與機械損害。沿線條件不同。近岸可能有漁業與船錨，因此防止外力干擾格外重要。深水則有其他環境和安裝挑戰。施工前團隊調查海床並選擇適當路線。在部分淺水區可能埋設纜線降低損害機率。",
+        "ja": "ケーブル外側の役割は内部のファイバーと異なる。水や圧力、機械的損傷から守らなければならない。経路によって条件は変わる。沿岸では漁業や船のいかりがあるため物理的な妨害への対策が特に重要だ。深海では別の環境・敷設上の課題がある。敷設前に海底を調査し、適切な経路を選ぶ。浅い場所の一部では損傷を減らすため埋設することもある。"
+      },
+      {
+        "en": "If a fault occurs, network operators may notice a sudden loss of service or an unusual change in their equipment readings. They work with technical specialists to locate the affected section, and a repair ship may be needed to recover the damaged cable. Workers replace the damaged portion, join the ends, and test the connection before returning the cable to the water. Weather conditions and the availability of a suitable ship can affect the repair schedule. A successful repair involves logistics as well as electronics.",
+        "zh": "若發生故障，營運商可能察覺服務突然中斷或設備讀數異常。他們與技術專家合作定位受影響區段，可能需要維修船回收受損纜線。工作人員更換損壞部分、接合兩端、測試連線，再把纜線放回水中。天候與合適船舶的可用性會影響修復時程。成功修復除了電子技術也需要物流管理。",
+        "ja": "障害が起これば、運用会社はサービスの突然の停止や機器の測定値の異常に気づくことがある。技術者と障害区間を特定し、損傷したケーブルを引き揚げる修理船が必要になる場合もある。作業員は損傷部分を交換して両端を接続し、試験してから海中に戻す。天候と適切な船の確保状況は日程に影響する。修理には電子技術に加えて物流も関わる。"
+      },
+      {
+        "en": "Imagine two islands connected by two independent routes. If the first connection fails, part of the information can be sent along the second route, provided that sufficient capacity is available. However, two cables laid close together might face some of the same hazards. A planner therefore asks more detailed questions than simply how many cables exist. Where do they land? Do they share equipment or electricity supplies? What proportion of the normal traffic could the surviving link carry during a busy period?",
+        "zh": "想像兩座島由兩條獨立路線相連。若第一條故障，只要第二條仍有足夠容量，部分資訊便能改道。然而，兩條靠得很近的纜線可能面臨相同風險。規劃者除了問有幾條纜線，也會問登陸地點、是否共用設備或電力、尖峰時剩餘線路能承載多少正常流量。",
+        "ja": "二つの島が独立した二経路で結ばれているとする。最初の回線が途絶えても、二番目に十分な容量があれば情報の一部をそちらに送れる。ただし近接したケーブルは同じ危険にさらされる場合がある。計画者は本数だけでなく、陸揚げ地点、設備や電源の共用の有無、繁忙時に残存回線が通常の通信量のどれほどを担えるかも問う。"
+      },
+      {
+        "en": "The ocean is also only one part of the total journey. A service can feel slow because information spends time waiting at network equipment or because the server itself is overloaded. Building a faster cable will not automatically solve every one of those problems. Think of the system as a railway network with many connecting lines and stations. A new bridge may help passengers cross a river faster, while delays elsewhere still remain. Understanding the whole route explains why communication requires cooperation among many organizations.",
+        "zh": "海洋只是整段旅程的一部分。資訊可能在網路設備排隊，或伺服器本身超載，導致服務感覺緩慢。更快的海纜不會自動解決每個問題。把系統想像成由多條連接路線與車站組成的鐵路網。新橋可讓乘客更快過河，但其他地方仍可能延誤。理解整條路線，就能明白通訊需要多個組織共同合作。",
+        "ja": "海は通信の経路の一部分にすぎない。ネットワーク機器で情報が待たされたり、サーバーが過負荷だったりするとサービスが遅く感じられる。高速ケーブルだけで全てが解決するわけではない。多数の路線と駅を持つ鉄道網を想像しよう。新しい橋で川を速く渡れても別の場所で遅延は残る。経路全体を理解すると通信に多くの組織の協力が必要な理由が分かる。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "wavelength",
+        "pos": "noun",
+        "ipa": "/ˈweɪvˌlɛŋkθ/",
+        "zh": "波長",
+        "ja": "波長",
+        "usage": "Engineers can send several different wavelengths of light through a single fibre at the same time."
+      },
+      {
+        "term": "amplifiers",
+        "pos": "noun",
+        "ipa": "/ˈæmpləˌfaɪərz/",
+        "zh": "放大器",
+        "ja": "増幅器",
+        "usage": "On very long routes, optical amplifiers are placed along the cable to strengthen the signal."
+      },
+      {
+        "term": "mechanical",
+        "pos": "adjective",
+        "ipa": "/məˈkænɪkəl/",
+        "zh": "機械性的",
+        "ja": "機械的な",
+        "usage": "It must protect them from water, pressure and mechanical damage."
+      },
+      {
+        "term": "seabed",
+        "pos": "noun",
+        "ipa": "/ˈsiˌbɛd/",
+        "zh": "海床",
+        "ja": "海底",
+        "usage": "Before construction, teams study the seabed and choose a suitable path."
+      },
+      {
+        "term": "fault",
+        "pos": "noun",
+        "ipa": "/fɔlt/",
+        "zh": "故障",
+        "ja": "障害",
+        "usage": "If a fault occurs, network operators may notice a sudden loss of service or an unusual change in their equipment readings."
+      },
+      {
+        "term": "logistics",
+        "pos": "noun",
+        "ipa": "/ləˈdʒɪstɪks/",
+        "zh": "物流與調度",
+        "ja": "物流",
+        "usage": "A successful repair involves logistics as well as electronics."
+      },
+      {
+        "term": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "zh": "容量",
+        "ja": "容量",
+        "usage": "If the first connection fails, part of the information can be sent along the second route, provided that sufficient capacity is available."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "take account of",
+        "explanation": "考慮某因素。"
+      },
+      {
+        "term": "provided that",
+        "explanation": "只要，前提是。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How much spare capacity is available?",
+        "explanation": "還有多少可用備援容量？"
+      },
+      {
+        "term": "We need to locate the affected section.",
+        "explanation": "我們需要定位受影響的區段。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If the information needs to cross an ocean…",
+        "body": "if 引導條件子句，主句 can 表可能。"
+      },
+      {
+        "title": "provided that sufficient capacity is available",
+        "body": "限定改道可行的前提。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why are amplifiers needed?",
+        "answer": "The signal becomes weaker over long distances."
+      },
+      {
+        "question": "Why might nearby routes share risk?",
+        "answer": "The same physical hazard may affect both."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話中的示例為教學設計。",
+    "wordCount": 596
+  }
+}
