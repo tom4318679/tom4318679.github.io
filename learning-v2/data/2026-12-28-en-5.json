@@ -1,0 +1,243 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-28-5",
+    "date": "2026-12-28",
+    "title": "When Measuring Performance Changes Behavior",
+    "why": "從代理指標、誘因及模型評估理解古德哈特定律。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Manheim & Garrabrant｜Categorizing Variants of Goodhart’s Law",
+        "url": "https://arxiv.org/abs/1803.04585",
+        "note": "從代理指標、誘因及模型評估理解古德哈特定律。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "Imagine a software support department that introduces a dashboard displaying the number of tickets each employee closes every day. During the first few weeks, the metric seems beneficial. Managers discover that several routine requests have been sitting untouched for days, and employees are encouraged to address them. Six months later, the number of closed tickets has increased substantially, yet customers are submitting repeated complaints about unresolved problems. Some agents have learned to close requests as soon as they send a standard reply, regardless of whether the underlying difficulty has been resolved. The very instrument intended to improve accountability now provides an incomplete picture of the service.",
+        "zh": "想像軟體支援部門引入儀表板，顯示每位員工每日結案工單數。最初幾週，指標似乎有益。主管發現一些例行請求數日無人處理，並鼓勵員工解決。半年後結案數明顯增加，顧客卻反覆抱怨問題未解決。部分人員學會只要發出標準回覆就結案，不管根本困難是否已解決。原本意在提升問責的工具，現在只能呈現不完整的服務面貌。",
+        "ja": "ソフトウェアのサポート部門が、従業員ごとの一日のチケット完了数を表示するダッシュボードを導入したとしよう。最初の数週間は指標が役立つように見える。通常の依頼が何日も放置されていたことを管理者が見つけ、対応を促す。半年後、完了件数は大幅に増えたが、未解決の問題に関する苦情が繰り返される。一部の担当者は根本的な問題が解決したかどうかにかかわらず、定型回答を送ると案件を閉じるようになった。説明責任を高めるはずの道具が、サービスの不完全な姿を示すようになった。"
+      },
+      {
+        "en": "This example illustrates a family of problems generally associated with Goodhart's Law. An institution chooses a measurable proxy for a goal that is otherwise difficult to observe. Initially, the proxy may have a strong empirical association with the desired result. But the association was established under a particular set of conditions, before people had a reason to maximize the measured quantity. Introducing rewards, penalties or promotion decisions can transform those conditions. The proxy is now involved in directing the activity that it was originally supposed to describe. Consequently, evidence that the two variables moved together in the past cannot guarantee that they will continue to do so.",
+        "zh": "此例展示通常與古德哈特定律相關的一類問題。機構為難以直接觀察的目標選擇可量化的代理指標。起初代理指標可能與期望結果有很強的經驗關聯。但這種關聯是在特定條件下建立的，當時人們還沒有理由極大化測得數量。引入獎勵、懲罰或升遷決定會改變條件。代理指標開始引導原本要描述的活動。因此，兩個變數過去同步的證據無法保證未來仍同步。",
+        "ja": "この例はグッドハートの法則に関連する問題群を示す。組織は直接観察しにくい目標の代わりに測定可能な代理指標を選ぶ。当初、代理指標は望ましい結果と強い経験的関連を持つことがある。しかしその関連は、人々に測定量を最大化する理由がまだなかった特定の条件下で確認された。報酬や罰則、昇進判断の導入は条件を変える。代理指標は本来記述するはずだった活動を方向づけるようになる。したがって過去に二つの変数が連動した証拠も、将来の連動を保証しない。"
+      },
+      {
+        "en": "There are several mechanisms through which this deterioration can occur. Consider the role of measurement error. A purchasing department evaluates suppliers using a score derived from delivery records and customer surveys. The score contains useful information about quality, but it also contains random variation arising from small sample sizes and unusual circumstances. When the department selects the highest scoring supplier from a very large collection of candidates, it may select one whose observed result benefited from exceptional luck. The larger the collection, the greater the opportunity for an ordinary supplier to receive an extraordinary score through noise alone. Repeating the measurement can reveal a less impressive result.",
+        "zh": "這種劣化有幾種機制。先考慮測量誤差。採購部用交貨紀錄與客戶調查分數評估供應商。分數含品質資訊，也含小樣本與特殊情況造成的隨機變異。從大量候選者挑分數最高者時，可能選到因特別幸運而獲得佳績的供應商。候選集合越大，普通供應商單憑雜訊取得非凡分數的機會越多。重複測量可能發現結果沒那麼出色。",
+        "ja": "関係の劣化には複数の仕組みがある。測定誤差を考えよう。調達部門は納品記録と顧客調査による点数で供給業者を評価する。点数には品質に関する有用な情報と、小標本や特殊な状況に起因する偶然の変動が含まれる。多数の候補から最高得点の業者を選ぶと、たまたま幸運だった業者を選ぶかもしれない。候補が多いほど普通の業者がノイズだけで異例の点数を得る機会も増える。測定を繰り返せばそれほど優秀でない結果が見えることもある。"
+      },
+      {
+        "en": "A second mechanism involves pushing a familiar relationship beyond the range in which it was established. A manufacturer discovers that increasing the number of training hours is associated with fewer mistakes on the production line. It might then require substantially more training than employees have ever experienced. However, there is a point at which extra classroom instruction can displace supervised practice or interfere with the rest required for attentive work. The original observation was informative within the range of training schedules examined. Extrapolating it indefinitely would require assumptions about how fatigue, experience and the organization of work interact outside that range.",
+        "zh": "第二種機制將熟悉關係推到建立關係的範圍之外。製造商發現增加訓練時數與降低產線錯誤相關，便可能要求遠超過員工歷來經驗的訓練量。然而額外課堂訓練可能排擠有人指導的實作，或干擾專心工作所需休息。原觀察在研究的訓練安排範圍內有資訊價值。若無限外推，需要假設疲勞、經驗與工作組織在範圍之外如何互動。",
+        "ja": "第二の仕組みは、確認された範囲を越えて関係を押し広げることだ。製造会社が研修時間の増加と生産ラインのミス減少の関連を見つけ、従業員が経験したことのないほど多くの研修を求めるかもしれない。しかし追加の座学が指導付き実習の時間を奪ったり、集中力に必要な休息を妨げたりする段階がある。元の観察は調査対象の研修日程の範囲では有用だった。無制限の外挿には、その外で疲労、経験、仕事の組織化がどう相互作用するかの仮定が必要だ。"
+      },
+      {
+        "en": "Intervention creates another difficulty. A building manager notices that healthy office plants tend to have moist soil. She consequently orders staff to increase the amount of water delivered to every pot. Moisture readings rise, but several plants develop damaged roots because they are watered excessively. A measurement can reflect an outcome without being an effective lever for producing that outcome. Identifying a causal relationship requires more than observing a correlation. In this case the appropriate intervention depends on the needs of each plant, drainage and other environmental factors. The original indicator was a clue rather than a complete prescription.",
+        "zh": "干預造成另一困難。大樓管理者發現健康辦公室植物常有濕潤土壤，於是命令員工增加每盆澆水量。濕度讀值上升，但部分植物因過度澆水而根部受損。測量值可能反映結果，卻不是有效促成結果的施力點。辨識因果關係需要超越相關性觀察。這裡適當干預取決於每株植物需求、排水與其他環境因素。原指標是一條線索，而非完整處方。",
+        "ja": "介入によって別の困難も生じる。ビル管理者が元気な観葉植物の土は湿っている傾向に気づき、全ての鉢への水やりを増やすよう命じる。水分の測定値は上がるが、過剰な水で根が傷む植物が出る。測定値が結果を反映しても、その結果を作り出す有効な手段とは限らない。因果関係の特定には相関の観察以上のことが必要だ。この場合、適切な介入は植物ごとの必要量、排水、その他の環境要因による。元の指標は手掛かりであって完全な処方ではなかった。"
+      },
+      {
+        "en": "A final difficulty arises when agents deliberately pursue a reward under rules they understand. A sales team paid solely according to quarterly bookings may devote excessive attention to contracts that can be signed immediately, even if some require costly support or are unlikely to be renewed. Managers should recognize that the resulting behavior might be a rational response to the incentive architecture they created. Some employees may manipulate records intentionally, but others merely allocate time according to the priorities their compensation communicates. An investigation aimed exclusively at discovering dishonest individuals can therefore leave the structural problem intact.",
+        "zh": "最後一種困難是行動者刻意追求已知規則下的獎勵。若銷售團隊只按季度訂單額給薪，可能過度專注於立即可簽的合約，即使某些需要昂貴支援或不太可能續約。管理者應理解，這可能是回應自身建立的誘因架構的理性行為。有些員工可能刻意操縱紀錄，其他人只是依薪酬傳達的優先順序分配時間。只查找不誠實者的調查可能保留結構性問題。",
+        "ja": "最後の困難は、行為者が理解しているルールの下で意図的に報酬を追う場合に生じる。四半期の受注だけで報酬を決める営業チームは、支援費が高く更新の見込みが薄くても、すぐ締結できる契約に過度に注力するかもしれない。管理者は、自ら設けたインセンティブの仕組みへの合理的な反応かもしれないと認識すべきだ。記録を故意に操作する人もいれば、報酬が伝える優先順位に従って時間を配分するだけの人もいる。不正な個人の発見だけを目指す調査では構造的問題が残り得る。"
+      },
+      {
+        "en": "Similar tensions occur in machine learning. Suppose a model is evaluated using a benchmark assembled from questions of varying difficulty. Researchers may try dozens of modifications and retain the version that produces the highest benchmark score. Even without deliberately memorizing the questions, repeated selection based on the same dataset can make the final model unusually well suited to that dataset. The reported score becomes less reliable as evidence of performance on unseen examples. Reserving an independent final evaluation set and documenting how often developers consult the benchmark can reduce this particular source of distortion, although neither measure guarantees future performance.",
+        "zh": "機器學習也有類似張力。假設模型用不同難度問題構成的基準測試評估。研究者可能嘗試數十項修改，保留分數最高版本。即使沒有刻意背題，反覆依同一資料集選擇也會使最終模型特別適合該資料集。公布分數作為未見範例表現的證據便不再那麼可靠。保留獨立最終評估集，記錄開發人員查詢基準的頻率，能減少這項失真來源，但兩者皆不保證未來表現。",
+        "ja": "機械学習でも同じような緊張がある。難易度の異なる問題で構成したベンチマークでモデルを評価するとしよう。研究者は何十もの変更を試し、最高得点の版を残すかもしれない。意図的に問題を暗記しなくても、同じデータセットに基づく反復選択で最終モデルがそのデータに特に適合する。報告された点数は未知の例での性能の証拠として信頼性が下がる。独立した最終評価用データを確保し、開発者がベンチマークを参照した頻度を記録すれば、この歪みを減らせるが、いずれも将来の性能を保証しない。"
+      },
+      {
+        "en": "What should an organization do instead of relying on a single measurement? The department in our opening example might track whether customers reopen a ticket, whether independent reviewers judge a case resolved, and how quickly the first helpful response arrives. These indicators capture different dimensions of service. However, combining them into a complicated formula can simply transfer optimization pressure to the new formula. Managers need to understand tradeoffs between the dimensions and occasionally inspect actual cases. In particular, they should learn from situations in which the indicators disagree, for disagreement can expose a problem that aggregates conceal.",
+        "zh": "組織若不倚賴單一測量值，該做什麼？開頭部門可追蹤顧客是否重開工單、獨立審閱者是否判斷案件已解決，以及第一個有幫助的回覆多快到達。這些指標涵蓋不同服務面向。但把它們合成複雜公式可能只把最佳化壓力轉到新公式。主管需理解面向間取捨並偶爾檢查實例，尤其應從指標不一致的情況學習，因不一致可顯露彙總數據掩藏的問題。",
+        "ja": "単一の測定値に依存しないため、組織は何をすべきか。冒頭の部門なら、顧客が案件を再開したか、独立したレビュー担当者が解決と判断したか、有用な初回回答がどれほど早いかを追跡できる。指標はサービスの異なる側面を捉える。しかし複雑な式にまとめれば最適化の圧力を新しい式へ移すだけかもしれない。管理者は側面間のトレードオフを理解し、時に実例を調べる必要がある。特に指標の不一致から学ぶべきだ。集計値が隠す問題が不一致から見えることがある。"
+      },
+      {
+        "en": "Measurement also needs a governance process. Before an indicator becomes the basis for a consequential decision, somebody should specify its purpose, the population it covers, its limitations and the conditions under which it will be reviewed. A team should be able to report an unexpected side effect without being penalized merely because the original score declines. Periodic audits of a sample of individual outcomes, including difficult cases, can bring qualitative evidence into the discussion. The challenge is to maintain a useful connection between the numerical representation and the activity itself when both the environment and the incentives are changing.",
+        "zh": "測量也需要治理流程。指標成為重要決策依據前，應有人明確說明目的、涵蓋群體、限制及檢討條件。團隊應能報告意料外副作用，而不只因原分數下降受罰。定期稽核包含困難案例在內的個別結果樣本，能把質性證據納入討論。挑戰是在環境與誘因都變動時，維持數字表徵和活動本身之間有用的連結。",
+        "ja": "測定にはガバナンスの過程も必要だ。重要な判断の根拠になる前に、目的、対象集団、限界、見直し条件を明示するべきだ。チームは元の点数が下がったというだけで罰せられず、予期せぬ副作用を報告できる必要がある。難しい事例を含む個別結果の標本を定期的に監査すれば、質的な証拠を議論に取り込める。環境と誘因が変化する中で、数値表現と活動自体の有用なつながりを保つことが課題である。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "zh": "問責",
+        "ja": "説明責任",
+        "usage": "The very instrument intended to improve accountability now provides an incomplete picture of the service."
+      },
+      {
+        "term": "proxy",
+        "pos": "noun",
+        "ipa": "/ˈprɑksi/",
+        "zh": "代理指標",
+        "ja": "代理指標",
+        "usage": "An institution chooses a measurable proxy for a goal that is otherwise difficult to observe."
+      },
+      {
+        "term": "empirical",
+        "pos": "adjective",
+        "ipa": "/ɛmˈpɪrɪkəl/",
+        "zh": "經驗性的",
+        "ja": "経験的な",
+        "usage": "Initially, the proxy may have a strong empirical association with the desired result."
+      },
+      {
+        "term": "deterioration",
+        "pos": "noun",
+        "ipa": "/dɪˌtɪriəˈreɪʃən/",
+        "zh": "劣化",
+        "ja": "悪化",
+        "usage": "There are several mechanisms through which this deterioration can occur."
+      },
+      {
+        "term": "extrapolating",
+        "pos": "verb",
+        "ipa": "/ɪkˈstræpəˌleɪtɪŋ/",
+        "zh": "外推",
+        "ja": "外挿する",
+        "usage": "Extrapolating it indefinitely would require assumptions about how fatigue, experience and the organization of work interact outside that range."
+      },
+      {
+        "term": "displace",
+        "pos": "verb",
+        "ipa": "/dɪsˈpleɪs/",
+        "zh": "排擠",
+        "ja": "押しのける",
+        "usage": "However, there is a point at which extra classroom instruction can displace supervised practice or interfere with the rest required for attentive work."
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvɛnʃən/",
+        "zh": "干預",
+        "ja": "介入",
+        "usage": "Intervention creates another difficulty."
+      },
+      {
+        "term": "causal",
+        "pos": "adjective",
+        "ipa": "/ˈkɔzəl/",
+        "zh": "因果性的",
+        "ja": "因果的な",
+        "usage": "Identifying a causal relationship requires more than observing a correlation."
+      },
+      {
+        "term": "incentive",
+        "pos": "noun",
+        "ipa": "/ɪnˈsɛntɪv/",
+        "zh": "誘因",
+        "ja": "誘因",
+        "usage": "Managers should recognize that the resulting behavior might be a rational response to the incentive architecture they created."
+      },
+      {
+        "term": "compensation",
+        "pos": "noun",
+        "ipa": "/ˌkɑmpənˈseɪʃən/",
+        "zh": "薪酬",
+        "ja": "報酬",
+        "usage": "Some employees may manipulate records intentionally, but others merely allocate time according to the priorities their compensation communicates."
+      },
+      {
+        "term": "benchmark",
+        "pos": "noun",
+        "ipa": "/ˈbɛntʃˌmɑrk/",
+        "zh": "基準測試",
+        "ja": "ベンチマーク",
+        "usage": "Suppose a model is evaluated using a benchmark assembled from questions of varying difficulty."
+      },
+      {
+        "term": "distortion",
+        "pos": "noun",
+        "ipa": "/dɪˈstɔrʃən/",
+        "zh": "失真",
+        "ja": "歪み",
+        "usage": "Reserving an independent final evaluation set and documenting how often developers consult the benchmark can reduce this particular source of distortion, although neither measure guarantees future performance."
+      },
+      {
+        "term": "aggregates",
+        "pos": "noun",
+        "ipa": "/ˈæɡrɪɡəts/",
+        "zh": "彙總值",
+        "ja": "集計値",
+        "usage": "In particular, they should learn from situations in which the indicators disagree, for disagreement can expose a problem that aggregates conceal."
+      },
+      {
+        "term": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "zh": "治理",
+        "ja": "ガバナンス",
+        "usage": "Measurement also needs a governance process."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "regardless of whether",
+        "explanation": "不論某條件是否成立。"
+      },
+      {
+        "term": "leave something intact",
+        "explanation": "使某事保持原狀。"
+      },
+      {
+        "term": "become the basis for",
+        "explanation": "成為……的依據。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What behavior does this metric incentivize?",
+        "explanation": "這項指標鼓勵哪種行為？"
+      },
+      {
+        "term": "Reserve an independent evaluation set.",
+        "explanation": "保留獨立評估集。"
+      },
+      {
+        "term": "Let's review the cases where the indicators disagree.",
+        "explanation": "我們來檢查指標不一致的案例。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "The very instrument intended to improve accountability…",
+        "body": "the very 表強調正是該工具；過去分詞片語修飾 instrument。"
+      },
+      {
+        "title": "The larger the collection, the greater the opportunity…",
+        "body": "the + 比較級構成兩種程度的共變。"
+      },
+      {
+        "title": "even if some require costly support",
+        "body": "even if 帶出假設性的讓步條件。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can repeatedly selecting the highest benchmark score make it less reliable?",
+        "answer": "Selection can favor changes fitting that dataset rather than unseen examples."
+      },
+      {
+        "question": "Why examine cases when indicators disagree?",
+        "answer": "Disagreement can reveal problems concealed by aggregates."
+      },
+      {
+        "question": "How can a reward change a statistical relationship?",
+        "answer": "It changes behavior and therefore the conditions under which the relationship was established."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話中的示例為教學設計。",
+    "wordCount": 913
+  }
+}
