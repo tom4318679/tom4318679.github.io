@@ -1,0 +1,161 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-28-3",
+    "date": "2026-12-28",
+    "title": "Why Some Cities Stay Warmer at Night",
+    "why": "理解都市熱島、材料蓄熱和降溫措施。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "US EPA｜What Are Heat Islands?",
+        "url": "https://www.epa.gov/heatislands/what-are-heat-islands",
+        "note": "理解都市熱島、材料蓄熱和降溫措施。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "One evening, two friends agree to compare the temperature outside their homes. Elisa lives in a busy district surrounded by tall buildings. Leo lives near a large field on the edge of the city. Both wait until after sunset before taking their measurements. Although the same weather system covers the area, Elisa records a higher air temperature. The difference surprises her because the sun is no longer shining. Leo suggests that they think about what happened to the sunlight during the previous afternoon.",
+        "zh": "某晚，兩位朋友約好比較住家外的溫度。艾莉莎住在高樓包圍的繁華街區，里奧住在城市邊緣的一大片田野附近。他們等到日落後才測量。雖然同一個天氣系統覆蓋當地，艾莉莎量到較高氣溫。太陽已不照射，差異令她驚訝。里奧建議回想前一天下午日光能量去了哪裡。",
+        "ja": "ある夕方、二人は自宅の外の気温を比べることにした。エリサは高層建物に囲まれた繁華街、レオは市街地の端にある広い畑の近くに住む。日没後まで待って測る。同じ気象条件に覆われているのに、エリサの気温は高い。日が沈んだのに違いがあることに驚く。レオは午後の日光がどうなったか考えようと提案する。"
+      },
+      {
+        "en": "During daylight, a surface absorbs some of the energy that reaches it and reflects the rest. A dark road can absorb a large share of the incoming sunlight. Some of that energy warms the surface and some moves into the material beneath it. Imagine touching the outside of a heavy stone wall after a sunny day. It may still feel warm late in the evening because the energy stored inside the wall continues to move toward its cooler surroundings.",
+        "zh": "白天，表面吸收入射能量一部分並反射其餘。深色道路可吸收大量日光。部分能量使表面變熱，另部分深入材料下方。想像晴天後碰厚重石牆外側，傍晚很晚仍可能感到溫暖，因牆內儲存的能量繼續移向較冷的周圍。",
+        "ja": "日中、表面は受けたエネルギーの一部を吸収し、残りを反射する。暗い道路は日射の多くを吸収し得る。一部は表面を温め、一部はその下の材料へ移る。晴れた日の後で厚い石壁に触れると、夜遅くまで暖かい場合がある。壁に蓄えられたエネルギーが冷たい周囲へ移動し続けるからだ。"
+      },
+      {
+        "en": "The ability of a material to store energy while its temperature changes depends in part on its heat capacity. The thickness of a wall and the ease with which heat moves through it also matter. A thin metal sheet left in the sun may become very hot and then cool quickly. A thick structure can release heat for a longer period. The temperature of a single object at noon does not tell us how much energy an entire neighborhood will release overnight.",
+        "zh": "材料在溫度變化時儲能的能力部分取決於熱容量。牆壁厚度與熱能在其中移動的難易也重要。薄金屬板在陽光下可能變得很燙，之後快速冷卻。厚重結構可長時間放熱。中午單一物體的溫度無法告訴我們整個街區夜間會釋放多少能量。",
+        "ja": "材料が温度変化に伴ってエネルギーを蓄える能力は熱容量などによる。壁の厚さや熱の伝わりやすさも重要だ。薄い金属板は日光で非常に熱くなってすぐ冷えることがある。厚い構造物は長い時間熱を放出できる。正午の一物体の温度だけでは地区全体が夜に放つエネルギー量は分からない。"
+      },
+      {
+        "en": "Plants influence the balance in a different way. Leaves provide shade, reducing the amount of sunlight that reaches the ground. Water also evaporates from soil and passes from plants into the air. Changing liquid water into vapor requires energy, so this process can limit local heating when water is available. A tree above a sidewalk thus does more than create a comfortable place for a pedestrian to stand. A dry grass field, however, may behave differently from a well watered garden during a hot spell.",
+        "zh": "植物以不同方式影響能量平衡。葉子遮蔭，減少到達地面的陽光。水分也從土壤蒸發，並由植物進入空氣。液態水變成蒸氣需要能量，因此水分充足時這個過程能限制局部升溫。人行道上的樹不只提供舒適站立空間。不過炎熱期間乾燥草地與水分充足的花園可能有不同表現。",
+        "ja": "植物は異なる形で熱収支に影響する。葉が日陰を作り、地面に届く日射を減らす。水は土から蒸発し、植物からも空気へ移る。液体が水蒸気になるにはエネルギーが必要なので、水があれば局地的な加熱を抑えられる。歩道の木は歩行者に快適な場所を作る以上の働きをする。ただし暑い時期の乾いた草地と十分に水を得た庭では挙動が異なる場合がある。"
+      },
+      {
+        "en": "Street geometry can affect cooling after sunset. A narrow street between tall buildings has a smaller open view of the sky than a field does. Surfaces exchange thermal radiation with one another, and the shape of the street affects how easily energy can escape toward the sky. Wind is another important factor. Depending on the position of the buildings, the movement of air may be reduced in one location and strengthened in another. There is no single temperature that represents every corner of a city.",
+        "zh": "街道幾何形狀會影響日落後冷卻。高樓之間狹窄街道可見天空範圍比田野小。表面彼此交換熱輻射，街道形狀影響能量往天空逸散的難易。風也是重要因素。依建築位置不同，一處氣流可能減弱，另一處則增強。沒有單一溫度能代表城市每個角落。",
+        "ja": "街路の形状は日没後の冷却に影響する。高層建物の間の狭い通りでは畑より空が見える範囲が小さい。表面同士が熱放射をやり取りし、通りの形が空へエネルギーが逃げる容易さを左右する。風も重要だ。建物の配置次第で、ある場所では風が弱く、別の場所では強くなる。都市の全ての場所を代表する単一の気温はない。"
+      },
+      {
+        "en": "People add heat to the environment through activities such as transport and the use of machines. For example, an air conditioner moves heat from a room to the outside and uses electricity in the process. The indoor space becomes cooler, while outdoor equipment releases heat nearby. The size of this effect depends on the amount of cooling required and the way the city is built. This is one reason urban planners study buildings and energy consumption together when developing a response to hot weather.",
+        "zh": "交通與機器使用等人類活動向環境增加熱量。例如空調將房內熱量移到室外，同時消耗電力。室內變冷，室外機卻在附近放熱。影響大小取決於冷卻需求與城市建築方式。因此都市規劃者在制定炎熱天氣對策時會一起研究建築與能源消耗。",
+        "ja": "交通や機械の利用など、人間の活動も環境に熱を加える。例えばエアコンは室内の熱を外へ移し、その過程で電気を使う。室内は涼しくなり、室外機は周囲に熱を放つ。その影響の大きさは冷房需要や街の構造による。このため都市計画者は暑さへの対策を考える際、建物とエネルギー消費を併せて調べる。"
+      },
+      {
+        "en": "Elisa and Leo decide to repeat their observations for several evenings. They place their thermometers at similar heights, away from direct contact with walls. They also record wind and cloud conditions. Their small experiment cannot replace a professional study, but it reminds them to distinguish surface temperature from air temperature and to consider the time of measurement. If their city introduces more trees or changes the materials used on roofs, careful observations can help explain which places benefit and when those benefits appear.",
+        "zh": "兩人決定連續幾晚重複觀察。他們把溫度計放在相似高度、避免直接接觸牆壁，並記錄風與雲況。小實驗無法取代專業研究，但提醒他們區分表面溫度與氣溫，並考慮測量時間。若城市增加樹木或變更屋頂材料，謹慎觀察可幫助解釋哪些地方受益以及何時出現效益。",
+        "ja": "二人は数日間、夜の観察を繰り返すことにした。温度計を同じくらいの高さに置き、壁に直接触れさせない。風や雲の状況も記録する。小さな実験は専門的調査に代われないが、表面温度と気温を区別し、測定時間を考える大切さを思い出させる。都市が樹木を増やしたり屋根材を変えたりした場合、丁寧な観察はどの場所がいつ恩恵を受けるかの説明に役立つ。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "absorbs",
+        "pos": "verb",
+        "ipa": "/əbˈzɔrbz/",
+        "zh": "吸收",
+        "ja": "吸収する",
+        "usage": "During daylight, a surface absorbs some of the energy that reaches it and reflects the rest."
+      },
+      {
+        "term": "surroundings",
+        "pos": "noun",
+        "ipa": "/səˈraʊndɪŋz/",
+        "zh": "周圍環境",
+        "ja": "周囲",
+        "usage": "It may still feel warm late in the evening because the energy stored inside the wall continues to move toward its cooler surroundings."
+      },
+      {
+        "term": "heat capacity",
+        "pos": "noun",
+        "ipa": "/hit kəˈpæsəti/",
+        "zh": "熱容量",
+        "ja": "熱容量",
+        "usage": "The ability of a material to store energy while its temperature changes depends in part on its heat capacity."
+      },
+      {
+        "term": "evaporates",
+        "pos": "verb",
+        "ipa": "/ɪˈvæpəˌreɪts/",
+        "zh": "蒸發",
+        "ja": "蒸発する",
+        "usage": "Water also evaporates from soil and passes from plants into the air."
+      },
+      {
+        "term": "pedestrian",
+        "pos": "noun",
+        "ipa": "/pəˈdɛstriən/",
+        "zh": "行人",
+        "ja": "歩行者",
+        "usage": "A tree above a sidewalk thus does more than create a comfortable place for a pedestrian to stand."
+      },
+      {
+        "term": "radiation",
+        "pos": "noun",
+        "ipa": "/ˌreɪdiˈeɪʃən/",
+        "zh": "輻射",
+        "ja": "放射",
+        "usage": "Surfaces exchange thermal radiation with one another, and the shape of the street affects how easily energy can escape toward the sky."
+      },
+      {
+        "term": "consumption",
+        "pos": "noun",
+        "ipa": "/kənˈsʌmpʃən/",
+        "zh": "消耗",
+        "ja": "消費",
+        "usage": "This is one reason urban planners study buildings and energy consumption together when developing a response to hot weather."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in part",
+        "explanation": "部分地。"
+      },
+      {
+        "term": "depending on",
+        "explanation": "取決於。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Let's compare readings at the same height.",
+        "explanation": "讓我們比較相同高度的讀值。"
+      },
+      {
+        "term": "We should account for wind conditions.",
+        "explanation": "我們應考量風況。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Although the same weather system covers the area…",
+        "body": "although 引導讓步，主句說結果不同。"
+      },
+      {
+        "title": "The ease with which heat moves through it",
+        "body": "介系詞 with 加關係代名詞 which 修飾 ease。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can walls feel warm after sunset?",
+        "answer": "Stored energy continues moving toward cooler surroundings."
+      },
+      {
+        "question": "Why record wind and clouds?",
+        "answer": "They affect local temperature and cooling."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話中的示例為教學設計。",
+    "wordCount": 581
+  }
+}
