@@ -1,0 +1,193 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-28-4",
+    "date": "2026-12-28",
+    "title": "The Hidden Economics of Waiting in Line",
+    "why": "用排隊理論連接等待成本、容量和安排。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "MIT｜Little’s Law",
+        "url": "https://betterworld.mit.edu/littles-law/",
+        "note": "用排隊理論連接等待成本、容量和安排。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A small bakery has two customers waiting outside before it opens. By lunchtime the queue extends past the neighboring shop. The owner is worried that people will walk away, but adding another employee for the entire day would be expensive. Her problem is familiar to managers of supermarkets, airports and online services. Customers want quick attention, while businesses must pay for the resources that provide it. Waiting is part of the cost of obtaining a service, even when no additional money changes hands at the counter.",
+        "zh": "小麵包店開門前有兩位顧客等待，到午餐時隊伍延伸至鄰店。老闆擔心顧客離去，但全天增聘員工費用昂貴。這是超市、機場和線上服務管理者熟悉的問題。顧客想迅速獲得服務，企業卻須支付服務資源的成本。即使櫃檯沒有額外付款，等待也是取得服務的成本之一。",
+        "ja": "小さなパン屋の開店前には二人が待っているが、昼には列が隣の店を越える。店主は客が帰ることを心配するが、一日中従業員を増やすと費用がかかる。スーパー、空港、オンラインサービスの管理者にもなじみ深い問題だ。客は迅速な対応を望み、企業には資源の費用がかかる。窓口で追加の支払いがなくても、待つことはサービスを得る費用の一部だ。"
+      },
+      {
+        "en": "Suppose one employee can serve twenty people per hour on average. If customers arrive at a rate of ten per hour, there is substantial spare capacity. When nineteen people arrive per hour, the employee is expected to be busy for most of the hour. The owner might think that the second situation is ideal because she is getting more value from the employee's time. Yet customers do not enter at perfectly regular intervals, and their orders can take very different amounts of time to complete.",
+        "zh": "假設一位員工平均每小時服務二十人。若顧客每小時抵達十人，就有大量剩餘容量。若每小時抵達十九人，員工預期一小時大部分時間都在忙。老闆可能覺得後者理想，因為員工時間價值更高。然而顧客並非以完全固定間隔入店，每筆訂單所需時間也可能大不相同。",
+        "ja": "一人の従業員が平均で一時間に二十人に対応できるとする。到着が一時間に十人なら余裕が大きい。十九人なら従業員はほぼ一時間中忙しいだろう。店主は勤務時間を有効に使える後者が理想だと思うかもしれない。しかし客は完全に等間隔で来るわけではなく、注文にかかる時間も大きく異なる。"
+      },
+      {
+        "en": "Imagine that six customers enter together just as someone ahead of them places a complicated order. A backlog forms. If more people arrive while the employee is serving that group, the congestion may persist long after the original burst has ended. With plenty of spare capacity, the queue can recover quickly during the next quiet interval. When utilization is already close to its limit, opportunities for recovery are scarce. This explains why a small increase in demand can produce a surprisingly large increase in delay.",
+        "zh": "想像前面有人下了複雜訂單時，六位顧客一同進店，便形成積壓。員工服務該組時若更多人到達，擁塞可能持續到原先的突發需求結束很久之後。有充足剩餘容量，下一個空檔就能快速消化隊伍。利用率接近極限時，恢復機會很少。這解釋為何需求小幅增加可能造成等待時間大幅上升。",
+        "ja": "先客が複雑な注文をしたところに六人が一度に来ると、処理待ちがたまる。その集団への対応中にさらに客が来れば、最初の集中が終わっても混雑が続く。余裕が十分にあれば次の閑散時間に列を早く解消できる。稼働率が限界に近いと回復の機会は少ない。需要のわずかな増加が驚くほど大きな遅延を生む理由だ。"
+      },
+      {
+        "en": "A useful mathematical connection is known as Little's Law. In a stable system observed over a sufficiently representative period, the average number of customers in the queue equals the average arrival rate multiplied by the average time spent waiting in that queue. For instance, if thirty customers per hour enter a waiting line and each spends an average of twelve minutes there, six customers are waiting on average. Twelve minutes is one fifth of an hour. We must use compatible units and define the boundaries consistently.",
+        "zh": "一個有用的數學關係稱為李特爾法則。對足夠具代表性期間內觀察的穩定系統，隊列平均顧客數等於平均抵達率乘以隊列平均等待時間。例如每小時三十人進入隊列，平均等十二分鐘，則平均有六人等待。十二分鐘是一小時的五分之一。必須使用相容單位並一致定義範圍。",
+        "ja": "有用な数学的関係としてリトルの法則がある。安定したシステムを十分に代表的な期間観察すると、列にいる平均人数は平均到着率と列での平均待ち時間の積に等しい。例えば毎時三十人が列に入り平均十二分待つなら、平均六人が待っている。十二分は一時間の五分の一だ。単位をそろえ、範囲の定義を一貫させる必要がある。"
+      },
+      {
+        "en": "The owner starts to collect data in fifteen minute intervals. She discovers that demand is concentrated around the beginning of lunch breaks and that some items require preparation after payment. Moving a preparation task away from the payment counter allows the employee to finish transactions faster. She also arranges for another worker to assist during the busiest hour. This targeted adjustment costs less than employing someone for the whole day. It may also reduce the number of potential customers who abandon the queue before making a purchase.",
+        "zh": "老闆以十五分鐘區間收集資料，發現需求集中於午休開始，且部分商品付款後需製作。把製作工作移離付款櫃檯，使員工更快完成交易。她也安排另一名員工在最忙的一小時支援。這種針對性調整比全天增聘便宜，還可能減少購買前放棄排隊的潛在顧客。",
+        "ja": "店主は十五分間隔でデータを取る。需要が昼休みの開始時に集中し、支払い後に調理が必要な品もあると気づく。調理を会計窓口から離すと取引を早く終えられる。最も忙しい一時間には別の従業員に応援を頼む。こうした的を絞った調整は終日雇うより安く、購入前に列を離れる客も減らせるかもしれない。"
+      },
+      {
+        "en": "Fairness is another consideration. A single queue feeding multiple counters often avoids the frustration of choosing a slow line. A reservation system can spread demand through the day, although customers who cannot plan ahead may find it inconvenient. A separate express counter can benefit people with simple purchases, but its design should also take account of those with large orders. The choice depends on the type of work and the value that customers attach to predictable service.",
+        "zh": "公平性也是考量。單一隊伍分流至多個櫃檯，常能避免選錯慢隊的挫折。預約系統能分散全天需求，但無法提前規劃的人可能不便。快速櫃檯能讓購買品項少的人受益，但設計亦應考量大訂單顧客。選擇取決於工作種類及顧客對可預測服務的重視。",
+        "ja": "公平性も考慮する必要がある。一列から複数窓口へ進む方式は遅い列を選んだ不満を減らすことが多い。予約制は需要を一日に分散できるが、事前に計画できない客には不便かもしれない。簡単な購入向けの専用窓口は便利だが、大口注文の客も考慮すべきだ。選択は作業の種類や客が予測可能なサービスに置く価値による。"
+      },
+      {
+        "en": "After a month, the bakery checks both its revenue and its waiting times. A reduction in the average wait is helpful, but the owner also measures the longest waits that customers regularly experience. If nearly everyone is served in two minutes and a few people wait twenty minutes, an attractive average hides an important problem. Combining these observations with staffing costs helps the bakery decide whether the change is worth keeping. The aim is a better balance between reliable service and resources.",
+        "zh": "一個月後，麵包店檢查營收與等待時間。平均等待減少有幫助，但老闆也衡量顧客平時可能經歷的長等待。若幾乎人人兩分鐘獲服務，少數卻等二十分鐘，好看的平均會掩蓋重要問題。結合人事成本能協助判斷是否保留調整。目標是可靠服務與資源之間更好的平衡。",
+        "ja": "一か月後、パン屋は売上と待ち時間を確認する。平均待ち時間の短縮は役立つが、客が日常的に経験する長い待ち時間も測る。ほぼ全員が二分で対応されても、一部が二十分待つなら魅力的な平均値は問題を隠す。人件費と併せて考えることで変更を維持すべきか判断できる。目標は安定したサービスと資源のよりよい均衡だ。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "queue",
+        "pos": "noun",
+        "ipa": "/kju/",
+        "zh": "隊列",
+        "ja": "待ち行列",
+        "usage": "By lunchtime the queue extends past the neighboring shop."
+      },
+      {
+        "term": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "zh": "處理容量",
+        "ja": "処理能力",
+        "usage": "If customers arrive at a rate of ten per hour, there is substantial spare capacity."
+      },
+      {
+        "term": "intervals",
+        "pos": "noun",
+        "ipa": "/ˈɪntərvəlz/",
+        "zh": "間隔",
+        "ja": "間隔",
+        "usage": "Yet customers do not enter at perfectly regular intervals, and their orders can take very different amounts of time to complete."
+      },
+      {
+        "term": "backlog",
+        "pos": "noun",
+        "ipa": "/ˈbækˌlɔɡ/",
+        "zh": "積壓",
+        "ja": "処理待ち",
+        "usage": "A backlog forms."
+      },
+      {
+        "term": "congestion",
+        "pos": "noun",
+        "ipa": "/kənˈdʒɛstʃən/",
+        "zh": "壅塞",
+        "ja": "混雑",
+        "usage": "If more people arrive while the employee is serving that group, the congestion may persist long after the original burst has ended."
+      },
+      {
+        "term": "utilization",
+        "pos": "noun",
+        "ipa": "/ˌjutələˈzeɪʃən/",
+        "zh": "利用率",
+        "ja": "稼働率",
+        "usage": "When utilization is already close to its limit, opportunities for recovery are scarce."
+      },
+      {
+        "term": "scarce",
+        "pos": "adjective",
+        "ipa": "/skɛrs/",
+        "zh": "稀少",
+        "ja": "乏しい",
+        "usage": "When utilization is already close to its limit, opportunities for recovery are scarce."
+      },
+      {
+        "term": "representative",
+        "pos": "adjective",
+        "ipa": "/ˌrɛprɪˈzɛntətɪv/",
+        "zh": "具代表性的",
+        "ja": "代表的な",
+        "usage": "In a stable system observed over a sufficiently representative period, the average number of customers in the queue equals the average arrival rate multiplied by the average time spent waiting in that queue."
+      },
+      {
+        "term": "compatible",
+        "pos": "adjective",
+        "ipa": "/kəmˈpætəbəl/",
+        "zh": "相容的",
+        "ja": "整合する",
+        "usage": "We must use compatible units and define the boundaries consistently."
+      },
+      {
+        "term": "abandon",
+        "pos": "verb",
+        "ipa": "/əˈbændən/",
+        "zh": "放棄",
+        "ja": "放棄する",
+        "usage": "It may also reduce the number of potential customers who abandon the queue before making a purchase."
+      },
+      {
+        "term": "predictable",
+        "pos": "adjective",
+        "ipa": "/prɪˈdɪktəbəl/",
+        "zh": "可預測的",
+        "ja": "予測可能な",
+        "usage": "The choice depends on the type of work and the value that customers attach to predictable service."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "changes hands",
+        "explanation": "金錢或物品易手。"
+      },
+      {
+        "term": "take account of",
+        "explanation": "將因素納入考量。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the average waiting time at peak hours?",
+        "explanation": "尖峰時段平均等多久？"
+      },
+      {
+        "term": "We can move preparation away from the counter.",
+        "explanation": "可以把備料與櫃檯作業分開。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even when no additional money changes hands",
+        "body": "even when 表即使某情況成立仍然如此。"
+      },
+      {
+        "title": "the value that customers attach to predictable service",
+        "body": "attach value to 表重視，that 關係子句修飾 value。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What happens to the average queue if arrival rate is 30 per hour and wait is 12 minutes?",
+        "answer": "Six customers."
+      },
+      {
+        "question": "Why might very high utilization cause long waits?",
+        "answer": "There is little spare capacity to absorb bursts of demand."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話中的示例為教學設計。",
+    "wordCount": 588
+  }
+}
