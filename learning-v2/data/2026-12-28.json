@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-28｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Could You Help Me Find My Size?、How Undersea Cables Connect the World、Why Some Cities Stay Warmer at Night、The Hidden Economics of Waiting in Line、When Measuring Performance Changes Behavior、のれんと減損損失――企業買収の期待が崩れるとき、シャドーデプロイメントによるAIモデルの安全な切り替え、御用納めと仕事納め――日本社会の年末の区切り。",
+  "parts": [
+    "2026-12-28-en-1.json",
+    "2026-12-28-en-2.json",
+    "2026-12-28-en-3.json",
+    "2026-12-28-en-4.json",
+    "2026-12-28-en-5.json",
+    "2026-12-28-ja-1.json",
+    "2026-12-28-ja-2.json",
+    "2026-12-28-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 300,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 596,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 581,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 588,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 913,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1157,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1193,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1149,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
