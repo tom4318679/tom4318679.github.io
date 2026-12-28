@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 28 日更新",
+      "items": [
+        {
+          "text": "56 項有效或已公告優惠與票價。本期新增收錄 8 項，移除 5 項已截止活動。ANA 已公告明年 1～2 月特典票燃油費及改票規則。費率、會籍說明、歷史比較和 2 項待複核 Amex 活動不計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期重點",
+      "refs": [
+        {
+          "section": "airlines",
+          "id": "jal-mile-lottery-202610"
+        },
+        {
+          "section": "offers",
+          "id": "ana-yamada-202611"
+        },
+        {
+          "section": "offers",
+          "id": "rakuten-gold-mobile-202612"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-fuel-jp-202701"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-bonvoy-202612"
+        },
+        {
+          "section": "payment",
+          "id": "jal-pay-exchange-202612"
+        }
+      ]
+    }
+  ]
+}
