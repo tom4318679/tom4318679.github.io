@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-26",
+  "latest": "2026-12-28",
   "issues": [
+    {
+      "id": "2026-12-28",
+      "descriptor": "data/2026-12-28.json",
+      "headline": "ANA 卡山田電機 5% 哩程、楽天 Gold 年度回饋、JMB 抽獎與 ANA 特典票燃油費"
+    },
     {
       "id": "2026-12-26",
       "descriptor": "data/2026-12-26.json",
