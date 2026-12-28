@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-28",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-28-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-28"
+    },
+    "offers": {
+      "path": "data/2026-12-28-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-26-signup.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-28-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-28-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-26-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-28-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2026-12-28-status-match.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-12-benefit-changes.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "部分核實，分類保留上次全面查核日期。逐項核實楽天 Gold、ANA 卡購物、ANA 轉點與接送、JAL 抽獎、Jetstar、JAL Pay 預先換匯，ANA 燃油費改用官方資料。抽查 Hilton 挑戰、JAL × Bonvoy、卡組織及權益公告，Club Avolta 僅列待確認。飯店移除已截止活動。未重查入會、PP、其餘支付規則、租車匹配及個別帳戶。",
+    "sourceFailures": [
+      "Amex 活動及航空抵用額正文未能核實，兩項 Amex 優惠暫不計數。",
+      "Marriott 夏威夷促銷轉往總覽，Visa 訂房與 ANA Pay 部分頁面無法讀取，未據此新增。"
+    ]
+  }
+}
