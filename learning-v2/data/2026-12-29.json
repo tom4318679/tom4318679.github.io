@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-29｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Could You Recommend a Dish?、How GPS Knows Where You Are、Why Bridges Need Expansion Joints、The Economics of Network Effects、Why Rare Events Are So Difficult to Estimate、繰延税金資産と税効果会計、近似最近傍探索とベクトル検索の仕組み、年越しそばに込められた意味と地域差。",
+  "parts": [
+    "2026-12-29-en-1.json",
+    "2026-12-29-en-2.json",
+    "2026-12-29-en-3.json",
+    "2026-12-29-en-4.json",
+    "2026-12-29-en-5.json",
+    "2026-12-29-ja-1.json",
+    "2026-12-29-ja-2.json",
+    "2026-12-29-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 311,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 597,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 603,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 608,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 900,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1129,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1145,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1163,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
