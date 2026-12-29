@@ -1,0 +1,243 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-29-5",
+    "date": "2026-12-29",
+    "title": "Why Rare Events Are So Difficult to Estimate",
+    "why": "從二項分布、抽樣、尾部假設與模型壓力測試理解不確定性。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "NIST｜Exact binomial confidence limits",
+        "url": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm",
+        "note": "二項比例的精確信賴界限。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "A company introduces a new automated inspection system and monitors it carefully for several months. During this period, no serious defects are missed in the cases selected for independent review. The project leader is pleased and announces that the risk of such a failure must be practically zero. A statistician responds by asking how many genuinely independent opportunities for failure were observed, what kinds of defects were present, and whether the operating conditions are likely to remain the same. Their disagreement illustrates a central problem in the study of rare events: a reassuring record can be consistent with several quite different underlying probabilities.",
+        "zh": "一家企業引進新自動檢驗系統並仔細監控數月。這段期間，抽取進行獨立審查的案例沒有漏掉任何嚴重缺陷。專案主管很高興，宣布這類失敗風險必然幾乎為零。統計學家則問，有多少真正獨立的失敗機會被觀察、包含哪些類型缺陷，以及運作條件是否可能保持不變。歧見說明罕見事件研究的一項核心問題：令人安心的紀錄可以與數種相當不同的真實機率相容。",
+        "ja": "ある会社が新しい自動検査システムを導入し、数か月間慎重に監視した。その間、独立したレビューに選ばれた事例で重大な欠陥の見逃しはなかった。責任者は喜び、その種の失敗のリスクは実質的にゼロだろうと発表した。統計家は、真に独立した失敗の機会をいくつ観察したのか、どのような欠陥が含まれ、稼働条件が今後も同じである可能性はどれほどかと尋ねた。この意見の違いは稀な事象を研究する上での中心的問題を示す。安心できる記録でも、複数の大きく異なる真の確率と両立するのだ。"
+      },
+      {
+        "en": "Consider a simplified experiment in which each trial has the same probability p of producing a particular event and different trials are independent. If the event has a probability of one in a thousand, then the probability that it will not occur in a particular trial is 0.999. After one hundred independent trials, the probability of observing no events is 0.999 raised to the hundredth power, or approximately ninety percent. Even after one thousand trials, the chance of seeing none remains about thirty seven percent. Under these assumptions, the absence of an observed event is entirely compatible with a meaningful nonzero risk.",
+        "zh": "考慮簡化實驗，每次試驗發生指定事件的機率皆為 p，且各試驗互相獨立。若事件機率為千分之一，某次試驗不發生的機率為 0.999。一百次獨立試驗後，完全沒看到事件的機率為 0.999 的一百次方，約九成。即使一千次試驗後，仍約有百分之三十七機率一次都未見。在這些假設下，無觀察事件與具實質意義的非零風險完全相容。",
+        "ja": "各試行である事象が起きる確率が同じ p で、試行同士が独立する単純化した実験を考える。事象の確率が千分の一なら、一回の試行で起きない確率は0.999である。百回の独立試行で一度も起きない確率は0.999の百乗、約九割だ。千回試しても一度も見ない確率は約三十七％残る。こうした仮定の下では、観測されなかったことは無視できない非ゼロのリスクと十分両立する。"
+      },
+      {
+        "en": "The statistician can put a quantitative limit on this uncertainty. Suppose no events occur in n independent trials. Under the simple binomial model, a one sided ninety five percent upper confidence bound is obtained by finding the value of p for which the probability of observing zero events is five percent. Solving that equation yields a bound equal to one minus 0.05 raised to the power of one divided by n. For one thousand trials, the bound is about 0.003, or three events per thousand. The bound describes the statistical procedure under repeated samples, rather than a probability assigned to the fixed unknown parameter itself.",
+        "zh": "統計學家可為不確定性設定量化界限。假設 n 次獨立試驗均未發生事件。簡單二項模型下，單側百分之九十五信賴上限由使零事件機率等於百分之五的 p 求得。解得上限等於一減去 0.05 的 n 分之一次方。一千次試驗時約 0.003，即每千次三起。此上限描述重複抽樣下統計程序的性質，而非為固定未知參數本身賦予機率。",
+        "ja": "統計家は不確かさに数量的な上限を設けられる。n 回の独立試行で事象が一度も起きなかったとする。単純な二項モデルでは、ゼロ件を観察する確率が五％になる p を求めて、片側九十五％信頼上限を得る。式を解くと一から0.05の n 分の一乗を引いた値になる。千回試行では約0.003、千回当たり三件だ。この上限は反復標本における統計手続きの性質を表すもので、固定された未知の母数そのものに確率を割り当てるものではない。"
+      },
+      {
+        "en": "However, the calculation is only as meaningful as the assumptions behind it. Imagine that the inspection system processes thousands of almost identical products manufactured under the same lighting conditions. Their outcomes may be correlated because a single configuration determines how the system handles a particular feature. If a different product is introduced or the camera lens gradually becomes dirty, many decisions could be affected together. Counting thousands of images as if they were independent experiments may exaggerate the evidence available about the range of possible operating conditions. A sampling plan should represent the situations for which the conclusion is intended.",
+        "zh": "不過計算的意義取決於其背後假設。想像檢驗系統處理數千個在相同照明下製造的近乎相同產品。結果可能相關，因單一設定決定系統如何處理特定特徵。若引進不同產品或相機鏡頭逐漸變髒，許多判定會一起受影響。將數千影像當作獨立實驗計數，可能誇大對各種可能運作條件的證據。抽樣計畫應代表結論預期適用的情況。",
+        "ja": "ただし計算の意味は背後の仮定次第だ。同じ照明条件で製造されたほぼ同じ製品を検査システムが何千個も処理するとしよう。一つの設定が特定の特徴への処理を決めるため、結果が相関することがある。別の製品が入ったりレンズが徐々に汚れたりすれば、多数の判定が同時に影響を受け得る。何千枚もの画像を独立実験のように数えると、想定される稼働条件の範囲に関する証拠を過大評価する恐れがある。標本計画は結論を適用したい状況を代表すべきだ。"
+      },
+      {
+        "en": "Rare events also raise the question of how a distribution behaves in its tail. Consider a warehouse that monitors the length of delivery delays. Two mathematical models might fit the majority of historical observations equally well. Nevertheless, one model may assign a much higher probability to a delay lasting several weeks. With few observations at such durations, choosing between the models is difficult. Ordinary measures of fit may favor a model that describes typical delays well while offering little assurance about extreme delays. Estimating a tail probability amounts to making a claim about a part of the distribution where evidence is especially sparse.",
+        "zh": "罕見事件也提出分布尾部如何表現的問題。想像倉庫監控交貨延誤長度。兩個數學模型也許同樣適合大多數歷史觀察值，但一個模型可能給持續數週的延誤高得多的機率。缺少這類時間長度的觀察，難以在兩模型間選擇。一般適配指標可能偏愛擅長描述典型延誤的模型，卻對極端延誤提供很少保證。估計尾部機率就是對證據特別稀少的分布區域提出主張。",
+        "ja": "稀な事象では分布の裾がどう振る舞うかも問題になる。倉庫が納品の遅延時間を監視するとしよう。二つの数学モデルが歴史的観測の大半に同じ程度よく適合するかもしれない。それでも数週間の遅延には一方がずっと高い確率を与えることがある。そのような長さの観測が少なければモデルの選択は難しい。通常の適合度は典型的な遅延をうまく記述するモデルを選びやすく、極端な遅延については十分な裏付けがないかもしれない。裾の確率を推定するとは、証拠が特に乏しい分布の部分について主張することなのだ。"
+      },
+      {
+        "en": "In operational planning, it can be helpful to distinguish variation in the outcomes from uncertainty about the probability model. A manager may acknowledge that delivery duration varies even under familiar conditions, while also questioning whether historical experience describes a new supplier network. The former source of uncertainty is often represented through a probability distribution; the latter may involve uncertainty about parameters, mechanisms or structural changes. Gathering additional observations under yesterday's conditions can improve some estimates without answering questions about tomorrow's environment. Explicitly stating the scope of a model makes these limitations easier to discuss.",
+        "zh": "營運規劃時，區別結果的變異與對機率模型的不確定性很有幫助。主管可能承認即使熟悉條件下交貨時間也會變動，同時懷疑歷史經驗能否描述新的供應商網路。前者常以機率分布表示；後者可能涉及參數、機制或結構改變的不確定性。在昨天條件下募集更多觀察可改善部分估計，卻未必回答明天環境的問題。明確陳述模型範圍使限制更易討論。",
+        "ja": "運用計画では結果のばらつきと確率モデルに対する不確かさを分けると役立つ。管理者は慣れた条件でも納品時間は変動すると認めつつ、過去の経験が新しい供給網を記述できるか疑問に思うかもしれない。前者は確率分布で表されることが多い。後者には母数、仕組み、構造的変化への不確かさが含まれ得る。昨日の条件下で観測を増やせば一部の推定は改善しても、明日の環境については答えられないかもしれない。モデルの適用範囲を明示すれば制約を議論しやすい。"
+      },
+      {
+        "en": "One response is to supplement historical analysis with structured experiments. For example, the inspection team could prepare a separate collection of challenging defects and evaluate how the system responds under different lighting conditions. Such tests help identify weaknesses that might rarely appear in routine data. They do not necessarily reveal how often those defects will occur during ordinary production, because the experimental collection was deliberately enriched with them. Sensitivity analysis offers another tool: analysts vary uncertain assumptions and examine how strongly the resulting estimates change. These exercises can inform decisions even when they do not produce a precise unconditional probability.",
+        "zh": "一種回應是以結構化實驗補充歷史分析。例如檢驗團隊可另準備一組有挑戰性的缺陷，評估系統在不同照明下的反應。這類測試有助發現例行資料罕見的弱點。但不一定能顯示正常生產時缺陷頻率，因實驗資料刻意增多該缺陷。敏感度分析則是另一工具：分析者改變不確定假設，觀察估計值如何變動。即使不能產出精確的無條件機率，也可為決策提供資訊。",
+        "ja": "一つの対応は歴史的分析を構造化した実験で補うことだ。例えば検査チームが難しい欠陥を別に集め、照明条件を変えてシステムの反応を評価する。こうした試験により通常データにはほとんど現れない弱点を特定できる。ただし実験用の集合には意図的に欠陥を多く入れているため、通常の生産でどれほどの頻度で起きるかは必ずしも分からない。感度分析も使える。不確かな仮定を変え、推定値がどれほど動くかを調べる。正確な無条件確率が得られなくても意思決定に役立ち得る。"
+      },
+      {
+        "en": "The consequences of an event may matter more than its probability alone. A minor delay with an estimated frequency of one percent calls for a different response from a failure that would halt an entire factory at the same estimated frequency. An organization might therefore consider the cost and reversibility of preventive measures, the availability of alternative suppliers and the time needed to recover from disruption. Scenario analysis can ask whether a plan remains workable under several plausible adverse conditions, without pretending that each scenario has a reliably calibrated likelihood. This shifts the discussion toward the robustness of the decision.",
+        "zh": "事件後果可能比單獨機率更重要。估計頻率百分之一的短延遲，與同樣頻率但使整座工廠停擺的故障，需要不同回應。因此組織可考量預防措施成本與可逆性、替代供應者可用性及從中斷復原所需時間。情境分析可問計畫在數種合理不利條件下是否仍可運行，而不假裝每個情境都有可靠校準的機率。這把討論帶向決策穩健性。",
+        "ja": "事象の結果は確率だけより重要な場合がある。推定頻度一％の軽い遅れと、同じ頻度で工場全体が止まる故障では必要な対応が異なる。したがって予防措置の費用と可逆性、代替供給先の有無、停止からの復旧に必要な時間などを考慮できる。シナリオ分析では、各シナリオに信頼できる較正済みの確率があると装わず、複数のもっともらしい不利な条件でも計画が機能するかを問える。議論は意思決定の頑健性に向かう。"
+      },
+      {
+        "en": "Returning to the inspection system, the statistician recommends reporting the number and composition of the reviewed cases alongside the observed failure count. She asks the team to document changes in equipment, evaluate performance on challenging examples, and agree on conditions that trigger further investigation. An honest statement of uncertainty is useful because it indicates what evidence should be gathered next. Rare events cannot always be estimated with the precision that managers desire. Nevertheless, acknowledging the limits of a dataset, making assumptions explicit and building plans that tolerate unexpected outcomes can improve decisions considerably.",
+        "zh": "回到檢驗系統，統計學家建議與觀察失敗數一併報告審查案例數及構成。她要求團隊記錄設備改變、評估困難案例的表現，約定觸發進一步調查的條件。誠實陳述不確定性有用，因其指示接下來應蒐集哪些證據。罕見事件並非總能達到主管期望的精確度。但承認資料集限制、明示假設、制定能容忍意外結果的計畫，可顯著改善決策。",
+        "ja": "検査システムの話に戻ると、統計家は観察した失敗件数とともにレビュー対象の件数と構成を報告するよう勧める。機器の変更を記録し、難しい事例で性能を評価し、追加調査の開始条件を決めるよう求める。不確かさを正直に示すことは次にどんな証拠を集めるべきかを教えるので有用だ。稀な事象を管理者の望む精度で常に推定できるわけではない。それでもデータの限界を認め、仮定を明示し、予期せぬ結果に耐える計画を作ることで、意思決定は大きく改善し得る。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "underlying",
+        "pos": "adjective",
+        "ipa": "/ˌʌndərˈlaɪɪŋ/",
+        "zh": "潛在的",
+        "ja": "背後の",
+        "usage": "Their disagreement illustrates a central problem in the study of rare events: a reassuring record can be consistent with several quite different underlying probabilities."
+      },
+      {
+        "term": "independent",
+        "pos": "adjective",
+        "ipa": "/ˌɪndɪˈpɛndənt/",
+        "zh": "獨立的",
+        "ja": "独立した",
+        "usage": "During this period, no serious defects are missed in the cases selected for independent review."
+      },
+      {
+        "term": "compatible",
+        "pos": "adjective",
+        "ipa": "/kəmˈpætəbəl/",
+        "zh": "相容的",
+        "ja": "両立する",
+        "usage": "Under these assumptions, the absence of an observed event is entirely compatible with a meaningful nonzero risk."
+      },
+      {
+        "term": "binomial",
+        "pos": "adjective",
+        "ipa": "/baɪˈnoʊmiəl/",
+        "zh": "二項式的",
+        "ja": "二項の",
+        "usage": "Under the simple binomial model, a one sided ninety five percent upper confidence bound is obtained by finding the value of p for which the probability of observing zero events is five percent."
+      },
+      {
+        "term": "confidence bound",
+        "pos": "noun",
+        "ipa": "/ˈkɑnfədəns baʊnd/",
+        "zh": "信賴界限",
+        "ja": "信頼限界",
+        "usage": "Under the simple binomial model, a one sided ninety five percent upper confidence bound is obtained by finding the value of p for which the probability of observing zero events is five percent."
+      },
+      {
+        "term": "parameter",
+        "pos": "noun",
+        "ipa": "/pəˈræmətər/",
+        "zh": "參數",
+        "ja": "母数",
+        "usage": "The bound describes the statistical procedure under repeated samples, rather than a probability assigned to the fixed unknown parameter itself."
+      },
+      {
+        "term": "correlated",
+        "pos": "adjective",
+        "ipa": "/ˈkɔrəˌleɪtəd/",
+        "zh": "相關的",
+        "ja": "相関する",
+        "usage": "Their outcomes may be correlated because a single configuration determines how the system handles a particular feature."
+      },
+      {
+        "term": "exaggerate",
+        "pos": "verb",
+        "ipa": "/ɪɡˈzædʒəˌreɪt/",
+        "zh": "誇大",
+        "ja": "過大に述べる",
+        "usage": "Counting thousands of images as if they were independent experiments may exaggerate the evidence available about the range of possible operating conditions."
+      },
+      {
+        "term": "tail",
+        "pos": "noun",
+        "ipa": "/teɪl/",
+        "zh": "分布尾部",
+        "ja": "分布の裾",
+        "usage": "Rare events also raise the question of how a distribution behaves in its tail."
+      },
+      {
+        "term": "sparse",
+        "pos": "adjective",
+        "ipa": "/spɑrs/",
+        "zh": "稀疏的",
+        "ja": "乏しい",
+        "usage": "Estimating a tail probability amounts to making a claim about a part of the distribution where evidence is especially sparse."
+      },
+      {
+        "term": "enriched",
+        "pos": "adjective",
+        "ipa": "/ɪnˈrɪtʃt/",
+        "zh": "有意增加特定樣本的",
+        "ja": "特定例を増やした",
+        "usage": "They do not necessarily reveal how often those defects will occur during ordinary production, because the experimental collection was deliberately enriched with them."
+      },
+      {
+        "term": "sensitivity analysis",
+        "pos": "noun",
+        "ipa": "/ˌsɛnsəˈtɪvəti əˈnæləsɪs/",
+        "zh": "敏感度分析",
+        "ja": "感度分析",
+        "usage": "Sensitivity analysis offers another tool: analysts vary uncertain assumptions and examine how strongly the resulting estimates change."
+      },
+      {
+        "term": "reversibility",
+        "pos": "noun",
+        "ipa": "/rɪˌvɜrsəˈbɪləti/",
+        "zh": "可逆性",
+        "ja": "可逆性",
+        "usage": "An organization might therefore consider the cost and reversibility of preventive measures, the availability of alternative suppliers and the time needed to recover from disruption."
+      },
+      {
+        "term": "robustness",
+        "pos": "noun",
+        "ipa": "/roʊˈbʌstnəs/",
+        "zh": "穩健性",
+        "ja": "頑健性",
+        "usage": "This shifts the discussion toward the robustness of the decision."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "is consistent with",
+        "explanation": "與……相容。"
+      },
+      {
+        "term": "amounts to",
+        "explanation": "實質上等於。"
+      },
+      {
+        "term": "calls for",
+        "explanation": "需要某種回應。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What assumptions support this estimate?",
+        "explanation": "此估計基於哪些假設？"
+      },
+      {
+        "term": "We need to account for dependence between observations.",
+        "explanation": "我們必須考量觀察值間的相關性。"
+      },
+      {
+        "term": "Let's test the decision under adverse scenarios.",
+        "explanation": "讓我們在不利情境中測試決策。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "as if they were independent experiments",
+        "body": "as if 帶假設比較，were 表假設語氣。"
+      },
+      {
+        "title": "how often those defects will occur",
+        "body": "how often 引導間接問句，說明頻率。"
+      },
+      {
+        "title": "without pretending that each scenario has…",
+        "body": "without + 動名詞描述行動時避免的另一行動。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the approximate probability of observing zero events in 1000 trials when p=0.001?",
+        "answer": "About 37 percent."
+      },
+      {
+        "question": "Why does zero observed events not prove zero risk?",
+        "answer": "Finite observations can contain no events even when the true probability is nonzero."
+      },
+      {
+        "question": "Why can deliberately enriched defect tests not estimate ordinary production frequency directly?",
+        "answer": "The experimental sampling mix does not reflect the prevalence in normal production."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話示例為教學設計。",
+    "wordCount": 900
+  }
+}
