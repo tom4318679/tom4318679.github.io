@@ -1,0 +1,178 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-29-2",
+    "date": "2026-12-29",
+    "title": "How GPS Knows Where You Are",
+    "why": "理解衛星定位、時間差、幾何與相對論修正。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "GPS.gov｜Global Positioning System",
+        "url": "https://www.gps.gov/gps",
+        "note": "系統架構與定位原理。"
+      },
+      {
+        "label": "NIST｜Putting Einstein to the Test",
+        "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test",
+        "note": "相對論與精密衛星時鐘。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A traveler arrives in an unfamiliar city and opens a map on her phone. Within a few seconds, a small blue dot appears near the railway station. She has not told her phone the address, yet it has estimated where she is. How is this possible? One important part of the answer is the Global Positioning System, commonly called GPS. Instead of looking at the streets from space like a camera, the system helps the receiver calculate its location from signals sent by satellites.",
+        "zh": "旅客抵達陌生城市，打開手機地圖。幾秒內，藍色小圓點出現在火車站附近。她沒有告知手機地址，手機卻估算出所在地。怎麼做到的？重要答案之一是全球定位系統，通常稱為 GPS。它並非像相機一樣從太空觀察街道，而是讓接收器根據衛星訊號計算自身位置。",
+        "ja": "旅行者が知らない街に着いて携帯電話の地図を開くと、数秒で青い点が鉄道駅の近くに現れる。住所を教えていないのに、携帯電話は現在地を推定した。なぜだろうか。答えの重要な一部は全球測位システム、通称GPSである。宇宙からカメラのように街路を眺めるのではなく、衛星から送られた信号を基に受信機が自分の位置を計算する仕組みだ。"
+      },
+      {
+        "en": "Imagine that a friend stands on a wide field and tells you that you are exactly one hundred meters away from her. If that is the only information you have, you could be anywhere on a circle around her. A second friend gives you another distance. The two circles may meet at two possible points. Information from another known point can help you choose between them. In three dimensions, the circles become spheres, and their intersections provide information about a position in space.",
+        "zh": "想像朋友站在寬廣田野告訴你離她正好一百公尺。若你只有這項資訊，可能位在以她為中心的圓周任何位置。第二位朋友提供另一距離。兩圓可能相交於兩個點。另一已知點的資訊可助選擇。三維空間中，圓變為球面，它們的交集提供空間位置資訊。",
+        "ja": "広い野原にいる友人から、ちょうど百メートル離れていると聞いたとする。それしか分からなければ、その友人を中心とする円周上のどこにいてもよい。二人目が別の距離を伝えると、二つの円は二点で交わる場合がある。さらに別の既知点の情報があれば選び分けられる。三次元では円は球面となり、交わる場所が空間内の位置を示す手掛かりになる。"
+      },
+      {
+        "en": "A GPS satellite sends a radio signal containing timing and orbital information. The receiver compares the incoming signal with a reference pattern generated inside the device. From that comparison, it estimates a travel time. Because radio waves travel extremely quickly, a tiny timing error corresponds to a considerable distance error. In an ideal calculation, one millionth of a second multiplied by the speed of light amounts to approximately three hundred meters. Ordinary navigation therefore requires remarkably careful management of time as well as information about the satellite's position.",
+        "zh": "GPS 衛星發出包含時間與軌道資訊的無線電訊號。接收器將收到的訊號與裝置內產生的參考模式比較，由此估算傳播時間。無線電波移動極快，極小時間誤差便對應可觀距離誤差。理想計算中，百萬分之一秒乘光速約三百公尺。因此一般導航除了衛星位置資訊，也需要非常謹慎地管理時間。",
+        "ja": "GPS衛星は時刻と軌道の情報を含む電波を送る。受信機は届いた信号と装置内部で生成した参照パターンを比較して伝播時間を推定する。電波は非常に速いので、わずかな時刻の誤差でも大きな距離誤差に相当する。理想的な計算では百万分の一秒に光速を掛けると約三百メートルになる。普通のナビゲーションにも衛星の位置情報に加えて精密な時刻管理が必要だ。"
+      },
+      {
+        "en": "A phone cannot be expected to carry a clock as precise as the atomic clocks used in satellites. If the receiver's own clock is slightly ahead or behind, all of its distance estimates will be affected. Engineers can treat this common clock offset as another unknown quantity. A conventional three dimensional GPS solution uses signals from at least four satellites to estimate three position coordinates and the clock offset together. Additional usable satellites may provide further information and help reduce the influence of individual measurement errors.",
+        "zh": "手機無法配備與衛星原子鐘同等精準的時鐘。若接收器時鐘略快或略慢，全部距離估計皆受影響。工程師可將這個共同時鐘偏差視為另一未知量。一般三維 GPS 解使用至少四顆衛星訊號，一起估計三個位置座標與時鐘偏差。額外可用衛星可提供更多資訊，並減輕個別測量誤差的影響。",
+        "ja": "携帯電話に衛星の原子時計と同じ精度の時計を搭載することは期待できない。受信機の時計が少し進んだり遅れたりすると、全ての距離推定に影響する。技術者はこの共通の時計のずれをもう一つの未知量として扱える。一般的な三次元のGPS測位では少なくとも四つの衛星の信号を使い、三つの位置座標と時刻のずれを同時に推定する。利用可能な衛星が増えれば追加情報が得られ、個別の測定誤差の影響を小さくできる場合がある。"
+      },
+      {
+        "en": "There is an unusual complication. According to relativity, two clocks can tick at different rates because of their relative motion and their different gravitational environments. A satellite is moving rapidly and is farther from Earth's center than a clock on the ground. These effects work in opposite directions for GPS, but they do not cancel each other. Satellite clocks and navigation calculations must account for relativistic effects. A difference that looks insignificant in daily life becomes important when precise time is used to determine distance.",
+        "zh": "還有個不尋常的複雜因素。相對論指出，兩座鐘可因相對運動及不同重力環境以不同速率運行。衛星快速移動，且距地心比地面時鐘更遠。對 GPS 來說兩效應方向相反，但不完全抵消。衛星時鐘及導航計算須考量相對論效應。日常微不足道的差異，在用精密時間決定距離時十分重要。",
+        "ja": "珍しい難点もある。相対性理論によれば相対運動や重力環境の違いにより、二つの時計の進む速さが異なる場合がある。衛星は高速で移動し、地上の時計より地球の中心から離れている。GPSでは二つの効果が逆方向に働くが、相殺されるわけではない。衛星の時計と測位計算では相対論的効果を考慮しなければならない。日常ではわずかな差でも、精密な時間から距離を求める際に重要になる。"
+      },
+      {
+        "en": "Signals also pass through the atmosphere and may bounce off buildings before arriving at a receiver. A reflected signal follows a longer path than a direct one, which can distort the estimated distance. Tall buildings can block some satellites completely. Moreover, if all the visible satellites appear close together in the sky, their measurements may constrain the location poorly in certain directions. A broad view of the sky often helps because measurements from different directions are more informative about the receiver's possible position.",
+        "zh": "訊號也穿越大氣，並可能從建築反射後抵達接收器。反射訊號走的路比直達訊號長，可使估算距離失真。高樓也會完全遮蔽部分衛星。此外，若可見衛星都集中天空一處，測量可能無法充分限制某些方向的位置。開闊天空視野常有幫助，因不同方向的測量能提供更充分的位置資訊。",
+        "ja": "信号は大気を通り、建物で反射してから受信機に届く場合もある。反射波は直接波より長い経路を通るため、距離推定を歪めることがある。高層建物が一部の衛星を完全に遮ることもある。さらに見える衛星が空の一か所に集中すると、ある方向の位置を十分に絞り込めないことがある。空が広く見えると異なる方向からの測定が可能な位置をよりよく限定するので、役立つことが多い。"
+      },
+      {
+        "en": "The traveler notices that her phone occasionally shows the blue dot on the opposite side of the road. Most modern phones can combine satellite navigation with other information, such as motion sensors and nearby wireless networks. The map application may also estimate which street she is following. These are additional methods with their own limitations. A displayed position should be understood as an estimate with uncertainty. The elegant achievement of satellite navigation is that a small receiver can infer its location using carefully transmitted information and physical laws.",
+        "zh": "旅客注意到手機偶爾把藍點顯示在路的另一側。大多數現代手機能結合衛星導航與其他資訊，例如動作感測器和附近無線網路。地圖應用也可能估算她正走在哪條路。這些額外方法也各有限制。顯示的位置應理解為含不確定性的估計。衛星導航的卓越成就在於，小接收器能利用精心傳送的資訊和物理定律推知自身位置。",
+        "ja": "旅行者は青い点が時々道路の反対側に出ることに気づく。多くの現代の携帯電話は衛星測位と動作センサー、周辺の無線ネットワークなどの情報を組み合わせられる。地図アプリも歩いている道路を推定する場合がある。これらも固有の限界を持つ追加手法だ。表示位置は不確かさを伴う推定として理解すべきである。衛星測位の見事な成果は、小型の受信機が精密に送られた情報と物理法則から自分の位置を推定できることにある。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "receiver",
+        "pos": "noun",
+        "ipa": "/rɪˈsivər/",
+        "zh": "接收器",
+        "ja": "受信機",
+        "usage": "Instead of looking at the streets from space like a camera, the system helps the receiver calculate its location from signals sent by satellites."
+      },
+      {
+        "term": "intersections",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈsɛkʃənz/",
+        "zh": "交集",
+        "ja": "交点",
+        "usage": "In three dimensions, the circles become spheres, and their intersections provide information about a position in space."
+      },
+      {
+        "term": "orbital",
+        "pos": "adjective",
+        "ipa": "/ˈɔrbətəl/",
+        "zh": "軌道的",
+        "ja": "軌道の",
+        "usage": "A GPS satellite sends a radio signal containing timing and orbital information."
+      },
+      {
+        "term": "offset",
+        "pos": "noun",
+        "ipa": "/ˈɔfˌsɛt/",
+        "zh": "偏差",
+        "ja": "ずれ",
+        "usage": "Engineers can treat this common clock offset as another unknown quantity."
+      },
+      {
+        "term": "coordinates",
+        "pos": "noun",
+        "ipa": "/koʊˈɔrdənəts/",
+        "zh": "座標",
+        "ja": "座標",
+        "usage": "A conventional three dimensional GPS solution uses signals from at least four satellites to estimate three position coordinates and the clock offset together."
+      },
+      {
+        "term": "relativity",
+        "pos": "noun",
+        "ipa": "/ˌrɛləˈtɪvəti/",
+        "zh": "相對論",
+        "ja": "相対性理論",
+        "usage": "According to relativity, two clocks can tick at different rates because of their relative motion and their different gravitational environments."
+      },
+      {
+        "term": "reflected",
+        "pos": "adjective",
+        "ipa": "/rɪˈflɛktəd/",
+        "zh": "反射的",
+        "ja": "反射した",
+        "usage": "A reflected signal follows a longer path than a direct one, which can distort the estimated distance."
+      },
+      {
+        "term": "constrain",
+        "pos": "verb",
+        "ipa": "/kənˈstreɪn/",
+        "zh": "限制",
+        "ja": "制約する",
+        "usage": "Moreover, if all the visible satellites appear close together in the sky, their measurements may constrain the location poorly in certain directions."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "correspond to",
+        "explanation": "對應於。"
+      },
+      {
+        "term": "account for",
+        "explanation": "將因素納入考慮。"
+      },
+      {
+        "term": "bounce off",
+        "explanation": "從表面反彈或反射。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How accurate is the location estimate?",
+        "explanation": "位置估計有多準確？"
+      },
+      {
+        "term": "The measurement includes a clock offset.",
+        "explanation": "測量包含時鐘偏差。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "If that is the only information you have…",
+        "body": "if 子句設條件，you could 表可能性。"
+      },
+      {
+        "title": "because measurements from different directions are more informative",
+        "body": "because 連接原因與結果。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why are four satellites useful?",
+        "answer": "They allow the receiver to solve for three coordinates and a clock offset."
+      },
+      {
+        "question": "Why can buildings reduce accuracy?",
+        "answer": "They block signals and can reflect them along longer paths."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話示例為教學設計。",
+    "wordCount": 597
+  }
+}
