@@ -1,0 +1,201 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-29-4",
+    "date": "2026-12-29",
+    "title": "The Economics of Network Effects",
+    "why": "理解直接與跨邊網路效應、平台進入障礙及治理。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OECD｜Unpacking E-commerce: Evolving E-Commerce Business Models",
+        "url": "https://www.oecd.org/en/publications/unpacking-e-commerce_23561431-en/full-report/component-7.html",
+        "note": "多邊市場與網路效應的經濟學背景。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "Imagine that a developer creates a new messaging application. It is easy to use, has an attractive design and protects messages carefully. Yet when a customer installs it, she discovers that almost none of her friends use it. She soon returns to her existing application. The developer faces a distinctive economic problem: the usefulness of a communication service depends partly on the choices made by other people. Improving the product itself may be essential, but it may not be sufficient to persuade a large group of customers to move.",
+        "zh": "想像開發者推出新通訊應用，易用、設計美觀且謹慎保護訊息。但顧客安裝後發現幾乎沒有朋友使用，很快回到原應用。開發者面臨一個獨特經濟問題：通訊服務效用部分取決於其他人的選擇。改善產品本身或許必要，卻未必足以說服大量顧客轉移。",
+        "ja": "開発者が新しいメッセージアプリを作ったとしよう。使いやすく、デザインも魅力的で、メッセージの保護にも配慮している。しかし利用者がインストールすると友人のほとんどが使っていない。すぐに元のアプリへ戻ってしまう。開発者は特有の経済問題に直面する。通信サービスの有用性は一部、他人の選択に依存する。製品自体を改良することは不可欠でも、多数の顧客を移行させるには十分でないかもしれない。"
+      },
+      {
+        "en": "This situation illustrates a direct network effect. As more people join the same service, each member may gain access to more possible contacts. Suppose five people can communicate with every other member. There are ten possible pairs of users. If the group expands to ten people, there are forty five pairs. The number grows faster than the number of participants, although real value is not necessarily proportional to this number. A person who only needs to speak to two relatives may gain little from millions of strangers joining.",
+        "zh": "這說明直接網路效應。愈多人加入同一服務，每位成員可能接觸更多聯絡對象。假設五人可與所有其他成員聯繫，有十種用戶配對。若增至十人，有四十五種配對。配對數成長快於參與者數，但實際價值未必與該數字成正比。只需與兩位親戚談話者，可能幾乎不因數百萬陌生人加入而受益。",
+        "ja": "これは直接ネットワーク効果の例である。同じサービスに人が増えるほど各利用者の連絡相手の候補が増えることがある。五人が互いに連絡できれば組み合わせは十組。十人なら四十五組になる。参加者数より組み合わせは速く増えるが、実際の価値がそれに比例するとは限らない。親族二人と話せればよい人には何百万人もの知らない人の参加はほとんど価値をもたらさないかもしれない。"
+      },
+      {
+        "en": "A marketplace can benefit from an indirect network effect between two distinct groups. Imagine an application connecting local repair specialists with households. More specialists make the service attractive to households because they provide a wider selection of available times and skills. More households create potential demand for specialists, which can encourage additional specialists to join. The platform must therefore consider participation on both sides. Offering a discount to households might be worthwhile if the resulting activity also encourages specialists to invest in learning how the marketplace works.",
+        "zh": "市集可從兩個不同群體之間的間接網路效應受益。想像一款連結當地維修專家與家庭的應用。更多專家提供更多可選時段與技能，讓服務對家庭更具吸引力。更多家庭創造潛在需求，鼓勵更多專家加入。因此平台必須考慮兩邊參與。若對家庭折扣帶來的活動也鼓勵專家投資學習平台運作，折扣可能值得。",
+        "ja": "市場型サービスでは異なる二群間の間接ネットワーク効果が得られる場合がある。地域の修理業者と家庭をつなぐアプリを想像しよう。業者が増えれば選べる時間帯や技能が広がり、家庭にとって魅力が増す。家庭が増えれば業者への潜在需要が生まれ、さらに業者の参入を促し得る。プラットフォームは両側の参加を考える必要がある。家庭への割引による取引増加が業者にサービスを学ぶ投資を促すなら、割引に価値があるかもしれない。"
+      },
+      {
+        "en": "Network effects differ from economies of scale. A factory may reduce the average cost of making a product as it produces more units, even if customers receive no additional benefit from the presence of other customers. That is a cost side advantage. A network effect changes the value of a service to users as participation changes. Both advantages can occur in the same business. For example, a platform may spread its fixed software development costs across many transactions while also becoming more useful because it connects more participants.",
+        "zh": "網路效應有別於規模經濟。工廠增加產量可降低平均成本，即使顧客不因其他顧客存在取得額外利益。這是成本面的優勢。網路效應則是參與改變時服務對使用者的價值也改變。企業可同時具備兩者。例如平台可把固定軟體開發成本分攤至更多交易，同時因連結更多參與者而更有用。",
+        "ja": "ネットワーク効果は規模の経済と異なる。工場は生産個数を増やして平均費用を下げられる場合があり、そのとき他の顧客の存在が顧客に追加の利益をもたらす必要はない。費用面の優位だ。ネットワーク効果では参加状況が変わると利用者にとってのサービスの価値が変わる。両者は同じ企業で生じ得る。例えばプラットフォームは固定的な開発費を多数の取引に分散し、参加者が多いため使いやすさも向上する場合がある。"
+      },
+      {
+        "en": "The existing customer base can form a barrier to entry, but market concentration is not inevitable. Some users participate in multiple networks simultaneously, a practice often called multihoming. A repair specialist might accept jobs through several applications and a household might compare prices on each. If moving between platforms is easy, a new entrant can attract customers gradually instead of asking an entire community to switch at once. Interoperability, which allows users of separate systems to interact, can also change the importance of each platform's installed user base.",
+        "zh": "既有顧客群可形成進入障礙，但市場集中並非必然。部分使用者同時參與多個網路，稱為 multihoming（多平台並用）。維修業者可從數個應用接案，家庭可能在各平台比價。若平台間切換不難，新進者可逐步吸引客戶，無須整個社群一次切換。使不同系統使用者互動的互通性，也能改變平台既有用戶群的重要性。",
+        "ja": "既存の顧客基盤は参入障壁になり得るが、市場集中は必然ではない。複数のネットワークを同時に使うマルチホーミングという行動もある。修理業者は複数のアプリで受注し、家庭はそれぞれで価格を比較できる。切り替えが容易なら新規参入者はコミュニティ全体の一斉移行を求めず徐々に顧客を獲得できる。異なるシステムの利用者の交流を可能にする相互運用性も、各プラットフォームの既存利用者基盤の重要性を変え得る。"
+      },
+      {
+        "en": "More participation does not always increase value. A marketplace filled with unreliable sellers may become difficult to search. If customers receive too many irrelevant messages, they may stop opening a communication application. Congestion and abuse can weaken the benefits of a larger network. Platforms invest in moderation, search quality, reputation systems and dispute resolution partly because participation needs to be productive. A useful question is whether an additional member improves the experience for existing participants or imposes costs that the platform must manage.",
+        "zh": "參與增加並不總會增加價值。充斥不可靠賣家的市集可能難以搜尋。客戶收到太多無關訊息，可能不再開啟通訊應用。壅塞與濫用會削弱大型網路的利益。平台投資內容管理、搜尋品質、聲譽制度和爭議處理，部分原因是參與必須具有效益。一個有用問題是，新增成員改善既有參與者體驗，還是帶來需平台處理的成本。",
+        "ja": "参加が増えても常に価値が増すわけではない。信頼できない出品者が多い市場は検索しにくくなる。無関係なメッセージが多すぎれば通信アプリを開かなくなるかもしれない。混雑や悪用は大きなネットワークの利点を弱める。プラットフォームが監視、検索品質、評判の仕組み、紛争処理に投資する理由の一つは、参加が有益である必要があるからだ。参加者が一人増えることで既存利用者の体験が改善するのか、管理すべき費用が生まれるのかが重要な問いになる。"
+      },
+      {
+        "en": "For the developer, a more promising strategy could begin with a narrowly defined group whose members already need to communicate frequently. If the service solves a specific problem for that group, users may have a reason to invite one another. The developer can track active relationships, successful conversations and retention instead of simply celebrating a rising number of downloads. The economics of networks suggests that growth matters, but its meaning depends on the relationships that new participants make possible and the quality of those relationships.",
+        "zh": "對開發者而言，較有希望的策略可先從成員已需頻繁溝通的明確小群體開始。如果服務解決該群體特定問題，使用者可能有理由互相邀請。開發者可追蹤活躍關係、成功對話及留存，而非只慶祝下載數攀升。網路經濟學指出成長重要，但其意義取決於新參與者使哪些關係成為可能，以及關係品質。",
+        "ja": "開発者には、既に頻繁な連絡が必要な限定された集団から始める戦略が有望かもしれない。そこでの特定の問題を解決できれば、利用者は互いを招待する理由を持つ。開発者はダウンロード数の増加だけを喜ぶのではなく、活発な関係、成立した会話、継続利用も追跡できる。ネットワークの経済学では成長が重要だが、その意味は新しい参加者がどのような関係を可能にし、その関係がどのような質を持つかに左右される。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "distinctive",
+        "pos": "adjective",
+        "ipa": "/dɪˈstɪŋktɪv/",
+        "zh": "特有的",
+        "ja": "特有の",
+        "usage": "The developer faces a distinctive economic problem: the usefulness of a communication service depends partly on the choices made by other people."
+      },
+      {
+        "term": "proportional",
+        "pos": "adjective",
+        "ipa": "/prəˈpɔrʃənəl/",
+        "zh": "成比例的",
+        "ja": "比例する",
+        "usage": "The number grows faster than the number of participants, although real value is not necessarily proportional to this number."
+      },
+      {
+        "term": "indirect",
+        "pos": "adjective",
+        "ipa": "/ˌɪndəˈrɛkt/",
+        "zh": "間接的",
+        "ja": "間接的な",
+        "usage": "A marketplace can benefit from an indirect network effect between two distinct groups."
+      },
+      {
+        "term": "participation",
+        "pos": "noun",
+        "ipa": "/pɑrˌtɪsəˈpeɪʃən/",
+        "zh": "參與",
+        "ja": "参加",
+        "usage": "The platform must therefore consider participation on both sides."
+      },
+      {
+        "term": "economies of scale",
+        "pos": "noun",
+        "ipa": "/ɪˈkɑnəmiz əv skeɪl/",
+        "zh": "規模經濟",
+        "ja": "規模の経済",
+        "usage": "Network effects differ from economies of scale."
+      },
+      {
+        "term": "barrier",
+        "pos": "noun",
+        "ipa": "/ˈbæriər/",
+        "zh": "障礙",
+        "ja": "障壁",
+        "usage": "The existing customer base can form a barrier to entry, but market concentration is not inevitable."
+      },
+      {
+        "term": "multihoming",
+        "pos": "noun",
+        "ipa": "/ˌmʌltiˈhoʊmɪŋ/",
+        "zh": "多平台並用",
+        "ja": "マルチホーミング",
+        "usage": "Some users participate in multiple networks simultaneously, a practice often called multihoming."
+      },
+      {
+        "term": "entrant",
+        "pos": "noun",
+        "ipa": "/ˈɛntrənt/",
+        "zh": "新進者",
+        "ja": "参入者",
+        "usage": "If moving between platforms is easy, a new entrant can attract customers gradually instead of asking an entire community to switch at once."
+      },
+      {
+        "term": "interoperability",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˌɑpərəˈbɪləti/",
+        "zh": "互通性",
+        "ja": "相互運用性",
+        "usage": "Interoperability, which allows users of separate systems to interact, can also change the importance of each platform's installed user base."
+      },
+      {
+        "term": "congestion",
+        "pos": "noun",
+        "ipa": "/kənˈdʒɛstʃən/",
+        "zh": "壅塞",
+        "ja": "混雑",
+        "usage": "Congestion and abuse can weaken the benefits of a larger network."
+      },
+      {
+        "term": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtɛnʃən/",
+        "zh": "留存",
+        "ja": "継続利用",
+        "usage": "The developer can track active relationships, successful conversations and retention instead of simply celebrating a rising number of downloads."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at once",
+        "explanation": "一次同時。"
+      },
+      {
+        "term": "gain access to",
+        "explanation": "取得進入或使用的機會。"
+      },
+      {
+        "term": "form a barrier to entry",
+        "explanation": "形成市場進入障礙。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Which side of the marketplace is underserved?",
+        "explanation": "市集哪一邊的需求尚未充分滿足？"
+      },
+      {
+        "term": "We should measure retention and successful transactions.",
+        "explanation": "應測量留存與成功交易。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "As more people join the same service…",
+        "body": "as 表伴隨變化，兩項程度會一起變動。"
+      },
+      {
+        "title": "even if customers receive no additional benefit",
+        "body": "even if 表即使假設成立，主句仍成立。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How many possible pairs form among ten users?",
+        "answer": "Forty five."
+      },
+      {
+        "question": "What distinguishes economies of scale from network effects?",
+        "answer": "Economies of scale relate to cost; network effects relate to user value as participation changes."
+      },
+      {
+        "question": "Why can multihoming help new entrants?",
+        "answer": "Customers can join gradually without abandoning the existing service."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話示例為教學設計。",
+    "wordCount": 608
+  }
+}
