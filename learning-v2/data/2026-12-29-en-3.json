@@ -1,0 +1,173 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-29-3",
+    "date": "2026-12-29",
+    "title": "Why Bridges Need Expansion Joints",
+    "why": "理解熱膨脹、結構約束、支承與伸縮縫維護。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "FHWA｜Engineering Design, Fabrication, and Erection of Prefabricated Bridge Elements and Systems",
+        "url": "https://www.fhwa.dot.gov/bridge/pubs/hif17019.pdf#page=171",
+        "note": "橋面伸縮縫的用途、維護與無縫設計。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "contentType": "Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A cyclist crossing a bridge hears a short noise as her wheels pass over a narrow strip of metal in the road. The strip lies between two sections of the bridge deck. Later that day she returns along the same route and notices the thin gap beside the metal. She wonders why engineers would leave a space in the middle of an otherwise continuous road. The answer begins with an everyday observation: many solid materials change size when their temperature changes, even when the difference is too small to see easily.",
+        "zh": "騎士過橋時，輪子越過道路一條窄金屬帶發出短暫聲響。金屬帶位於橋面兩段之間。當天稍後她原路返回，注意到金屬旁細小間隙。她好奇工程師為何在原本連續的道路留下空間。答案始於日常觀察：許多固體會隨溫度改變尺寸，即使差異小得不易看見。",
+        "ja": "自転車で橋を渡る人が、車輪が道路の細い金属帯を越えたとき短い音を聞く。金属帯は橋面の二つの区間の間にある。その日の帰りに同じ道を通ると、金属のそばに細い隙間があることに気づく。連続した道路の途中になぜ空間を残すのかと不思議に思う。答えは身近な観察から始まる。多くの固体は温度が変わると寸法も変わり、その差は目で見えにくいほど小さい場合もある。"
+      },
+      {
+        "en": "Heating a steel bar generally makes it longer. For a moderate temperature range, engineers can estimate the free change in length by multiplying its original length, its coefficient of thermal expansion and the temperature change. Take a steel span one hundred meters long as a simplified example. Using a coefficient of about twelve millionths per degree Celsius, a temperature increase of forty degrees gives an expansion of roughly forty eight millimeters. That is nearly five centimeters, which is no longer a tiny distance for a structural connection.",
+        "zh": "加熱鋼條通常使其變長。在適度溫度範圍，工程師可將原長、熱膨脹係數和溫度變化相乘估計自由伸長。簡化例子取一百公尺鋼跨。用每攝氏度約百萬分之十二的係數，升溫四十度使它伸長約四十八毫米，即近五公分，對結構接合處已非微小距離。",
+        "ja": "鋼材を加熱すると一般に長くなる。適度な温度範囲であれば、元の長さと線膨張係数、温度変化を掛け合わせて自由な長さの変化を推定できる。単純化した例として百メートルの鋼製スパンを考える。一度当たり約百万分の十二の係数を使えば、四十度の上昇で約四十八ミリ伸びる。五センチ近くになり、構造物の接続部にとって小さな距離ではない。"
+      },
+      {
+        "en": "Suppose the two ends of that steel span are completely prevented from moving. When the material heats up, it cannot expand freely and internal stress develops. Under idealized conditions, the stress can be calculated from the material's stiffness and the thermal strain that would arise without restraint. Real bridges are more complicated because the supporting structures also deform and the temperature may vary across the deck. The important principle is that engineers need to manage movement and force together, rather than assume that a rigid connection automatically makes a bridge stronger.",
+        "zh": "假設鋼跨兩端完全不能移動。材料升溫時無法自由伸長，內部便產生應力。理想化條件下，可由材料剛性與無約束時的熱應變算出應力。真實橋梁較複雜，因支承結構也會變形，橋面溫度可能不均。重點是工程師需一併管理位移和力，而不能假設剛性接合必然讓橋更牢固。",
+        "ja": "鋼製スパンの両端が完全に動けないとしよう。材料は温まっても自由に伸びられず、内部に応力が生じる。理想化した条件では材料の剛性と、拘束がない場合に生じる熱ひずみから応力を求められる。実際の橋は支持構造も変形し、橋面の温度も場所によって異なり得るため複雑だ。大切なのは剛接合が自動的に橋を強くすると考えず、変位と力を合わせて管理することである。"
+      },
+      {
+        "en": "An expansion joint provides a controlled place for relative movement while allowing traffic to cross the opening. Different systems are available for different amounts of expected motion. A joint may contain a flexible sealing component that helps prevent water and debris from entering the space below it. The deck also rests on supports that may be designed to permit certain movements and rotations. Bearings and joints perform related but distinct jobs, and the arrangement depends on the structural system of the bridge.",
+        "zh": "伸縮縫提供受控的相對位移空間，同時讓交通跨過開口。預期位移量不同，可選不同系統。接縫可能有柔性密封件，協助防止水與碎屑進入下方空間。橋面也靠支承支撐，支承可能設計成容許特定位移和轉動。支承與伸縮縫相關但職責不同，配置取決於橋梁結構系統。",
+        "ja": "伸縮装置は交通が開口部を通れるようにしながら、相対的な移動を許す場所を設ける。想定する移動量によって異なる方式がある。柔軟な止水部材を備え、水やごみが下の空間に入るのを抑えるものもある。橋面は支持部に載り、一定の移動や回転を許す設計もある。支承と伸縮装置は関連しながらも異なる役割を担い、その配置は橋の構造形式による。"
+      },
+      {
+        "en": "The temperature used for design is not always identical to the air temperature reported by a weather station. Direct sunlight may warm the upper surface of a bridge while the underside remains cooler. The resulting temperature gradient can cause the structure to bend as well as change length. Concrete can also deform over time under sustained loads, and changes in moisture can affect its dimensions. A real joint must accommodate the movements identified in the design of the particular bridge, including practical allowances for construction and installation.",
+        "zh": "設計所用溫度並不總與氣象站公布的氣溫相同。陽光直射可能使橋上表面變暖，下側仍較冷。 resulting 溫度梯度會使結構除了伸縮也彎曲。混凝土在持續荷載下也會隨時間變形，濕度改變可影響尺寸。真實伸縮縫必須容許特定橋梁設計辨識出的位移，並包含施工安裝的實際餘量。",
+        "ja": "設計に用いる温度は気象台の気温と必ずしも同じではない。直射日光で橋の上面が温まり、下面は冷たいままのことがある。温度勾配が生じると長さが変わるだけでなく、構造物が曲がることもある。コンクリートは持続荷重で時間と共に変形し、水分の変化も寸法に影響し得る。実際の伸縮装置はその橋の設計で特定された変位を、施工や設置の余裕も考慮して吸収する必要がある。"
+      },
+      {
+        "en": "Expansion joints have disadvantages. They are exposed to repeated wheel loads and may become noisy or damaged. If the sealing system deteriorates, water and substances carried by water can reach the supporting parts beneath the deck, increasing maintenance needs. Inspectors therefore look for damage, leakage, blocked drainage and unusual movements. Designers may reduce the number of joints by using a continuous structure or a bridge designed to accommodate movement through other components. Such an approach still requires the effects of temperature to be considered.",
+        "zh": "伸縮縫也有缺點。它們承受反覆輪載，可能變吵或損壞。密封系統劣化時，水及水攜帶的物質可抵達橋面下方支承構件，增加維護需求。檢查員因此查找損傷、漏水、排水阻塞及異常位移。設計者可採連續結構，或由其他構件吸收位移的橋梁以減少接縫數。這仍必須考慮溫度效應。",
+        "ja": "伸縮装置には欠点もある。繰り返す車輪荷重を受け、騒音や損傷が生じることがある。止水機能が劣化すれば水や水に運ばれる物質が橋面の下の支持部に達し、保守の必要性が増す。点検員は損傷、漏水、排水詰まり、異常変位などを確認する。連続構造や別の部材で変位を吸収する橋を採用して、伸縮装置の数を減らす設計もあり得る。その場合も温度の影響を考慮しなければならない。"
+      },
+      {
+        "en": "The cyclist now understands that the metal strip she sees is part of a broader design. The visible gap may change with the seasons, but its acceptable range depends on the bridge. Engineers must decide where movement should occur, how much force supports can withstand and how inspection and replacement will be carried out. The best design is one that keeps the crossing dependable for its intended service life while accounting for the movement that the structure will experience every day.",
+        "zh": "騎士現在了解見到的金屬帶是整體設計的一部分。可見間隙可能隨季節改變，但允許範圍取決於橋本身。工程師須決定何處應發生位移、支承能承受多大力量、如何檢查和更換。最佳設計讓橋在預定使用壽命內維持可靠，並考量結構每天經歷的位移。",
+        "ja": "自転車の人は見えている金属帯がより大きな設計の一部だと理解した。目に見える隙間は季節で変わり得るが、許容範囲は橋によって異なる。技術者はどこで移動を許し、支持部がどれだけの力に耐え、点検と交換をどう行うかを決める。構造物が日々経験する変位を考慮しながら、想定した供用期間を通じて安心して渡れる設計が望ましい。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "coefficient",
+        "pos": "noun",
+        "ipa": "/ˌkoʊəˈfɪʃənt/",
+        "zh": "係數",
+        "ja": "係数",
+        "usage": "For a moderate temperature range, engineers can estimate the free change in length by multiplying its original length, its coefficient of thermal expansion and the temperature change."
+      },
+      {
+        "term": "span",
+        "pos": "noun",
+        "ipa": "/spæn/",
+        "zh": "跨距或橋跨",
+        "ja": "スパン",
+        "usage": "Take a steel span one hundred meters long as a simplified example."
+      },
+      {
+        "term": "restraint",
+        "pos": "noun",
+        "ipa": "/rɪˈstreɪnt/",
+        "zh": "約束",
+        "ja": "拘束",
+        "usage": "Under idealized conditions, the stress can be calculated from the material's stiffness and the thermal strain that would arise without restraint."
+      },
+      {
+        "term": "stiffness",
+        "pos": "noun",
+        "ipa": "/ˈstɪfnəs/",
+        "zh": "剛性",
+        "ja": "剛性",
+        "usage": "Under idealized conditions, the stress can be calculated from the material's stiffness and the thermal strain that would arise without restraint."
+      },
+      {
+        "term": "debris",
+        "pos": "noun",
+        "ipa": "/dəˈbri/",
+        "zh": "碎屑",
+        "ja": "ごみ",
+        "usage": "A joint may contain a flexible sealing component that helps prevent water and debris from entering the space below it."
+      },
+      {
+        "term": "gradient",
+        "pos": "noun",
+        "ipa": "/ˈɡreɪdiənt/",
+        "zh": "梯度",
+        "ja": "勾配",
+        "usage": "The resulting temperature gradient can cause the structure to bend as well as change length."
+      },
+      {
+        "term": "accommodate",
+        "pos": "verb",
+        "ipa": "/əˈkɑməˌdeɪt/",
+        "zh": "容許、吸收",
+        "ja": "受け入れる",
+        "usage": "A real joint must accommodate the movements identified in the design of the particular bridge, including practical allowances for construction and installation."
+      },
+      {
+        "term": "leakage",
+        "pos": "noun",
+        "ipa": "/ˈlikɪdʒ/",
+        "zh": "滲漏",
+        "ja": "漏水",
+        "usage": "Inspectors therefore look for damage, leakage, blocked drainage and unusual movements."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "rests on",
+        "explanation": "由……支撐。"
+      },
+      {
+        "term": "over time",
+        "explanation": "隨時間推移。"
+      },
+      {
+        "term": "be exposed to",
+        "explanation": "暴露、承受。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What movement range is expected?",
+        "explanation": "預期位移範圍是多少？"
+      },
+      {
+        "term": "The joint needs regular inspection.",
+        "explanation": "接縫需要定期檢查。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "When the material heats up…",
+        "body": "when 子句描述條件發生的時間。"
+      },
+      {
+        "title": "a bridge designed to accommodate movement",
+        "body": "過去分詞片語 designed 修飾 bridge。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How much does a simplified 100-meter steel span expand over 40 degrees?",
+        "answer": "About 48 millimeters."
+      },
+      {
+        "question": "Why might designers reduce the number of joints?",
+        "answer": "Joints have maintenance needs and can leak or deteriorate."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及對話示例為教學設計。",
+    "wordCount": 603
+  }
+}
