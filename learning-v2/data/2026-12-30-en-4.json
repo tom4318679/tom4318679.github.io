@@ -1,0 +1,217 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-30-4",
+    "date": "2026-12-30",
+    "title": "The Economics of Switching Costs",
+    "why": "分析顧客轉換成本、留存機制、定價競爭與資料可攜性。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OECD｜Competition Assessment Toolkit, Volume 2",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/06/competition-assessment-toolkit-guidance-version-3-0-volume-2_a3e37f2b/7708a0fd-en.pdf",
+        "note": "轉換成本與顧客移動性作為競爭評估議題。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A small company pays for a cloud accounting application that its employees have used for several years. A competing provider introduces a cheaper subscription with attractive reporting features. On paper, moving to the competitor seems like an easy decision. In practice, the accounting team must export historical records, check whether tax categories match, train employees and test the new system before a reporting deadline. Management concludes that the savings may not justify the disruption. The competitor has encountered an economic obstacle known as switching costs.",
+        "zh": "一家小公司付費使用員工已用了數年的雲端會計應用。競爭供應商推出價格更低且報表功能吸引人的訂閱。理論上遷移看似容易，實務上會計團隊必須匯出歷史紀錄、確認稅務類別是否相符、訓練員工，並在報表期限前測試新系統。管理層認為節省的費用可能不足以抵銷干擾。競爭者面對的是稱為轉換成本的經濟障礙。",
+        "ja": "小規模企業が従業員が数年間使っているクラウド会計アプリに料金を払っている。競合企業は魅力的な報告機能とより安い契約を提供する。机上では移行は簡単に見える。実際には経理チームは過去記録を出力し、税区分が一致するか確認し、従業員を訓練し、報告期限前に新システムを検証しなければならない。経営陣は節約額では混乱を補えないかもしれないと判断する。競合企業はスイッチングコストという経済的障壁に直面した。"
+      },
+      {
+        "en": "Switching costs include the resources a customer expects to lose or spend when replacing one supplier with another. Financial costs are the easiest to identify: a cancellation fee, a new installation charge or a period of overlapping subscriptions. Procedural costs include time spent transferring files, changing payment arrangements or learning unfamiliar interfaces. There are also psychological costs. A familiar service can provide confidence, while an untested alternative involves uncertainty. Even when no explicit fee exists, these other costs can discourage customers from moving.",
+        "zh": "轉換成本包含客戶以另一供應商取代原供應商時預期損失或花費的資源。財務成本最易辨認：解約費、新安裝費或訂閱重疊期間。程序成本包含移轉檔案、更改付款安排或學習陌生介面所花時間；也有心理成本。熟悉服務令人安心，未試過的替代品則帶有不確定性。即使無明確費用，其他成本也可能讓顧客不願轉換。",
+        "ja": "スイッチングコストとは顧客が供給元を変更する際に失う、または使うと見込まれる資源を含む。金銭的費用は最も把握しやすく、解約料、新規導入料、契約が重複する期間などである。手続き上の費用にはファイル移行、支払方法変更、不慣れな画面の学習時間がある。心理的費用も存在する。慣れたサービスは安心感をもたらす一方、未経験の代替品には不確実性が伴う。明示的な費用がなくてもこうした負担が移行をためらわせる場合がある。"
+      },
+      {
+        "en": "A simple calculation illustrates why the current price alone is an inadequate comparison. Suppose a new service saves forty dollars per month, while the estimated one-time transition cost is six hundred dollars. With no other differences, fifteen months of savings are needed to recover that cost. A customer planning to use the service for only one more year would save four hundred and eighty dollars in subscription charges, which is less than the transition expense. If the expected period is three years, the calculation looks very different.",
+        "zh": "簡單計算說明為何只比當前價格並不充分。假設新服務每月省四十美元，一次性轉換成本估計六百美元。其他條件相同，需要十五個月的節省額才能回收成本。若顧客只預計再使用一年，訂閱費省四百八十美元，低於轉換支出。若預期期間是三年，計算結果截然不同。",
+        "ja": "簡単な計算により、現時点の価格だけでは比較が不十分な理由が分かる。新サービスは月四十ドル安く、一回の移行費用が六百ドルと見積もられると仮定する。他に差がなければ十五か月の節約で費用を回収する。あと一年しか使わない予定の顧客は料金を四百八十ドル節約するが移行費用より少ない。利用予定が三年なら結果は大きく異なる。"
+      },
+      {
+        "en": "For suppliers, high switching costs can affect pricing strategy. An incumbent provider may find that some customers remain even after a moderate price increase because leaving would impose additional costs. A new entrant might therefore offer a temporary discount, migration assistance or a trial period to lower the initial barrier. However, a low introductory price does not necessarily mean the new supplier will remain inexpensive. Rational customers should consider the expected cost over the entire period of use, including the possibility of switching again.",
+        "zh": "對供應商而言，高轉換成本可影響定價策略。既有供應商可能發現，即便適度漲價，部分顧客仍留下來，因為離開會帶來額外成本。新進者可能提供暫時折扣、遷移協助或試用期，降低初始障礙。但低入門價不表示新供應商將一直便宜。理性的客戶應考慮整段使用期的預期成本，包括再次轉換的可能性。",
+        "ja": "供給企業にとって高いスイッチングコストは価格戦略に影響し得る。既存企業は多少値上げしても離脱には追加費用がかかるため一部顧客が残ると判断するかもしれない。新規参入者は一時的な割引、移行支援、試用期間で最初の障壁を下げる場合がある。ただし安い導入価格は将来も安いことを意味しない。合理的な顧客は再び切り替える可能性を含め、利用期間全体の予想費用を考慮すべきだ。"
+      },
+      {
+        "en": "These costs are closely related to customer lock-in, but the concepts should not be treated as identical to customer satisfaction. A high retention rate could mean that a product provides excellent value. It could also mean that customers are reluctant to leave because they have accumulated records, purchased compatible equipment or developed specialized skills. To distinguish the two explanations, a company could examine renewal behavior when contracts become easier to cancel, survey users about alternatives, or observe how frequently customers voluntarily recommend the product.",
+        "zh": "這些成本與顧客鎖定密切相關，但該概念不應等同顧客滿意度。高留存率可能代表產品價值優異，也可能是顧客因累積紀錄、購買相容設備或習得專門技能而不願離開。要區分兩種解釋，企業可分析合約更容易解約時的續訂行為、調查使用者對替代品的看法，或觀察顧客自願推薦產品的頻率。",
+        "ja": "こうした費用は顧客のロックインと密接に関係するが、顧客満足度と同一視すべきではない。高い継続率は製品が優れた価値を提供している意味かもしれない。しかし顧客が記録を蓄積し、対応機器を購入し、専門技能を身につけたため離れにくい意味かもしれない。企業は両者を区別するために、解約しやすくなった場合の更新行動を調べ、代替品について利用者を調査し、自発的な推奨の頻度を観察できる。"
+      },
+      {
+        "en": "Not all switching costs result from deliberate restrictions. An engineer who has invested thousands of hours in learning a programming environment may derive genuine productivity from that expertise. Changing tools naturally involves retraining even if both providers are cooperative. Nevertheless, some barriers can be reduced through data portability, standard file formats and interoperability. If customers can transfer their records reliably, competition may shift toward service quality and price rather than the difficulty of escaping an existing contract.",
+        "zh": "並非所有轉換成本都源於刻意限制。工程師投入數千小時學習程式環境後，可能從專業熟練度獲得真正生產力。即使兩家供應商配合，更換工具自然涉及再訓練。然而，可攜性、標準檔案格式及互通性能降低某些障礙。若客戶能可靠移轉紀錄，競爭可能轉向服務品質和價格，而非脫離既有合約的難度。",
+        "ja": "すべてのスイッチングコストが意図的な制限から生じるわけではない。あるプログラミング環境の習得に何千時間も投じた技術者は、その熟練から実際に生産性を得ているかもしれない。双方の企業が協力的でもツールの変更には自然に再訓練が伴う。一方、データポータビリティ、標準ファイル形式、相互運用性によって減らせる障壁もある。記録を確実に移せれば、競争は既存契約から逃れる難しさよりサービス品質と価格へ移る可能性がある。"
+      },
+      {
+        "en": "The accounting company's managers can apply this framework before signing their next contract. They can request a sample export, estimate staff hours for migration and ask which records will remain accessible after cancellation. These steps reveal potential expenses that are invisible on a monthly price list. The same logic applies to the supplier designing a sustainable business. Retention achieved through reliable functionality is less dependent on making exit painful. A healthy competitive environment is one in which continuing to use a service is an informed choice rather than an unavoidable consequence of earlier decisions.",
+        "zh": "會計公司的主管可在簽下下一份合約前採用此框架。可要求匯出範例、估算遷移所需人時，並詢問解約後哪些紀錄仍可存取。這些步驟揭露月費清單看不到的潛在支出。同樣邏輯適用於設計可持續事業的供應商。透過可靠功能達成的留存較不依賴讓離開變得痛苦。健康的競爭環境中，繼續使用服務是知情選擇，而非早先決策不可避免的結果。",
+        "ja": "会計会社の経営陣は次の契約前にこの枠組みを適用できる。出力サンプルを求め、移行にかかる作業時間を見積もり、解約後もどの記録にアクセスできるか尋ねる。こうした手順は月額料金表からは見えない潜在費用を明らかにする。同じ考え方は持続可能な事業を設計する供給企業にも当てはまる。信頼できる機能による継続利用は、離脱を苦痛にすることへの依存度が低い。健全な競争環境とは、サービスの継続が過去の決断の避けられない結果ではなく、情報に基づいた選択となる環境である。"
+      }
+    ],
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "disruption",
+        "pos": "noun",
+        "ipa": "/dɪsˈrʌpʃən/",
+        "zh": "干擾、中斷",
+        "ja": "混乱",
+        "usage": "Management concludes that the savings may not justify the disruption."
+      },
+      {
+        "term": "procedural",
+        "pos": "adjective",
+        "ipa": "/prəˈsidʒərəl/",
+        "zh": "程序上的",
+        "ja": "手続き上の",
+        "usage": "Procedural costs include time spent transferring files, changing payment arrangements or learning unfamiliar interfaces."
+      },
+      {
+        "term": "uncertainty",
+        "pos": "noun",
+        "ipa": "/ʌnˈsɜrtənti/",
+        "zh": "不確定性",
+        "ja": "不確実性",
+        "usage": "A familiar service can provide confidence, while an untested alternative involves uncertainty."
+      },
+      {
+        "term": "inadequate",
+        "pos": "adjective",
+        "ipa": "/ɪnˈædəkwət/",
+        "zh": "不充分的",
+        "ja": "不十分な",
+        "usage": "A simple calculation illustrates why the current price alone is an inadequate comparison."
+      },
+      {
+        "term": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "zh": "轉換",
+        "ja": "移行",
+        "usage": "Suppose a new service saves forty dollars per month, while the estimated one-time transition cost is six hundred dollars."
+      },
+      {
+        "term": "incumbent",
+        "pos": "noun/adjective",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "zh": "既有業者、既有的",
+        "ja": "既存企業",
+        "usage": "An incumbent provider may find that some customers remain even after a moderate price increase because leaving would impose additional costs."
+      },
+      {
+        "term": "entrant",
+        "pos": "noun",
+        "ipa": "/ˈɛntrənt/",
+        "zh": "新進者",
+        "ja": "参入者",
+        "usage": "A new entrant might therefore offer a temporary discount, migration assistance or a trial period to lower the initial barrier."
+      },
+      {
+        "term": "lock-in",
+        "pos": "noun",
+        "ipa": "/ˈlɑk ɪn/",
+        "zh": "鎖定效應",
+        "ja": "ロックイン",
+        "usage": "These costs are closely related to customer lock-in, but the concepts should not be treated as identical to customer satisfaction."
+      },
+      {
+        "term": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtɛnʃən/",
+        "zh": "留存",
+        "ja": "継続率",
+        "usage": "A high retention rate could mean that a product provides excellent value."
+      },
+      {
+        "term": "reluctant",
+        "pos": "adjective",
+        "ipa": "/rɪˈlʌktənt/",
+        "zh": "不情願的",
+        "ja": "気が進まない",
+        "usage": "It could also mean that customers are reluctant to leave because they have accumulated records, purchased compatible equipment or developed specialized skills."
+      },
+      {
+        "term": "expertise",
+        "pos": "noun",
+        "ipa": "/ˌɛkspərˈtiz/",
+        "zh": "專業技能",
+        "ja": "専門性",
+        "usage": "An engineer who has invested thousands of hours in learning a programming environment may derive genuine productivity from that expertise."
+      },
+      {
+        "term": "interoperability",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˌɑpərəˈbɪləti/",
+        "zh": "互通性",
+        "ja": "相互運用性",
+        "usage": "Nevertheless, some barriers can be reduced through data portability, standard file formats and interoperability."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "on paper",
+        "explanation": "理論上，書面看來。"
+      },
+      {
+        "term": "justify the disruption",
+        "explanation": "證明干擾所造成的成本值得。"
+      },
+      {
+        "term": "shift toward",
+        "explanation": "轉向。"
+      },
+      {
+        "term": "rather than",
+        "explanation": "而非。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the estimated total cost of migration?",
+        "explanation": "預估遷移總成本是多少？"
+      },
+      {
+        "term": "We need to verify data portability before renewing.",
+        "explanation": "續約前需要確認資料可攜性。"
+      },
+      {
+        "term": "Retention alone does not establish customer satisfaction.",
+        "explanation": "單靠留存率無法證明顧客滿意。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even when no explicit fee exists",
+        "body": "even when 強調一情況下仍成立。"
+      },
+      {
+        "title": "could mean… could also mean…",
+        "body": "用並列可能性避免將觀察到的關聯直接解釋為單一原因。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How long is the simple payback period in the example?",
+        "answer": "Fifteen months."
+      },
+      {
+        "question": "Why is retention not necessarily satisfaction?",
+        "answer": "Customers may remain because switching is costly."
+      },
+      {
+        "question": "How can a new entrant reduce barriers to switching?",
+        "answer": "Migration support, trial periods and reliable portability can help."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及案例為教學設計。",
+    "wordCount": 594
+  }
+}
