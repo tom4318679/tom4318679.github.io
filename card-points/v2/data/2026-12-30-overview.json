@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "12 月 30 日更新",
+      "items": [
+        {
+          "text": "64 項有效或已公告優惠與票價，本期新增收錄 8 項。Apple 初売り、JCB 24 期抽獎、週五 V 點加碼及航空活動已更新。JAL 新春機加酒尚待公布折價券門檻。預告、規則說明、歷史比較及兩項待複核 Amex 活動均未計入。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期重點",
+      "refs": [
+        {
+          "section": "offers",
+          "id": "apple-jp-newyear-202701"
+        },
+        {
+          "section": "offers",
+          "id": "jcb-apple-draw-202612"
+        },
+        {
+          "section": "signup",
+          "id": "jcb-gold-202612-signup"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-newyear-dp-202701"
+        },
+        {
+          "section": "payment",
+          "id": "vpoint-seven-friday-202612"
+        },
+        {
+          "section": "payment",
+          "id": "paypay-push-202612"
+        },
+        {
+          "section": "payment",
+          "id": "revolut-metal-jp-cashback"
+        },
+        {
+          "section": "hotels",
+          "id": "hilton-sale-2026-apac"
+        }
+      ]
+    }
+  ]
+}
