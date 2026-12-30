@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-28",
+  "latest": "2026-12-30",
   "issues": [
+    {
+      "id": "2026-12-30",
+      "descriptor": "data/2026-12-30.json",
+      "headline": "Apple 初売り與 JCB 24 期抽獎、週五 V 點加碼、JAL 新春機加酒預告"
+    },
     {
       "id": "2026-12-28",
       "descriptor": "data/2026-12-28.json",
