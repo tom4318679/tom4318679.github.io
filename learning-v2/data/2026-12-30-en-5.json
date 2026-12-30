@@ -1,0 +1,256 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-30-5",
+    "date": "2026-12-30",
+    "title": "When Correlation Misleads: Simpson’s Paradox",
+    "why": "掌握辛普森悖論、加權平均、分層、混雜與因果推論中的條件化選擇。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy｜Simpson’s Paradox",
+        "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+        "note": "統計關聯反轉與因果推論的理論背景；本文數據為自行設計的算例。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "Imagine that two teams in a customer support department are being compared at the end of a quarter. Their manager examines the percentage of incoming problems that are resolved within a specified time. Team A achieves an impressive overall rate, whereas Team B appears to perform considerably worse. A proposal is drafted to reward Team A and instruct Team B to adopt its procedures. Before the proposal is approved, an analyst separates routine problems from complex cases and discovers something troubling: Team B has a higher success rate within both categories. Neither team has made a calculation error. The apparent contradiction is a consequence of aggregation.",
+        "zh": "想像客服部門在季末比較兩個團隊，主管檢視收到的問題在指定時間內解決的比例。A 團隊的整體比率令人印象深刻，B 團隊似乎較差許多。草案擬獎勵 A，並要求 B 採用它的程序。批准前，一名分析師將常規與複雜案件分開，發現令人不安的現象：B 在兩類都具有較高成功率。兩隊皆沒有計算錯誤。表面上的矛盾是資料彙總所造成的。",
+        "ja": "ある顧客サポート部門で四半期末に二つのチームを比較する。管理者は受け付けた問題が所定時間内に解決された割合を調べる。チームAの全体の割合は見事だが、Bはかなり劣るように見える。Aに報奨を与え、BにはAの手順を採用させる案が作られる。承認前に分析担当者が通常案件と複雑な案件を分けると、困惑する結果が出る。両区分でBの成功率のほうが高い。計算ミスはない。見かけ上の矛盾は集計の結果である。"
+      },
+      {
+        "en": "This phenomenon is an example of Simpson’s paradox, in which the direction of an association can reverse when observations from different subgroups are combined. The paradox is not a violation of arithmetic, nor does it imply that statistical evidence is inherently unreliable. It arises because an aggregate statistic reflects both the outcomes within subgroups and the relative sizes of those subgroups. When the composition of two populations differs substantially, their aggregate rates may provide a misleading impression of comparative performance. Understanding this distinction is particularly important wherever decision makers rank people, organizations or predictive models using a single summary measure.",
+        "zh": "此現象是辛普森悖論的例子：合併不同子群觀測值時，關聯方向可能反轉。悖論並不違反算術，也不意味統計證據本質上不可靠。它之所以發生，是因為彙總統計同時反映子群內結果及其相對大小。當兩群體組成大幅不同時，整體比率可能給人誤導性的績效印象。凡決策者用單一摘要指標評比人員、組織或預測模型時，理解此區分尤其重要。",
+        "ja": "これはシンプソンのパラドックスの例で、異なる部分集団の観測値をまとめると関連の方向が逆転することがある。算術に反しているわけでも、統計的証拠が本質的に信用できないわけでもない。集計統計量が部分集団内の結果と集団の相対的な大きさの両方を反映するために生じる。二集団の構成が大きく異なると全体の割合が比較成績について誤った印象を与え得る。一つの要約指標で人や組織、予測モデルを順位づける場面ではこの区別が特に重要だ。"
+      },
+      {
+        "en": "Consider a hypothetical dataset in which each team handles one hundred and twenty requests. Team A receives one hundred routine cases and resolves ninety on time, yielding a ninety percent success rate. It also receives twenty complex cases and resolves eight, yielding forty percent. Team B receives only twenty routine cases and resolves nineteen, for a success rate of ninety-five percent. It receives one hundred complex cases and resolves fifty, achieving fifty percent. Team B therefore outperforms Team A on routine requests by five percentage points and on complex requests by ten percentage points.",
+        "zh": "考慮一組假設資料，每隊處理一百二十件請求。A 收到一百件常規案件，準時解決九十件，成功率九成；另收到二十件複雜案件，解決八件，成功率四成。B 只收到二十件常規案件，解決十九件，成功率九成五；另收到一百件複雜案件，解決五十件，成功率五成。因此 B 在常規案件領先 A 五個百分點，複雜案件領先十個百分點。",
+        "ja": "各チームが百二十件を扱う架空のデータを考える。Aは通常案件百件のうち九十件を期限内に解決し、成功率は九十パーセントとなる。複雑案件二十件のうち八件を解決し、四十パーセントとなる。Bは通常案件を二十件だけ受けて十九件を解決し、九十五パーセントとなる。複雑案件は百件で五十件を解決し、五十パーセントだ。Bは通常案件でAを五パーセントポイント、複雑案件で十パーセントポイント上回る。"
+      },
+      {
+        "en": "Pooling the cases yields a different conclusion. Team A resolves ninety-eight of its one hundred and twenty requests, approximately eighty-one point seven percent. Team B resolves sixty-nine of its one hundred and twenty requests, precisely fifty-seven point five percent. The aggregate ranking is the reverse of the ranking within either category. The crucial asymmetry is that Team A receives far more of the relatively easy work. Team B handles the bulk of the difficult work. Consequently, even though Team B does better at both levels of difficulty, its overall rate is heavily influenced by the challenging composition of its assignments.",
+        "zh": "合併案件得到不同結論。A 在一百二十件中解決九十八件，約百分之八十一點七；B 解決六十九件，正好百分之五十七點五。總排名與任一類別內的排名相反。關鍵不對稱在於 A 收到遠更多相對容易的工作，而 B 處理大部分困難工作。因此即使 B 在兩種難度都表現更好，它的整體比率仍深受具挑戰性的案件組合影響。",
+        "ja": "案件をまとめると結論が変わる。Aは百二十件中九十八件を解決し、約八十一・七パーセント。Bは百二十件中六十九件を解決し、五十七・五パーセントちょうどとなる。全体の順位はどちらの区分内の順位とも逆である。重要な非対称性はAに比較的容易な案件がはるかに多いことだ。Bは難しい案件の大半を扱う。そのため両難易度でBの成績が良くても、全体の割合は難しい案件の構成に強く左右される。"
+      },
+      {
+        "en": "The mathematics becomes transparent when the aggregate rate is expressed as a weighted average. Each subgroup contributes its success rate multiplied by its share of the total. For Team A, the routine rate receives a weight of five sixths; for Team B, it receives a weight of one sixth. The same formula is applied to both teams, but the weights are not the same. An analyst can construct a standardized comparison by applying a common set of weights. If routine and complex cases each receive half the weight, Team A scores sixty-five percent and Team B scores seventy-two point five percent. This calculation answers a different question from the observed aggregate rate.",
+        "zh": "將總比率表示為加權平均後，數學就清楚了。每個子群貢獻其成功率乘上占全部的比例。A 的常規比率權重為六分之五，B 則為六分之一。兩隊公式相同，但權重不同。分析師可使用共同權重建立標準化比較。若常規和複雜各占一半，A 得分百分之六十五，B 為百分之七十二點五。此計算回答的問題與觀察到的總比率不同。",
+        "ja": "全体の割合を加重平均で表すと数学的な仕組みが明確になる。各部分集団の成功率に全体に占める割合を掛けて寄与を求める。Aの通常案件の重みは六分の五、Bでは六分の一である。公式は両チームで同じだが重みが異なる。共通の重みを適用することで標準化した比較を構成できる。通常案件と複雑案件に半分ずつの重みを与えれば、Aは六十五パーセント、Bは七十二・五パーセントとなる。これは観測された全体割合とは異なる問いに答える計算である。"
+      },
+      {
+        "en": "Which comparison should management adopt? The appropriate answer depends on its objective. If it wants to know how many customers actually experienced a timely resolution, the observed aggregate rate remains informative. It describes the outcome under the existing allocation of work. If management wants to compare how effectively the teams would perform under similar case compositions, the standardized rates may be more relevant. The second interpretation, however, requires caution. Complexity categories may conceal important differences, such as different products, customer histories or the availability of specialists. Standardization can improve comparability without establishing that the comparison is causal.",
+        "zh": "管理層應採哪種比較？適當答案取決於目標。若想知道實際有多少顧客得到及時解決，觀察到的總比率仍有資訊價值，描述既有工作分配下的結果。若要比較在相似案件組成下兩隊能多有效率，標準化比率可能更相關。但第二種詮釋須謹慎。複雜程度分類可能隱藏不同產品、客戶歷史或專家可用性等重要差異。標準化可改善可比性，卻未證明比較具有因果性。",
+        "ja": "経営陣はどの比較を採用すべきだろうか。答えは目的による。実際に何人の顧客が期限内の解決を経験したかを知りたいなら観測された全体割合は依然有益だ。既存の業務配分下の結果を表す。同様の案件構成でどちらが効果的かを比較したいなら標準化した割合のほうが関連性が高いかもしれない。ただし後者の解釈には注意が必要だ。難易度区分は製品の違い、顧客の履歴、専門家の利用可能性など大切な差を隠しているかもしれない。標準化は比較可能性を向上させ得るが、因果関係を確立するわけではない。"
+      },
+      {
+        "en": "In causal analysis, a variable that influences both the exposure of interest and the outcome can act as a confounder. If case difficulty influences which team receives a request and independently affects its probability of timely resolution, comparing teams without considering difficulty can mix up those influences. Stratification may help address this source of confounding. Yet analysts should resist the temptation to control for every variable they can measure. Some variables are consequences of the treatment or intervention being studied. Conditioning on such variables may eliminate part of the very effect that the analyst hopes to estimate.",
+        "zh": "因果分析中，同時影響所關注曝露與結果的變數可成為混雜因子。若案件難度影響哪一團隊收到請求，並獨立影響其及時解決機率，不考慮難度比較團隊可能混淆這些影響。分層可幫助處理此混雜來源。然而分析師不應誘惑自己控制每個能量測的變數。有些變數是所研究處置或干預的後果。對這些變數條件化可能消除分析師希望估計的部分效果。",
+        "ja": "因果分析では関心のある曝露と結果の両方に影響する変数が交絡因子になり得る。案件の難易度が担当チームを左右し、独立に期限内解決の確率に影響するなら、難易度を考慮しない比較は影響を混同し得る。層別化はこの交絡への対処に役立つ場合がある。しかし測定できる変数をすべて調整したい誘惑は抑えるべきだ。一部の変数は研究対象の処置や介入の結果である。それらを条件づけると、推定したい効果そのものの一部が除かれる場合がある。"
+      },
+      {
+        "en": "Another complication occurs when the selected subgroup is determined jointly by two factors. Imagine measuring performance only among customer problems escalated to a specialist. Escalation might depend on case severity and on the initial team's practices. Conditioning on that shared consequence can induce an association between variables that were previously independent, a structure often described as collider bias. The lesson is that disaggregation is not an automatic cure. A causal model of how cases enter the data, how decisions are made and how outcomes are recorded should guide the choice of adjustments.",
+        "zh": "當子群由兩因素共同決定時，會產生另一複雜情況。想像只在升級至專家的客戶問題中量測績效。升級可能取決於案件嚴重度與初始團隊的做法。對共同結果條件化可能在原本獨立的變數間誘發關聯，這種結構常被稱為碰撞因子偏誤。教訓是拆分彙總不是自動解藥。案件如何進入資料、決策如何產生、結果如何記錄的因果模型，應指引調整選擇。",
+        "ja": "選択された部分集団が二つの要因で共同して決まると別の問題が起きる。専門家にエスカレーションされた顧客案件だけで成績を測るとしよう。エスカレーションは案件の重大さと初期チームのやり方の両方に依存し得る。その共通の結果を条件づけると、元は独立した変数間に関連を誘発することがあり、コライダーバイアスと呼ばれる構造である。集計を分解すれば自動的に問題が解決するわけではない。案件がデータに入る仕組み、意思決定、結果の記録方法の因果モデルに基づいて調整を選ぶべきだ。"
+      },
+      {
+        "en": "In practice, a responsible dashboard can display aggregate and subgroup results alongside the sample sizes and the population definitions used in each comparison. If standardized metrics are reported, their reference weights should be documented explicitly. Confidence intervals or other uncertainty estimates are also important, since small subgroups can produce unstable rates. When the stakes justify a causal investigation, analysts might seek a randomized allocation or another defensible research design. They should also examine whether the recorded outcome is a meaningful measure of service quality rather than merely a convenient count of closed tickets.",
+        "zh": "實務上負責任的儀表板可同時展示總體與子群結果，附上樣本數及各比較所用母體定義。若報告標準化指標，應明確記錄參考權重。信賴區間或其他不確定性估計也重要，因小子群可產生不穩定比率。若利害程度值得進行因果研究，分析師可尋求隨機分配或其他可辯護的研究設計。亦應檢查紀錄結果是否為有意義的服務品質量度，而非僅為方便計數的結案量。",
+        "ja": "実務では責任あるダッシュボードなら全体と部分集団の結果を、各比較の標本数や母集団の定義とともに表示できる。標準化指標を報告するなら基準となる重みを明示するべきだ。小さい部分集団では割合が不安定になり得るため、信頼区間など不確実性の推定も重要である。重要な判断のため因果的な検討が必要なら、無作為割り当てやその他の妥当な研究設計を探る。記録された結果が単に数えやすい完了チケット数ではなく、有意義なサービス品質指標かも調べるべきだ。"
+      },
+      {
+        "en": "The manager at the support department ultimately postpones the proposed reward scheme and commissions a more detailed review. Instead of declaring that one statistic is true and the other false, the team documents precisely what each statistic measures. The aggregate numbers describe the realized distribution of work; the stratified numbers describe performance within measured categories; the standardized numbers illustrate a comparison under a shared hypothetical distribution. Each perspective can be valuable. The enduring lesson of Simpson’s paradox is that an attractive numerical summary can obscure the structure that produced it. Intellectual discipline consists not only in calculating accurately but also in identifying the substantive question to which the calculation is an answer.",
+        "zh": "客服主管最後延後擬議獎勵計畫，委託更深入審查。團隊不宣稱一個統計為真另一個為假，而是精確記錄每個統計測量什麼。彙總數字描述實際工作分布；分層數字描述量測類別內的表現；標準化數字說明在共同假設分布下的比較。每個觀點都可能有價值。辛普森悖論持久的教訓是：吸引人的數字摘要可能遮蔽造成它的結構。知識上的紀律不只是準確計算，亦包括辨明該計算所回答的實質問題。",
+        "ja": "サポート部門の管理者は結局報奨制度案を延期し、詳細な検討を依頼する。一方の統計は真で他方は偽だと宣言せず、それぞれが何を測るかを正確に記録する。全体値は実現した業務分布、層別値は測定された区分内の成績、標準化値は共通の仮想分布の下での比較を示す。各視点には価値がある。シンプソンのパラドックスの普遍的な教訓は、魅力的な数値要約がそれを生んだ構造を覆い隠し得ることだ。知的な規律とは正確な計算だけでなく、その計算がどの実質的な問いに答えているのかを特定することでもある。"
+      }
+    ],
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "aggregation",
+        "pos": "noun",
+        "ipa": "/ˌæɡrəˈɡeɪʃən/",
+        "zh": "彙總",
+        "ja": "集計",
+        "usage": "The apparent contradiction is a consequence of aggregation."
+      },
+      {
+        "term": "subgroup",
+        "pos": "noun",
+        "ipa": "/ˈsʌbˌɡrup/",
+        "zh": "子群",
+        "ja": "部分集団",
+        "usage": "This phenomenon is an example of Simpson’s paradox, in which the direction of an association can reverse when observations from different subgroups are combined."
+      },
+      {
+        "term": "inherently",
+        "pos": "adverb",
+        "ipa": "/ɪnˈhɪrəntli/",
+        "zh": "本質上",
+        "ja": "本質的に",
+        "usage": "The paradox is not a violation of arithmetic, nor does it imply that statistical evidence is inherently unreliable."
+      },
+      {
+        "term": "composition",
+        "pos": "noun",
+        "ipa": "/ˌkɑmpəˈzɪʃən/",
+        "zh": "組成",
+        "ja": "構成",
+        "usage": "When the composition of two populations differs substantially, their aggregate rates may provide a misleading impression of comparative performance."
+      },
+      {
+        "term": "asymmetry",
+        "pos": "noun",
+        "ipa": "/eɪˈsɪmətri/",
+        "zh": "不對稱",
+        "ja": "非対称性",
+        "usage": "The crucial asymmetry is that Team A receives far more of the relatively easy work."
+      },
+      {
+        "term": "weighted average",
+        "pos": "noun",
+        "ipa": "/ˈweɪtɪd ˈævərɪdʒ/",
+        "zh": "加權平均",
+        "ja": "加重平均",
+        "usage": "The mathematics becomes transparent when the aggregate rate is expressed as a weighted average."
+      },
+      {
+        "term": "standardized",
+        "pos": "adjective",
+        "ipa": "/ˈstændərˌdaɪzd/",
+        "zh": "標準化的",
+        "ja": "標準化された",
+        "usage": "An analyst can construct a standardized comparison by applying a common set of weights."
+      },
+      {
+        "term": "confounder",
+        "pos": "noun",
+        "ipa": "/kənˈfaʊndər/",
+        "zh": "混雜因子",
+        "ja": "交絡因子",
+        "usage": "In causal analysis, a variable that influences both the exposure of interest and the outcome can act as a confounder."
+      },
+      {
+        "term": "stratification",
+        "pos": "noun",
+        "ipa": "/ˌstrætəfəˈkeɪʃən/",
+        "zh": "分層",
+        "ja": "層別化",
+        "usage": "Stratification may help address this source of confounding."
+      },
+      {
+        "term": "conditioning",
+        "pos": "noun",
+        "ipa": "/kənˈdɪʃənɪŋ/",
+        "zh": "條件化",
+        "ja": "条件づけ",
+        "usage": "Conditioning on such variables may eliminate part of the very effect that the analyst hopes to estimate."
+      },
+      {
+        "term": "collider bias",
+        "pos": "noun",
+        "ipa": "/kəˈlaɪdər ˈbaɪəs/",
+        "zh": "碰撞因子偏誤",
+        "ja": "コライダーバイアス",
+        "usage": "Conditioning on that shared consequence can induce an association between variables that were previously independent, a structure often described as collider bias."
+      },
+      {
+        "term": "disaggregation",
+        "pos": "noun",
+        "ipa": "/dɪsˌæɡrəˈɡeɪʃən/",
+        "zh": "拆分彙總",
+        "ja": "集計の分解",
+        "usage": "The lesson is that disaggregation is not an automatic cure."
+      },
+      {
+        "term": "defensible",
+        "pos": "adjective",
+        "ipa": "/dɪˈfɛnsəbəl/",
+        "zh": "有合理根據的",
+        "ja": "妥当性を説明できる",
+        "usage": "When the stakes justify a causal investigation, analysts might seek a randomized allocation or another defensible research design."
+      },
+      {
+        "term": "substantive",
+        "pos": "adjective",
+        "ipa": "/ˈsʌbstəntɪv/",
+        "zh": "實質的",
+        "ja": "実質的な",
+        "usage": "Intellectual discipline consists not only in calculating accurately but also in identifying the substantive question to which the calculation is an answer."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "the bulk of",
+        "explanation": "大部分。"
+      },
+      {
+        "term": "mix up those influences",
+        "explanation": "混淆那些影響。"
+      },
+      {
+        "term": "resist the temptation",
+        "explanation": "避免受到誘惑。"
+      },
+      {
+        "term": "alongside the sample sizes",
+        "explanation": "與樣本數並列呈現。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Let's report the observed and standardized rates separately.",
+        "explanation": "我們分別報告觀察所得與標準化比率。"
+      },
+      {
+        "term": "What population does this denominator represent?",
+        "explanation": "這個分母代表哪個母體？"
+      },
+      {
+        "term": "We need a defensible adjustment strategy before estimating a causal effect.",
+        "explanation": "估計因果效果前需要有合理依據的調整策略。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "in which the direction of an association can reverse",
+        "body": "介系詞 + 關係代名詞補充現象內容。"
+      },
+      {
+        "title": "If it wants to know…, the observed aggregate rate remains informative.",
+        "body": "以條件句明確區分決策目標與適用指標。"
+      },
+      {
+        "title": "not only in calculating accurately but also in identifying",
+        "body": "not only ... but also ... 的平行結構，兩邊使用動名詞。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Calculate both teams' standardized rates using equal subgroup weights.",
+        "answer": "A: (90% + 40%) / 2 = 65%; B: (95% + 50%) / 2 = 72.5%."
+      },
+      {
+        "question": "Why does Team A lead in aggregate?",
+        "answer": "It receives a much larger share of routine cases, which have higher rates."
+      },
+      {
+        "question": "Does subgroup adjustment always identify a causal effect?",
+        "answer": "No. Adjustment depends on the causal structure and can introduce bias if inappropriate."
+      },
+      {
+        "question": "What should analysts document when reporting standardized rates?",
+        "answer": "Reference weights, subgroup definitions, sample sizes and uncertainty."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及案例為教學設計。",
+    "wordCount": 1003
+  }
+}
