@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-30｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Can I Leave My Luggage Here?、How Noise-Cancelling Headphones Work、Why Museums Rotate Their Collections、The Economics of Switching Costs、When Correlation Misleads: Simpson’s Paradox、自社株買いと資本効率の関係、データドリフトとコンセプトドリフトの違い、日本の大掃除と煤払いの文化。",
+  "parts": [
+    "2026-12-30-en-1.json",
+    "2026-12-30-en-2.json",
+    "2026-12-30-en-3.json",
+    "2026-12-30-en-4.json",
+    "2026-12-30-en-5.json",
+    "2026-12-30-ja-1.json",
+    "2026-12-30-ja-2.json",
+    "2026-12-30-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 324,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 625,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 600,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 594,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 1003,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1153,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1180,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1193,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
