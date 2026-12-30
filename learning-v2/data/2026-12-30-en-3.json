@@ -1,0 +1,170 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-30-3",
+    "date": "2026-12-30",
+    "title": "Why Museums Rotate Their Collections",
+    "why": "理解美術館更換展品背後的保存、空間與策展策略。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Smithsonian National Postal Museum｜To Rotate or Not to Rotate?",
+        "url": "https://postalmuseum.si.edu/to-rotate-or-not-to-rotate",
+        "note": "紙本展品的光照敏感性及替換機制。"
+      },
+      {
+        "label": "National Museum of American History｜Conservation",
+        "url": "https://americanhistory.si.edu/collections/conservation",
+        "note": "藏品保存、環境監測與展出輪替。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "General Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A visitor returns to a museum after several months and heads straight to her favorite gallery. The building looks familiar, but a drawing that she loved on her previous visit has disappeared. In its place hangs another work by a different artist. At first, she feels disappointed. She asks a member of staff whether the missing drawing has been sold. The staff member explains that the museum still owns it and that the change is part of a planned rotation. Many objects spend far more time in storage than visitors might expect.",
+        "zh": "一位參觀者幾個月後重返博物館，直奔最愛的展廳。建築很熟悉，但上次喜愛的素描已不見，取而代之的是另一位藝術家的作品。起初她很失望，問工作人員那幅畫是否賣掉了。工作人員解釋博物館仍擁有它，這是計畫中的輪替。許多物件待在庫房的時間遠比訪客可能想像的更長。",
+        "ja": "数か月ぶりに博物館を訪れた人がお気に入りの展示室へ直行する。建物は見覚えがあるが、前回気に入った素描がなくなり、別の作家の作品が飾られている。最初は落胆し、作品が売却されたのかと職員に尋ねる。職員は作品はまだ館の所有で、計画的な展示替えの一環だと説明する。多くの資料は来館者の想像以上に長い時間を収蔵庫で過ごす。"
+      },
+      {
+        "en": "One important reason for rotation is the protection of delicate materials. Paper, photographs and textiles may react to light in ways that gradually alter their appearance. Some colors fade, and certain materials may become weaker over time. Lighting that seems comfortable to the human eye can still contribute to damage if exposure continues for months or years. Conservators therefore pay attention not only to how bright a gallery is, but also to how long objects remain under that lighting. The total exposure is a central concern.",
+        "zh": "輪替的重要原因之一是保護脆弱材質。紙、照片和紡織品可能因光線作用而逐漸改變外觀；有些顏色褪去，某些材質可能隨時間弱化。對人眼舒適的照明，若照射持續數月或數年仍可能造成損傷。因此保存專家不只注意展廳亮度，也注意物件在照明下待多久。總曝露量是核心考量。",
+        "ja": "展示替えの重要な理由の一つは傷みやすい素材の保護だ。紙、写真、染織品は光に反応して徐々に外観が変化する場合がある。色があせたり、素材が時間とともに弱くなったりする。目に快適な照明でも、数か月、数年と照射され続ければ損傷につながり得る。保存修復の専門家は展示室の明るさだけでなく、資料がその照明下にある時間にも注意する。総照射量が重要な関心事である。"
+      },
+      {
+        "en": "Imagine two identical objects displayed under equally bright lamps. If one stays on display for twice as long as the other, it receives roughly twice the light exposure, assuming all other conditions remain the same. Returning an object to dark storage limits further exposure, but it does not undo damage that has already occurred. That distinction matters. Rotation is a preventive strategy rather than a way of reversing deterioration. Museums may set different display periods for objects depending on their materials, condition and previous exposure history.",
+        "zh": "想像兩件相同物件在同樣亮的燈下展出。其他條件不變時，展出時間為另一件兩倍者，接受約兩倍光曝露。將物件送回黑暗庫房能限制進一步照射，卻不能復原已發生的損害。這個區別很重要：輪替是預防策略，而非逆轉劣化的方法。博物館可依物件材質、狀況及過往曝露歷史設定不同展期。",
+        "ja": "同じ明るさの照明で展示される同一の資料二点を想像しよう。他の条件が変わらなければ、展示時間が二倍の資料はおおむね二倍の光を受ける。暗い収蔵庫へ戻すことでさらなる照射を抑えられるが、既に生じた損傷を元に戻すことはできない。この区別は重要だ。展示替えは劣化を逆転させる方法ではなく予防策である。素材、状態、過去の照射履歴に応じて展示期間が異なることもある。"
+      },
+      {
+        "en": "Light is not the only consideration. A museum may also examine temperature, humidity, security and the risks associated with handling an object. Moving an extremely fragile work too often may itself create a problem. Before a change, staff need to plan how the work will be taken down, transported and stored. They may document its condition, prepare appropriate supports and arrange equipment. What seems like a simple change from the visitor's perspective can require cooperation among curators, conservators, installers and collection managers.",
+        "zh": "光線並非唯一考量。博物館亦可能檢視溫度、濕度、安全及搬運風險。過度頻繁移動極脆弱作品本身可能造成問題。輪替前，工作人員需規劃撤展、運送及存放方式，可能記錄作品狀態、準備適當支撐並安排設備。訪客看來簡單的替換，實際可需要策展人、保存專家、布展人員與藏品管理者合作。",
+        "ja": "光だけが考慮事項ではない。温度、湿度、防犯、取り扱いに伴うリスクも検討する場合がある。極めてもろい作品を頻繁に動かすこと自体が問題になる可能性がある。交換前には取り外し、輸送、保管の方法を計画する。状態を記録し、適切な支持具を用意し、機材を手配することもある。来館者には単純に見える変更でも、学芸員、保存修復専門家、展示設営者、収蔵管理担当者の協力が必要になり得る。"
+      },
+      {
+        "en": "There is also a practical problem of space. A collection accumulated over decades may contain thousands of paintings, prints or historical objects, while a gallery can display only a small selection. If every visit offers exactly the same selection, much of the collection remains unfamiliar to the public. Rotation gives the museum a chance to present different artists, periods and subjects. A newly displayed object may also reveal something about a familiar one, encouraging visitors to look at both from a different perspective.",
+        "zh": "空間亦是實際問題。數十年累積的收藏可有數千幅畫、版畫或歷史物件，而展廳只能展示少數。若每次參觀的選品完全相同，大部分收藏仍不為公眾熟悉。輪替讓館方有機會呈現不同藝術家、時代及主題。新展出的物件也可能揭露熟悉作品的某個面向，鼓勵訪客用不同角度看待兩者。",
+        "ja": "空間という現実的な問題もある。何十年もかけて集めたコレクションには何千点もの絵画、版画、歴史資料が含まれ得るが、展示室には一部しか並べられない。毎回全く同じ選択ならコレクションの多くは一般の人に知られないままだ。展示替えは異なる作家、時代、主題を紹介する機会になる。新たな展示資料が見慣れた作品について何かを明らかにし、両方を別の視点から見るきっかけになる場合もある。"
+      },
+      {
+        "en": "A curator might organize a gallery around the subject of travel. During the first period, visitors see drawings of ports, roads and mountain passes. In the next period, several of those works are replaced by maps and illustrated diaries. The central theme remains the same, but the evidence used to explore it changes. In other cases, rotation creates a completely different exhibition. Loans from other institutions can add further opportunities, although deadlines, transport arrangements and contractual conditions also constrain what can be displayed.",
+        "zh": "策展人可能以旅行為主題規劃展廳。第一階段訪客看到港口、道路及山口的素描；第二階段其中幾件換成地圖和插圖日記。核心主題不變，探討它的材料卻改變。其他情況下輪替會創造完全不同的展覽。向別館借展亦增加機會，但期限、運輸安排與合約條件也限制可展出的內容。",
+        "ja": "学芸員が旅行をテーマに展示室を構成する場合を考えよう。最初の期間には港、道路、峠の素描を見せる。次の期間には何点かを地図や挿絵入りの日記と交換する。中心テーマは同じでも、テーマを探究する資料は変わる。全く別の展示になる場合もある。他館からの借用はさらに機会を広げるが、期限、輸送手配、契約条件も展示可能なものを制約する。"
+      },
+      {
+        "en": "The returning visitor can use this knowledge to plan future trips. Rather than assuming that a permanent collection guarantees permanent display of every favorite object, she can check the museum's exhibition calendar and notices about rotations. She might discover works that rarely leave storage and decide to visit during a particular period. The goal of rotation is not to deprive visitors of their favorites. It is to balance public access today with the possibility that people many years from now will still be able to experience these objects.",
+        "zh": "重訪的參觀者可利用這些知識規劃未來行程。不應以為永久收藏代表每件最愛物件一直展出，而可查看博物館展覽日曆及輪替公告。她可能發現鮮少離開庫房的作品並決定特定期間到訪。輪替目標不是剝奪訪客欣賞心愛作品的機會，而是在今日公眾可接觸性與多年後人們仍能欣賞這些物件之間取得平衡。",
+        "ja": "再訪した人はこの知識を今後の計画に活用できる。常設コレクションなら好きな資料が常に展示されると思い込まず、展示日程や展示替えの案内を調べられる。めったに収蔵庫から出ない作品を見つけ、特定の時期に訪れるかもしれない。展示替えの目的は来館者から好きな作品を奪うことではない。現在の公開と、何年も先の人々が資料に触れられる可能性の均衡を取ることだ。"
+      }
+    ],
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "rotation",
+        "pos": "noun",
+        "ipa": "/roʊˈteɪʃən/",
+        "zh": "輪替",
+        "ja": "展示替え",
+        "usage": "The staff member explains that the museum still owns it and that the change is part of a planned rotation."
+      },
+      {
+        "term": "delicate",
+        "pos": "adjective",
+        "ipa": "/ˈdɛlɪkət/",
+        "zh": "脆弱的",
+        "ja": "傷みやすい",
+        "usage": "One important reason for rotation is the protection of delicate materials."
+      },
+      {
+        "term": "conservator",
+        "pos": "noun",
+        "ipa": "/kənˈsɜrvətər/",
+        "zh": "保存修復專家",
+        "ja": "保存修復専門家",
+        "usage": "Conservators therefore pay attention not only to how bright a gallery is, but also to how long objects remain under that lighting."
+      },
+      {
+        "term": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "zh": "曝露",
+        "ja": "照射・暴露",
+        "usage": "Lighting that seems comfortable to the human eye can still contribute to damage if exposure continues for months or years."
+      },
+      {
+        "term": "deterioration",
+        "pos": "noun",
+        "ipa": "/dɪˌtɪriəˈreɪʃən/",
+        "zh": "劣化",
+        "ja": "劣化",
+        "usage": "Rotation is a preventive strategy rather than a way of reversing deterioration."
+      },
+      {
+        "term": "accumulated",
+        "pos": "adjective",
+        "ipa": "/əˈkjumjəˌleɪtɪd/",
+        "zh": "累積的",
+        "ja": "蓄積された",
+        "usage": "A collection accumulated over decades may contain thousands of paintings, prints or historical objects, while a gallery can display only a small selection."
+      },
+      {
+        "term": "constrain",
+        "pos": "verb",
+        "ipa": "/kənˈstreɪn/",
+        "zh": "限制",
+        "ja": "制約する",
+        "usage": "Loans from other institutions can add further opportunities, although deadlines, transport arrangements and contractual conditions also constrain what can be displayed."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in its place",
+        "explanation": "取而代之。"
+      },
+      {
+        "term": "take down",
+        "explanation": "撤下、拆卸。"
+      },
+      {
+        "term": "over time",
+        "explanation": "隨時間推移。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Is this work currently on display?",
+        "explanation": "這件作品目前有展出嗎？"
+      },
+      {
+        "term": "When is the next rotation scheduled?",
+        "explanation": "下次換展預定何時？"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "assuming all other conditions remain the same",
+        "body": "assuming 引導假設條件，相當於 if we assume。"
+      },
+      {
+        "title": "Rather than assuming that…",
+        "body": "rather than + 動名詞，提出優先替代的做法。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does dark storage not repair light damage?",
+        "answer": "It only limits further exposure."
+      },
+      {
+        "question": "Why can rotation be useful for curators?",
+        "answer": "It enables different perspectives and gives more objects public exposure."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及案例為教學設計。",
+    "wordCount": 600
+  }
+}
