@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-30",
+  "sections": {
+    "overview": {
+      "path": "data/2026-12-30-overview.json",
+      "status": "verified",
+      "checkedAt": "2026-12-30"
+    },
+    "offers": {
+      "path": "data/2026-12-30-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-30-signup.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2026-12-08-pp.r1.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2026-12-30-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2026-12-28-hotels.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2026-12-26-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2026-12-30-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2026-12-28-status-match.json",
+      "status": "unchanged",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2026-12-30-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "部分核實。核對 Apple 初売り與 JCB、JCB Gold 官網入會及部分歷史、PayPay 與 V 點活動、ANA Pay、Revolut、楽天積立、JAL 與 ANA 指定活動及 SFC。抽查 Hilton 亞太、Marriott × JAL、KMrewards（限歐洲及英國市場）、Visa 與 Mastercard。個別日期見 checkedAt。PP、其餘入會歷史、租車及個別帳戶未重查。",
+    "sourceFailures": [
+      "Amex Offers、感應搭車及部分權益頁無法讀取，兩項沿用待複核。Visa 訂房頁未取得可讀條款。",
+      "JAL 新春折扣細則未齊。ANA 二月國內線第二期開票日原文矛盾，已列出差異。"
+    ]
+  }
+}
