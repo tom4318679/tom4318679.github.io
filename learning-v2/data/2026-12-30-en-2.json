@@ -1,0 +1,177 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-30-2",
+    "date": "2026-12-30",
+    "title": "How Noise-Cancelling Headphones Work",
+    "why": "理解聲波干涉、主動與被動降噪、麥克風和延遲的工程限制。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "University of Michigan｜Noise-Cancellation Headphones",
+        "url": "https://cad2e.eecs.umich.edu/techbriefs/tb22.pdf",
+        "note": "主動噪音控制及干涉的技術背景。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "General Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A passenger puts on a pair of headphones just after a train leaves the station. The steady rumble of the wheels suddenly seems much quieter, although the train has not slowed down. A nearby conversation, however, remains partly audible. The headphones have not created a perfectly silent space. Instead, they have changed the sound pressure reaching the passenger's ears. Understanding how they do this requires a distinction between two approaches: blocking sound from entering the ear and actively reducing sound that has already reached the area around it.",
+        "zh": "列車剛離站，乘客戴上一副耳機。雖然列車沒減速，車輪持續的隆隆聲突然變得小得多，但附近談話仍部分聽得見。耳機沒有創造完全安靜的空間，而是改變到達乘客耳朵的聲壓。要理解它的做法，必須區分兩種方法：阻擋聲音進入耳朵，以及主動減弱已到達耳朵周邊的聲音。",
+        "ja": "列車が駅を出た直後、乗客がヘッドホンを装着する。列車は減速していないのに車輪の持続的な振動音が急に小さく感じられる。しかし近くの会話は一部聞こえる。完全な無音空間を作ったわけではなく、耳に到達する音圧を変えたのである。この仕組みを理解するには、音の侵入を防ぐ方法と、耳の周辺に届いた音を能動的に弱める方法を区別する必要がある。"
+      },
+      {
+        "en": "Passive isolation relies on physical barriers. Thick ear cushions, tightly fitting ear tips and the material of a headphone cup can reduce the amount of outside sound that reaches the ear. A poor fit may leave gaps through which sound can travel. Passive isolation does not require microphones to calculate a response to each sound. It can be particularly useful at frequencies where electronic cancellation is difficult. Headphones with active noise cancellation usually rely on passive isolation as well, because the two approaches address different aspects of the same problem.",
+        "zh": "被動隔音依賴物理屏障。厚耳墊、密合的耳塞和耳罩材質能減少到達耳朵的外界聲音。不合身可能留下聲音傳播的縫隙。被動隔音無須麥克風為每個聲音計算反應；在電子消除較困難的頻率尤其有用。主動降噪耳機通常亦依靠被動隔音，因為兩者處理同一問題的不同面向。",
+        "ja": "パッシブ遮音は物理的な障壁に頼る。厚いイヤーパッド、密着するイヤーチップ、ハウジングの素材により、耳に届く外部音を減らせる。装着が悪いと音の通る隙間ができることがある。パッシブ遮音では個々の音への応答をマイクで計算する必要はない。電子的な打ち消しが難しい周波数では特に役立つ。アクティブノイズキャンセリング付きの製品も通常はパッシブ遮音を併用する。両者は同じ問題の異なる側面に対処するからだ。"
+      },
+      {
+        "en": "The active approach depends on the way sound waves combine. Sound moves through air as pressure changes. Imagine two simple waves with identical frequencies and amplitudes. If a positive pressure change from one wave arrives at the same time and place as an equally large negative change from the other, the changes add up to zero. This is destructive interference. If the waves instead reach their peaks together, the resulting variation becomes larger. Cancellation therefore depends not merely on producing another sound but on controlling its timing and amplitude.",
+        "zh": "主動方法取決於聲波如何疊加。聲音以壓力變化在空氣中傳播。想像兩個頻率及振幅相同的簡單波；若一波的正壓變化與另一波等量的負變化同時同地抵達，變化相加為零。這是破壞性干涉。反之若兩波同時到達波峰，結果變化更大。因此消除噪音不只是產生另一聲音，還須控制時間與振幅。",
+        "ja": "能動的な方法は音波の重なり方を利用する。音は圧力変化として空気中を伝わる。周波数と振幅が同じ二つの単純な波を考えよう。一方の正の圧力変化と、他方の同じ大きさの負の変化が同じ場所と時刻に到達すれば、足し合わせた変化はゼロになる。これが弱め合う干渉である。逆に波の山が同時に到達すると変動は大きくなる。打ち消しには別の音を出すだけでなく、そのタイミングと振幅を制御する必要がある。"
+      },
+      {
+        "en": "An active system uses microphones to detect surrounding noise and electronic processing to calculate a suitable response. In a feedforward design, a microphone outside the ear cup measures sound before it travels farther toward the ear. In a feedback design, a microphone inside the cup measures the sound remaining there. Some headphones combine both approaches. The small loudspeaker then produces a signal intended to reduce the unwanted pressure variation near the ear, while also playing the music or other audio that the listener has chosen.",
+        "zh": "主動系統用麥克風偵測環境噪音，並以電子處理計算合適反應。前饋設計在耳罩外設麥克風，量測聲音進一步向耳朵傳播前的情況。回饋設計則由耳罩內的麥克風量測殘留聲音。有些耳機結合兩種方式。小型揚聲器產生旨在減輕耳邊不想要的壓力變化的訊號，同時播放聽眾選擇的音樂或其他音訊。",
+        "ja": "能動システムはマイクで周囲の騒音を検知し、電子処理で適切な応答を計算する。フィードフォワード方式はイヤーカップの外側のマイクで、耳へさらに伝わる前の音を測る。フィードバック方式は内部のマイクで残った音を測る。両方式を組み合わせる製品もある。小型スピーカーは耳の近くの不要な圧力変化を抑えるための信号を出しながら、利用者が選んだ音楽やその他の音声も再生する。"
+      },
+      {
+        "en": "Timing is one of the main engineering challenges. Consider a low frequency sound that completes one hundred cycles per second. Each cycle lasts ten milliseconds. A small processing delay represents only a fraction of that cycle. At a frequency of five thousand cycles per second, each cycle lasts just two tenths of a millisecond. An error that seemed small in the first case becomes much more important in the second. Microphone positions, the acoustic path and the speed of the electronics all influence whether the response arrives correctly.",
+        "zh": "時間是主要工程挑戰之一。考慮每秒完成一百週期的低頻聲，每週期持續十毫秒。短暫處理延遲只占週期一小部分。到了每秒五千週期的頻率，每週期只有零點二毫秒。第一種情況看似微小的誤差，在第二種變得重要得多。麥克風位置、聲學傳播路徑及電子運算速度都影響反應能否正確抵達。",
+        "ja": "タイミングは主な工学上の課題の一つだ。毎秒百周期の低周波音を考えると、一周期は十ミリ秒である。小さな処理遅延はその一周期の一部にすぎない。毎秒五千周期では一周期がわずか〇・二ミリ秒になる。前者では小さかった誤差が後者ではずっと重要になる。マイクの位置、音の伝達経路、電子回路の処理速度がいずれも応答が正しく到達するかを左右する。"
+      },
+      {
+        "en": "This helps explain why a steady engine sound is often easier to reduce than sharp or rapidly changing noises. Speech contains many frequencies and changes continuously, so a conversation may still be noticeable. Wind flowing across a microphone can also interfere with measurement. Better algorithms and mechanical designs can improve performance, but no design can guarantee complete cancellation in every situation. Moreover, the sound is reduced mainly near the listener's ears. Other passengers in the same train do not experience that reduction simply because one person is wearing headphones.",
+        "zh": "這有助於解釋為何穩定的引擎聲往往比尖銳或快速變動的噪音容易減弱。語音涵蓋許多頻率且持續變化，因此談話可能仍可察覺。吹過麥克風的風也可能干擾量測。更好的演算法及機械設計能改善效能，但沒有設計能保證所有場合都完全消除噪音。此外，聲音主要在聽者耳朵附近減弱。同車其他乘客不會單因一人戴耳機而得到降噪效果。",
+        "ja": "このため、突然の音や急速に変化する音より、一定のエンジン音のほうが抑えやすいことが多い。会話には多くの周波数が含まれ絶えず変化するので、聞き取れる場合がある。マイクを横切る風も測定を妨げ得る。アルゴリズムや機械的設計の改良で性能は向上するが、あらゆる状況の完全な打ち消しは保証できない。また低減は主に聴取者の耳の付近で起こる。他の乗客は一人がヘッドホンを装着しただけではその効果を得られない。"
+      },
+      {
+        "en": "A useful way to compare headphones is therefore to test them against the kinds of noise encountered in ordinary life. Someone who often travels by train may care most about low frequency rumble, whereas an office worker may value both isolation and comfort during long sessions. Transparency modes serve a different purpose: they deliberately reproduce selected outside sounds so that users remain more aware of their surroundings. These features demonstrate that good audio engineering is not simply a contest to make everything quieter. It is about controlling which sounds reach a listener and under what conditions.",
+        "zh": "因此比較耳機的好方法，是用日常遇到的噪音種類進行測試。常搭火車的人可能最在意低頻隆隆聲，而辦公室職員可能兼顧長時間隔音和舒適。通透模式用於另一目的：刻意重現選定的外界聲音，使使用者更能察覺周遭。這些功能證明良好的音訊工程不只比誰能讓一切更安靜，而是控制哪些聲音在何種條件下到達聽眾。",
+        "ja": "したがってヘッドホンを比較するには、日常で遭遇する種類の騒音で試すのが有用だ。列車を頻繁に利用する人は低周波の振動音を重視するかもしれないが、事務職の人は長時間の遮音と快適さの両方を重視するかもしれない。外音取り込みモードは別の目的に役立つ。選ばれた外部音を意図的に再生し、周囲の状況に気づきやすくする。こうした機能から、優れた音響工学はすべてを静かにする競争ではなく、どの音をどのような条件で聴取者に届けるかの制御だと分かる。"
+      }
+    ],
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "rumble",
+        "pos": "noun",
+        "ipa": "/ˈrʌmbəl/",
+        "zh": "隆隆聲",
+        "ja": "低い振動音",
+        "usage": "The steady rumble of the wheels suddenly seems much quieter, although the train has not slowed down."
+      },
+      {
+        "term": "audible",
+        "pos": "adjective",
+        "ipa": "/ˈɔdəbəl/",
+        "zh": "聽得見的",
+        "ja": "聞こえる",
+        "usage": "A nearby conversation, however, remains partly audible."
+      },
+      {
+        "term": "isolation",
+        "pos": "noun",
+        "ipa": "/ˌaɪsəˈleɪʃən/",
+        "zh": "隔離、隔音",
+        "ja": "遮音",
+        "usage": "Passive isolation relies on physical barriers."
+      },
+      {
+        "term": "amplitude",
+        "pos": "noun",
+        "ipa": "/ˈæmpləˌtud/",
+        "zh": "振幅",
+        "ja": "振幅",
+        "usage": "Imagine two simple waves with identical frequencies and amplitudes."
+      },
+      {
+        "term": "destructive interference",
+        "pos": "noun",
+        "ipa": "/dɪˈstrʌktɪv ˌɪntərˈfɪrəns/",
+        "zh": "破壞性干涉",
+        "ja": "弱め合う干渉",
+        "usage": "This is destructive interference."
+      },
+      {
+        "term": "feedforward",
+        "pos": "adjective",
+        "ipa": "/ˈfidˌfɔrwərd/",
+        "zh": "前饋的",
+        "ja": "フィードフォワードの",
+        "usage": "In a feedforward design, a microphone outside the ear cup measures sound before it travels farther toward the ear."
+      },
+      {
+        "term": "fraction",
+        "pos": "noun",
+        "ipa": "/ˈfrækʃən/",
+        "zh": "一小部分",
+        "ja": "一部分",
+        "usage": "A small processing delay represents only a fraction of that cycle."
+      },
+      {
+        "term": "transparency",
+        "pos": "noun",
+        "ipa": "/trænˈspærənsi/",
+        "zh": "通透、透明",
+        "ja": "外音取り込み",
+        "usage": "Transparency modes serve a different purpose: they deliberately reproduce selected outside sounds so that users remain more aware of their surroundings."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "rely on",
+        "explanation": "依靠。"
+      },
+      {
+        "term": "add up to zero",
+        "explanation": "加總為零。"
+      },
+      {
+        "term": "interfere with",
+        "explanation": "干擾。"
+      }
+    ],
+    "business": [
+      {
+        "term": "The cancellation performance depends on the fit.",
+        "explanation": "降噪效能取決於配戴密合度。"
+      },
+      {
+        "term": "We should evaluate performance across frequencies.",
+        "explanation": "應跨頻率評估效能。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "while also playing",
+        "body": "while + 動名詞表示同時進行另一動作。"
+      },
+      {
+        "title": "where electronic cancellation is difficult",
+        "body": "where 引導修飾 frequencies 的關係子句，表示該頻率條件下。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is destructive interference?",
+        "answer": "Pressure changes from waves combine and reduce one another."
+      },
+      {
+        "question": "Why is a processing delay more problematic at high frequencies?",
+        "answer": "The same delay represents a larger fraction of a shorter cycle."
+      },
+      {
+        "question": "Does active cancellation make the whole train quiet?",
+        "answer": "No, the reduction is mainly near the ears."
+      }
+    ],
+    "quality": "原創教學文章；人物、數字及案例為教學設計。",
+    "wordCount": 625
+  }
+}
