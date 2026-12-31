@@ -1,0 +1,173 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-31-2",
+    "date": "2026-12-31",
+    "title": "How Heat Pumps Move Heat in Winter",
+    "why": "理解冷媒循環、能量守恆、COP 與低溫下的效率限制。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "U.S. Department of Energy｜Pump Up Your Savings with Heat Pumps",
+        "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps",
+        "note": "熱泵由低溫環境搬運熱能的原理。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "General Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "On a cold winter morning, a family turns on a heat pump to warm its living room. Outside, the temperature is only five degrees Celsius. Inside, warm air begins to flow from the equipment. At first this may seem surprising. How can a machine obtain useful heat from air that already feels cold? The answer begins with a distinction between temperature and thermal energy. Outdoor air remains a source of energy even when its temperature is lower than the temperature inside the house.",
+        "zh": "寒冬早晨，一家人開啟熱泵為客廳供暖。室外只有攝氏五度，室內設備開始送出暖風。乍看令人驚訝：機器怎能從感覺已很寒冷的空氣取得有用熱量？答案首先是區分溫度與熱能。即使室外氣溫低於室內，室外空氣仍是能量來源。",
+        "ja": "寒い冬の朝、家族が居間を暖めるためヒートポンプをつける。外気温はわずか五度だが、室内の機器から暖かい風が出始める。一見不思議だ。冷たく感じる空気からどうやって有用な熱を取り出すのか。答えは温度と熱エネルギーの区別から始まる。外気温が室温より低くても、屋外の空気はエネルギー源である。"
+      },
+      {
+        "en": "A conventional electric resistance heater passes an electric current through a material that becomes hot. Nearly all the electrical energy consumed by the heater becomes heat at the point of use. A heat pump follows a different strategy. It consumes electricity to move heat from a cooler location into a warmer one. This movement is possible because the machine uses work to overcome the natural tendency of heat to flow from warmer objects toward cooler objects.",
+        "zh": "傳統電阻式暖氣讓電流通過會發熱的材料。暖氣消耗的電能幾乎全部在使用處轉成熱。熱泵採取不同策略：消耗電力將熱量從較冷處搬到較暖處。機器利用外加功克服熱自然從高溫物體流向低溫物體的傾向，因此熱能搬運是可能的。",
+        "ja": "従来の電気抵抗式ヒーターは発熱する材料に電流を流す。消費される電気エネルギーのほぼすべてが使用場所で熱になる。ヒートポンプは別の方法を採る。電力を消費して低温の場所から高温の場所へ熱を移す。熱が高温から低温へ自然に流れる傾向に逆らうために仕事を加えることで、この移動が可能になる。"
+      },
+      {
+        "en": "The central component of an ordinary vapor compression heat pump is a circulating refrigerant. In heating mode, the refrigerant enters the outdoor heat exchanger at a temperature lower than that of the surrounding air. Heat flows into it, and the liquid refrigerant evaporates. A compressor then raises the pressure of the refrigerant vapor. This process also raises its temperature, making the vapor hot enough to transfer energy into the building through another heat exchanger.",
+        "zh": "一般蒸氣壓縮式熱泵的核心是循環冷媒。供暖模式下，冷媒進入室外熱交換器時比周圍空氣更冷。熱進入冷媒，使液態冷媒蒸發。壓縮機提高冷媒蒸氣壓力，也使溫度升高，令蒸氣足以透過另一熱交換器把能量傳入建築內。",
+        "ja": "一般的な蒸気圧縮式ヒートポンプの中心は循環する冷媒だ。暖房時、冷媒は周囲の外気より低温で屋外熱交換器に入る。熱が冷媒に移り、液体の冷媒が蒸発する。圧縮機が蒸気の圧力を高めると温度も上昇し、別の熱交換器を通じて建物へエネルギーを渡せるほど高温になる。"
+      },
+      {
+        "en": "As the hot refrigerant releases heat indoors, it condenses into a liquid. An expansion device reduces its pressure before it returns to the outdoor heat exchanger. Its temperature falls, and it is ready to absorb heat again. The refrigerant remains inside a closed circuit during normal operation. Fans or pumps help transfer heat between the circuit and the surrounding air or water. The repeated cycle can deliver a continuous supply of heat as long as the system operates.",
+        "zh": "高溫冷媒在室內釋放熱時凝結成液體。膨脹裝置在它返回室外熱交換器前降低其壓力，溫度隨之下降，準備再次吸收熱量。正常運轉時冷媒留在封閉迴路中。風扇或泵協助迴路與周圍空氣或水交換熱能。只要系統運轉，循環便能持續供熱。",
+        "ja": "高温の冷媒が室内で放熱すると液体に凝縮する。膨張装置で圧力を下げてから屋外熱交換器へ戻す。温度が下がり、再び吸熱できる状態になる。通常運転中、冷媒は閉じた回路の中にある。ファンやポンプは回路と周囲の空気や水の間の熱移動を助ける。運転を続ける限り、繰り返すサイクルによって連続的に熱を供給できる。"
+      },
+      {
+        "en": "Engineers describe the heating performance using a coefficient of performance, or COP. Suppose a heat pump consumes one kilowatt hour of electricity and delivers three kilowatt hours of heat to a room. Its heating COP is three. The additional two kilowatt hours of energy have been collected from the outdoor environment, so the result does not violate conservation of energy. By comparison, a resistance heater would need approximately three kilowatt hours of electricity to deliver the same heat at the point of use.",
+        "zh": "工程師用性能係數 COP 描述供暖效能。假設熱泵消耗一度電，向室內輸送三度電等值的熱量，供暖 COP 為三。額外兩度的能量來自室外，因此不違反能量守恆。相比之下，電阻暖氣在使用點提供同等熱量大約需要三度電。",
+        "ja": "技術者は成績係数、COPで暖房性能を表す。電力を一キロワット時消費して室内に三キロワット時の熱を供給したとする。暖房COPは三である。追加の二キロワット時は屋外環境から集めたもので、エネルギー保存則に反しない。一方、抵抗式ヒーターでは使用場所で同じ熱量を得るのに約三キロワット時の電力が必要だ。"
+      },
+      {
+        "en": "Actual performance varies with operating conditions. When the outdoor temperature falls, the system usually needs to maintain a larger temperature difference. The compressor may need more work for each unit of heat delivered. Frost can also accumulate on an outdoor coil when conditions are cold and humid. Many systems periodically defrost the coil, temporarily reducing the amount of useful indoor heating. Some installations include supplementary heating for conditions in which the heat pump cannot meet the full demand.",
+        "zh": "實際效能因運行條件而異。室外溫度下降時，系統通常須維持更大溫差。每單位供熱可能需要壓縮機做更多功。寒冷潮濕時室外盤管也可能結霜。許多系統定期除霜，暫時降低有效室內供熱。有些設備包含補充暖氣，以應付熱泵無法滿足全部需求的情形。",
+        "ja": "実際の性能は運転条件によって異なる。外気温が下がると通常はより大きな温度差を維持する必要がある。供給熱量当たりの圧縮機の仕事が増えることもある。寒く湿度が高いと屋外コイルに霜がたまり得る。多くの機器では定期的に除霜し、その間有用な室内暖房が一時的に減る。熱需要をすべて満たせない条件に備え補助暖房を備える設備もある。"
+      },
+      {
+        "en": "A household comparing heating systems should therefore look beyond a single advertised efficiency figure. The climate, insulation, equipment size, electricity tariff and desired indoor temperature all influence yearly expenses. A well insulated building needs less heat in the first place, regardless of the technology used to provide it. The useful lesson is not that a heat pump always delivers exactly three units of heat for one unit of electricity. Rather, it is that moving existing thermal energy can require substantially less purchased energy than producing an equivalent quantity of heat directly.",
+        "zh": "因此家庭比較暖氣系統不應只看單一廣告效率數字。氣候、隔熱、設備容量、電價及室內設定溫度皆影響年度開支。隔熱良好的建築首先所需熱量就較少，不論用何種供熱技術。重點並非熱泵永遠一度電換三度熱；而是搬運現有熱能可能比直接產生同等熱量所需購買能源少得多。",
+        "ja": "したがって暖房方式を比較する家庭は広告の単一効率値だけを見るべきではない。気候、断熱、機器容量、電気料金、設定室温が年間費用に影響する。断熱性のよい建物では暖房技術の種類にかかわらず必要熱量そのものが少ない。重要なのはヒートポンプが常に電力一単位で熱三単位を供給するということではない。既存の熱を移すために購入するエネルギーは、同量の熱を直接生むより大幅に少なく済む場合があるという点だ。"
+      }
+    ],
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "thermal energy",
+        "pos": "noun",
+        "ipa": "/ˈθɜrməl ˈɛnərdʒi/",
+        "zh": "熱能",
+        "ja": "熱エネルギー",
+        "usage": "The answer begins with a distinction between temperature and thermal energy."
+      },
+      {
+        "term": "refrigerant",
+        "pos": "noun",
+        "ipa": "/rɪˈfrɪdʒərənt/",
+        "zh": "冷媒",
+        "ja": "冷媒",
+        "usage": "The central component of an ordinary vapor compression heat pump is a circulating refrigerant."
+      },
+      {
+        "term": "evaporates",
+        "pos": "verb",
+        "ipa": "/ɪˈvæpəˌreɪts/",
+        "zh": "蒸發",
+        "ja": "蒸発する",
+        "usage": "Heat flows into it, and the liquid refrigerant evaporates."
+      },
+      {
+        "term": "compressor",
+        "pos": "noun",
+        "ipa": "/kəmˈprɛsər/",
+        "zh": "壓縮機",
+        "ja": "圧縮機",
+        "usage": "A compressor then raises the pressure of the refrigerant vapor."
+      },
+      {
+        "term": "condenses",
+        "pos": "verb",
+        "ipa": "/kənˈdɛnsɪz/",
+        "zh": "凝結",
+        "ja": "凝縮する",
+        "usage": "As the hot refrigerant releases heat indoors, it condenses into a liquid."
+      },
+      {
+        "term": "coefficient",
+        "pos": "noun",
+        "ipa": "/ˌkoʊəˈfɪʃənt/",
+        "zh": "係數",
+        "ja": "係数",
+        "usage": "Engineers describe the heating performance using a coefficient of performance, or COP."
+      },
+      {
+        "term": "defrost",
+        "pos": "verb",
+        "ipa": "/diˈfrɔst/",
+        "zh": "除霜",
+        "ja": "除霜する",
+        "usage": "Many systems periodically defrost the coil, temporarily reducing the amount of useful indoor heating."
+      },
+      {
+        "term": "supplementary",
+        "pos": "adjective",
+        "ipa": "/ˌsʌpləˈmɛntəri/",
+        "zh": "補充的",
+        "ja": "補助的な",
+        "usage": "Some installations include supplementary heating for conditions in which the heat pump cannot meet the full demand."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at the point of use",
+        "explanation": "在使用點。"
+      },
+      {
+        "term": "as long as",
+        "explanation": "只要。"
+      },
+      {
+        "term": "look beyond",
+        "explanation": "不只看表面。"
+      }
+    ],
+    "business": [
+      {
+        "term": "How does efficiency change at low outdoor temperatures?",
+        "explanation": "低室外溫度時效率如何改變？"
+      },
+      {
+        "term": "Compare annual heating costs under the same conditions.",
+        "explanation": "在相同條件下比較年度暖氣成本。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "making the vapor hot enough to transfer energy",
+        "body": "分詞構句描述前述過程的結果。"
+      },
+      {
+        "title": "regardless of the technology used",
+        "body": "regardless of 表不論，used 是過去分詞修飾 technology。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does a heating COP of three mean?",
+        "answer": "Three units of heat delivered per unit of electricity consumed."
+      },
+      {
+        "question": "Why can frost lower performance?",
+        "answer": "Defrosting temporarily reduces useful indoor heat."
+      }
+    ],
+    "quality": "原創教學文章；數字與情境為教學示例。",
+    "wordCount": 563
+  }
+}
