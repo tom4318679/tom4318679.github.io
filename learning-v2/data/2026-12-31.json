@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2026-12-31｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Could I Have a Window Seat?、How Heat Pumps Move Heat in Winter、Why Airplane Windows Are Rounded、The Economics of Sunk Costs、Why Accurate Predictions Can Still Lead to Bad Decisions、配当性向と総還元性向の違い、特徴量ストアと学習・推論間の整合性、除夜の鐘と百八つの煩悩。",
+  "parts": [
+    "2026-12-31-en-1.json",
+    "2026-12-31-en-2.json",
+    "2026-12-31-en-3.json",
+    "2026-12-31-en-4.json",
+    "2026-12-31-en-5.json",
+    "2026-12-31-ja-1.json",
+    "2026-12-31-ja-2.json",
+    "2026-12-31-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 318,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 563,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 580,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 594,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 963,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1166,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1183,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1188,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
