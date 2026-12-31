@@ -1,0 +1,218 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-31-4",
+    "date": "2026-12-31",
+    "title": "The Economics of Sunk Costs",
+    "why": "掌握沉沒成本、機會成本與增量分析，避免把歷史支出當成繼續投資的理由。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OpenStax｜Identify Relevant Information for Decision-Making",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+        "note": "沉沒成本及攸關成本的管理會計背景。"
+      },
+      {
+        "label": "OpenStax｜Budget Constraint",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "note": "機會成本與邊際選擇。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Deep Dive",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A company has spent two hundred thousand dollars developing a new scheduling application. After a year of work, the market has changed, and a competitor offers a similar product at a lower price. The project manager must decide whether to allocate another eighty thousand dollars to finish the application. During the meeting, one executive argues that abandoning the project would waste everything the firm has already invested. Another asks a different question: given what we know today, would we choose to spend the additional money? The distinction between these questions lies at the heart of sunk cost reasoning.",
+        "zh": "一家企業花了二十萬美元開發排程應用。經過一年，市場改變，競爭者提供更便宜的類似產品。專案經理必須決定是否再撥八萬美元完成應用。會議中一位主管認為放棄專案會浪費公司所有已投入資源。另一人則問：根據今天知道的情況，我們會選擇再花這筆錢嗎？兩個問題的區別正是沉沒成本思維的核心。",
+        "ja": "ある企業がスケジュール管理アプリの開発に二十万ドルを費やした。一年後、市場が変化し、競合企業が類似製品を安く提供している。責任者は完成にさらに八万ドルを配分するか決めなければならない。会議である幹部は中止すると過去の投資がすべて無駄になると主張する。別の幹部は、今日分かっている情報で追加支出を選ぶのかと問う。この二つの問いの違いが埋没費用の考え方の核心である。"
+      },
+      {
+        "en": "A sunk cost is a past expense that cannot be recovered through any of the options currently available. If the initial development expense is irretrievable, continuing the project will not bring those dollars back simply because more money is spent. Stopping will not bring them back either. The historical outlay is identical under both decisions. Comparing the alternatives therefore requires identifying the costs and benefits that actually differ from this point onward. This is often called incremental analysis.",
+        "zh": "沉沒成本是目前任何選項都無法回收的過去支出。若初始開發支出不可回收，繼續專案不會單因再花錢就拿回資金；停止亦不會。兩個決策下歷史投入相同。因此比較選項要找出從此刻起實際不同的成本與利益，這常稱為增量分析。",
+        "ja": "埋没費用とは現在選べるどの選択肢によっても回収できない過去の支出である。初期開発費が回収不能なら、追加支出だけでは取り戻せない。中止しても同じだ。どちらの決定でも過去の支出は同じである。したがって選択肢を比較するには、これから実際に異なる費用と便益を特定する必要がある。これは差額分析と呼ばれることが多い。"
+      },
+      {
+        "en": "Suppose management estimates that the completed product could generate fifty thousand dollars in future net receipts before the remaining development expense. Spending another eighty thousand dollars would then produce an expected incremental loss of thirty thousand dollars. Abandoning the project would avoid that expense. If these are the only relevant differences, stopping is the better choice. Conversely, if new evidence indicates future net receipts of one hundred and twenty thousand dollars, finishing could create an incremental gain of forty thousand dollars. The original expense remains unchanged in both scenarios.",
+        "zh": "假設管理層估計完成產品後未來淨收入五萬美元，尚未扣除剩餘開發費。再花八萬將產生預期增量損失三萬美元，放棄可避免該支出。如果這些是唯一相關差異，停止較好。反之若新證據指向未來淨收入十二萬美元，完成可能產生增量利益四萬。兩情境中原始支出均不變。",
+        "ja": "完成品から残りの開発費を差し引く前に五万ドルの将来純収入が見込めるとする。八万ドルを追加支出すれば、差額では三万ドルの損失が見込まれる。中止すればその費用を避けられる。他に関連する違いがなければ中止がよい。反対に新たな証拠から十二万ドルの純収入を予想できるなら、完成で四万ドルの差額利益が得られ得る。どちらのシナリオでも初期費用は変わらない。"
+      },
+      {
+        "en": "Opportunity cost makes the comparison more complete. Developers who continue working on one project cannot devote the same hours to another project at the same time. A promising alternative might create value using the same staff and funding. If continuing the scheduling application prevents the company from pursuing a more profitable initiative, the foregone benefit should enter the decision. Opportunity cost is not necessarily recorded as an expense in the accounting system, but it is economically significant.",
+        "zh": "機會成本讓比較更完整。開發人員繼續某專案時，不能同時將相同工時用於另一專案。有前景的替代方案可能利用相同人員及資金創造價值。若繼續排程應用阻礙公司推動更有利可圖的計畫，放棄的利益應納入決策。機會成本未必在會計系統記載為費用，但經濟意義重大。",
+        "ja": "機会費用を考慮すると比較はより完全になる。一つのプロジェクトを続ける開発者は同じ時間を別の案件に使えない。有望な代替案が同じ人員と資金で価値を生むかもしれない。アプリを継続することでより利益の大きな事業に着手できなくなるなら、失われる便益も判断に含めるべきだ。機会費用は会計システムに費用として記録されるとは限らないが、経済的には重要である。"
+      },
+      {
+        "en": "Not every cost associated with earlier decisions is sunk. A partially completed product may have a resale value, and an existing contract might require a payment only if the company cancels it. Such proceeds or cancellation charges differ between future alternatives and are therefore relevant. Likewise, knowledge gained through earlier development could reduce future costs. It is important to distinguish the historical expenditure from the assets, capabilities, obligations and information that it has created. Those consequences may influence what is possible today.",
+        "zh": "並非所有與過往決策相關的成本都已沉沒。未完成產品可能有轉售價值，既有合約可能僅在公司解約時要求付款。這些收入或解約費在未來選項間不同，因此相關。同樣地，先前開發取得的知識可能降低未來成本。應區分歷史支出與其創造的資產、能力、義務及資訊。這些後果可能影響今日可行選項。",
+        "ja": "過去の判断に関わる費用がすべて埋没しているわけではない。未完成製品に売却価値があり、契約解除の場合だけ違約金が発生することもある。その収入や解約料は将来の選択肢で異なるため関連がある。また過去の開発で得た知識が将来費用を下げる可能性もある。過去の支出と、それにより生じた資産、能力、義務、情報を区別することが大切だ。それらは現在可能な選択に影響し得る。"
+      },
+      {
+        "en": "In organizations, psychological and institutional pressures can make the rule difficult to follow. A manager may fear that acknowledging a failed project will damage her reputation. Teams may interpret persistence as a sign of commitment, even when the original assumptions are no longer valid. A review process can counteract this tendency by setting measurable milestones, recording assumptions before investment and inviting independent evaluation. Revising the plan in response to new evidence should be treated as responsible management rather than automatic evidence of incompetence.",
+        "zh": "組織中的心理及制度壓力讓原則難以遵循。主管可能擔心承認失敗專案損害聲譽。即使原始假設已失效，團隊仍可能把堅持視為承諾表現。審查流程可透過設定可測里程碑、投資前記錄假設、邀請獨立評估對抗此傾向。因新證據修訂計畫應視為負責任管理，而非自動認定能力不足。",
+        "ja": "組織では心理的・制度的な圧力により原則に従いにくい場合がある。責任者は失敗を認めると評判が損なわれると恐れるかもしれない。当初の前提が無効でも、継続を献身の証と捉えるチームもある。測定可能な節目を設定し、投資前の前提を記録し、独立した評価を求める審査プロセスはこの傾向を抑えられる。新たな証拠に応じた計画修正は自動的に無能の証ではなく、責任ある経営と扱うべきだ。"
+      },
+      {
+        "en": "The same principle applies outside business. Someone who has bought a nonrefundable ticket may choose not to attend an event if another use of the evening is more valuable. The payment deserves attention when judging the original purchase, but it should not be confused with a future benefit of attending. A disciplined decision maker uses history to learn, not to create an obligation to repeat an unproductive choice. The question is whether the next step is worthwhile, considering the alternatives, uncertainty and consequences that still lie ahead.",
+        "zh": "同一原則也適用於商業之外。買了不可退款票券的人，如果晚上另有更有價值的用途，可選擇不參加活動。評估原本購買時應重視付款，卻不應將其混淆為參與的未來利益。自律的決策者利用歷史學習，而非製造重複無效選擇的義務。問題是考量替代方案、不確定性及仍在前方的後果，下一步是否值得。",
+        "ja": "同じ原則はビジネス以外にも当てはまる。払い戻しできない券を購入した人でも、その晩により価値のある過ごし方があれば参加しない選択をできる。元の購入判断を評価するなら支払いは重要だが、参加による将来便益と混同すべきではない。規律ある意思決定者は過去から学ぶのであって、生産性のない選択を繰り返す義務を作らない。代替案、不確実性、今後の結果を踏まえて次の一歩に価値があるかが問題だ。"
+      }
+    ],
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "allocate",
+        "pos": "verb",
+        "ipa": "/ˈæləˌkeɪt/",
+        "zh": "配置",
+        "ja": "配分する",
+        "usage": "The project manager must decide whether to allocate another eighty thousand dollars to finish the application."
+      },
+      {
+        "term": "abandoning",
+        "pos": "verb",
+        "ipa": "/əˈbændənɪŋ/",
+        "zh": "放棄",
+        "ja": "中止する",
+        "usage": "During the meeting, one executive argues that abandoning the project would waste everything the firm has already invested."
+      },
+      {
+        "term": "irretrievable",
+        "pos": "adjective",
+        "ipa": "/ˌɪrɪˈtrivəbəl/",
+        "zh": "不可回收的",
+        "ja": "回収不能な",
+        "usage": "If the initial development expense is irretrievable, continuing the project will not bring those dollars back simply because more money is spent."
+      },
+      {
+        "term": "outlay",
+        "pos": "noun",
+        "ipa": "/ˈaʊtˌleɪ/",
+        "zh": "支出",
+        "ja": "支出額",
+        "usage": "The historical outlay is identical under both decisions."
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmɛntəl/",
+        "zh": "增量的",
+        "ja": "差額の",
+        "usage": "This is often called incremental analysis."
+      },
+      {
+        "term": "receipts",
+        "pos": "noun",
+        "ipa": "/rɪˈsits/",
+        "zh": "收入款項",
+        "ja": "受取額",
+        "usage": "Suppose management estimates that the completed product could generate fifty thousand dollars in future net receipts before the remaining development expense."
+      },
+      {
+        "term": "foregone",
+        "pos": "adjective",
+        "ipa": "/fɔrˈɡɔn/",
+        "zh": "已放棄的",
+        "ja": "失われた",
+        "usage": "If continuing the scheduling application prevents the company from pursuing a more profitable initiative, the foregone benefit should enter the decision."
+      },
+      {
+        "term": "resale",
+        "pos": "noun",
+        "ipa": "/ˈriˌseɪl/",
+        "zh": "轉售",
+        "ja": "再販売",
+        "usage": "A partially completed product may have a resale value, and an existing contract might require a payment only if the company cancels it."
+      },
+      {
+        "term": "expenditure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɛndətʃər/",
+        "zh": "支出",
+        "ja": "支出",
+        "usage": "It is important to distinguish the historical expenditure from the assets, capabilities, obligations and information that it has created."
+      },
+      {
+        "term": "institutional",
+        "pos": "adjective",
+        "ipa": "/ˌɪnstəˈtuʃənəl/",
+        "zh": "制度的",
+        "ja": "制度的な",
+        "usage": "In organizations, psychological and institutional pressures can make the rule difficult to follow."
+      },
+      {
+        "term": "counteract",
+        "pos": "verb",
+        "ipa": "/ˌkaʊntərˈækt/",
+        "zh": "抵銷",
+        "ja": "対抗する",
+        "usage": "A review process can counteract this tendency by setting measurable milestones, recording assumptions before investment and inviting independent evaluation."
+      },
+      {
+        "term": "incompetence",
+        "pos": "noun",
+        "ipa": "/ɪnˈkɑmpətəns/",
+        "zh": "能力不足",
+        "ja": "無能",
+        "usage": "Revising the plan in response to new evidence should be treated as responsible management rather than automatic evidence of incompetence."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "from this point onward",
+        "explanation": "從此刻起。"
+      },
+      {
+        "term": "enter the decision",
+        "explanation": "納入決策。"
+      },
+      {
+        "term": "in response to",
+        "explanation": "因應。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Evaluate the incremental benefits and costs.",
+        "explanation": "評估增量利益及成本。"
+      },
+      {
+        "term": "What is the opportunity cost of keeping the project?",
+        "explanation": "保留專案的機會成本是多少？"
+      },
+      {
+        "term": "The original expenditure is not recoverable.",
+        "explanation": "原始支出不可回收。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "would otherwise pass / would choose",
+        "body": "would 表假設下的選擇。"
+      },
+      {
+        "title": "not necessarily recorded as an expense",
+        "body": "部分否定：未必記為費用。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Should the company spend 80,000 to earn future net receipts of 50,000?",
+        "answer": "Not on these assumptions; incremental loss is 30,000."
+      },
+      {
+        "question": "Why can a cancellation charge be relevant?",
+        "answer": "It may differ between options."
+      },
+      {
+        "question": "What is opportunity cost?",
+        "answer": "The value of the best alternative forgone."
+      }
+    ],
+    "quality": "原創教學文章；數字與情境為教學示例。",
+    "wordCount": 594
+  }
+}
