@@ -1,0 +1,257 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-31-5",
+    "date": "2026-12-31",
+    "title": "Why Accurate Predictions Can Still Lead to Bad Decisions",
+    "why": "區分預測指標與決策效益，理解分類閾值、成本矩陣、校準及營運限制。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Google for Developers｜Accuracy, recall, precision, and related metrics",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+        "note": "分類指標與錯誤成本的關聯；本文案例與數字為自行設計。"
+      },
+      {
+        "label": "Google for Developers｜Machine Learning Glossary",
+        "url": "https://developers.google.com/machine-learning/glossary",
+        "note": "分類閾值等術語。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "contentType": "Deep Dive",
+    "readingTime": "8–10 min",
+    "paragraphs": [
+      {
+        "en": "A financial services company is evaluating two approaches to detecting suspicious transactions. Its data science team presents a dashboard showing the percentage of correctly classified transactions for each approach. Senior management initially prefers the approach with the higher accuracy, assuming that fewer mistakes must necessarily mean less financial risk. However, an operations manager points out that missing a genuinely fraudulent transaction can have very different consequences from asking an employee to review a legitimate one. The meeting exposes a fundamental distinction: a prediction is an estimate of an uncertain outcome, whereas a decision is an action taken in response to that estimate.",
+        "zh": "一家金融服務公司評估兩種可疑交易偵測方法。資料科學團隊展示各方法的交易分類正確率。高階管理層起初偏好準確率較高的方法，假設錯誤少必然意味風險較低。但營運主管指出，漏掉真正的不正交易和請員工審查合法交易的後果截然不同。會議揭露根本區別：預測是對不確定結果的估計，決策則是針對該估計採取的行動。",
+        "ja": "金融サービス企業が不審取引を検出する二つの手法を評価する。データ科学チームは取引の分類が正しかった割合をダッシュボードに示す。経営陣は当初、誤りが少なければ金融リスクも小さいはずだとして、正解率が高い手法を好む。しかし運用責任者は本当に不正な取引を見逃すことと、正当な取引を従業員に確認させることでは結果が大きく異なると指摘する。この会議は根本的な区別を示す。予測とは不確実な結果の推定であり、意思決定とはその推定を受けて取る行動である。"
+      },
+      {
+        "en": "Consider an illustrative dataset of ten thousand transactions, one hundred of which are eventually confirmed as fraudulent. A trivial classifier that labels every transaction as legitimate achieves ninety-nine percent accuracy. Nevertheless, it detects none of the fraudulent transactions. Its recall, defined as the proportion of actual positives that are identified, is zero. Its impressive accuracy is a consequence of the low prevalence of fraud rather than evidence of useful discrimination. When an outcome is rare, a model can appear successful under an aggregate metric while failing completely on the very cases that motivated its development.",
+        "zh": "考慮一組示例資料共一萬件交易，其中一百件最終確認不正。將每件交易標為合法的簡單分類器可達百分之九十九準確率，卻未偵測任何不正。召回率定義為實際正例中被識別的比例，因此為零。亮眼準確率源於不正低盛行率，而非有效辨別能力的證據。結果罕見時，模型在彙總指標下看似成功，卻在促使開發的關鍵案件上完全失敗。",
+        "ja": "一万件の取引のうち百件が最終的に不正と確認された例を考える。すべてを正当と分類する単純な分類器でも正解率は九十九パーセントだ。しかし不正取引は一件も検出できない。実際の正例のうち検出した割合である再現率はゼロとなる。高い正解率は不正の発生率が低い結果であって、有用な識別能力の証拠ではない。結果がまれなら集計指標で成功に見えても、そもそも開発の動機となった案件で完全に失敗することがある。"
+      },
+      {
+        "en": "Now suppose a more sophisticated scoring model flags eighty of the one hundred fraudulent transactions, along with one hundred and ninety-eight of the nine thousand nine hundred legitimate transactions. Its confusion matrix contains eighty true positives, twenty false negatives, one hundred and ninety-eight false positives, and nine thousand seven hundred and two true negatives. The resulting accuracy is ninety-seven point eight two percent, lower than that of the trivial classifier. However, recall has risen to eighty percent, and precision, the fraction of flagged cases that actually contain fraud, is approximately twenty-eight point eight percent.",
+        "zh": "假設較複雜的評分模型標記百件不正中的八十件，以及九千九百件合法交易中的一百九十八件。混淆矩陣有八十真正例、二十假負例、一百九十八假正例及九千七百零二真負例。準確率百分之九十七點八二，低於簡單分類器。但召回率提升至百分之八十，精確率即被標記者中確為不正的比例，約百分之二十八點八。",
+        "ja": "より高度なスコアモデルが百件の不正のうち八十件と、九千九百件の正当取引のうち百九十八件にフラグを立てるとする。混同行列は真陽性八十、偽陰性二十、偽陽性百九十八、真陰性九千七百二となる。正解率は九十七・八二パーセントで単純分類器より低い。一方、再現率は八十パーセント、フラグ付き案件のうち実際に不正である割合の適合率は約二十八・八パーセントだ。"
+      },
+      {
+        "en": "To translate these figures into a decision, assume that every flagged transaction receives a manual review costing five dollars. Assume also that a missed fraudulent transaction produces an average loss of one hundred dollars, and that review perfectly prevents this particular loss when it identifies a fraudulent transaction. These are deliberately simplified assumptions. The classifier that never flags anything incurs ten thousand dollars in missed fraud losses. The scoring model triggers two hundred and seventy-eight reviews, costing one thousand three hundred and ninety dollars, and misses twenty fraudulent cases, costing two thousand dollars. Its total expected cost is three thousand three hundred and ninety dollars.",
+        "zh": "為將數字轉成決策，假設每件被標記的交易接受人工審查，成本五美元；另假設每件漏報不正平均損失一百美元，且審查識別不正時能完全防止此損失。這些是刻意簡化的假設。完全不標記的分類器漏報損失一萬美元。評分模型觸發二百七十八次審查，成本一千三百九十美元；漏掉二十件不正，成本二千美元。總預期成本三千三百九十美元。",
+        "ja": "これらの数字を意思決定に結びつけるため、フラグ付き取引は一件五ドルで人手による審査を受けると仮定する。不正を見逃すと平均百ドルの損失が生じ、審査で検出した場合にはこの損失を完全に防げるとする。意図的に単純化した仮定である。一切フラグを立てない分類器の見逃し損失は一万ドルとなる。スコアモデルの審査は二百七十八件、一千三百九十ドルで、不正の見逃し二十件が二千ドル。合計期待費用は三千三百九十ドルである。"
+      },
+      {
+        "en": "The comparison demonstrates why the cost matrix matters. Treating all classification errors as equally undesirable implicitly assigns them the same weight. Real organizations seldom face such symmetrical consequences. The cost of investigating a benign transaction may involve staff time, customer inconvenience and delayed processing. The cost of missing fraud may depend on the amount involved, the probability of recovery and other downstream consequences. These components should be defined with the relevant business departments. A model developer cannot infer the appropriate tradeoff solely from the statistical distribution of the training data.",
+        "zh": "此比較顯示成本矩陣的重要性。將所有分類錯誤視為同等不理想，隱含同樣權重。實際組織很少面對如此對稱後果。調查合法交易的成本可能包括員工時間、客戶不便與處理延遲。漏報不正成本可能取決於金額、追回機率及其他後續後果。應與相關業務部門定義這些要素。模型開發者無法僅從訓練資料統計分布推知適當取捨。",
+        "ja": "この比較は費用行列の重要性を示す。すべての分類誤りを等しく望ましくないと扱うことは同じ重みを割り当てることを暗黙に意味する。実際の組織で結果がこのように対称であることは少ない。正当な取引を調査する費用には人員の時間、顧客の不便、処理の遅延がある。不正見逃しの費用は金額、回収可能性、その他の後続影響によって異なり得る。これらは関連部署と定義すべきであり、開発者は学習データの統計分布だけから適切な取引条件を推論できない。"
+      },
+      {
+        "en": "A scoring model often produces a continuous estimate of risk rather than a binary classification. The operational threshold determines which scores lead to review. Lowering the threshold usually increases the number of flagged transactions, potentially catching additional fraud while increasing the workload. Raising it has the opposite tendency. Suppose a stricter threshold yields sixty genuine detections and forty false alarms. Under the simplified assumptions above, one hundred reviews cost five hundred dollars, and forty missed cases cost four thousand dollars. The resulting cost of four thousand five hundred dollars exceeds that of the previous operating point, despite the stricter policy's higher precision.",
+        "zh": "評分模型經常產生連續風險估計，不是二元分類。營運閾值決定哪些分數導致審查。降低閾值通常增加標記交易數，可能抓到更多不正，也增加工作量；提高則有反向傾向。假設嚴格閾值產生六十真正偵測及四十假警報。在前述簡化假設下，一百次審查五百美元，四十漏報四千美元。總成本四千五百美元高於前一運作點，即使嚴格政策精確率更高。",
+        "ja": "スコアモデルは二値分類ではなく連続的なリスク推定を出すことが多い。運用しきい値が審査対象を決める。下げれば通常フラグ件数が増え、追加の不正を検出できる可能性とともに作業負荷も増える。上げれば逆の傾向になる。厳しいしきい値で真の検出六十件、誤警報四十件とする。先ほどの仮定では百件の審査費用は五百ドル、四十件の見逃し費用は四千ドル。適合率が高くても合計四千五百ドルは前の運用点より高い。"
+      },
+      {
+        "en": "Probability calibration provides another dimension of evaluation. If a system assigns a probability of twenty percent to a large collection of comparable cases, approximately one fifth should eventually exhibit the outcome for the estimate to be well calibrated in that region. Discrimination, by contrast, concerns how effectively scores rank positive cases above negative cases. A model can rank transactions well while systematically overestimating the absolute probability of fraud. Such a discrepancy becomes important when decisions depend on expected monetary losses rather than rankings alone. Calibration should be assessed on representative data, with attention to changes in the underlying population.",
+        "zh": "機率校準提供另一評估面向。如果系統對大量可比案件給出百分之二十機率，該區間要校準良好，最終應約五分之一出現結果。辨別力則關心分數將正例排在負例之前的能力。模型可將交易排序良好，卻系統性高估不正絕對機率。決策依靠預期金錢損失而不只是排序時，差異很重要。應使用具代表性資料評估校準，並注意基礎母體變化。",
+        "ja": "確率の校正も別の評価軸である。同程度の案件多数に二十パーセントの確率を割り当てるなら、その領域で適切に校正されているためには最終的におよそ五分の一で結果が生じるべきだ。一方、識別力は正例を負例より上位にできるかに関係する。取引の順位づけが優れていても不正の絶対確率を系統的に過大評価するモデルはあり得る。順位だけでなく期待金銭損失で判断する場合、この食い違いは重要になる。代表性のあるデータで校正を評価し、母集団の変化にも注意する。"
+      },
+      {
+        "en": "Capacity constraints complicate matters further. If the review team can handle only one hundred cases per day, sending two hundred and seventy-eight alerts to its queue may be infeasible. Unreviewed alerts could accumulate, creating delays that undermine the assumed benefit of detection. The organization might prioritize cases according to expected preventable loss, increase review capacity, or redesign its workflow. Each option entails costs and constraints. Furthermore, an investigation may not prevent every loss, meaning that the effectiveness of the intervention itself must be evaluated rather than presumed.",
+        "zh": "容量限制讓問題更複雜。如果審查團隊每天只能處理一百件，將二百七十八則警報加入佇列可能不可行。未審查警報累積，可能造成延誤並削弱假設的偵測效益。組織可能依預期可防止損失決定優先順序、擴增審查容量或重設工作流程。各方案都有成本與限制。此外調查未必防止所有損失，所以須評估干預本身有效性，而非直接假定。",
+        "ja": "処理能力の制約はさらに問題を複雑にする。審査チームが一日百件しか処理できないなら二百七十八件の警報をキューに送るのは実行困難かもしれない。未審査の警報が蓄積し、遅延によって仮定された検出便益が損なわれ得る。予防可能な期待損失に基づき優先順位をつけ、能力を増やし、または業務プロセスを再設計することも考えられる。どの選択にも費用と制約がある。調査ですべての損失を防げるとは限らないため、介入自体の効果を仮定せず評価する必要がある。"
+      },
+      {
+        "en": "Fairness and governance also require attention. A system that flags some groups disproportionately may create burdens that a monetary cost calculation fails to capture. Historic labels may reflect which transactions were previously investigated, rather than the true distribution of fraud. If the new policy changes who receives scrutiny, subsequent training labels may change as well. Monitoring should therefore include data quality, subgroup performance where appropriate, customer impact and the results of human review. A statistically attractive threshold is not a substitute for clear rules, accountability and a process for correcting mistakes.",
+        "zh": "公平性與治理亦須注意。若系統不成比例標記某些群體，可能造成金錢成本計算未捕捉的負擔。歷史標籤可能反映此前哪些交易受調查，而非真實不正分布。若新政策改變誰受審查，後續訓練標籤可能也改變。監控應包括資料品質、適當的分群效能、客戶影響及人工審查結果。統計上吸引人的閾值不能取代清楚規則、問責及修正錯誤流程。",
+        "ja": "公平性とガバナンスにも注意が必要だ。特定の集団に不釣り合いにフラグを立てるシステムは、金銭的計算で捉えられない負担を生むことがある。過去のラベルは真の不正分布より、以前どの取引が調査されたかを反映しているかもしれない。新方針で調査対象が変わると、その後の学習ラベルも変わり得る。データ品質、適切な場合の区分別性能、顧客影響、人手審査の結果を監視すべきだ。統計的に魅力的なしきい値は明確なルール、説明責任、誤りの訂正手続きの代わりにはならない。"
+      },
+      {
+        "en": "The evaluation committee finally decides to compare candidate policies using both statistical metrics and an explicit description of their operational consequences. Accuracy remains useful for answering a narrow question about classification correctness, but it is no longer treated as the ultimate objective. The example highlights a broader lesson for predictive analytics: the value of a prediction depends on the decision it enables, the options available to the decision maker and the consequences of acting or failing to act. A well designed system connects the mathematics of uncertainty to the practical objectives and limitations of the institution using it.",
+        "zh": "評估委員會最後決定以統計指標及明確描述營運後果比較候選政策。準確率仍可回答分類正確性這一狹義問題，但不再視為終極目標。案例凸顯預測分析的普遍教訓：預測價值取決於它所支援的決策、決策者可用的選項，以及採取或未採取行動的後果。良好設計的系統將不確定性的數學連接至使用機構的實際目標及限制。",
+        "ja": "評価委員会は最終的に、統計指標と運用上の結果の明示的な説明の両方で候補方針を比較することにした。正解率は分類の正しさという狭い問いには有用だが、最終目標とは扱わない。この例は予測分析のより広い教訓を示す。予測の価値は可能になる意思決定、意思決定者にある選択肢、行動するかしないかの結果に依存する。よく設計されたシステムは不確実性の数学を、それを使う組織の実務目標と制約に結びつける。"
+      }
+    ],
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "prevalence",
+        "pos": "noun",
+        "ipa": "/ˈprɛvələns/",
+        "zh": "盛行率",
+        "ja": "発生率",
+        "usage": "Its impressive accuracy is a consequence of the low prevalence of fraud rather than evidence of useful discrimination."
+      },
+      {
+        "term": "discrimination",
+        "pos": "noun",
+        "ipa": "/dɪˌskrɪməˈneɪʃən/",
+        "zh": "辨別力",
+        "ja": "識別力",
+        "usage": "Its impressive accuracy is a consequence of the low prevalence of fraud rather than evidence of useful discrimination."
+      },
+      {
+        "term": "confusion matrix",
+        "pos": "noun",
+        "ipa": "/kənˈfjuʒən ˈmeɪtrɪks/",
+        "zh": "混淆矩陣",
+        "ja": "混同行列",
+        "usage": "Its confusion matrix contains eighty true positives, twenty false negatives, one hundred and ninety-eight false positives, and nine thousand seven hundred and two true negatives."
+      },
+      {
+        "term": "precision",
+        "pos": "noun",
+        "ipa": "/prɪˈsɪʒən/",
+        "zh": "精確率",
+        "ja": "適合率",
+        "usage": "However, recall has risen to eighty percent, and precision, the fraction of flagged cases that actually contain fraud, is approximately twenty-eight point eight percent."
+      },
+      {
+        "term": "symmetrical",
+        "pos": "adjective",
+        "ipa": "/sɪˈmɛtrɪkəl/",
+        "zh": "對稱的",
+        "ja": "対称的な",
+        "usage": "Real organizations seldom face such symmetrical consequences."
+      },
+      {
+        "term": "downstream",
+        "pos": "adjective",
+        "ipa": "/ˈdaʊnˌstrim/",
+        "zh": "下游的",
+        "ja": "後続の",
+        "usage": "The cost of missing fraud may depend on the amount involved, the probability of recovery and other downstream consequences."
+      },
+      {
+        "term": "threshold",
+        "pos": "noun",
+        "ipa": "/ˈθrɛʃˌhoʊld/",
+        "zh": "閾值",
+        "ja": "しきい値",
+        "usage": "The operational threshold determines which scores lead to review."
+      },
+      {
+        "term": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkæləˈbreɪʃən/",
+        "zh": "校準",
+        "ja": "校正",
+        "usage": "Probability calibration provides another dimension of evaluation."
+      },
+      {
+        "term": "discrepancy",
+        "pos": "noun",
+        "ipa": "/dɪˈskrɛpənsi/",
+        "zh": "差異",
+        "ja": "食い違い",
+        "usage": "Such a discrepancy becomes important when decisions depend on expected monetary losses rather than rankings alone."
+      },
+      {
+        "term": "infeasible",
+        "pos": "adjective",
+        "ipa": "/ɪnˈfizəbəl/",
+        "zh": "不可行的",
+        "ja": "実行困難な",
+        "usage": "If the review team can handle only one hundred cases per day, sending two hundred and seventy-eight alerts to its queue may be infeasible."
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvɛnʃən/",
+        "zh": "干預",
+        "ja": "介入",
+        "usage": "Furthermore, an investigation may not prevent every loss, meaning that the effectiveness of the intervention itself must be evaluated rather than presumed."
+      },
+      {
+        "term": "disproportionately",
+        "pos": "adverb",
+        "ipa": "/ˌdɪsprəˈpɔrʃənətli/",
+        "zh": "不成比例地",
+        "ja": "不釣り合いに",
+        "usage": "A system that flags some groups disproportionately may create burdens that a monetary cost calculation fails to capture."
+      },
+      {
+        "term": "scrutiny",
+        "pos": "noun",
+        "ipa": "/ˈskrutəni/",
+        "zh": "仔細審查",
+        "ja": "精査",
+        "usage": "If the new policy changes who receives scrutiny, subsequent training labels may change as well."
+      },
+      {
+        "term": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "zh": "問責",
+        "ja": "説明責任",
+        "usage": "A statistically attractive threshold is not a substitute for clear rules, accountability and a process for correcting mistakes."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "assign them the same weight",
+        "explanation": "給予相同權重。"
+      },
+      {
+        "term": "as well",
+        "explanation": "同樣、也。"
+      },
+      {
+        "term": "rather than presumed",
+        "explanation": "而非主觀假定。"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the expected cost per operating point?",
+        "explanation": "每一運作點的預期成本是多少？"
+      },
+      {
+        "term": "Validate calibration on representative data.",
+        "explanation": "用具代表性資料驗證校準。"
+      },
+      {
+        "term": "We must account for review capacity.",
+        "explanation": "必須納入審查容量。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "the proportion of actual positives that are identified",
+        "body": "that 子句限定真正正例中被識別者。"
+      },
+      {
+        "title": "rather than evidence of useful discrimination",
+        "body": "rather than 用來反駁看似理所當然的解釋。"
+      },
+      {
+        "title": "If the new policy changes who receives scrutiny…",
+        "body": "who 引導內嵌疑問句，表示誰受審查。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Compute accuracy of the model.",
+        "answer": "(80+9702)/10000 = 97.82%."
+      },
+      {
+        "question": "Compute its review and missed fraud cost.",
+        "answer": "278×5+20×100 = 3390 dollars."
+      },
+      {
+        "question": "Which is more expensive under the example's assumptions: the stricter or earlier threshold?",
+        "answer": "The stricter threshold: 4500 versus 3390."
+      },
+      {
+        "question": "Why does calibration matter?",
+        "answer": "Expected-value decisions rely on meaningful absolute probabilities."
+      }
+    ],
+    "quality": "原創教學文章；數字與情境為教學示例。",
+    "wordCount": 963
+  }
+}
