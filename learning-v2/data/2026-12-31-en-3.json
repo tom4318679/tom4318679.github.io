@@ -1,0 +1,177 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2026-12-31-3",
+    "date": "2026-12-31",
+    "title": "Why Airplane Windows Are Rounded",
+    "why": "了解機艙加壓、應力集中、疲勞及客機結構設計。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Federal Aviation Administration｜Aircraft structural design lessons",
+        "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV",
+        "note": "航空結構應力、金屬疲勞與圓角開口的工程背景；本文聚焦一般原理。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "General Reading",
+    "readingTime": "5–7 min",
+    "paragraphs": [
+      {
+        "en": "A passenger who looks around a modern airplane may notice that almost every cabin window has rounded corners. The shape seems so familiar that few travelers stop to ask why it exists. A rectangular window would be easier to draw on a piece of paper, and it might appear to provide a slightly larger view. Yet the shape of an opening in a pressurized aircraft is not simply a matter of decoration. It affects the way forces are distributed through the surrounding structure.",
+        "zh": "乘客環顧現代客機時可能發現幾乎每扇客艙窗戶都有圓角。形狀如此熟悉，以致少有人停下來詢問原因。矩形窗在紙上比較容易畫，看似也能提供略大的視野。然而加壓飛機的開口形狀不單是裝飾問題；它影響力如何分散於周圍結構。",
+        "ja": "現代の旅客機を見回すと、ほぼすべての客室窓に丸い角があることに気づくかもしれない。見慣れた形なので理由を考える旅行者は少ない。長方形の窓は紙に描きやすく、視界も少し広くなりそうだ。しかし与圧された航空機の開口部の形は単なる装飾ではない。周囲の構造に力がどのように分布するかに影響する。"
+      },
+      {
+        "en": "Air pressure decreases with altitude. At the cruising height of a passenger jet, the air outside is much less dense than the air near the surface of the earth. The cabin is pressurized to provide a more comfortable environment for occupants. Consequently, the pressure inside the fuselage is normally greater than the pressure outside during cruise. The outer shell must resist the resulting forces, while also supporting loads associated with flight, landing, and the equipment installed inside.",
+        "zh": "氣壓隨高度降低。在客機巡航高度，外部空氣密度遠低於接近地表的空氣。客艙加壓以提供乘員較舒適環境。因此巡航時機身內壓通常大於外壓。外殼必須抵抗產生的力，也承受飛行、降落與內部設備相關的荷重。",
+        "ja": "気圧は高度が上がると低下する。旅客機の巡航高度では外気の密度は地表付近よりずっと低い。乗員に快適な環境を提供するため客室を与圧する。そのため巡航中は通常、胴体内部の圧力が外部より高い。外殻はそれによる力に耐え、飛行や着陸、内部機器に伴う荷重も支えなければならない。"
+      },
+      {
+        "en": "Imagine pulling on both ends of a flat sheet of metal. If the sheet is uniform and has no holes, the load can spread across its width. If an opening is cut into the middle, however, the material around the opening must carry the load that would otherwise pass through the missing material. The flow of force is disturbed. The local stress near the edges can be greater than the average stress in the sheet. Engineers call this effect stress concentration.",
+        "zh": "想像拉扯一片平坦金屬板兩端。若板均勻無孔，荷重可散布於板寬。若中央切出開口，周圍材料必須承擔原本通過缺失材料的荷重。力流受擾，邊緣局部應力可高於板材平均值。工程師稱此為應力集中。",
+        "ja": "平らな金属板の両端を引っ張ることを想像しよう。一様で穴のない板なら荷重は幅全体に分散する。しかし中央に開口部を切ると、本来その部分を通る荷重を周囲の材料が負担する。力の流れが乱れ、縁の局所応力が板の平均応力より大きくなることがある。技術者はこの現象を応力集中と呼ぶ。"
+      },
+      {
+        "en": "Geometry is important because an abrupt change in the direction of an edge tends to increase this concentration. A sharp internal corner forces the surrounding material to redirect loads within a small region. A smoother curve allows the load to be distributed more gradually. This does not mean that a circular hole produces no stress concentration. Even round openings disturb the original pattern, and the actual stress depends on the direction of the load, the dimensions of the opening and the properties of the material.",
+        "zh": "幾何形狀很重要，因邊緣方向突變往往增加應力集中。尖銳內角迫使周圍材料在小區域內重新分配荷重。平滑曲線讓荷重更漸進分散。但這不代表圓孔不產生應力集中；即使圓形開口也擾動原本分布，實際應力取決於荷重方向、開口尺寸與材質特性。",
+        "ja": "幾何形状は重要だ。縁の方向が急変すると集中が大きくなりやすい。鋭い内角では周囲の材料が狭い範囲で荷重の流れを変えなければならない。滑らかな曲線なら徐々に分散させられる。ただし円形の穴なら集中がないわけではない。丸い開口部でも元の分布は乱れ、実際の応力は荷重方向、開口寸法、材料特性によって変わる。"
+      },
+      {
+        "en": "Another concern is fatigue. A plane experiences repeated changes in loading over its operating life. For example, the difference between internal and external pressure rises and falls as the aircraft travels between the ground and high altitude. Repeated loading can contribute to the initiation and growth of cracks, even when an individual load does not immediately break the structure. Engineers therefore need to consider not only whether a component can withstand a large force once, but also how its condition might change after many cycles.",
+        "zh": "另一考量是疲勞。飛機使用期間反覆經歷荷重變化，例如往返地面與高空時內外壓差增減。反覆荷重可能使裂紋萌生並成長，即使單次荷重不立即破壞結構。因此工程師不只考慮零件能否承受一次大力，也考慮多次循環後的狀態可能如何變化。",
+        "ja": "もう一つの懸念は疲労だ。航空機は運用期間中に繰り返し荷重変化を受ける。例えば地上と高高度を往復すると内外の圧力差が増減する。単発の荷重で直ちに壊れなくても、繰り返しによってき裂が発生し成長する場合がある。技術者は部品が一度だけ大きな力に耐えられるかだけでなく、多数のサイクル後の状態も考える必要がある。"
+      },
+      {
+        "en": "Historical investigations into early pressurized jet aircraft helped bring attention to the interaction between fatigue and the geometry of openings. Modern aircraft design addresses the issue through more than the visible shape of a window. Structural frames, reinforcing elements, material selection, manufacturing quality, tests and inspection programs all contribute. The transparent panels themselves also form part of a carefully engineered window assembly. The rounded profile is one visible part of a much larger safety system.",
+        "zh": "早期加壓噴射客機的歷史調查讓人更重視疲勞與開口幾何的交互作用。現代飛機透過不只可見窗形的方法處理問題。結構框架、補強元件、材料選擇、製造品質、測試及檢查計畫都發揮作用。透明窗板本身也是精心設計的窗戶組件一環。圓滑輪廓是更大安全系統中可見的一部分。",
+        "ja": "初期の与圧ジェット機に関する歴史的調査は、疲労と開口形状の相互作用に注意を向ける契機となった。現代機では目に見える窓の形だけでなく、構造フレーム、補強部材、材料選択、製造品質、試験、点検計画などで対処する。透明なパネルも入念に設計された窓の組立部品の一部だ。丸みのある輪郭は、はるかに大きな安全システムの目に見える一部分である。"
+      },
+      {
+        "en": "This example illustrates a general principle of engineering design. A feature that appears visually simple may represent a compromise between competing requirements. A window should provide a useful view, admit light, fit within the structure and support safe operation throughout the life of the aircraft. Engineers evaluate these requirements together rather than selecting a shape solely for its appearance. The next time a traveler watches clouds through a rounded window, the curve can serve as a reminder that the details of everyday objects often reveal how engineers work with the physical limitations of materials.",
+        "zh": "這個例子說明一般工程設計原則：視覺簡單的特徵可能是多項競爭需求的折衷。窗戶應提供有用視野、引入光線、配合結構，並在飛機壽命內支持安全運作。工程師一併評估這些需求，而非只根據外觀選形。下次旅客透過圓角窗看雲，曲線可提醒我們日常物品細節常揭示工程師如何面對材料物理限制。",
+        "ja": "この例は工学設計の一般原則を示す。見た目には単純な特徴が相反する要件の妥協点であることがある。窓には視界と採光、構造への適合、生涯にわたる安全運用の支援が求められる。見た目だけで形を選ばず、これらを総合評価する。次に丸い窓から雲を眺めるとき、その曲線は身近な物の細部が材料の物理的制約に対処する技術者の工夫を明らかにすることを思い出させる。"
+      }
+    ],
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "pressurized",
+        "pos": "adjective",
+        "ipa": "/ˈprɛʃəˌraɪzd/",
+        "zh": "加壓的",
+        "ja": "与圧された",
+        "usage": "Yet the shape of an opening in a pressurized aircraft is not simply a matter of decoration."
+      },
+      {
+        "term": "altitude",
+        "pos": "noun",
+        "ipa": "/ˈæltəˌtud/",
+        "zh": "高度",
+        "ja": "高度",
+        "usage": "Air pressure decreases with altitude."
+      },
+      {
+        "term": "fuselage",
+        "pos": "noun",
+        "ipa": "/ˈfjusəˌlɑʒ/",
+        "zh": "機身",
+        "ja": "胴体",
+        "usage": "Consequently, the pressure inside the fuselage is normally greater than the pressure outside during cruise."
+      },
+      {
+        "term": "stress concentration",
+        "pos": "noun",
+        "ipa": "/strɛs ˌkɑnsənˈtreɪʃən/",
+        "zh": "應力集中",
+        "ja": "応力集中",
+        "usage": "Engineers call this effect stress concentration."
+      },
+      {
+        "term": "abrupt",
+        "pos": "adjective",
+        "ipa": "/əˈbrʌpt/",
+        "zh": "突變的",
+        "ja": "急激な",
+        "usage": "Geometry is important because an abrupt change in the direction of an edge tends to increase this concentration."
+      },
+      {
+        "term": "fatigue",
+        "pos": "noun",
+        "ipa": "/fəˈtiɡ/",
+        "zh": "疲勞",
+        "ja": "疲労",
+        "usage": "Another concern is fatigue."
+      },
+      {
+        "term": "withstand",
+        "pos": "verb",
+        "ipa": "/wɪðˈstænd/",
+        "zh": "承受",
+        "ja": "耐える",
+        "usage": "Engineers therefore need to consider not only whether a component can withstand a large force once, but also how its condition might change after many cycles."
+      },
+      {
+        "term": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑmprəˌmaɪz/",
+        "zh": "折衷",
+        "ja": "妥協点",
+        "usage": "A feature that appears visually simple may represent a compromise between competing requirements."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "a matter of",
+        "explanation": "關於…的問題。"
+      },
+      {
+        "term": "contribute to",
+        "explanation": "有助於、造成。"
+      },
+      {
+        "term": "rather than",
+        "explanation": "而非。"
+      }
+    ],
+    "business": [
+      {
+        "term": "Assess the component under repeated loading.",
+        "explanation": "評估反覆荷重下的元件。"
+      },
+      {
+        "term": "The design must satisfy competing requirements.",
+        "explanation": "設計必須滿足相互競爭的需求。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "the load that would otherwise pass through",
+        "body": "otherwise 表若非如此的反事實情況。"
+      },
+      {
+        "title": "not only whether… but also how…",
+        "body": "並列兩個間接疑問句，指出完整的分析。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why can sharp corners increase stress?",
+        "answer": "They redirect loads over a small region."
+      },
+      {
+        "question": "Does a round hole eliminate stress concentration?",
+        "answer": "No; it still disturbs the original stress pattern."
+      },
+      {
+        "question": "Why is fatigue important?",
+        "answer": "Repeated loading can initiate and grow cracks."
+      }
+    ],
+    "quality": "原創教學文章；數字與情境為教學示例。",
+    "wordCount": 580
+  }
+}
