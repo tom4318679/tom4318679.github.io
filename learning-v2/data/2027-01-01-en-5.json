@@ -1,0 +1,259 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-01-5",
+    "date": "2027-01-01",
+    "title": "Can Nuclear Fusion Become Commercially Viable?",
+    "why": "分辨實驗能量增益與電廠淨輸出，掌握核融合商業化的工程、成本與風險框架。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "ITER｜Making fusion work",
+        "url": "https://www.iter.org/fusion-energy/making-it-work",
+        "note": "核融合物理條件。"
+      },
+      {
+        "label": "ITER｜FAQs: Energy production",
+        "url": "https://www.iter.org/faqs?thematic=68",
+        "note": "電廠整體能量平衡與實驗增益的區別。"
+      },
+      {
+        "label": "ITER｜Engineering Basis Handbook, Chapter 9",
+        "url": "https://www.iter.org/sites/default/files/media/2026-02/vol.1_ch.09_gaps_to_fill_beyond_iter_e5ynb7.pdf",
+        "note": "燃料循環、材料及整體工程障礙；本文不預測特定商轉年份。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "contentType": "Deep Dive · Energy & Economics",
+    "readingTime": "8–12 min",
+    "paragraphs": [
+      {
+        "en": "Nuclear fusion has an extraordinary attraction: the underlying reaction can release substantial energy from relatively small quantities of light atomic nuclei. Researchers have pursued the idea for decades, and advances in materials, magnets, lasers, instrumentation and computation have strengthened the case for continued investigation. However, a compelling physical principle does not automatically create a competitive electricity business. As the new year begins, a more productive question than asking when fusion will finally arrive is to ask what evidence would distinguish an impressive experiment from a viable commercial system. The distinction is essential because different achievements answer different questions.",
+        "zh": "核融合有非凡吸引力：其基本反應可由相對少量輕原子核釋放大量能量。研究人員追尋這一構想數十年，材料、磁體、雷射、儀器與計算領域的進步強化了持續研究的理由。然而令人信服的物理原理不會自動創造有競爭力的電力事業。新年伊始，比追問核融合究竟何時到來更有建設性的問題是：什麼證據能區分引人注目的實驗與商業上可行的系統？此區別十分重要，因為不同成就回答不同問題。",
+        "ja": "核融合には並外れた魅力があります。基本となる反応によって、比較的少量の軽い原子核から大きなエネルギーを取り出せるからです。研究者は何十年もこの構想を追求し、材料、磁石、レーザー、計測、計算技術の進歩によって研究を続ける意義が強まってきました。しかし説得力のある物理原理から競争力ある電力事業が自動的に生まれるわけではありません。新年の始まりに、核融合がいつ実現するかと問うより建設的なのは、何が優れた実験と商業的に実行可能なシステムを区別する証拠となるかを問うことです。成果によって答えられる問いが違うため、この区別は不可欠です。"
+      },
+      {
+        "en": "In one widely investigated approach, nuclei of deuterium and tritium, both isotopes of hydrogen, are brought together under conditions conducive to fusion. Their positive electric charges cause them to repel one another, so useful reaction rates require demanding physical conditions. Magnetic confinement attempts to sustain hot plasma within a carefully shaped magnetic field, while inertial confinement seeks to create conditions for fusion through rapid compression of fuel. These families of designs differ substantially, and neither should be judged simply by assuming that another design's scientific milestone resolves its own engineering difficulties.",
+        "zh": "一種廣泛研究的方法，是在有利核融合的條件下讓氘與氚兩種氫同位素的原子核結合。兩者帶正電而互相排斥，因此要達到有用反應速率需要嚴苛物理條件。磁約束試圖將熱電漿維持在精心塑形的磁場中，慣性約束則透過快速壓縮燃料以建立融合條件。兩類設計差異甚大，不能因另一種設計取得科學里程碑，就認定自身工程難題也已解決。",
+        "ja": "広く研究される方式の一つでは、水素の同位体である重水素と三重水素の原子核を、核融合が起きやすい条件下で結合させます。正の電荷を持つ原子核同士は反発するため、有用な反応率を得るには厳しい物理条件が必要です。磁場閉じ込めは精密に形成した磁場内に高温プラズマを維持しようとし、慣性閉じ込めは燃料を急速に圧縮して融合条件を作ろうとします。両方式は大きく異なり、一方の科学的な到達点が他方の工学的難題まで解決すると想定して評価すべきではありません。"
+      },
+      {
+        "en": "One of the most consequential distinctions concerns the boundary used to calculate energy gain. An experiment may compare fusion energy with energy delivered directly to fuel, or fusion power with external heating power applied to plasma. Those comparisons help researchers establish important scientific benchmarks. A utility, by contrast, must account for the electrical energy required by the entire installation. Pumps, cooling systems, magnets or laser equipment, fuel processing and control systems may all contribute to consumption. Furthermore, the conversion of captured heat into useful electricity involves losses. Scientific gain and net electrical output are therefore related but fundamentally different performance indicators.",
+        "zh": "最重要的區別之一是計算能量增益所採用的系統邊界。實驗可能比較融合能量與直接傳至燃料的能量，或比較融合功率與施加於電漿的外部加熱功率。這些比較有助於建立重要科學基準。相對而言，電力公司必須計入整座設施所需電能。泵、冷卻系統、磁體或雷射設備、燃料處理與控制系統皆可能耗能。此外，捕獲熱量轉換成有用電力會有損失。因此科學增益和淨電力輸出相關，卻是根本不同的績效指標。",
+        "ja": "最も重要な区別の一つは、エネルギー利得を算定する際のシステム境界です。実験では核融合エネルギーを燃料に直接投入したエネルギーと比較したり、核融合出力をプラズマへの外部加熱出力と比較したりします。こうした比較は研究者が重要な科学的基準を確立する助けとなります。一方、電力会社は施設全体に必要な電気エネルギーを計上しなければなりません。ポンプ、冷却系、磁石やレーザー装置、燃料処理、制御系はいずれも電力を消費し得ます。さらに回収した熱を有用な電力に変換する際にも損失が生じます。科学的利得と正味電力出力は関連していても、本質的に異なる性能指標なのです。"
+      },
+      {
+        "en": "Suppose, purely for illustration, that a future demonstration plant produces three hundred megawatts of recoverable heat and converts forty percent of that heat into electricity. Gross generation would be one hundred and twenty megawatts. If its internal equipment consumed ninety megawatts, net output would be only thirty. If operating conditions forced internal consumption to rise to one hundred and thirty megawatts, the site would become a net consumer despite the impressive heat output. The fictional figures emphasize why a claim about fusion power alone is insufficient: the commercial product is electricity delivered under defined operating conditions, not heat reported in isolation.",
+        "zh": "純粹以示例而言，假設未來示範電廠產生300 MW可回收熱量，將其中40%轉成電力。總發電量為120 MW。若內部設備消耗90 MW，淨輸出只有30 MW。若運轉條件迫使內耗升至130 MW，即使熱輸出亮眼，電廠仍為淨用電者。虛構數字強調了單憑核融合功率聲明並不充分：商業產品是在明確運轉條件下交付的電力，不是孤立報告的熱量。",
+        "ja": "純粋な例として、将来の実証プラントが回収可能な熱を三百メガワット生み、その四十パーセントを電力へ変換すると仮定します。総発電出力は百二十メガワットです。内部設備が九十メガワットを消費するなら正味出力は三十にとどまります。運転条件によって内部消費が百三十メガワットに上昇すれば、立派な熱出力にもかかわらず施設は正味の電力消費者となります。この架空の数字は核融合出力だけの主張が不十分な理由を示しています。商業的な製品は単独で報告された熱ではなく、定められた運転条件で供給される電力です。"
+      },
+      {
+        "en": "Materials present a second category of challenge. In deuterium and tritium fusion, energetic neutrons carry away a large share of the reaction energy. They can also alter the properties of materials exposed to them. Engineers must design structures capable of functioning in challenging thermal and radiation environments, while allowing components to be inspected, repaired or replaced. A material that performs well during a limited experiment may not yet have demonstrated sufficient durability for years of operation. Maintenance requirements directly influence how much electricity a facility can sell over its lifetime.",
+        "zh": "材料構成第二類挑戰。在氘氚融合中，高能中子帶走大部分反應能量，也可能改變暴露材料的性質。工程師必須設計能在嚴苛熱與輻射環境運作的構造，同時讓部件可檢查、修理或替換。在有限實驗中表現良好的材料，未必已證明有足夠耐久性維持多年運作。維護要求直接影響設施壽命內能出售多少電力。",
+        "ja": "材料は第二の課題です。重水素と三重水素の核融合では、高エネルギーの中性子が反応エネルギーの大きな割合を運び去ります。また、さらされる材料の性質を変化させることもあります。技術者は厳しい熱・放射線環境で機能し、部品の検査、修理、交換が可能な構造を設計しなければなりません。限定的な実験で良好な性能を示した材料も、何年もの運転に十分な耐久性をまだ実証していないかもしれません。保守要件は施設が生涯に販売できる電力量に直接影響します。"
+      },
+      {
+        "en": "Fuel availability is equally important. Deuterium is relatively abundant, but tritium is radioactive, limited in existing supply and subject to decay. A future fleet of plants using this fuel would need a credible fuel cycle, potentially including the production and recovery of tritium within the facilities themselves. The fact that an experimental program can obtain enough fuel for particular tests does not establish that a commercial fleet can sustain its operations. A business case must therefore incorporate the fuel cycle, its reliability, associated safety arrangements and the resources required for maintaining it.",
+        "zh": "燃料可用性同樣重要。氘相對充足，但氚有放射性，現有供應有限且會衰變。使用此燃料的未來電廠群須有可信的燃料循環，可能包含設施本身生產及回收氚。實驗計畫能取得足夠燃料完成特定測試，不代表商業電廠群能維持營運。商業論證須納入燃料循環、可靠性、相關安全安排及維護所需資源。",
+        "ja": "燃料の入手可能性も同じく重要です。重水素は比較的豊富ですが、三重水素は放射性で、既存供給が限られ、時間とともに崩壊します。この燃料を使う将来の発電所群には信頼できる燃料サイクルが必要で、施設内での三重水素の生成と回収が含まれる可能性があります。実験計画が特定の試験に必要な燃料を入手できても、商業発電所群が運転を継続できる証明にはなりません。事業性評価には燃料サイクル、その信頼性、安全対策、維持に必要な資源を組み込む必要があります。"
+      },
+      {
+        "en": "An economically viable plant must also operate frequently enough to recover the expenditure incurred during construction. Consider two plants with identical maximum net output and identical construction costs. One sells electricity on most days of the year, whereas the other spends extended periods undergoing component replacement or experimental adjustments. Their revenue opportunities differ substantially. Availability, capacity utilization and maintenance intervals are consequently not secondary details that can be addressed after the physics is complete. They are central design variables, and improving them may require difficult compromises with other performance objectives.",
+        "zh": "經濟可行的電廠也必須足夠頻繁運作，才能回收建設支出。假設兩座電廠最大淨輸出與建設成本相同。一座全年多數日子出售電力，另一座長時間換部件或調整實驗，收入機會相差甚大。因此可用率、產能利用率與維護間隔並非可等物理問題解決後才處理的次要細節，而是核心設計變數；改善它們可能需要與其他績效目標作艱難取捨。",
+        "ja": "経済的に成立する発電所は、建設費を回収できるほど頻繁に稼働する必要もあります。最大正味出力と建設費が同じ二つの発電所を考えます。一方は年間の大部分で電力を販売し、他方は長期間、部品交換や実験調整に費やします。収益機会は大幅に異なります。したがって稼働可能率、設備利用率、保守間隔は物理問題が解決してから取り組める二次的な事柄ではなく、中心的な設計変数です。それらの改善には他の性能目標との難しい妥協が必要かもしれません。"
+      },
+      {
+        "en": "The commercial competition is also moving. Fusion would enter an electricity system that already includes various combinations of renewables, storage, nuclear fission, transmission networks and other generating resources. The relative value of dependable generation differs across regions and times of day. A technology could be valuable in markets where reliable power is scarce without immediately becoming the lowest cost option everywhere. Conversely, even a successful demonstration could face economic pressure if competing technologies improve faster than anticipated. Evaluation should compare plausible future alternatives rather than treating today's prices as permanent.",
+        "zh": "商業競爭也持續變化。核融合將進入已包含再生能源、儲能、核分裂、輸電網及其他發電資源組合的電力系統。可靠電力的相對價值因區域和時段而異。一項技術可能在可靠電力稀缺的市場有價值，卻不立即成為所有地區成本最低的選項。反過來，即使示範成功，若競爭技術進步超出預期，也會遭遇經濟壓力。評估應比較合理的未來替代方案，而非將今日價格視作永久不變。",
+        "ja": "商業的な競争相手も変化しています。核融合はすでに再生可能エネルギー、蓄電、核分裂、送電網、その他の発電資源の組み合わせを含む電力システムに参入します。信頼できる電源の相対的価値は地域や時間帯で異なります。安定電力が不足する市場では価値があっても、あらゆる地域で直ちに最安価の選択肢になるとは限りません。逆に実証に成功しても、競合技術が予想以上に進歩すれば経済的な圧力を受けます。現在の価格を恒久的なものとせず、現実的な将来の代替案と比較すべきです。"
+      },
+      {
+        "en": "A sensible financing strategy would acknowledge these uncertainties instead of concealing them behind a single date for profitability. Investors and public institutions may support staged development, with each stage resolving a specific uncertainty. Early funding might test a physical principle, subsequent funding might validate a component under representative conditions, and later investment might depend on integrated net power, operational reliability and credible cost estimates. If the results disappoint, a project can revise its design or stop before committing to much larger expenditures. Such conditional commitments preserve the ability to learn without pretending that success is guaranteed.",
+        "zh": "合理融資策略會承認這些不確定性，而非用單一獲利日期掩蓋。投資者及公共機構可支持分階段開發，每階段解決特定不確定性。早期資金可測試物理原理，後續資金可在具代表性條件下驗證零件，再後期投資可能取決於整合淨功率、運轉可靠性及可信成本估計。若結果令人失望，計畫可修改設計或在投入更大支出前停止。附條件承諾保留學習能力，不假裝成功已保證。",
+        "ja": "合理的な資金調達戦略は、収益化の単一の日付の陰に不確実性を隠すのではなく、それを認めるものです。投資家や公的機関は段階的な開発を支援し、各段階で特定の不確実性を解消できます。初期資金は物理原理を試し、次の資金は代表的な条件で部品を検証し、さらに後の投資は統合システムの正味出力、運転信頼性、信頼できる費用見積もりに依存するかもしれません。結果が期待外れなら、はるかに大きな支出を確約する前に設計を見直すか中止できます。こうした条件付きの資金投入は、成功を保証されたものと見なさず学習する能力を残します。"
+      },
+      {
+        "en": "Public communication should reflect the same discipline. A carefully stated milestone is not a diminished achievement; it is a more useful one. Reporting what was measured, what energy boundary was used, how long the result was sustained and what still needs demonstration allows outsiders to assess progress without confusing aspiration with evidence. It also makes it easier to identify genuine improvements, because future results can be compared on equivalent terms. Transparency is particularly valuable when ambitious technologies compete for capital and public trust.",
+        "zh": "公共溝通也應體現同樣紀律。謹慎描述里程碑不會削弱成就，反而提升其實用性。報告測量了什麼、採用何種能量邊界、成果維持多久以及尚需證明什麼，能讓外界評估進展，不把願景與證據混淆。由於未來結果可在相同基準上比較，也更容易辨認真正進步。雄心勃勃的技術競逐資本及公眾信任時，透明度特別重要。",
+        "ja": "社会への発信にも同様の規律が必要です。慎重に表現された到達点は成果を小さくするのではなく、より有用にします。何を測定したか、どのエネルギー境界を用いたか、結果をどれだけ持続できたか、何を今後実証する必要があるかを公表すれば、外部の人々も願望と証拠を混同せずに進歩を評価できます。将来の結果を同等の条件で比較できるので、真の改善も見つけやすくなります。野心的な技術が資金と社会的信頼を競う際、透明性は特に重要です。"
+      },
+      {
+        "en": "Fusion is thus neither a guaranteed solution to energy challenges nor a pursuit that should be dismissed merely because commercialization has proved difficult. Its potential merits and demanding constraints can coexist. The decisive test will be whether an integrated system can deliver useful energy safely, reliably and at a cost that customers or policy makers are willing to support. Until that evidence is available, milestones should be understood as steps toward answering the question rather than as proof that the question has already been settled.",
+        "zh": "因此核融合既不是能源挑戰的保證解方，也不該僅因商業化困難就被否定。潛在優點與嚴苛限制可同時存在。決定性考驗是整合系統是否能安全、可靠地提供有用能源，成本亦為客戶或政策制定者所願支持。在取得證據前，應將里程碑理解為邁向回答問題的步驟，而非問題已解決的證明。",
+        "ja": "したがって核融合はエネルギー問題の確実な解決策でもなければ、商業化が難しいことだけを理由に退けるべき試みでもありません。潜在的な長所と厳しい制約は共存し得ます。決定的な試験は、統合システムが安全かつ信頼性高く、顧客や政策決定者が支持できる費用で有用なエネルギーを届けられるかどうかです。その証拠がそろうまでは、到達点を問題に答えるための一歩と理解し、すでに答えが出た証明と見なすべきではありません。"
+      }
+    ],
+    "quality": "原創學習文章；假設情境與算例供教學，不作個別建議。",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "viable",
+        "pos": "adjective",
+        "ipa": "/ˈvaɪəbəl/",
+        "zh": "可行的",
+        "ja": "実行可能な",
+        "usage": "A viable commercial system."
+      },
+      {
+        "term": "conducive",
+        "pos": "adjective",
+        "ipa": "/kənˈdusɪv/",
+        "zh": "有利於…的",
+        "ja": "促進する",
+        "usage": "Conditions conducive to fusion."
+      },
+      {
+        "term": "isotope",
+        "pos": "noun",
+        "ipa": "/ˈaɪsətoʊp/",
+        "zh": "同位素",
+        "ja": "同位体",
+        "usage": "Both isotopes of hydrogen."
+      },
+      {
+        "term": "confinement",
+        "pos": "noun",
+        "ipa": "/kənˈfaɪnmənt/",
+        "zh": "約束、侷限",
+        "ja": "閉じ込め",
+        "usage": "Magnetic confinement."
+      },
+      {
+        "term": "consequential",
+        "pos": "adjective",
+        "ipa": "/ˌkɑnsəˈkwenʃəl/",
+        "zh": "影響重大的",
+        "ja": "重要な",
+        "usage": "Consequential distinctions."
+      },
+      {
+        "term": "benchmark",
+        "pos": "noun",
+        "ipa": "/ˈbentʃmɑrk/",
+        "zh": "基準",
+        "ja": "評価基準",
+        "usage": "Scientific benchmarks."
+      },
+      {
+        "term": "recoverable",
+        "pos": "adjective",
+        "ipa": "/rɪˈkʌvərəbəl/",
+        "zh": "可回收的",
+        "ja": "回収可能な",
+        "usage": "Recoverable heat."
+      },
+      {
+        "term": "durability",
+        "pos": "noun",
+        "ipa": "/ˌdʊrəˈbɪləti/",
+        "zh": "耐久性",
+        "ja": "耐久性",
+        "usage": "Sufficient durability."
+      },
+      {
+        "term": "decay",
+        "pos": "noun",
+        "ipa": "/dɪˈkeɪ/",
+        "zh": "衰變",
+        "ja": "崩壊",
+        "usage": "Subject to decay."
+      },
+      {
+        "term": "expenditure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspendɪtʃər/",
+        "zh": "支出",
+        "ja": "支出",
+        "usage": "The expenditure incurred during construction."
+      },
+      {
+        "term": "utilization",
+        "pos": "noun",
+        "ipa": "/ˌjutələˈzeɪʃən/",
+        "zh": "利用",
+        "ja": "利用",
+        "usage": "Capacity utilization."
+      },
+      {
+        "term": "conditional",
+        "pos": "adjective",
+        "ipa": "/kənˈdɪʃənəl/",
+        "zh": "有條件的",
+        "ja": "条件付きの",
+        "usage": "Conditional commitments."
+      },
+      {
+        "term": "aspiration",
+        "pos": "noun",
+        "ipa": "/ˌæspəˈreɪʃən/",
+        "zh": "願景",
+        "ja": "願望",
+        "usage": "Confusing aspiration with evidence."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in isolation",
+        "explanation": "孤立地、脫離脈絡地"
+      },
+      {
+        "term": "subject to decay",
+        "explanation": "受衰變影響"
+      },
+      {
+        "term": "incur expenditure",
+        "explanation": "產生支出"
+      },
+      {
+        "term": "under representative conditions",
+        "explanation": "在具代表性的條件下"
+      }
+    ],
+    "business": [
+      {
+        "term": "Specify the energy-accounting boundary.",
+        "explanation": "明確界定能量會計系統邊界。"
+      },
+      {
+        "term": "Request a sensitivity analysis of net output and availability.",
+        "explanation": "要求淨輸出與可用率敏感度分析。"
+      },
+      {
+        "term": "Link further funding to measurable milestones.",
+        "explanation": "將後續資金連結可衡量里程碑。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "does not automatically create…",
+        "body": "否定自動推論關係，保留兩條件之間的額外挑戰。"
+      },
+      {
+        "title": "If operating conditions forced… the site would…",
+        "body": "第二類條件句，描述假想工程情境。"
+      },
+      {
+        "title": "neither … nor …",
+        "body": "並列否定兩個極端立場。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is scientific gain different from net electrical output?",
+        "answer": "Scientific gain uses a narrower boundary; net output includes conversion losses and total plant consumption."
+      },
+      {
+        "question": "What is the illustrative net output at 90 MW internal consumption?",
+        "answer": "300 × 40% − 90 = 30 MW."
+      },
+      {
+        "question": "Why is staged investment useful?",
+        "answer": "It links additional commitments to evidence and allows revision or exit when uncertainties remain."
+      }
+    ],
+    "wordCount": 1017
+  }
+}
