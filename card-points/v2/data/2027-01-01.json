@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "2027-01-01",
+  "sections": {
+    "overview": {
+      "path": "data/2027-01-01-overview.json",
+      "status": "verified",
+      "checkedAt": "2027-01-01"
+    },
+    "offers": {
+      "path": "data/2027-01-01-offers.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "signup": {
+      "path": "data/2026-12-30-signup.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-17"
+    },
+    "pp": {
+      "path": "data/2027-01-01-pp.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "payment": {
+      "path": "data/2027-01-01-payment.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-14"
+    },
+    "hotels": {
+      "path": "data/2027-01-01-hotels.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-16"
+    },
+    "networks": {
+      "path": "data/2027-01-01-networks.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-08"
+    },
+    "airlines": {
+      "path": "data/2027-01-01-airlines.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-18"
+    },
+    "status-match": {
+      "path": "data/2027-01-01-status-match.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-10"
+    },
+    "benefit-changes": {
+      "path": "data/2027-01-01-benefit-changes.json",
+      "status": "not-checked",
+      "checkedAt": "2026-12-12"
+    }
+  },
+  "coverage": {
+    "mode": "production",
+    "note": "跨年清理按已核實期限辦理。部分複核 ANA × IHG、JAL 與 ANA 燃油表、JAL 新春預告、EPOS 家族介紹、V クーポン、Apple 初売り、JCB Gold、Visa 乘車及 Mastercard 規約、Hilton、Marriott × JAL 與 National。PP 抽核三張 JCB。分類未全查，逐項日期依 checkedAt，未查項沿用舊檔或舊紀錄。 另核對 JCB 海外指定店及 JAL Pay 外幣支付。",
+    "sourceFailures": [
+      "Amex Offers、Amex PP、三井住友乘車改定詳頁及部分飯店促銷未取得完整條款。未檢查個別帳戶，未全面重查入會歷史、積立與儲值。"
+    ]
+  }
+}
