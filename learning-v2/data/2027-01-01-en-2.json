@@ -1,0 +1,178 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-01-2",
+    "date": "2027-01-01",
+    "title": "How Atomic Clocks Keep the World in Sync",
+    "why": "從原子頻率、UTC 到分散式系統，理解時間同步。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "NIST｜How Do We Know What Time It Is?",
+        "url": "https://www.nist.gov/atomic-clocks/how-do-we-know-what-time-it",
+        "note": "全球時間尺度與時鐘比較。"
+      },
+      {
+        "label": "NIST｜How Does Atomic Time Get to Your Phone?",
+        "url": "https://www.nist.gov/atomic-clocks/how-we-tell-time/how-does-atomic-time-get-your-phone",
+        "note": "時間傳遞至手機的背景。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "At midnight on New Year's Eve, millions of people look at a clock and celebrate the arrival of another year. Their clocks need not agree to the exact nanosecond for the celebration to succeed. In other parts of modern life, however, very small differences in timing can have surprisingly large effects. A navigation receiver, a telecommunications network and a scientific laboratory all depend on some form of precise time measurement. The quiet agreement between these systems is not a natural coincidence. It is the result of careful measurement, international cooperation and continuous correction.",
+        "zh": "跨年午夜，數百萬人看著時鐘慶祝新年到來。時鐘不必精確到奈秒一致，慶祝也能成功。但在現代生活其他領域，極小的時間差也可能有意想不到的影響。導航接收器、電信網路和科學實驗室都依賴某種精確時間測量。這些系統間的默契並非自然巧合，而是仔細測量、國際合作與持續校正的結果。",
+        "ja": "大みそかの真夜中、何百万人もの人が時計を見て新年の到来を祝います。祝いのために時計がナノ秒単位で一致する必要はありません。しかし現代生活の別の場面では、ごく小さな時刻のずれが驚くほど大きな影響を及ぼします。測位受信機、通信網、科学研究所はいずれも何らかの精密な時間測定に依存しています。そうしたシステムが静かに歩調を合わせているのは自然な偶然ではなく、慎重な測定、国際協力、継続的な補正の成果です。"
+      },
+      {
+        "en": "A clock works by counting repeated events. A traditional mechanical clock may count the swings of a pendulum, while an electronic watch uses the vibration of a quartz crystal. The problem is that these devices are affected by their surroundings. Temperature changes or aging components can alter the rate at which they operate. An atomic clock instead uses a particular transition between energy states in an atom as a reference. The frequency associated with the transition is extremely stable when the relevant experimental conditions are controlled. Electronic equipment can then be adjusted to follow this reference.",
+        "zh": "時鐘透過計算重複事件來運作。傳統機械鐘可能計算鐘擺擺動，電子錶則使用石英晶體的振動。問題是這些裝置會受環境影響，溫度變化或零件老化可能改變運作速率。原子鐘改以原子特定能階之間的躍遷為基準。在相關實驗條件受控時，躍遷對應的頻率極為穩定，再將電子設備調整至跟隨此基準。",
+        "ja": "時計は繰り返し起こる現象を数えて動きます。昔ながらの機械時計は振り子の振動を、電子時計は水晶振動子の振動を数えます。問題は、これらが周囲の環境の影響を受けることです。温度変化や部品の劣化で動作速度が変わることがあります。原子時計はその代わり、原子の特定のエネルギー準位間の遷移を基準にします。関係する実験条件を制御すれば、その遷移に伴う周波数は極めて安定します。その基準に従うよう電子機器を調整できます。"
+      },
+      {
+        "en": "Frequency and time are related, but they are not exactly the same thing. Suppose two excellent clocks tick at the same rate, yet one of them was set five seconds ahead. Their readings will continue to disagree even if neither clock loses time. Synchronization therefore requires both a stable ticking rate and a method of comparing readings. Laboratories exchange signals to estimate differences between their clocks. They also consider the travel time of those signals, because a message cannot move instantly from one continent to another.",
+        "zh": "頻率和時間相關，但並非同一件事。假設兩台優異時鐘以相同速率走動，其中一台卻預先快了五秒，即使兩者都不失準，顯示時間仍不一致。因此同步需要穩定的走時速率與比較讀數的方法。實驗室交換訊號來估計時鐘差異，也考慮訊號傳輸時間，因為訊息不可能瞬間跨洲。",
+        "ja": "周波数と時刻は関係していますが、同じものではありません。優秀な時計が二台あり、同じ速度で動いていても、一方を五秒進めて設定していたとします。どちらも遅れないとしても表示は一致し続けません。したがって同期には安定した刻みの速さと、表示時刻を比較する方法の両方が必要です。研究所は信号をやり取りして時計の差を推定します。メッセージは大陸間を瞬時に移動できないため、信号の伝搬時間も考慮します。"
+      },
+      {
+        "en": "No single laboratory owns the world's official time. Instead, measurements from many clocks contribute to an international time scale. National laboratories maintain their own practical versions of coordinated time and compare them with the international reference. Combining independent measurements helps reduce dependence on any one instrument. If a particular device begins to behave unusually, its readings can be examined against the others. The process resembles a group of musicians listening carefully to one another rather than blindly following one person's imperfect metronome.",
+        "zh": "全球官方時間並非由某一個實驗室獨占。許多時鐘的測量值構成國際時間尺度，各國實驗室維持各自實際使用的協調時間版本，並與國際參考基準比較。結合獨立測量有助於減少對單一儀器的依賴；若某台裝置行為異常，可與其他裝置比較檢查。這過程就像一群樂手仔細聆聽彼此，而非盲從某人不完美的節拍器。",
+        "ja": "世界の公式時刻を一つの研究所が独占しているわけではありません。多くの時計の測定値が国際的な時系の形成に寄与します。各国の研究所は協定時の実用的な実現値を維持し、国際基準と比較します。独立した測定を組み合わせることで単一の機器への依存を減らせます。ある機器が異常な動きを示せば、他の機器と照らして調べることができます。これは、一人の不完全なメトロノームに盲従するのではなく、演奏家たちが互いの音を注意深く聴くことに似ています。"
+      },
+      {
+        "en": "Satellite navigation offers a practical example. A receiver uses signals from several satellites to estimate where it is and to account for its own clock error. Because radio signals travel very rapidly, a tiny timing mistake can correspond to a considerable distance. Satellite clocks must therefore be monitored and corrected. Their operation also has to account for the effects of motion and gravity on the passage of time, as predicted by relativity. Precise navigation is consequently an engineering achievement built on physics rather than simply a matter of launching a map into space.",
+        "zh": "衛星導航是實際例子。接收器利用多顆衛星的訊號估算所在位置，並處理自身時鐘誤差。由於無線電訊號傳播極快，微小的時間誤差可能對應相當大的距離。因此衛星時鐘須受監測及校正，運作還必須考慮相對論所預測的運動和重力對時間流逝的影響。精確導航是建立在物理學上的工程成就，不只是把地圖送上太空。",
+        "ja": "衛星測位は実用例です。受信機は複数の衛星の信号から自分の位置を推定し、受信機自身の時計の誤差も考慮します。電波は非常に速く伝わるので、わずかな時刻誤差がかなりの距離に相当することがあります。そのため衛星時計は監視と補正が必要です。相対性理論が予測する運動や重力による時間の進み方への影響も考慮しなければなりません。高精度の測位は単に地図を宇宙へ送ることではなく、物理学に基づく工学的成果なのです。"
+      },
+      {
+        "en": "The same distinction matters in computer systems. A company's servers may record when an order was received, when payment was approved and when a parcel left a warehouse. If the clocks disagree, the records can suggest an impossible sequence. Engineers use network time services and monitor clock drift, but they also design software that does not assume perfect synchronization. An ordinary web request can be delayed, and a clock adjustment can produce an unexpected timestamp. Systems that need to establish the order of events may therefore use additional identifiers or logical ordering methods.",
+        "zh": "同一區別在電腦系統也很重要。公司伺服器可能記錄收到訂單、付款核准以及包裹離開倉庫的時間。若時鐘不一致，紀錄可能呈現不可能的先後順序。工程師使用網路時間服務並監測時鐘漂移，也設計不假定完美同步的軟體。一般網路請求可能延遲，時鐘調整可能產生意外時間戳。需要確立事件順序的系統因此可能使用額外識別碼或邏輯排序法。",
+        "ja": "同じ区別はコンピューターシステムでも重要です。企業のサーバーは注文受領、決済承認、荷物の倉庫出発の時刻を記録することがあります。時計が一致しなければ、記録上あり得ない順序になることがあります。技術者はネットワーク時刻サービスを利用し時計のずれを監視する一方、完全な同期を前提としないソフトウェアも設計します。通常のウェブ通信でも遅延が生じ、時計の補正で予期せぬタイムスタンプが生成されることがあります。事象の順序を確定する必要があるシステムは、追加の識別子や論理的な順序付けを使う場合があります。"
+      },
+      {
+        "en": "The lesson is that accurate time is not merely a number displayed on a screen. It is a service that must be maintained across a chain of devices. A good clock establishes a reference, a communication system distributes it, and a receiving device estimates how closely it can follow it. Each link introduces uncertainty. Understanding that uncertainty helps people decide whether their application needs seconds, milliseconds or much finer precision. For most New Year messages, a second is perfectly adequate; for some technical measurements, it is enormous.",
+        "zh": "精確時間不只是螢幕顯示的數字，而是必須由一連串裝置共同維護的服務。優良時鐘建立基準，通訊系統分發基準，而接收裝置估計可多接近基準。每個環節都引入不確定性。理解這種不確定性有助於判斷應用需要秒、毫秒或更細的精度。對多數新年祝福而言，一秒足夠；對某些技術測量而言，一秒卻極大。",
+        "ja": "正確な時刻は画面上の数字にすぎないのではなく、一連の機器を通じて維持するサービスです。良い時計が基準を定め、通信システムが配信し、受信機がどの程度忠実に追従できるかを推定します。各段階に不確かさが生じます。それを理解すると、用途に秒、ミリ秒、それともさらに細かい精度が必要か判断できます。多くの新年のあいさつには一秒で十分ですが、技術的な測定によっては途方もなく長い時間です。"
+      }
+    ],
+    "quality": "原創學習文章；假設情境與算例供教學，不作個別建議。",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "pendulum",
+        "pos": "noun",
+        "ipa": "/ˈpendʒələm/",
+        "zh": "鐘擺",
+        "ja": "振り子",
+        "usage": "A clock may count swings of a pendulum."
+      },
+      {
+        "term": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "zh": "躍遷",
+        "ja": "遷移",
+        "usage": "A transition between energy states."
+      },
+      {
+        "term": "frequency",
+        "pos": "noun",
+        "ipa": "/ˈfrikwənsi/",
+        "zh": "頻率",
+        "ja": "周波数",
+        "usage": "Frequency and time are related."
+      },
+      {
+        "term": "synchronization",
+        "pos": "noun",
+        "ipa": "/ˌsɪŋkrənəˈzeɪʃən/",
+        "zh": "同步",
+        "ja": "同期",
+        "usage": "Synchronization requires stable ticking."
+      },
+      {
+        "term": "reference",
+        "pos": "noun",
+        "ipa": "/ˈrefərəns/",
+        "zh": "基準",
+        "ja": "基準",
+        "usage": "Uses a transition as a reference."
+      },
+      {
+        "term": "relativity",
+        "pos": "noun",
+        "ipa": "/ˌreləˈtɪvəti/",
+        "zh": "相對論",
+        "ja": "相対性理論",
+        "usage": "As predicted by relativity."
+      },
+      {
+        "term": "drift",
+        "pos": "noun",
+        "ipa": "/drɪft/",
+        "zh": "漂移",
+        "ja": "ずれ",
+        "usage": "Monitor clock drift."
+      },
+      {
+        "term": "timestamp",
+        "pos": "noun",
+        "ipa": "/ˈtaɪmstæmp/",
+        "zh": "時間戳",
+        "ja": "タイムスタンプ",
+        "usage": "An unexpected timestamp."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "account for",
+        "explanation": "將…納入考量"
+      },
+      {
+        "term": "rather than",
+        "explanation": "而非"
+      },
+      {
+        "term": "compare against",
+        "explanation": "對照檢驗"
+      }
+    ],
+    "business": [
+      {
+        "term": "What is the acceptable timing tolerance?",
+        "explanation": "可接受的時差是多少？"
+      },
+      {
+        "term": "Monitor clock drift across servers.",
+        "explanation": "監測各伺服器時鐘偏差。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even if neither clock loses time",
+        "body": "even if 引導讓步假設，強調即使走時正確也未必同步。"
+      },
+      {
+        "title": "how closely it can follow it",
+        "body": "how + 副詞引導間接疑問，作 estimate 的受詞。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is matching clock frequency insufficient?",
+        "answer": "Clocks with equal ticking rates may have different starting offsets."
+      },
+      {
+        "question": "Why can a tiny satellite timing error matter?",
+        "answer": "Radio signals travel rapidly, so timing error maps into distance error."
+      }
+    ],
+    "wordCount": 630
+  }
+}
