@@ -1,0 +1,155 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-01-1",
+    "date": "2027-01-01",
+    "title": "Is the Store Open Today?",
+    "why": "新年假期詢問營業時間、確認分店與最後入店時間。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "British Council｜LearnEnglish",
+        "url": "https://learnenglish.britishcouncil.org/",
+        "note": "自編對話；店鋪營業時間為假設。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "A1/A2",
+    "contentType": "Daily Conversation",
+    "readingTime": "3–5 min",
+    "paragraphs": [
+      {
+        "en": "It is New Year's Day. Ben wants to buy a small gift for his friend. He usually goes to a shop near the station, but today the streets are quiet. He looks at the shop's website. It says the shop is normally open from ten in the morning until eight in the evening. He is not sure if these hours are correct for today.",
+        "zh": "今天是元旦。班想買份小禮物給朋友。他通常去車站附近的商店，但今天街道很安靜。他查看商店網站，上面寫著平時從早上十點營業到晚上八點。他不確定今天是否也適用這個時間。",
+        "ja": "元日です。ベンは友人に小さな贈り物を買いたいと思っています。いつもは駅の近くの店に行きますが、今日は通りが静かです。店のウェブサイトを見ると、通常は午前十時から午後八時まで営業していると書いてあります。今日もその時間で正しいのか分かりません。"
+      },
+      {
+        "en": "Ben calls the shop. A woman answers the phone. “Good morning. Is the store open today?” he asks. “Yes, we are open, but we have shorter hours for the holiday,” she replies. “We open at eleven and close at four.” Ben thanks her and asks if the shop near the station is the one she is talking about.",
+        "zh": "班打電話給商店。一名女性接聽。「早安，請問今天有營業嗎？」他問。「有，不過假期營業時間較短，」她回答。「我們十一點開門，四點關門。」班道謝，並確認她說的是不是車站附近的分店。",
+        "ja": "ベンは店に電話します。女性が電話に出ます。「おはようございます。今日は営業していますか」と尋ねます。「はい、営業していますが、祝日のため営業時間が短くなっています」と女性は答えます。「十一時に開店して四時に閉店します。」ベンはお礼を言い、駅の近くの店舗のことか確認します。"
+      },
+      {
+        "en": "“That's right,” she says. “Our other branch is closed all day.” Ben plans to arrive at three thirty. He asks, “Can I still come in at that time?” The woman explains that customers can enter until fifteen minutes before closing. Ben has enough time if his train is not late, but he decides to leave a little earlier.",
+        "zh": "「沒錯，」她說。「我們另一家分店今天全天休息。」班打算三點半到。他問：「那個時間還能進店嗎？」女性解釋顧客可以在關門前十五分鐘入店。如果火車不誤點，班有足夠時間，但他決定提早出發一點。",
+        "ja": "「そのとおりです」と女性は言います。「もう一つの店舗は終日休業です。」ベンは三時半に着くつもりです。「その時間でも入れますか」と聞きます。女性は閉店十五分前まで入店できると説明します。電車が遅れなければ間に合いますが、ベンは少し早く出発することにします。"
+      },
+      {
+        "en": "At the shop, he finds the gift and pays for it. He also wants to visit a cafe with his friend tomorrow. Before leaving, he asks a member of staff whether the cafe upstairs will be open. The staff member does not know the answer, so she suggests checking the cafe's own notice by the lift.",
+        "zh": "在商店裡，他找到禮物並付款。他還想明天和朋友去咖啡廳。離開前，他問店員樓上的咖啡廳是否營業。店員不知道答案，因此建議他看電梯旁咖啡廳自己的公告。",
+        "ja": "店でベンは贈り物を見つけ、代金を支払います。明日は友人とカフェにも行きたいと思っています。帰る前に店員に上の階のカフェが営業するか尋ねます。店員には分からないので、エレベーターのそばにあるカフェの掲示を確認するよう勧めます。"
+      },
+      {
+        "en": "Ben reads the notice and takes a picture of it. The cafe will open at noon tomorrow. He sends the picture to his friend and writes, “Let's meet at one. I checked the hours.” A short phone call and a quick look at a notice have saved him two unnecessary trips. The next time he visits a shop during a holiday, he will check the special hours first.",
+        "zh": "班閱讀公告並拍照。咖啡廳明天中午開門。他把照片傳給朋友，寫道：「我們一點見吧，我查過營業時間了。」一通簡短電話和迅速看公告，省下了兩趟不必要的奔波。下次假期去商店，他會先確認特殊營業時間。",
+        "ja": "ベンは掲示を読んで写真を撮ります。カフェは明日の正午に開店します。友人に写真を送り、「一時に会おう。営業時間は確認したよ」と書きます。短い電話と掲示の確認で、二度の無駄足を防げました。次に祝日に店へ行くときも、先に特別営業時間を調べるつもりです。"
+      }
+    ],
+    "quality": "原創學習文章；假設情境與算例供教學，不作個別建議。",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "open",
+        "pos": "adjective",
+        "ipa": "/ˈoʊpən/",
+        "zh": "營業中",
+        "ja": "営業中",
+        "usage": "Is the store open today?"
+      },
+      {
+        "term": "normally",
+        "pos": "adverb",
+        "ipa": "/ˈnɔrməli/",
+        "zh": "通常",
+        "ja": "通常は",
+        "usage": "The shop is normally open."
+      },
+      {
+        "term": "holiday",
+        "pos": "noun",
+        "ipa": "/ˈhɑlədeɪ/",
+        "zh": "假日",
+        "ja": "祝日",
+        "usage": "We have shorter hours for the holiday."
+      },
+      {
+        "term": "branch",
+        "pos": "noun",
+        "ipa": "/bræntʃ/",
+        "zh": "分店",
+        "ja": "支店",
+        "usage": "Our other branch is closed."
+      },
+      {
+        "term": "closing",
+        "pos": "noun",
+        "ipa": "/ˈkloʊzɪŋ/",
+        "zh": "關門",
+        "ja": "閉店",
+        "usage": "Before closing."
+      },
+      {
+        "term": "notice",
+        "pos": "noun",
+        "ipa": "/ˈnoʊtɪs/",
+        "zh": "公告",
+        "ja": "掲示",
+        "usage": "Ben reads the notice."
+      },
+      {
+        "term": "unnecessary",
+        "pos": "adjective",
+        "ipa": "/ʌnˈnesəseri/",
+        "zh": "不必要的",
+        "ja": "不要な",
+        "usage": "Two unnecessary trips."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "all day",
+        "explanation": "全天"
+      },
+      {
+        "term": "at that time",
+        "explanation": "在那個時間"
+      },
+      {
+        "term": "a little earlier",
+        "explanation": "稍微提早"
+      }
+    ],
+    "business": [
+      {
+        "term": "Are you operating on holiday hours?",
+        "explanation": "今天採假日營業時間嗎？"
+      },
+      {
+        "term": "What time is the last entry?",
+        "explanation": "最後入店時間是幾點？"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Is the store open today?",
+        "body": "open 在此是形容詞；be 動詞置於句首構成一般疑問句。"
+      },
+      {
+        "title": "whether the cafe upstairs will be open",
+        "body": "whether 引導間接疑問句，使用陳述句語序。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "When does the store close?",
+        "answer": "At four."
+      },
+      {
+        "question": "Why does Ben take a picture?",
+        "answer": "To share the cafe's confirmed hours with his friend."
+      }
+    ],
+    "wordCount": 304
+  }
+}
