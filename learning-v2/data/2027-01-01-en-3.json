@@ -1,0 +1,178 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-01-3",
+    "date": "2027-01-01",
+    "title": "How Scientists Keep Donated Organs Alive",
+    "why": "理解器官移植的保存原理、灌流技術及醫療物流。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Tissue conservation for transplantation｜PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6754021/",
+        "note": "保存與低溫、機械灌流的醫學背景。"
+      },
+      {
+        "label": "Composite Tissue Preservation｜PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31972575/",
+        "note": "保存技術綜述；本文不提供臨床處置建議。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Science & Health",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "When a donated organ becomes available for transplantation, the medical team faces a difficult race against time. A kidney or a liver is not like a mechanical spare part that can sit on a shelf until someone needs it. Its cells need energy, and its blood vessels and delicate structures must remain in suitable condition. Once the organ is separated from its normal blood supply, those needs become harder to meet. Preservation technology attempts to protect the organ during the interval between donation and transplantation, giving medical teams time to coordinate transport and prepare for surgery.",
+        "zh": "當捐贈器官可供移植時，醫療團隊面臨一場艱難的時間競賽。腎臟或肝臟並非能一直擺在架上等待使用的機械備件。細胞需要能量，血管及精細構造也必須維持適當狀態。一旦器官脫離正常血液供應，這些需求就更難滿足。保存技術試圖在捐贈與移植之間保護器官，給醫療團隊協調運輸及準備手術的時間。",
+        "ja": "提供臓器が移植に利用できるようになると、医療チームは厳しい時間との闘いに直面します。腎臓や肝臓は、必要になるまで棚に置ける機械の交換部品とは違います。細胞はエネルギーを必要とし、血管や繊細な構造を適切な状態に保つ必要があります。通常の血液供給から切り離されると、その需要を満たすのが難しくなります。保存技術は提供から移植までの時間、臓器を守り、輸送の調整や手術の準備に時間を確保するものです。"
+      },
+      {
+        "en": "One widely used approach is cold storage. Cooling an organ reduces the speed of many chemical reactions inside its cells. With slower metabolism, the cells generally consume less energy and can tolerate the absence of their normal blood supply for longer than they could at body temperature. A specialized preservation solution also helps protect the tissue from some forms of damage. This method is practical because the organ can be transported without a complex system that continuously circulates fluid through it. Nevertheless, cooling slows deterioration rather than stopping every harmful process.",
+        "zh": "廣泛採用的方法之一是冷藏保存。冷卻器官降低細胞內許多化學反應的速度。代謝變慢時，細胞一般消耗較少能量，比在體溫下能更長時間耐受正常血液供應的缺失。專用保存液亦有助於防止某些組織損傷。此法實用，因為運輸不用維持複雜的持續液體循環系統。然而冷卻只是減緩劣化，而非停止所有有害過程。",
+        "ja": "広く使われる方法の一つが低温保存です。臓器を冷却すると細胞内の多くの化学反応が遅くなります。代謝が低下すれば、細胞のエネルギー消費は一般に減り、体温に近い状態より長く通常の血液供給の途絶に耐えられます。専用保存液も一部の組織損傷を防ぐ助けになります。臓器内に液体を循環させ続ける複雑な装置がなくても輸送できるため実用的です。ただし冷却は劣化を遅らせるのであって、すべての有害な過程を止めるものではありません。"
+      },
+      {
+        "en": "Imagine a factory whose electricity has been interrupted. Turning off most machines can reduce its remaining energy needs, but essential services may still require power. A living organ has a similar problem at the level of its cells. Even at low temperatures, certain functions continue, energy reserves gradually fall, and waste products may accumulate. When blood flow is restored, the tissue can experience additional stress. This is one reason why researchers study both the period without normal circulation and what happens when circulation begins again.",
+        "zh": "想像一座電力中斷的工廠。關掉大多數機器能降低剩餘能源需求，但必要服務仍可能需要供電。活器官的細胞層級也有類似問題。即使低溫下，某些功能仍持續，能源儲備逐漸下降，廢物可能累積。血流恢復時，組織可能遭受額外壓力。因此研究人員同時研究正常循環缺失期間及循環重新開始時的情況。",
+        "ja": "停電した工場を想像してみましょう。大部分の機械を止めれば残りのエネルギー需要は減りますが、不可欠な設備はまだ電力を必要とするかもしれません。生きた臓器でも細胞のレベルで似た問題が起きます。低温でも一部の機能は続き、エネルギーの蓄えが徐々に減り、老廃物が蓄積することがあります。血流が再開すると、組織が追加のストレスを受ける場合もあります。このため研究者は正常な循環がない期間と、循環が再開する際の両方を研究しています。"
+      },
+      {
+        "en": "An alternative or complementary technique is machine perfusion. Instead of simply holding an organ in a preservation solution, a device moves fluid through its blood vessels under controlled conditions. Different systems use different temperatures and fluid compositions. Some approaches are designed mainly to support tissue during cold preservation, whereas others aim to maintain selected functions closer to normal body temperature. These techniques do not make the organ independent of medical supervision. They replace part of its usual environment with an artificial system whose performance has to be monitored.",
+        "zh": "替代或補充技術是機械灌流。裝置不只是讓器官浸在保存液中，而是在受控條件下使液體流經其血管。不同系統使用不同溫度和液體成分。有些方法主要為低溫保存期間提供支持，其他方法則旨在較接近體溫時維持特定功能。這些技術並不讓器官脫離醫療監督，而是用必須監測運作的人工系統替代原有環境的一部分。",
+        "ja": "代替または補完技術として機械灌流があります。臓器を保存液に浸しておくだけでなく、装置が制御された条件下で血管に液体を循環させます。システムによって温度や液体の組成が異なります。低温保存中の組織の保護を主な目的とする方法もあれば、体温に近い状態で特定の機能を維持することを目指す方法もあります。これらの技術で医学的な監視が不要になるわけではありません。通常の環境の一部を、性能の監視が必要な人工システムに置き換えるのです。"
+      },
+      {
+        "en": "A major attraction of perfusion is the possibility of observing an organ before it is transplanted. Depending on the organ and the method, clinicians may be able to measure changes in fluid chemistry, flow or other indicators of activity. Think of the difference between receiving a sealed machine and receiving one that can be tested before installation. Testing supplies useful information, but no single reading necessarily predicts the result after transplantation. Clinical evidence, patient circumstances and the judgment of the transplant team still matter.",
+        "zh": "灌流的一大吸引力是能在移植前觀察器官。依器官與方法不同，臨床人員可能測量液體化學成分、流量或其他活動指標的變化。想像收到密封機器與收到安裝前可測試機器的差別。測試提供有用資訊，但單一數值未必能預測移植結果；臨床證據、患者情況及移植團隊判斷仍重要。",
+        "ja": "灌流の大きな利点は移植前に臓器を観察できる可能性です。臓器や方法によって、医療者は液体の化学的性質、流量、その他の活動指標の変化を測定できる場合があります。密封された機械を受け取るのと、設置前に試験できる機械を受け取る違いを考えてみましょう。試験は有用な情報を与えますが、単一の測定値で移植後の結果を必ず予測できるわけではありません。臨床的根拠、患者の状況、移植チームの判断も重要です。"
+      },
+      {
+        "en": "The technology also creates logistical questions. A simple container is relatively easy to move, while an active device may require trained staff, stable power and special arrangements in transit. Hospitals must consider whether the benefits of a particular preservation method justify its additional resources. They also need procedures for unexpected delays and reliable communication between teams. A better preservation machine alone cannot solve a failure to organize transportation or a shortage of suitable donated organs.",
+        "zh": "此技術也帶來物流問題。簡單容器相對容易搬運，主動裝置則可能需要受訓人員、穩定電源與途中專門安排。醫院必須考慮某種保存方式的好處是否足以支持額外資源，也需要處理意外延遲的程序及團隊間可靠通訊。單靠更好的保存裝置無法解決運輸協調失敗或合適捐贈器官短缺。",
+        "ja": "この技術は輸送上の課題も生みます。単純な容器は比較的運びやすい一方、作動中の装置には訓練を受けた職員、安定した電源、輸送時の特別な手配が必要な場合があります。医療機関は保存法の利点が追加の資源に見合うかを考える必要があります。また予想外の遅延に備える手順とチーム間の確実な連絡も必要です。優れた保存装置だけでは、輸送手配の失敗や適切な提供臓器の不足は解決できません。"
+      },
+      {
+        "en": "Future research may improve the ability to assess organs, expand the circumstances in which preservation is useful, and reduce damage associated with interrupted circulation. Different organs present different challenges, so progress in one area does not automatically establish a safe method for another. The essential idea is to protect biological function while creating more time and better information for a carefully coordinated clinical decision. Success must ultimately be judged by meaningful patient outcomes, not merely by how long a device can keep fluid moving.",
+        "zh": "未來研究可能提升器官評估能力、擴大保存技術的適用狀況，並減少血液循環中斷造成的損傷。不同器官面臨不同挑戰，因此某一領域進展不會自動建立另一領域的安全方法。核心思想是保護生物功能，同時為仔細協調的臨床決策爭取更多時間與更好資訊。最終成功必須以患者實質結果衡量，而非僅看裝置能維持液體流動多久。",
+        "ja": "今後の研究では、臓器を評価する能力が高まり、保存技術が役立つ状況が広がり、循環途絶に伴う損傷が減る可能性があります。臓器ごとに課題が異なるため、一分野の進歩が別の分野の安全な方法を自動的に確立するわけではありません。基本的な考え方は、生物学的機能を守りながら、慎重に調整された臨床判断のために時間とより良い情報を確保することです。成功は装置が液体を循環させ続けられる時間だけでなく、最終的には患者にとって意味のある転帰で評価されるべきです。"
+      }
+    ],
+    "quality": "原創學習文章；假設情境與算例供教學，不作個別建議。",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "transplantation",
+        "pos": "noun",
+        "ipa": "/ˌtrænsplænˈteɪʃən/",
+        "zh": "移植",
+        "ja": "移植",
+        "usage": "An organ becomes available for transplantation."
+      },
+      {
+        "term": "preservation",
+        "pos": "noun",
+        "ipa": "/ˌprezərˈveɪʃən/",
+        "zh": "保存",
+        "ja": "保存",
+        "usage": "Preservation technology attempts to protect the organ."
+      },
+      {
+        "term": "metabolism",
+        "pos": "noun",
+        "ipa": "/məˈtæbəlɪzəm/",
+        "zh": "代謝",
+        "ja": "代謝",
+        "usage": "With slower metabolism."
+      },
+      {
+        "term": "deterioration",
+        "pos": "noun",
+        "ipa": "/dɪˌtɪriəˈreɪʃən/",
+        "zh": "劣化",
+        "ja": "劣化",
+        "usage": "Cooling slows deterioration."
+      },
+      {
+        "term": "perfusion",
+        "pos": "noun",
+        "ipa": "/pərˈfjuʒən/",
+        "zh": "灌流",
+        "ja": "灌流",
+        "usage": "Machine perfusion."
+      },
+      {
+        "term": "circulation",
+        "pos": "noun",
+        "ipa": "/ˌsərkjəˈleɪʃən/",
+        "zh": "循環",
+        "ja": "循環",
+        "usage": "When circulation begins again."
+      },
+      {
+        "term": "logistical",
+        "pos": "adjective",
+        "ipa": "/ləˈdʒɪstɪkəl/",
+        "zh": "物流協調的",
+        "ja": "物流上の",
+        "usage": "Logistical questions."
+      },
+      {
+        "term": "outcome",
+        "pos": "noun",
+        "ipa": "/ˈaʊtkʌm/",
+        "zh": "結果、轉歸",
+        "ja": "転帰",
+        "usage": "Meaningful patient outcomes."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "race against time",
+        "explanation": "與時間賽跑"
+      },
+      {
+        "term": "justify additional resources",
+        "explanation": "額外資源投入合理化"
+      },
+      {
+        "term": "under controlled conditions",
+        "explanation": "在受控條件下"
+      }
+    ],
+    "business": [
+      {
+        "term": "How will the team manage unexpected delays?",
+        "explanation": "團隊如何處理意外延遲？"
+      },
+      {
+        "term": "Assess benefits against resource requirements.",
+        "explanation": "對照資源需求評估效益。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "whereas others aim to…",
+        "body": "whereas 對比兩種技術目的。"
+      },
+      {
+        "title": "not merely by how long…",
+        "body": "not merely 排除單一指標作為充分判準。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is cooling useful but limited?",
+        "answer": "It reduces metabolic demand but does not halt all deterioration."
+      },
+      {
+        "question": "What extra advantage can perfusion offer?",
+        "answer": "It may allow monitoring of selected organ functions before transplantation."
+      }
+    ],
+    "wordCount": 603
+  }
+}
