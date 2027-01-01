@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2027-01-01｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Is the Store Open Today?、How Atomic Clocks Keep the World in Sync、How Scientists Keep Donated Organs Alive、Why Supply Chains Need Redundancy、Can Nuclear Fusion Become Commercially Viable?、運転資本と資金繰りの関係、AIのモデル崩壊と合成データの課題、初詣とおみくじに見る日本の新年文化。",
+  "parts": [
+    "2027-01-01-en-1.json",
+    "2027-01-01-en-2.json",
+    "2027-01-01-en-3.json",
+    "2027-01-01-en-4.json",
+    "2027-01-01-en-5.json",
+    "2027-01-01-ja-1.json",
+    "2027-01-01-ja-2.json",
+    "2027-01-01-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 304,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 630,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 603,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 680,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 1017,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1199,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1164,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1179,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
