@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "section": "hotels",
+  "title": "飯店會員",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "飯店會員與交通住宿套裝",
+      "items": [
+        {
+          "id": "hilton-more-stays-202701",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Honors More Stays, More Points",
+          "reward": "每次 1,000 點，每滿 5 次再加 5,000 點",
+          "summary": "2027/1/15～4/15 完成合資格住宿；已開放登錄。",
+          "start": "2027-01-15",
+          "end": "2027-04-15",
+          "deadline": "退房",
+          "eligibility": "全球 Hilton Honors 會員，須在完成當次合資格住宿前登錄。",
+          "rules": [
+            "同一飯店連住視為一次，團體排除，總加碼無上限。加碼不計會籍資格，預計 6–8 週入帳。",
+            "官方確認頁載明點數；期間及細則補充來源（日文二手）：https://www.timeless-travel.jp/hilton-honors-more-stays-more-points-2027.html"
+          ],
+          "tip": "有期間內的原定住宿可留意，無需為點數增加住宿。",
+          "url": "https://www.hilton.com/en/p/honors-promotions/more-stays-more-points/confirm-new/",
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "住宿與訂房活動",
+      "items": [
+        {
+          "id": "bonvoy-hv-27k-202611",
+          "category": "住宿點數",
+          "provider": "Marriott Bonvoy",
+          "title": "Homes & Villas 指定度假住宅",
+          "reward": "每次合資格住宿加 27,000 點",
+          "start": "2026-11-12",
+          "end": "2027-01-03",
+          "checkout": "2027-12-31",
+          "deadline": "登錄及預訂（美東標準時間 23:59）",
+          "summary": "連住至少 2 晚，合資格支出至少 US$1,500 或等值外幣。須於 2026/11/23～2027/12/31 完成住宿。",
+          "eligibility": "已登錄的 Marriott Bonvoy 會員，限指定 Homes & Villas 平台直訂並以信用卡付款。",
+          "rules": [
+            "稅、訂房費、清潔費、押金及額外服務不計合資格支出。退訂、未入住、部分或全額點數兌換、第三方預訂均不計。",
+            "一般 Marriott 飯店、品牌公寓及 Marriott Executive Apartments 不適用，選擇累積航空哩程亦不適用。"
+          ],
+          "tip": "已有多人同行與整棟住宿需求才比較含稅總價及取消條款。",
+          "url": "https://homes-and-villas.marriott.com/en/offers/GLB27KNOV26",
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Hilton 地區住宿促銷",
+      "items": [
+        {
+          "id": "hilton-sale-2026-emea",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜歐洲、中東及非洲",
+          "reward": "最高 20%",
+          "summary": "2026/11/20～2027/4/11 的週五至週日住宿為主。部分飯店另開平日或只提供高階房。",
+          "end": "2027-01-26",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "會員優惠須訂房時具會籍並透過官方直訂。提前天數依飯店，團體及其他促銷不可併用。",
+            "英法等地須全額預付，不可更改或退款。部分中東地區及土耳其等另有信用卡擔保例外，德國法適用時另有退款規定。"
+          ],
+          "url": "https://www.hilton.com/en-gb/offers/the-hilton-sale-emea-2000001738/",
+          "checkedAt": "2026-12-16",
+          "start": "2026-11-11",
+          "checkout": "2027-04-11",
+          "tip": "先查是否可接受預付與取消條款，4 月 11 日後住宿不適用。"
+        },
+        {
+          "id": "hilton-sale-2026-apac",
+          "category": "住宿促銷",
+          "provider": "Hilton",
+          "title": "Hilton Sale｜亞太地區",
+          "reward": "最高 25%",
+          "summary": "一般檔期 2026/11/25～2027/6/30 完成住宿，提前至少 7 天，連住至少 2 晚。",
+          "end": "2027-01-12",
+          "deadline": "訂房",
+          "eligibility": "參與飯店及指定房價；優惠依地區條款。",
+          "rules": [
+            "指定彈性或含早餐房價折 20%，預訂時已加入 Hilton Honors 並直接向 Hilton 訂房可折 25%。",
+            "訂房時全額扣款，原則上不可修改、取消退款或抵用。日本、韓國及關島的提前預售已結束。"
+          ],
+          "url": "https://www.hilton.com/en/p/hilton-sale/",
+          "checkedAt": "2026-12-08",
+          "start": "2026-11-18",
+          "checkout": "2027-06-30",
+          "tip": "日期確定後再比較預付價和彈性價。"
+        }
+      ]
+    }
+  ]
+}
