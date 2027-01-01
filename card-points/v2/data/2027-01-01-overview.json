@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "section": "overview",
+  "title": "本期重點",
+  "blocks": [
+    {
+      "type": "notes",
+      "title": "1 月 1 日更新",
+      "items": [
+        {
+          "text": "53 項有效或已公告優惠與票價。新增 EPOS 家族介紹與三井住友 V クーポン，移除 13 項到期優惠，另撤下兩項已過期且未計數的 Amex 活動。更新 ANA × IHG 免費資格房晚、早餐權益截止、JAL 燃油費及 JCB 的 Priority Pass 比較。規則、預告及歷史不計入總數。"
+        }
+      ]
+    },
+    {
+      "type": "references",
+      "title": "本期重點",
+      "refs": [
+        {
+          "section": "status-match",
+          "id": "ana-ihg-2027"
+        },
+        {
+          "section": "benefit-changes",
+          "id": "ana-ihg-legacy-202703"
+        },
+        {
+          "section": "payment",
+          "id": "smbc-vcoupon-visa-202611"
+        },
+        {
+          "section": "offers",
+          "id": "epos-family-gold-202612"
+        },
+        {
+          "section": "offers",
+          "id": "apple-jp-newyear-202701"
+        },
+        {
+          "section": "signup",
+          "id": "jcb-gold-202612-signup"
+        },
+        {
+          "section": "airlines",
+          "id": "jal-fuel-jp-202701"
+        },
+        {
+          "section": "airlines",
+          "id": "ana-fuel-jp-202701"
+        },
+        {
+          "section": "offers",
+          "id": "ana-yamada-202611"
+        }
+      ]
+    }
+  ]
+}
