@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "section": "offers",
+  "title": "信用卡優惠",
+  "blocks": [
+    {
+      "type": "offers",
+      "title": "EPOS｜家族介紹",
+      "items": [
+        {
+          "id": "epos-family-gold-202612",
+          "category": "信用卡",
+          "provider": "EPOS",
+          "title": "Family Gold｜介紹親屬新入會",
+          "start": "2026-12-03",
+          "end": "2027-02-28",
+          "deadline": "須完成新入會",
+          "reward": "介紹首人 2,000 點，第二人再加 1,000 點。每位合資格新戶另有通常入會 2,000 點。",
+          "summary": "介紹一位合計 4,000 點，兩位合計最高 7,000 點。經介紹入會的 Gold 年費永久免費，未列刷卡門檻。",
+          "eligibility": "日本 EPOS Gold／Platinum 可介紹二親等內、年滿 18 歲且非高中生的親屬。受介紹登錄為家族會員者不可再介紹。",
+          "rules": [
+            "經 EPOS Net 發送專屬網址，親屬從該網址申請並通過審核。既有卡只加家族登錄不計，曾持 EPOS 者無新戶特典。每人限一個群組，介紹最多十人，介紹獎勵上限 3,000 點。",
+            "不可與其他活動併用。介紹人預計 2027 年 3 月下旬獲點。店頭介紹的新戶可能改發店舖券。JQ CARD 另依 JR キューポ規則。"
+          ],
+          "tip": "先看新戶是否需要此卡，介紹一人時只比較一人方案。",
+          "url": "https://www.eposcard.co.jp/campaign/202611_familygold.html",
+          "checkedAt": "2027-01-01",
+          "cardIds": [
+            "epos-gold",
+            "epos-platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "Apple 日本｜初売り與 JCB 分期",
+      "items": [
+        {
+          "id": "apple-jp-newyear-202701",
+          "category": "購物",
+          "provider": "Apple 日本",
+          "title": "Apple 初売り｜iPhone 與指定產品",
+          "reward": "iPhone 17／16 各享 ¥12,000 Apple Gift Card",
+          "summary": "iPhone 17e 為 ¥8,000、Air 為 ¥16,000。指定 iPhone 另有特別版 AirTag，合計限量 115,000 個，送完為止。",
+          "start": "2027-01-02",
+          "end": "2027-01-05",
+          "deadline": "日本指定通路購買",
+          "eligibility": "日本國內購買及配送的個人自用消費者，限日本 Apple 直營店、官網、Apple Store App 或指定電話。",
+          "rules": [
+            "每人每產品類別最多兩份。須結帳時套用，不能事後申請。活動期內完成合資格購買可稍後出貨。禮卡下次才可用，商品折價並另列禮卡收費，不可重複計算。",
+            "不含整新品、教育商店、商務、員工購買計畫及轉售。退貨需連同禮卡與 AirTag 退回，否則可能扣款。",
+            "Apple 接受信用卡分期。JCB 明列初売り可適用指定新戶 10% 與指定分期 0%，須分別符合條款。禮卡部分不預計入 JCB 達標金額。官方說明 https://www.jcb.co.jp/promotion/ordercard/apple2609/index.html"
+          ],
+          "tip": "若需信用卡分期，優先查看官網直接輸入卡號的分期選項。",
+          "url": "https://www.apple.com/jp/shop/gifts/new-year/terms-conditions",
+          "checkedAt": "2026-12-30"
+        },
+        {
+          "id": "jcb-apple-0pct-202607",
+          "title": "JCB × Apple Store 0% 分期",
+          "reward": "指定分期 3～24 期免利息手續費",
+          "start": "2026-07-07",
+          "deadline": "官方專頁未列固定截止",
+          "summary": "日本 Apple Store 官網、電話或直營店，含稅滿 ¥30,000，購買時指定 3、5、6、10、12、15、18、20 或 24 期。多件可合計，主卡與家族卡均適用。",
+          "eligibility": "JCB 直接發行合資格 ORIGINAL SERIES（含 Gold）及 LINDA。法人、聯名、其他發卡行及 JCB Card R 排除。",
+          "rules": [
+            "Apple Store App 無法刷卡分期，官網 Apple Pay 亦不支援分期。排除 AppleCare+、事後改分期、更改付款條件或卡號及延遲入帳。出貨才確定金額，活動期間內須下單並送達銷售資料。",
+            "購買流程未列另行登錄，明細確定後反映 0%。官方明列初売り適用。其他指定聯名卡適用另外的限期方案。"
+          ],
+          "tip": "結帳確認顯示 0%，並核對分期額度及總付款額。",
+          "url": "https://www.jcb.co.jp/promotion/ordercard/apple2607/index.html",
+          "provider": "JCB",
+          "category": "信用卡",
+          "checkedAt": "2026-12-30",
+          "cardIds": [
+            "jcb-gold",
+            "jcb-platinum",
+            "jcb-gold-premier",
+            "jcb-card-w"
+          ]
+        },
+        {
+          "id": "jcb-apple-partner-202610",
+          "category": "信用卡",
+          "provider": "JCB",
+          "title": "Apple Store｜指定聯名卡限期分期",
+          "reward": "含稅滿 ¥30,000，指定分期 0%",
+          "summary": "日本 Apple Store 官網、電話或直營店用指定卡，結帳時選 3、5、6、10、12、15、18、20、24 期，可多件合計。",
+          "start": "2026-10-16",
+          "end": "2027-03-15",
+          "deadline": "完成訂單並由 JCB 收到交易資料",
+          "eligibility": "限日本 JCB 直接發行且列名的 ANA JCB、JAL JCB、Disney JCB、Recruit 等指定卡，部分銀行發行的 JAL 卡除外。",
+          "rules": [
+            "活動流程未列另行登錄。Apple Store App 不支援信用卡分期。排除事後改分期、期間內退卡、換號、付款條件更正及逾期入帳。",
+            "AppleCare+ 不適用，官網 Apple Pay 不能分期。出貨才確定金額，缺貨或舊機折抵延誤可能影響資格。"
+          ],
+          "tip": "先核對卡背發卡機構及分期額度，勿直接套用原創系列期限。",
+          "url": "https://www.jcb.co.jp/campaign/apple2610/index.html",
+          "checkedAt": "2026-12-30",
+          "cardIds": [
+            "ana-jcb",
+            "ana-jcb-wide-gold",
+            "jal-jcb",
+            "jal-jcb-platinum"
+          ]
+        },
+        {
+          "id": "jcb-apple-draw-202612",
+          "category": "信用卡",
+          "provider": "JCB",
+          "title": "Apple Store｜24 期付款抽獎",
+          "reward": "抽 ¥30,000 共 250 名、¥5,000 共 500 名",
+          "summary": "指定 Apple Store 購買時選 24 期，含稅合計滿 ¥200,000、¥300,000、¥400,000 分別為 1、2、3 次抽獎機會。",
+          "start": "2026-12-28",
+          "end": "2027-01-31",
+          "deadline": "下單並由 JCB 收到銷售資料",
+          "eligibility": "適用 JCB 直發 ORIGINAL SERIES、LINDA 或指定聯名卡方案，兩方案共用 750 名額。",
+          "rules": [
+            "購買流程未列另行登錄。多件可合計，同一扣款帳戶主卡及家族卡併計。其他期數、事後改分期、換號及逾期入帳不計。",
+            "抽獎時須仍持卡且已設定扣款帳戶，不得與 JCB 同期其他抽獎重複中獎。預定 2027 年 6 月抵扣或匯款，不另通知。聯名卡清單及排除條款 https://www.jcb.co.jp/campaign/apple2610/index.html"
+          ],
+          "tip": "原本就要買且選 24 期才留意，勿為抽獎加購或延長分期。",
+          "url": "https://www.jcb.co.jp/promotion/ordercard/apple2607/index.html",
+          "checkedAt": "2026-12-30",
+          "cardIds": [
+            "jcb-gold",
+            "jcb-platinum",
+            "jcb-gold-premier",
+            "jcb-card-w",
+            "ana-jcb",
+            "ana-jcb-wide-gold",
+            "jal-jcb",
+            "jal-jcb-platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "楽天 Gold｜年度回饋",
+      "items": [
+        {
+          "id": "rakuten-gold-mobile-202612",
+          "category": "信用卡",
+          "provider": "楽天カード",
+          "title": "楽天 Gold × 楽天モバイル 年費等額回饋",
+          "reward": "每年 2,200 楽天通常點數",
+          "summary": "既有會員與新戶次年起，合資格年度消費須達 ¥1,000,000。家族卡消費併計，楽天證券投信積立不計。",
+          "start": "2026-12-07",
+          "deadline": "年費請款月底判定門號及付款方式，未公告固定截止",
+          "eligibility": "日本楽天 Gold 主卡與門號須同一楽天 ID，限 Rakuten 最強プラン、其數據版或最強 U-NEXT，月租以楽天卡支付。",
+          "rules": [
+            "續卡自入會月份首日起算至 11 個月後月底，最早從 2026/12/7 計。依帳單利用日，資料須於入會月 12 個月後月底前送達。排除預借、手續費及取消交易。",
+            "2026/12/7 起申請並入會的首年免消費門檻，在此之前申請、之後收卡者不享首年特典。未列另行登錄。",
+            "年費仍照收，預計請款月兩個月後月底前給點。須維持有效會員及卡片，欠款或違規可能失格。"
+          ],
+          "tip": "原有門號與日常支出都符合時才值得，別為點數湊額。",
+          "url": "https://www.rakuten-card.co.jp/card/rakuten-gold-card/service/mobile-annualfee/",
+          "checkedAt": "2026-12-28",
+          "cardIds": [
+            "rakuten-gold"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "ANA 卡｜家電與百貨",
+      "items": [
+        {
+          "id": "ana-yamada-202611",
+          "category": "信用卡",
+          "provider": "ANA",
+          "title": "山田電機指定門市刷 ANA 卡",
+          "reward": "消費額 5% 回饋哩程，每人上限 5,000 哩",
+          "summary": "在標示「ANAカードマイルプラス」的 LABI、LIFE SELECT、テックランド、家電住まいる館、web.com 實體店、ベスト電器或 IDC OTSUKA 指定門市一次付清。",
+          "start": "2026-11-25",
+          "end": "2027-01-15",
+          "deadline": "登錄及刷卡",
+          "eligibility": "日本 ANA CARD 信用卡主卡會員。11/16 起以主卡 AMC 號碼登錄，消費與登錄順序不限。",
+          "rules": [
+            "按合計金額計算，未滿一哩捨去。家族卡併入主卡，多卡共用上限，登錄及結帳號碼不同須合併哩程帳戶。分期、循環、獎金支付、ANA Pay、iD、QUICPay 不適用，Visa／Mastercard 勿用 Apple Pay 或 Google Pay。",
+            "排除 POSA 等部分商品、網購、Outlet 再利用店、ベスト電器加盟店、TSUKUMO 及ヤマダ LABI ANA 會員卡。退貨扣回，延遲入帳可能不計。",
+            "須持卡並保有會籍至 2027 年 3 月下旬入帳。Group 3 限用途哩程有效至 2028/3/31。"
+          ],
+          "tip": "先比實付價並確認商品適用，再考慮用實體卡結帳。",
+          "url": "https://www.ana.co.jp/ja/jp/mycampaign/ymdcampaign-2026-11/",
+          "checkedAt": "2026-12-28",
+          "cardIds": [
+            "ana-wide-gold-master",
+            "ana-wide-gold-visa",
+            "ana-jcb-wide-gold",
+            "ana-visa",
+            "ana-mastercard",
+            "ana-jcb",
+            "ana-diners"
+          ]
+        },
+        {
+          "id": "ana-department-winter-202611",
+          "category": "信用卡",
+          "provider": "ANA",
+          "title": "大丸・松坂屋、高島屋、阪急・阪神聯合抽獎",
+          "reward": "每含稅 ¥10,000 一次抽獎，共 1,000 名",
+          "summary": "指定門市與網店一次付清，三集團合計。抽 5,000 哩 30 名、2,000 哩 70 名、1,000 哩 100 名及 500 哩 800 名。",
+          "start": "2026-11-16",
+          "end": "2027-01-15",
+          "deadline": "信用卡結帳及登錄，登錄至 23:59",
+          "eligibility": "日本 ANA CARD 信用卡主卡會員，以主卡 AMC 號碼登錄。",
+          "rules": [
+            "期間內可先刷再登錄。家族卡併入主卡，多卡須於入帳時已合併帳戶，未列抽獎口數上限。排除 ANA Pay、部分商品券、專門店及餐廳。",
+            "高島屋網購依帳單利用日，預購或延遲入帳可能落空。阪急阪神 E-STORES 活動頁標示暫停服務。",
+            "須保有會籍和卡片至 2027 年 5 月下旬入帳。Group 3 限用途哩程至 2028/5/31，可能排除同期其他中獎資格。"
+          ],
+          "tip": "已有百貨購物再留意，無需為抽獎多買。",
+          "url": "https://www.ana.co.jp/ja/jp/mycampaign/hyakkaten-2026-11/",
+          "checkedAt": "2026-12-28",
+          "cardIds": [
+            "ana-wide-gold-master",
+            "ana-wide-gold-visa",
+            "ana-jcb-wide-gold",
+            "ana-visa",
+            "ana-mastercard",
+            "ana-jcb",
+            "ana-diners"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "offers",
+      "title": "三井住友、JCB 與 EPOS 會員活動",
+      "items": [
+        {
+          "id": "smbc-ana-home-202611",
+          "title": "三井住友 ANA 卡居家服務新用戶",
+          "reward": "依服務合計最高 3,000 哩，另有 30,000 哩抽獎",
+          "start": "2026-11-01",
+          "end": "2027-01-31",
+          "deadline": "登錄及卡片消費計算",
+          "summary": "先登錄，再依各產品規則新辦 ANA 電力、瓦斯、手機、光纖或家用 Wi-Fi。至少達成一項新用戶資格且合資格刷滿 ¥500,000，可抽 30,000 哩，50 名。",
+          "eligibility": "三井住友發行指定 ANA 卡，含 Wide Gold。",
+          "rules": [
+            "各服務另訂區域、方案、開通和判定條件；手機預計 2 月底判定，其餘 5 月底，哩程預計 6 月底。"
+          ],
+          "tip": "只在原本就要換服務且月費有競爭力時比較。",
+          "url": "https://www.smbc-card.com/mem/cardinfo/26/cardinfo7224908.jsp?dk=sp_134_0030197",
+          "provider": "三井住友",
+          "category": "信用卡",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "id": "epos-marui-gourmet-202612",
+          "category": "信用卡",
+          "provider": "EPOS",
+          "title": "丸井・MODI 年末美食抽獎",
+          "reward": "抽 ¥30,000 等值食品或 500 EPOS 點",
+          "start": "2026-12-11",
+          "end": "2027-01-31",
+          "deadline": "購物，登錄至 2027/2/5",
+          "summary": "丸井、MODI 或丸井網購以 EPOS 信用卡累計每含稅 ¥3,000 得一次抽選機會，須以 EPOS Net 登錄。",
+          "eligibility": "合資格 EPOS 持卡人，抽選時須仍持卡。",
+          "rules": [
+            "三款食品各 10 名；500 點共 200 名，預計 2027 年 4 月發放。跨店跨日可合計，依折扣後含稅金額計。",
+            "手機支付、EPOS Visa 預付卡儲值及消費、靜岡 MODI 與部分門市除外。抽選時未入帳不計。登錄可在購物後完成。"
+          ],
+          "tip": "原本就有丸井採買再登錄，無須額外湊單。",
+          "url": "https://www.eposcard.co.jp/campaign/20977.html",
+          "cardIds": [
+            "epos-gold",
+            "epos-platinum",
+            "epos-visa"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
