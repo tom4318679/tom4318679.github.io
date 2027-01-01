@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
   "mode": "production",
-  "latest": "2026-12-30",
+  "latest": "2027-01-01",
   "issues": [
+    {
+      "id": "2027-01-01",
+      "descriptor": "data/2027-01-01.json",
+      "headline": "ANA × IHG 免費資格房晚、Olive 手機感應分 V 點、EPOS 家族介紹與 JCB 貴賓室"
+    },
     {
       "id": "2026-12-30",
       "descriptor": "data/2026-12-30.json",
