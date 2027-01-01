@@ -1,0 +1,226 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-01-4",
+    "date": "2027-01-01",
+    "title": "Why Supply Chains Need Redundancy",
+    "why": "理解供應鏈備援、共同故障、庫存成本及風險決策。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OECD｜Supply Chain Resilience Review: Risk management at the firm-level",
+        "url": "https://www.oecd.org/en/publications/oecd-supply-chain-resilience-review_94e3a8ea-en/full-report/risk-management-at-the-firm-level_3f3dbf79.html",
+        "note": "韌性管理策略背景；本文案例與金額均為假設。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Deep Dive · Business & Economics",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "A manufacturer that purchases every component from the cheapest available supplier may appear exceptionally efficient. Its purchasing department can report savings, its warehouse can remain small, and its accountants can show that less cash is tied up in inventory. Yet this strategy depends on an important assumption: that the necessary materials will arrive when they are needed. When a supplier experiences a disruption, a relatively inexpensive component can become more valuable than the entire production line that cannot operate without it. Redundancy is an attempt to understand and manage this hidden dependence.",
+        "zh": "向最便宜的供應商採購每個零件的製造商看來可能極其有效率。採購部門可報告成本節省，倉庫可保持小規模，財務人員可顯示減少被庫存占用的現金。然而策略依賴重要假設：所需材料會準時到達。供應商發生中斷時，相對便宜的零件可能比缺少它就無法運作的整條生產線更具價值。備援是理解並管理這種隱藏依賴的嘗試。",
+        "ja": "あらゆる部品を最安値の供給業者から仕入れるメーカーは、極めて効率的に見えるかもしれません。購買部門はコスト削減を報告でき、倉庫は小さくて済み、会計担当者は在庫に固定される現金が減ったことを示せます。しかしこの戦略は、必要な材料が必要なときに届くという重要な前提に依存しています。供給業者に障害が発生すると、比較的安価な部品が、それなしでは動けない生産ライン全体より価値を持つこともあります。冗長性はこの隠れた依存を理解し管理するための試みです。"
+      },
+      {
+        "en": "There are several ways to create a backup. A firm can keep extra inventory, qualify a second manufacturer, reserve unused production capacity or arrange another transportation route. Each approach addresses a different constraint. Inventory can absorb a temporary interruption, but it eventually runs out. A second supplier may help during a lengthy outage, provided that it can deliver components meeting the required specifications. Spare capacity offers flexibility, but only when staff, materials and equipment are available together. A backup arrangement is therefore meaningful only if it works under the circumstances that threaten the primary arrangement.",
+        "zh": "備援有多種建立方式。企業可保留額外庫存、認證第二家製造商、預留未使用產能或安排另一條運輸路線。各方法對應不同限制。庫存可吸收短期中斷但終會用盡；第二供應商可在長時間停擺時提供協助，前提是能交付符合規格的零件；備用產能提供彈性，但人員、材料和設備都須可用。備援安排只有在威脅主要安排的情況下確實能運作才有意義。",
+        "ja": "予備を確保する方法はいくつかあります。企業は追加在庫を保有したり、第二の製造業者を認定したり、余剰生産能力を予約したり、別の輸送経路を手配したりできます。それぞれ異なる制約に対応します。在庫は一時的な中断を吸収できますが、やがて尽きます。第二の供給業者は長期停止時に役立つ可能性がありますが、要求仕様を満たす部品を納入できることが条件です。予備能力は柔軟性をもたらしますが、人員、材料、設備がそろう場合に限られます。したがって予備の手段は、主たる手段が脅かされる状況で機能してこそ意味があります。"
+      },
+      {
+        "en": "Consider a hypothetical electronics company that buys a sensor from one factory. Its managers estimate that a serious disruption has a five percent probability in a given year and would cause a loss of two million dollars if no alternative existed. The simple expected annual loss is one hundred thousand dollars. Maintaining a backup supplier would cost sixty thousand dollars per year. If that supplier reduced the projected loss during an interruption to four hundred thousand dollars, the remaining expected annual loss would be twenty thousand dollars. The combined expected cost of the backup strategy would therefore be eighty thousand dollars, below the original estimate.",
+        "zh": "假設一家電子公司向單一工廠採購感測器。管理者估計某年度嚴重中斷機率為5%，若無替代方案將造成200萬美元損失。簡化的年度預期損失為10萬美元。維護備援供應商每年需6萬美元。若備援可將中斷時預計損失降到40萬美元，剩餘年度預期損失為2萬美元；備援策略的合計預期成本即8萬美元，低於原估計。",
+        "ja": "仮にある電子機器メーカーが一つの工場からセンサーを購入しているとします。経営陣は、ある一年に重大な供給中断が起きる確率を五パーセントと見積もり、代替がなければ二百万ドルを失うと想定しています。単純化した年間期待損失は十万ドルです。予備の供給業者を維持する費用は年六万ドルです。中断時の想定損失を四十万ドルに抑えられるなら、残る年間期待損失は二万ドルです。予備戦略の期待費用の合計は八万ドルとなり、当初の見積もりを下回ります。"
+      },
+      {
+        "en": "Such a calculation is a starting point, not a complete decision rule. The probability of a disruption is difficult to estimate, especially when past data contain few extreme events. The financial loss can also be nonlinear. Losing a week of production may be manageable, whereas losing a month could cause important customers to move their business elsewhere. Managers should consequently test a range of assumptions. A strategy that performs reasonably well across several plausible scenarios may be preferable to one that looks excellent under a single precise forecast.",
+        "zh": "這類計算是起點而非完整決策規則。中斷機率難以估計，尤其歷史資料中極端事件稀少時。財務損失也可能呈非線性；停產一週也許可管理，停產一月卻可能讓重要客戶轉向他處。因此管理者應測試一系列假設。在多個合理情境下表現尚佳的策略，可能優於只在單一精確預測下表現出色的策略。",
+        "ja": "こうした計算は出発点であり、完全な意思決定規則ではありません。特に過去データに極端な事象が少ない場合、中断確率の推定は困難です。財務損失も非線形になり得ます。一週間の生産停止なら対処できても、一か月なら重要顧客が取引先を変えるかもしれません。したがって経営陣は幅広い仮定を検証すべきです。複数のもっともらしいシナリオでまずまずの成績を示す戦略の方が、一つの精密な予測の下でだけ優れた戦略より望ましい場合があります。"
+      },
+      {
+        "en": "Another problem is correlated risk. Two suppliers may have different names yet depend on the same factory that produces a critical raw material. Two shipping companies may use the same port. A firm that examines only its direct contracts can mistakenly believe that it has diversified its sources. Mapping upstream dependencies helps reveal these shared points of failure. Genuine diversification does not require that every supplier be located in a different country; it requires a realistic understanding of which disruptions would affect both suppliers at once.",
+        "zh": "另一問題是相關風險。兩家供應商可能名稱不同，卻仰賴同一間生產關鍵原料的工廠。兩家航運公司可能使用同一港口。僅檢查直接契約的企業可能誤以為已分散來源。繪製上游依賴有助於揭露共同故障點。真正的分散不要求每家供應商位於不同國家，而是需要理解哪些中斷會同時影響兩家供應商。",
+        "ja": "もう一つの問題は相関リスクです。二つの供給業者が異なる名前でも、重要な原材料を生産する同じ工場に依存していることがあります。二つの海運会社が同じ港を利用しているかもしれません。直接の契約しか調べない企業は、調達先を分散できたと誤認するおそれがあります。上流の依存関係を可視化すると、共通の障害点を発見しやすくなります。本当に必要な分散とは、すべての供給業者が異なる国にあることではなく、どの中断が両社に同時に影響するかを現実的に理解することです。"
+      },
+      {
+        "en": "Redundancy also needs maintenance. Imagine a backup supplier that has not produced a single part for three years. Its technicians may no longer know the process, its equipment may have been reassigned, and the original specification may have changed. A contract alone cannot guarantee readiness. Small recurring orders, periodic quality checks and exercises that test an actual transfer of production can reveal problems before an emergency. These activities cost money, but they turn a theoretical backup into a capability.",
+        "zh": "備援也需要維護。想像備用供應商三年來未生產任何零件：技術人員可能已不熟悉流程，設備可能已重新配置，原規格也可能改變。單靠契約不能保證準備就緒。小額持續訂單、定期品質檢查及實際轉移生產演練，可在緊急情況前找出問題。這些活動需要成本，但能將理論備援轉化為實際能力。",
+        "ja": "冗長性にも維持管理が必要です。三年間一つも部品を作っていない予備供給業者を想像してください。技術者は工程を忘れ、設備は別用途に回され、当初の仕様も変わっているかもしれません。契約だけで準備態勢は保証できません。少量の継続発注、定期的な品質確認、実際の生産移管を試す訓練によって、緊急事態の前に問題を発見できます。こうした活動には費用がかかりますが、理論上の予備を実際の能力に変えます。"
+      },
+      {
+        "en": "Not every item deserves the same investment. An abundant office product with many substitutes can usually be purchased quickly. A customized component with a long qualification period may deserve much more attention, even if its purchase price is modest. Managers can distinguish items by their impact on operations, the time needed to replace them and the availability of substitutes. This allows a business to concentrate its resilience budget where failure would create the greatest operational damage.",
+        "zh": "並非每項物品都值得同樣的投資。供應充足且替代品多的辦公用品通常可快速購買。認證期長的客製化零件，即使價格不高，也可能值得更關注。管理者可依營運影響、替換所需時間及替代品可用性區分品項，使企業的韌性預算集中於故障會造成最大營運損失之處。",
+        "ja": "すべての品目に同じ投資が必要なわけではありません。代替品が多く豊富な事務用品は通常すぐ購入できます。認定期間の長い特注部品は、購入価格が低くてもより注意を払う価値があるかもしれません。経営陣は業務への影響、代替に要する時間、代替品の入手可能性で品目を区別できます。障害が最も大きな業務損失をもたらす箇所にレジリエンス予算を集中できます。"
+      },
+      {
+        "en": "Ultimately, efficiency and resilience are not enemies. An organization that removes waste while retaining essential alternatives may outperform one that either accumulates expensive unused resources everywhere or assumes disruptions never occur. The central question is not how many backups a company has. It is how much loss those backups can prevent, under which conditions, and at what continuing cost.",
+        "zh": "最終效率與韌性並非敵對。消除浪費且保留必要替代方案的組織，可能優於到處累積昂貴閒置資源或假定永遠不會中斷的組織。核心問題不是企業有多少備援，而是備援能在何種條件下防止多少損失，以及持續成本是多少。",
+        "ja": "結局、効率性とレジリエンスは対立するものではありません。無駄を省きながら不可欠な代替手段を残す組織は、高価な遊休資源を至る所に抱えたり、中断が起きないと想定したりする組織より優れる可能性があります。中心となる問いは予備の数ではなく、どの条件でどれほどの損失を防げるか、維持費はいくらかということです。"
+      }
+    ],
+    "quality": "原創學習文章；假設情境與算例供教學，不作個別建議。",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "redundancy",
+        "pos": "noun",
+        "ipa": "/rɪˈdʌndənsi/",
+        "zh": "備援、冗餘",
+        "ja": "冗長性",
+        "usage": "Redundancy is an attempt to manage dependence."
+      },
+      {
+        "term": "disruption",
+        "pos": "noun",
+        "ipa": "/dɪsˈrʌpʃən/",
+        "zh": "中斷",
+        "ja": "中断",
+        "usage": "A serious disruption."
+      },
+      {
+        "term": "inventory",
+        "pos": "noun",
+        "ipa": "/ˈɪnvəntɔri/",
+        "zh": "庫存",
+        "ja": "在庫",
+        "usage": "Keep extra inventory."
+      },
+      {
+        "term": "qualify",
+        "pos": "verb",
+        "ipa": "/ˈkwɑləfaɪ/",
+        "zh": "認證合格",
+        "ja": "認定する",
+        "usage": "Qualify a second manufacturer."
+      },
+      {
+        "term": "constraint",
+        "pos": "noun",
+        "ipa": "/kənˈstreɪnt/",
+        "zh": "限制",
+        "ja": "制約",
+        "usage": "Addresses a different constraint."
+      },
+      {
+        "term": "outage",
+        "pos": "noun",
+        "ipa": "/ˈaʊtɪdʒ/",
+        "zh": "停擺",
+        "ja": "停止",
+        "usage": "During a lengthy outage."
+      },
+      {
+        "term": "nonlinear",
+        "pos": "adjective",
+        "ipa": "/ˌnɑnˈlɪniər/",
+        "zh": "非線性的",
+        "ja": "非線形の",
+        "usage": "The financial loss can be nonlinear."
+      },
+      {
+        "term": "correlated",
+        "pos": "adjective",
+        "ipa": "/ˈkɔrəleɪtɪd/",
+        "zh": "相互相關的",
+        "ja": "相関のある",
+        "usage": "Correlated risk."
+      },
+      {
+        "term": "upstream",
+        "pos": "adjective",
+        "ipa": "/ˌʌpˈstrim/",
+        "zh": "上游的",
+        "ja": "上流の",
+        "usage": "Upstream dependencies."
+      },
+      {
+        "term": "readiness",
+        "pos": "noun",
+        "ipa": "/ˈredinəs/",
+        "zh": "準備就緒程度",
+        "ja": "準備態勢",
+        "usage": "A contract cannot guarantee readiness."
+      },
+      {
+        "term": "customized",
+        "pos": "adjective",
+        "ipa": "/ˈkʌstəmaɪzd/",
+        "zh": "客製的",
+        "ja": "特注の",
+        "usage": "A customized component."
+      },
+      {
+        "term": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪliəns/",
+        "zh": "韌性",
+        "ja": "レジリエンス",
+        "usage": "Resilience budget."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "cash tied up in inventory",
+        "explanation": "現金被庫存占用"
+      },
+      {
+        "term": "provided that",
+        "explanation": "前提是"
+      },
+      {
+        "term": "shared points of failure",
+        "explanation": "共同故障點"
+      },
+      {
+        "term": "test a range of assumptions",
+        "explanation": "測試多種假設"
+      }
+    ],
+    "business": [
+      {
+        "term": "Identify common dependencies across suppliers.",
+        "explanation": "辨識各供應商共同依賴。"
+      },
+      {
+        "term": "Compare the residual loss with annual backup cost.",
+        "explanation": "比較剩餘損失與年度備援成本。"
+      },
+      {
+        "term": "Validate capacity through a production transfer exercise.",
+        "explanation": "透過生產移轉演練驗證產能。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "provided that it can deliver…",
+        "body": "provided that 引導必要條件。"
+      },
+      {
+        "title": "whereas losing a month could…",
+        "body": "whereas 對比不同停產長度的後果。"
+      },
+      {
+        "title": "It is how much loss… under which conditions…",
+        "body": "間接疑問並列，將決策重點放在損失、條件及成本。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the expected cost of the backup scenario?",
+        "answer": "$60,000 + 5% × $400,000 = $80,000 per year."
+      },
+      {
+        "question": "Why might two suppliers fail simultaneously?",
+        "answer": "They may share upstream dependencies."
+      },
+      {
+        "question": "Why should backup suppliers receive occasional orders?",
+        "answer": "To validate actual readiness, not merely contractual availability."
+      }
+    ],
+    "wordCount": 680
+  }
+}
