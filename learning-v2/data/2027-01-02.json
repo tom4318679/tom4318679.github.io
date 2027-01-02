@@ -1,0 +1,77 @@
+{
+  "dateLabel": "2027-01-02｜English 5＋日本語 3 深度學習晨報",
+  "title": "English 5＋日本語 3 深度學習晨報",
+  "intro": "Can I Return This Item?、How Desalination Turns Seawater into Drinking Water、Why Some Animals Live Much Longer Than Others、The Hidden Economics of Price Discrimination、Why Causal Inference Requires More Than Big Data、資本コストとROIC――企業価値を生み出す条件、確率校正――AIの予測確率はどこまで信頼できるか、箱根駅伝はなぜ日本の正月の風物詩になったのか。",
+  "parts": [
+    "2027-01-02-en-1.json",
+    "2027-01-02-en-2.json",
+    "2027-01-02-en-3.json",
+    "2027-01-02-en-4.json",
+    "2027-01-02-en-5.json",
+    "2027-01-02-ja-1.json",
+    "2027-01-02-ja-2.json",
+    "2027-01-02-ja-3.json"
+  ],
+  "validation": {
+    "english": [
+      {
+        "part": "en-1",
+        "wordCount": 322,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-2",
+        "wordCount": 619,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-3",
+        "wordCount": 632,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-4",
+        "wordCount": 713,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      },
+      {
+        "part": "en-5",
+        "wordCount": 984,
+        "status": "target",
+        "translationMode": "fullTranslation",
+        "fullZhTranslation": true,
+        "fullJaTranslation": true
+      }
+    ],
+    "japanese": [
+      {
+        "part": "ja-1",
+        "charCount": 1197,
+        "status": "target"
+      },
+      {
+        "part": "ja-2",
+        "charCount": 1189,
+        "status": "target"
+      },
+      {
+        "part": "ja-3",
+        "charCount": 1178,
+        "status": "target"
+      }
+    ],
+    "minimumLineUsed": false
+  }
+}
