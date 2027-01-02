@@ -1,0 +1,182 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-02-2",
+    "date": "2027-01-02",
+    "title": "How Desalination Turns Seawater into Drinking Water",
+    "why": "理解逆滲透、能源回收、濃鹵水與城市供水決策。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "USGS｜Desalination",
+        "url": "https://www.usgs.gov/water-science-school/science/desalination",
+        "note": "海水淡化與膜技術概述。"
+      },
+      {
+        "label": "U.S. Department of Energy｜Desalination Basics",
+        "url": "https://www.energy.gov/cmei/ito/desalination-basics",
+        "note": "熱法、逆滲透及能源成本背景。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Science & Technology",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "A coastal city may be surrounded by water and still experience a severe shortage of drinking water. Seawater contains dissolved salts at concentrations that make it unsuitable for ordinary consumption. The challenge is not simply to remove visible dirt. Even perfectly clear seawater contains ions that cannot be captured by an ordinary household filter. Desalination is a set of processes designed to separate water from dissolved substances. In places with limited rivers, reservoirs or groundwater, it can provide a valuable additional source of fresh water, although its benefits come with demanding engineering and environmental responsibilities.",
+        "zh": "沿海城市可能四周都是水，仍面臨嚴重的飲水短缺。海水含有高濃度溶解鹽，不適合一般飲用。挑戰不只是去除可見污垢。即使清澈海水也含有普通家用濾器無法捕捉的離子。淡化是一系列旨在分離水與溶解物質的程序。在河流、水庫或地下水有限的地區，能提供重要的額外淡水來源，但伴隨嚴格工程與環境責任。",
+        "ja": "沿岸都市は周囲に水があっても深刻な飲料水不足に直面することがあります。海水に溶け込んだ塩類の濃度は通常の飲用には適しません。課題は目に見える汚れを除くことだけではありません。透明な海水にも家庭用の一般的なフィルターでは取り除けないイオンが含まれます。淡水化は水と溶存物質を分離するための一連の工程です。河川、貯水池、地下水が限られる地域では貴重な追加水源になりますが、工学的・環境的な責任も伴います。"
+      },
+      {
+        "en": "Reverse osmosis is one important method. To understand its name, imagine two bodies of water separated by a membrane that allows water to pass more easily than dissolved salts. Under natural conditions, a difference in concentration creates a tendency for water to move toward the more concentrated solution. A desalination system applies pressure to the salty side to drive water in the opposite direction. The membrane restricts the passage of most dissolved salts, producing a stream of relatively pure water and another stream containing increasingly concentrated salts.",
+        "zh": "逆滲透是重要方法。要理解名字，可想像兩股水由使水比溶解鹽更容易通過的膜分隔。自然狀況下，濃度差使水傾向流往較濃溶液。淡化系統向含鹽一側施加壓力，驅使水往相反方向移動。膜限制大多數溶解鹽通過，產生相對純淨的水流及鹽分逐漸濃縮的另一股水流。",
+        "ja": "逆浸透は重要な方式の一つです。その名称を理解するため、水は通しやすく塩類は通しにくい膜で隔てられた二つの水を想像してください。自然の状態では濃度差によって水がより濃い溶液の側へ移動しようとします。淡水化設備では塩水側に圧力を加え、反対方向へ水を移動させます。膜は溶解した塩類の大部分の通過を制限し、比較的純粋な水の流れと、塩類が濃縮された別の流れを作ります。"
+      },
+      {
+        "en": "The membrane itself is only one component of a working plant. Incoming seawater may contain sand, microorganisms and organic material. If these substances build up on a membrane, its performance can decline. Pretreatment reduces this burden, and the operators monitor pressure, flow and water quality throughout the system. After separation, the product water may require further treatment, including adjustment of its mineral composition and disinfection, before it enters a public drinking water network. A plant must meet the applicable water quality standards rather than assume that low salt concentration alone guarantees safe water.",
+        "zh": "膜本身只是運轉工廠的一項元件。進入的海水可能含有砂粒、微生物及有機物。這些物質在膜累積會降低性能。前處理減輕負擔，操作人員監控全系統壓力、流量及水質。分離後的產水在進入公共飲水網路前可能需後處理，包含調整礦物組成與消毒。工廠必須符合適用水質標準，而非假定低鹽度本身保證安全。",
+        "ja": "膜は稼働するプラントの構成要素の一つにすぎません。取り込んだ海水には砂、微生物、有機物が含まれることがあります。これらが膜に蓄積すると性能が低下します。前処理によって負担を抑え、運転員はシステム全体の圧力、流量、水質を監視します。分離後の生成水は公共の水道網に入る前に、ミネラル組成の調整や消毒などの追加処理が必要な場合があります。塩分が低いだけで安全と考えず、適用される水質基準を満たす必要があります。"
+      },
+      {
+        "en": "Producing pressure requires energy. Saltier feedwater generally requires more pressure for reverse osmosis, and friction and equipment losses add to the electricity demand. Modern systems can recover part of the energy remaining in the pressurized concentrated stream and transfer it to incoming seawater. Think of a person pushing a heavy door open and recovering some of that effort when the door closes through a mechanical device. Energy recovery reduces the electricity needed, although it cannot eliminate the energy required by the separation itself.",
+        "zh": "產生壓力需要能源。逆滲透時，鹽度較高進水一般要求較大壓力，摩擦及設備損失增加電力需求。現代系統可回收帶壓濃縮水中剩餘一部分能量並轉移給進流水。想像推開沉重的門，並在關門時利用機械裝置回收部分施力。能源回收減少所需電力，但無法消除分離本身的能源需求。",
+        "ja": "圧力を生み出すにはエネルギーが必要です。逆浸透では供給水の塩分濃度が高いほど一般に高い圧力が必要で、摩擦や設備の損失も電力需要を増やします。現代の設備では加圧された濃縮水に残るエネルギーの一部を回収し、取り込む海水へ移すことができます。重いドアを押し開け、閉まる際に機械装置で力の一部を回収するようなものです。エネルギー回収は必要な電力量を減らしますが、分離そのものに必要なエネルギーはなくせません。"
+      },
+      {
+        "en": "A simplified material balance illustrates the other side of the process. Suppose a plant receives one hundred units of seawater and recovers forty units of fresh water, while nearly all the original salt remains in sixty units of concentrate. The concentrate would contain roughly five thirds of the original salt concentration, assuming ideal separation and ignoring other changes. This is an example rather than a universal operating ratio. It shows why planners must consider what happens to the rejected stream, commonly called brine, as well as how much drinking water they obtain.",
+        "zh": "簡化物料平衡說明此程序另一面。假設工廠接收100單位海水並回收40單位淡水，幾乎所有原始鹽留在60單位濃縮水中。在理想分離且忽略其他變化時，濃縮水含鹽濃度約為原本的5/3。這只是例子，不是通用運轉比例。顯示規劃者除取得多少飲水，也必須考慮被排除的水流（俗稱鹵水）的去向。",
+        "ja": "簡略化した物質収支で工程の別の側面を説明できます。プラントが百単位の海水を取り込み、四十単位の淡水を回収し、もとの塩類のほぼ全部が六十単位の濃縮水に残ると仮定します。理想的な分離を仮定し他の変化を無視すれば、濃縮水の塩分濃度は元のおよそ五分の三ではなく三分の五になります。これは例であり、普遍的な運転比率ではありません。計画者は得られる飲料水量だけでなく、ブラインと呼ばれる排出流の行方も考慮する必要があると分かります。"
+      },
+      {
+        "en": "Brine management depends on the location and characteristics of the plant. Coastal discharge can affect local marine environments if concentrated water accumulates, and inland facilities may have fewer disposal options. Site assessment, appropriate discharge design and monitoring are important parts of a project. Water intake also deserves attention because marine organisms can be affected by the process of drawing seawater into a plant. Environmental impacts cannot be inferred from the desalination technology alone; they need site specific evaluation.",
+        "zh": "鹵水管理取決於工廠位置及特性。若濃縮水累積，沿岸排放可能影響當地海洋環境；內陸工廠則可能有較少處理選項。場址評估、適當排放設計及監測是計畫重要部分。取水同樣值得注意，因為海洋生物可能受海水被抽入廠內的過程影響。環境影響不能僅由淡化技術推論，須個別場址評估。",
+        "ja": "ブラインの管理は設備の立地と特性に左右されます。濃縮水が蓄積すると沿岸放流が周辺の海洋環境に影響を及ぼし、内陸の施設では処分方法が限られる場合があります。立地評価、適切な放流設計、監視は計画の重要な一部です。海水を施設に取り込む工程も海洋生物に影響する可能性があり、取水にも注意が必要です。環境影響は淡水化技術だけから推測できず、立地ごとの評価が必要です。"
+      },
+      {
+        "en": "For a city, the decision is rarely a choice between desalination and nothing. Alternative investments might include repairing leaking pipes, recycling suitable wastewater, managing demand or developing another dependable water source. Desalination can make particular sense where access to seawater is convenient and other water supplies are unreliable. A resilient strategy compares the lifetime costs and environmental effects of these options under different drought and electricity scenarios. The goal is not to produce the largest possible quantity of desalinated water, but to provide a dependable supply at an acceptable total cost.",
+        "zh": "對城市來說，決策很少是淡化與什麼都不做二選一。替代投資可能包括修復漏水管、回收適合的廢水、管理需求或開發其他可靠水源。海水容易取得且其他水源不可靠的地方，淡化可能特別合理。有韌性策略比較不同乾旱及電力情境下各選項的全生命週期成本及環境效應。目標不是產出最多淡化水，而是以可接受總成本提供可靠供應。",
+        "ja": "都市にとって淡水化か何もしないかという二者択一になることはめったにありません。代替投資として漏水管の修繕、適切な排水の再利用、需要管理、別の安定水源の開発などが考えられます。海水へのアクセスが容易で他の水源が不安定な地域では、淡水化に特に意義があります。強靱な戦略では渇水や電力の異なるシナリオで各選択肢のライフサイクル費用と環境影響を比較します。目的は淡水化水を最大限生産することではなく、許容できる総費用で安定供給を実現することです。"
+      }
+    ],
+    "quality": "AI 原創學習文章；假設情境與算例供教學，非個別建議。",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "desalination",
+        "pos": "noun",
+        "ipa": "/ˌdisælɪˈneɪʃən/",
+        "zh": "淡化",
+        "ja": "淡水化",
+        "usage": "Desalination separates water from dissolved substances."
+      },
+      {
+        "term": "membrane",
+        "pos": "noun",
+        "ipa": "/ˈmembreɪn/",
+        "zh": "薄膜",
+        "ja": "膜",
+        "usage": "A membrane restricts salt passage."
+      },
+      {
+        "term": "osmosis",
+        "pos": "noun",
+        "ipa": "/ɑzˈmoʊsɪs/",
+        "zh": "滲透",
+        "ja": "浸透",
+        "usage": "Reverse osmosis is one method."
+      },
+      {
+        "term": "concentrate",
+        "pos": "noun",
+        "ipa": "/ˈkɑnsəntreɪt/",
+        "zh": "濃縮液",
+        "ja": "濃縮水",
+        "usage": "Salt remains in the concentrate."
+      },
+      {
+        "term": "pretreatment",
+        "pos": "noun",
+        "ipa": "/priˈtritmənt/",
+        "zh": "前處理",
+        "ja": "前処理",
+        "usage": "Pretreatment reduces this burden."
+      },
+      {
+        "term": "disinfection",
+        "pos": "noun",
+        "ipa": "/ˌdɪsɪnˈfekʃən/",
+        "zh": "消毒",
+        "ja": "消毒",
+        "usage": "Mineral adjustment and disinfection."
+      },
+      {
+        "term": "brine",
+        "pos": "noun",
+        "ipa": "/braɪn/",
+        "zh": "濃鹵水",
+        "ja": "ブライン",
+        "usage": "Brine management."
+      },
+      {
+        "term": "resilient",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪliənt/",
+        "zh": "具韌性的",
+        "ja": "強靱な",
+        "usage": "A resilient strategy compares lifetime costs."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "build up",
+        "explanation": "逐漸累積"
+      },
+      {
+        "term": "material balance",
+        "explanation": "物料平衡"
+      },
+      {
+        "term": "site specific evaluation",
+        "explanation": "個別場址評估"
+      }
+    ],
+    "business": [
+      {
+        "term": "Compare lifetime costs under different drought scenarios.",
+        "explanation": "比較不同乾旱情境下的生命週期成本。"
+      },
+      {
+        "term": "Monitor the quality of both streams.",
+        "explanation": "監控兩股水流的品質。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "rather than assume that…",
+        "body": "rather than 對比應做與不應假設的行為。"
+      },
+      {
+        "title": "although it cannot eliminate…",
+        "body": "although 引導讓步，保留能源回收的物理限制。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why is pressure applied in reverse osmosis?",
+        "answer": "To drive water across the membrane against the natural osmotic tendency."
+      },
+      {
+        "question": "What happens to most of the salt in the illustrative balance?",
+        "answer": "It remains in the 60 units of concentrate."
+      },
+      {
+        "question": "Why compare other water investments?",
+        "answer": "Desalination is one option with energy and environmental costs."
+      }
+    ],
+    "wordCount": 619
+  }
+}
