@@ -1,0 +1,183 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-02-3",
+    "date": "2027-01-02",
+    "title": "Why Some Animals Live Much Longer Than Others",
+    "why": "從生態選擇壓力及細胞維護理解跨物種壽命差異。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Healy et al.｜Ecology and mode-of-life explain lifespan variation in birds and mammals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043093/",
+        "note": "比較生態與壽命研究。"
+      },
+      {
+        "label": "Wilkinson & Adams｜Recurrent evolution of extreme longevity in bats",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501359/",
+        "note": "蝙蝠長壽的比較分析。"
+      },
+      {
+        "label": "Alternative Animal Models of Aging Research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8166319/",
+        "note": "老化研究模式動物及限制。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Life Science",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "At first glance, the lifespan of an animal seems as if it should follow a simple rule. Large animals often live longer than small ones, and some fast growing species reach maturity quickly and reproduce early. Yet nature offers striking exceptions. Certain small bats can survive for decades, far longer than many mammals of similar weight. Some whales live for remarkably long periods. Rather than searching for a single clock that determines the lifespan of every species, biologists investigate how evolutionary history, ecological conditions and the maintenance of cells interact over time.",
+        "zh": "乍看動物壽命似應遵循簡單規則。大型動物通常比小型動物長壽，一些快速成長物種很快成熟並提早繁殖。然而自然界提供令人驚嘆的例外。某些小蝙蝠可活數十年，比許多體重相仿的哺乳類長壽得多。有些鯨魚壽命也特別長。生物學家不尋找決定所有物種壽命的單一時鐘，而探討演化歷史、生態條件與細胞維護如何長期交互作用。",
+        "ja": "一見すると、動物の寿命は単純な規則に従うように思えます。大型動物は小型動物より長生きすることが多く、成長の速い種は早く成熟し繁殖します。しかし自然界には驚くべき例外があります。一部の小型コウモリは何十年も生き、同じ程度の体重の哺乳類よりはるかに長寿です。一部のクジラも非常に長生きします。生物学者はあらゆる種の寿命を決める単一の時計を探すのではなく、進化の歴史、生態的条件、細胞の維持が長期にどう相互作用するかを調べます。"
+      },
+      {
+        "en": "Evolutionary theory helps explain why long life is not always the dominant outcome. Consider a small animal living in an environment where many adults are eaten by predators before reaching old age. Traits that improve reproduction early in life can be favored even if they do not maximize survival many years later. In contrast, when adults have a relatively good chance of surviving for several reproductive seasons, traits that support prolonged function may become more advantageous. This is a broad framework, not a rule that predicts the exact lifespan of an individual animal.",
+        "zh": "演化理論說明長壽不總是主要結果。想像小型動物生活環境中許多成體尚未老去就被掠食者吃掉。促進早期繁殖的特徵可能受到自然選擇偏好，即使未最大化多年後的生存。相對地，若成年動物較可能度過數個繁殖季，支持長期功能的特徵可能更有利。這是廣泛框架，而非預測個別動物精確壽命的規則。",
+        "ja": "進化理論は長寿が常に主要な結果とはならない理由を説明します。多くの成体が老いる前に捕食される環境に暮らす小型動物を考えましょう。若い時期の繁殖を促す形質は、何年も先の生存を最大化しなくても選択上有利になり得ます。対照的に、成体が複数の繁殖期を生き延びる可能性が比較的高ければ、長期間の機能維持を支える形質がより有利になる場合があります。これは広い枠組みであり、個体の正確な寿命を予測する規則ではありません。"
+      },
+      {
+        "en": "Flight may change the risks faced by certain species. A bird or bat can escape some threats that a small ground dwelling mammal cannot. Comparative research has linked the ability to fly with longer lifespans across birds and mammals after accounting for body size. However, flying animals still face disease, severe weather and other dangers, and not every flying species is exceptionally long lived. Researchers also investigate factors such as shelter and hibernation in bats. These observations suggest that the ecological context can shape the opportunities for long life.",
+        "zh": "飛行可能改變某些物種面對的風險。鳥或蝙蝠可避開地面小哺乳類無法逃避的一些威脅。比較研究控制體型後，發現鳥類及哺乳類飛行能力與較長壽命有關。不過飛行動物仍面對疾病、惡劣天氣及其他危險，並非所有飛行物種都特別長壽。研究者也研究蝙蝠庇護場所及冬眠等因素。這些觀察顯示生態背景可能塑造長壽的機會。",
+        "ja": "飛行は一部の種が直面する危険を変える可能性があります。鳥やコウモリは地上性の小型哺乳類が逃れられない一部の脅威から逃げられます。比較研究では体格を考慮したうえで、鳥類と哺乳類の飛行能力が長い寿命と関連することが示されています。しかし飛ぶ動物も病気、悪天候、そのほかの危険に直面し、すべての飛行種が特別に長寿というわけではありません。コウモリでは隠れ場所や冬眠なども研究されています。これらの観察は生態的な背景が長寿の機会を形作り得ることを示唆します。"
+      },
+      {
+        "en": "At the cellular level, living organisms continually experience damage and changes. DNA can be damaged, proteins may lose their correct structure, and cells can develop problems with the machinery that produces energy. Organisms possess systems that detect, repair or remove some of these defects. Effective maintenance may help tissues remain functional over longer periods. But more maintenance is not necessarily better in every situation. Repair requires resources, damaged cells sometimes need to be removed, and excessive or poorly regulated responses can themselves create difficulties. Longevity appears to involve several interacting biological processes.",
+        "zh": "在細胞層級，生物持續經歷損傷與變化。DNA可能受損，蛋白質可能失去正確結構，細胞產生能量機制可能出問題。生物具有偵測、修復或清除部分缺陷的系統。有效維護可能助組織更長時間正常運作。但更多維護不一定在每個情境更好。修復需要資源，損傷細胞有時需移除，過度或調控不良的反應本身也可能帶來難題。長壽似乎涉及多種交互作用的生物過程。",
+        "ja": "細胞のレベルでは生物は絶えず損傷や変化を経験します。DNAが傷つき、タンパク質が正しい構造を失い、エネルギーを生産する細胞内の仕組みに問題が起きることがあります。生物にはこうした異常を検出、修復、除去する仕組みがあります。効果的な維持は組織の機能を長期間保つのに役立つ可能性があります。しかし維持が多ければ常に良いとは限りません。修復には資源が必要で、損傷細胞は除去が必要な場合もあり、過剰または制御不良の反応自体が問題を生み得ます。長寿には相互に作用する複数の生物学的過程が関わるようです。"
+      },
+      {
+        "en": "One useful research strategy is to compare species that are closely related but have different lifespans. A scientist might examine patterns of gene activity in two bat species or measure the accumulation of particular types of molecular damage. If a difference is consistently found, it becomes a candidate explanation for the observed longevity. It does not immediately establish a cause. The species could also differ in diet, habitat, temperature exposure or many other traits. Experiments and additional comparisons are needed to determine whether a particular mechanism actually contributes to longer survival.",
+        "zh": "一個有用的研究策略是比較親緣接近但壽命不同的物種。科學家可能檢查兩種蝙蝠的基因活動模式或測量特定分子損傷累積。若持續發現差異，可成為所觀察長壽的候選解釋，但不立即確立因果。物種也可能在飲食、棲地、溫度暴露或許多其他特徵不同。需要實驗與額外比較，以判斷特定機制是否實際促進較長生存。",
+        "ja": "有用な研究戦略の一つは近縁でありながら寿命が異なる種を比較することです。科学者は二種類のコウモリの遺伝子発現のパターンを調べたり、特定の分子損傷の蓄積を測定したりします。一貫した違いが見つかれば、観察された長寿を説明する候補になります。ただちに原因が確定するわけではありません。食性、生息地、温度への曝露、その他の形質にも違いがある可能性があります。特定の仕組みが長期生存に実際に寄与するかを判断するには実験と追加比較が必要です。"
+      },
+      {
+        "en": "Measurement is another challenge. The oldest recorded member of a species is not necessarily representative of the usual lifespan. Scientists may know more about animals kept in captivity or closely monitored populations than about individuals living in remote habitats. A record based on one remarkable animal is also sensitive to how many animals were observed. Measures of typical survival, maximum recorded age and the rate of aging answer related but different questions. Comparisons should clearly state which measure is being used.",
+        "zh": "測量是另一挑戰。某物種紀錄中最年長的個體不必然代表一般壽命。科學家可能更了解圈養動物或密切監測族群，而非偏遠棲地個體。單一特殊動物紀錄也受觀察數目影響。典型存活、最高紀錄年齡及老化速率測量回答相關但不同問題。比較應清楚說明使用何種衡量。",
+        "ja": "測定も課題です。ある種の最長寿記録の個体が一般的な寿命を代表するとは限りません。科学者は遠隔地の生息個体より、飼育下や詳しく監視される集団の動物について多くの情報を持っているかもしれません。一頭の特別な動物に基づく記録は、観察した個体数にも左右されます。典型的な生存、記録上の最高年齢、老化速度は関連していても異なる問いに答える指標です。比較ではどの指標を用いるか明示すべきです。"
+      },
+      {
+        "en": "The value of studying unusual animals is that their biology challenges assumptions. If a small species remains healthy for much longer than expected, researchers gain a chance to explore mechanisms that ordinary model organisms might not reveal. Such findings can inspire further research into aging, but a mechanism in a bat is not automatically a treatment for humans. Different organisms have distinct physiology and evolutionary histories. The most useful lesson is that lifespan is a complex trait shaped by both the environments in which organisms live and the biological systems that keep them functioning.",
+        "zh": "研究特殊動物的價值在於其生物學挑戰假設。若小型物種比預期長得多地保持健康，研究者有機會探索一般模式生物可能未揭露的機制。這類發現可啟發老化後續研究，但蝙蝠機制不會自動成為人類療法。不同生物具有不同生理與演化歷史。最有用的知識是壽命為複雜特徵，由生物生活環境和維持其功能的生物系統共同塑造。",
+        "ja": "特異な動物を研究する価値は、その生物学が従来の前提に疑問を投げかけることです。小型種が予想よりはるかに長く健康を維持すれば、通常のモデル生物では明らかにならない仕組みを探る機会になります。こうした発見は老化のさらなる研究を促しますが、コウモリの仕組みがそのまま人間の治療法になるわけではありません。生物ごとに生理と進化の歴史が異なります。寿命とは生活環境と機能を支える生物学的システムの両方によって形作られる複雑な形質だというのが重要な教訓です。"
+      }
+    ],
+    "quality": "AI 原創學習文章；假設情境與算例供教學，非個別建議。",
+    "deepDive": false,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "lifespan",
+        "pos": "noun",
+        "ipa": "/ˈlaɪfspæn/",
+        "zh": "壽命",
+        "ja": "寿命",
+        "usage": "Different lifespans."
+      },
+      {
+        "term": "maturity",
+        "pos": "noun",
+        "ipa": "/məˈtʃʊrəti/",
+        "zh": "成熟",
+        "ja": "成熟",
+        "usage": "Reach maturity quickly."
+      },
+      {
+        "term": "predator",
+        "pos": "noun",
+        "ipa": "/ˈpredətər/",
+        "zh": "掠食者",
+        "ja": "捕食者",
+        "usage": "Eaten by predators."
+      },
+      {
+        "term": "trait",
+        "pos": "noun",
+        "ipa": "/treɪt/",
+        "zh": "特徵",
+        "ja": "形質",
+        "usage": "Traits that improve reproduction."
+      },
+      {
+        "term": "hibernation",
+        "pos": "noun",
+        "ipa": "/ˌhaɪbərˈneɪʃən/",
+        "zh": "冬眠",
+        "ja": "冬眠",
+        "usage": "Shelter and hibernation."
+      },
+      {
+        "term": "accumulation",
+        "pos": "noun",
+        "ipa": "/əˌkjumjəˈleɪʃən/",
+        "zh": "累積",
+        "ja": "蓄積",
+        "usage": "Accumulation of molecular damage."
+      },
+      {
+        "term": "captivity",
+        "pos": "noun",
+        "ipa": "/kæpˈtɪvəti/",
+        "zh": "圈養",
+        "ja": "飼育下",
+        "usage": "Animals kept in captivity."
+      },
+      {
+        "term": "physiology",
+        "pos": "noun",
+        "ipa": "/ˌfɪziˈɑlədʒi/",
+        "zh": "生理",
+        "ja": "生理学",
+        "usage": "Distinct physiology."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "at first glance",
+        "explanation": "乍看之下"
+      },
+      {
+        "term": "account for body size",
+        "explanation": "考量體型因素"
+      },
+      {
+        "term": "candidate explanation",
+        "explanation": "候選解釋"
+      }
+    ],
+    "business": [
+      {
+        "term": "Distinguish maximum age from typical survival.",
+        "explanation": "區分最高年齡與典型生存。"
+      },
+      {
+        "term": "Test whether the mechanism contributes causally.",
+        "explanation": "驗證此機制是否具有因果貢獻。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "even if they do not maximize survival",
+        "body": "even if 提出可能不成立的結果，仍保留前面主張。"
+      },
+      {
+        "title": "If a difference is consistently found, it becomes…",
+        "body": "條件句描述證據如何形成候選解釋，而非證明因果。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why might flying species have different longevity patterns?",
+        "answer": "Flight may change exposure to some threats."
+      },
+      {
+        "question": "Why is a maximum recorded age insufficient?",
+        "answer": "It may not represent typical lifespan and depends on sample size."
+      }
+    ],
+    "wordCount": 632
+  }
+}
