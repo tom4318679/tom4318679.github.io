@@ -1,0 +1,227 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-02-4",
+    "date": "2027-01-02",
+    "title": "The Hidden Economics of Price Discrimination",
+    "why": "以航空票價及算例理解支付意願、消費者剩餘與差別定價的取捨。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "OECD｜Delivering Better Policies Through Behavioural Insights",
+        "url": "https://www.oecd.org/en/publications/2019/04/delivering-better-policies-through-behavioural-insights_2b08bbea/full-report/component-8.html",
+        "note": "個人化與動態定價區別。"
+      },
+      {
+        "label": "MIT OpenCourseWare｜Principles of Microeconomics",
+        "url": "https://ocw.mit.edu/ans7870/14/14.01SC/MIT14_01SCF11_rttext.pdf#page=610",
+        "note": "價格差別與需求彈性背景；算例為原創。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "B2",
+    "contentType": "Deep Dive · Business & Economics",
+    "readingTime": "5–8 min",
+    "paragraphs": [
+      {
+        "en": "Two passengers sitting next to each other on an airplane may have paid very different amounts for their tickets. One bought a restricted fare months before departure, while the other purchased a flexible ticket shortly before an urgent meeting. Their immediate experience in the cabin might be similar, but the transactions differ in timing, conditions and the alternatives available to each customer. Economists use the concept of price discrimination to examine certain price differences that cannot be explained entirely by differences in the cost of supplying the product. Understanding this distinction requires looking beyond the number printed on a receipt.",
+        "zh": "相鄰坐在飛機上的兩名乘客可能支付截然不同的票價。一名在出發前數月買了受限票，另一名在緊急會議前不久買了彈性票。兩人在客艙的即時體驗或許相似，但交易的時點、條件及顧客可用替代方案不同。經濟學家用差別定價概念探討某些無法完全由產品供應成本差異解釋的價格差。理解區別需超越收據數字。",
+        "ja": "飛行機で隣り合って座る二人が大きく異なる運賃を支払っていることがあります。一人は出発の数か月前に制約付き運賃を購入し、もう一人は急な会議の直前に変更可能な航空券を購入しました。機内での体験は似ていても、取引の時期、条件、利用可能な代替手段は異なります。経済学者は供給コストの違いだけでは説明できない価格差の一部を価格差別の概念で分析します。この違いを理解するには領収書の数字以上のものを見る必要があります。"
+      },
+      {
+        "en": "The underlying idea is willingness to pay. Imagine that four customers value a service at one hundred, eighty, sixty and forty dollars respectively. Assume providing the service to each additional customer costs twenty dollars, and the business has sufficient capacity. At a uniform price of eighty dollars, two customers buy, generating revenue of one hundred and sixty dollars and a contribution after variable costs of one hundred and twenty dollars. If a single price of sixty dollars is used instead, three customers buy and the contribution remains one hundred and twenty dollars.",
+        "zh": "基本想法是支付意願。想像四名顧客對服務的評價分別為100、80、60、40美元。假定每增加一顧客服務成本20美元、企業產能充足。統一價格80美元時，兩人購買，收入160美元、扣除變動成本貢獻120美元。若統一價改為60美元，三人購買，貢獻仍為120美元。",
+        "ja": "基本的な考え方は支払意思額です。四人の顧客がサービスにそれぞれ百、八十、六十、四十ドルの価値を感じるとします。追加顧客一人当たりの提供費用は二十ドルで、十分な能力があると仮定します。一律八十ドルなら二人が購入し、売上は百六十ドル、変動費控除後の限界利益は百二十ドルです。一律六十ドルにすれば三人が購入し、限界利益はやはり百二十ドルです。"
+      },
+      {
+        "en": "Now imagine that the business can perfectly identify each customer's willingness to pay and charge precisely that amount, with no extra cost and no possibility of resale. All four customers would be served, revenue would equal two hundred and eighty dollars, and contribution would rise to two hundred dollars. This fictional case illustrates both the potential attraction and the distributional consequences of individualized pricing. The customers obtain the service, but none retains consumer surplus, which is the difference between what a buyer values a purchase at and what the buyer pays.",
+        "zh": "現在想像企業能完美辨識每位顧客支付意願並精確收取該金額，無額外成本及轉售可能。四人均獲服務，收入280美元，貢獻增至200美元。此虛構案例說明個別定價潛在吸引力及分配後果。顧客獲得服務卻無人保留消費者剩餘，即買方對商品的評價與實付差額。",
+        "ja": "次に企業が各顧客の支払意思額を完全に特定し、その金額を正確に請求でき、追加費用も転売の可能性もないとします。四人全員にサービスを提供し、売上は二百八十ドル、限界利益は二百ドルに増えます。この架空の例は個別価格設定の魅力と分配上の帰結の両方を示します。顧客はサービスを得ますが、購入品に感じる価値と実際の支払額の差である消費者余剰は誰にも残りません。"
+      },
+      {
+        "en": "Real businesses usually have imperfect information. Instead of observing each person's maximum price directly, they may offer different packages, conditions or discounts that encourage customers to select the option matching their needs. A traveler who values flexibility might pay more for a refundable ticket, while a traveler with fixed plans might accept restrictions in exchange for a lower price. Because the products are not identical in every respect, some cost or service differences can also justify part of the price gap. It is important not to classify every expensive flexible fare as pure price discrimination.",
+        "zh": "實際企業資訊通常不完整。企業無法直接觀察每人最高價格，可能提供不同套裝、條件或折扣，鼓勵客戶選擇符合需求的選項。重視彈性的旅客可能為可退款票多付費，計畫固定者可能接受限制換取低價。由於產品並非各方面都相同，某些成本或服務差可能正當解釋部分價差。不應將每張昂貴彈性票都分類為純差別定價。",
+        "ja": "現実の企業が持つ情報は通常不完全です。個人の最大支払額を直接観察する代わりに、異なるパッケージ、条件、割引を用意し、顧客が自分のニーズに合う選択肢を選ぶよう促します。柔軟性を重視する旅行者は払い戻し可能な航空券に多く支払い、予定が固定された旅行者は低価格と引き換えに制約を受け入れるかもしれません。商品がすべての点で同じではないため、コストやサービスの違いも価格差の一部を説明できます。高い変更可能運賃をすべて純粋な価格差別と分類しないことが重要です。"
+      },
+      {
+        "en": "Airline pricing also involves a second problem: an empty seat has little selling value after the flight departs. A revenue management team must decide whether to sell a seat cheaply today or reserve it for a potentially higher paying customer tomorrow. Demand is uncertain, so both decisions carry risk. The optimal price for the remaining seats can change as departure approaches and new bookings arrive. Dynamic pricing of this kind does not automatically mean that an airline has estimated a particular person's willingness to pay using personal data.",
+        "zh": "航空定價還涉及第二個問題：飛機起飛後，空座位幾乎沒有出售價值。收益管理團隊必須決定今天便宜賣，還是保留給明天可能付更高價的顧客。需求不確定，因此兩種決策都有風險。接近出發及新訂位湧入時，剩餘座位最佳價格可能改變。這種動態定價不自動代表航空公司利用個資估計特定人的支付意願。",
+        "ja": "航空運賃には第二の問題もあります。出発後の空席にはほとんど販売価値がありません。収益管理チームは今日安く売るか、明日より高く払う可能性のある顧客に残すかを判断します。需要は不確実なのでどちらの判断にもリスクがあります。出発が近づき新規予約が入ると、残りの座席の最適価格は変わり得ます。このような動的価格設定は、航空会社が個人情報を利用して特定の人の支払意思額を推定していることを自動的に意味しません。"
+      },
+      {
+        "en": "The welfare implications depend on the circumstances. Offering discounted access to customers who would otherwise be unable to purchase can increase the number of beneficial transactions. On the other hand, charging some existing customers more may transfer surplus from them to the seller without increasing access. If competitors offer good alternatives, customers may reject unattractive prices. If switching is difficult, the seller can have greater power. Policymakers therefore consider market conditions, the nature of the product and the effects on different groups rather than relying on a universal conclusion about price discrimination.",
+        "zh": "福利影響視情況而定。向原本無法購買的顧客提供折扣可增加有益交易數量。另一方面，向部分既有客戶收取更多費用可能把剩餘轉移給賣方，卻沒有增加可及性。競爭者提供好替代方案時，顧客可能拒絕不吸引人的價格。若轉換困難，賣方可能有較大權力。政策制定者因而考慮市場條件、產品性質與不同群體影響，而不依賴差別定價通用結論。",
+        "ja": "厚生への影響は状況に依存します。本来購入できない顧客への割引は有益な取引を増やす可能性があります。一方、一部の既存顧客により高く請求すれば、利用機会を増やさず消費者の余剰を販売側に移す場合があります。競合が良い代替品を提供すれば、顧客は魅力のない価格を拒めます。乗り換えが難しければ、販売側の力は大きくなり得ます。したがって政策担当者は価格差別について一律の結論に頼らず、市場条件、商品の性質、各集団への影響を検討します。"
+      },
+      {
+        "en": "For businesses, sustainable revenue management involves more than maximizing the amount received from each transaction. A confusing discount system can increase complaints and discourage customers from trusting future offers. Personalized pricing can also raise questions about transparency, privacy and fairness, especially when customers cannot understand why their prices differ. Managers should evaluate customer retention and the long term effects of pricing, as well as immediate revenue. A strategy that improves next month's sales figure could still reduce the value of a customer relationship.",
+        "zh": "企業的持續收益管理不限於最大化每筆交易金額。混亂的折扣制度可能增加投訴並讓顧客不再信任未來優惠。個人化定價也可能帶來透明度、隱私、公平性問題，特別是顧客無法理解價格為何不同時。管理者除即時收益，也應評估顧客留存與定價長期影響。提高下月銷售數字的策略仍可能降低客戶關係價值。",
+        "ja": "企業にとって持続可能な収益管理は取引ごとの受取額の最大化だけではありません。分かりにくい割引制度は苦情を増やし、今後の提案への信頼を損なう可能性があります。個別価格設定は透明性、プライバシー、公平性の問題も生みます。特に顧客が価格差の理由を理解できない場合です。経営者は目先の収益に加えて顧客維持率や価格設定の長期的な影響を評価すべきです。来月の売上を伸ばす戦略でも顧客関係の価値を下げることがあります。"
+      },
+      {
+        "en": "The practical lesson for consumers is to compare the total offer, not merely the headline price. Refund rules, baggage allowances, timing requirements and alternative suppliers may change the actual value of a purchase. A cheaper fare is not automatically better, and a price increase is not by itself evidence of individual targeting. Price discrimination is best understood as a framework for investigating how businesses allocate products and capture value under imperfect competition.",
+        "zh": "對消費者實用教訓是比較完整方案，而非僅標示價格。退款規則、行李額度、時間要求及替代供應商可能改變購買實際價值。便宜票未必更好，價格上漲本身也非個人化定價證據。差別定價最好理解為探討企業在不完全競爭下如何配置產品及擷取價值的框架。",
+        "ja": "消費者への実用的な教訓は表示価格だけでなく提案全体を比較することです。払い戻し規定、手荷物許容量、時期の制約、代替業者は購入の実際の価値を変え得ます。安い運賃が自動的に優れているわけではなく、値上げだけでは個別のターゲティングの証拠になりません。価格差別は不完全競争下で企業が商品を配分し価値を獲得する方法を調べる枠組みとして理解するのが適切です。"
+      }
+    ],
+    "quality": "AI 原創學習文章；假設情境與算例供教學，非個別建議。",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "discrimination",
+        "pos": "noun",
+        "ipa": "/dɪˌskrɪməˈneɪʃən/",
+        "zh": "差別定價中的差別",
+        "ja": "差別",
+        "usage": "Price discrimination."
+      },
+      {
+        "term": "willingness",
+        "pos": "noun",
+        "ipa": "/ˈwɪlɪŋnəs/",
+        "zh": "意願",
+        "ja": "意思",
+        "usage": "Willingness to pay."
+      },
+      {
+        "term": "uniform",
+        "pos": "adjective",
+        "ipa": "/ˈjunəfɔrm/",
+        "zh": "統一的",
+        "ja": "一律の",
+        "usage": "A uniform price."
+      },
+      {
+        "term": "contribution",
+        "pos": "noun",
+        "ipa": "/ˌkɑntrəˈbjuʃən/",
+        "zh": "貢獻利益",
+        "ja": "限界利益",
+        "usage": "Contribution after variable costs."
+      },
+      {
+        "term": "surplus",
+        "pos": "noun",
+        "ipa": "/ˈsɝpləs/",
+        "zh": "剩餘",
+        "ja": "余剰",
+        "usage": "Consumer surplus."
+      },
+      {
+        "term": "distributional",
+        "pos": "adjective",
+        "ipa": "/ˌdɪstrəˈbjuʃənəl/",
+        "zh": "分配的",
+        "ja": "分配上の",
+        "usage": "Distributional consequences."
+      },
+      {
+        "term": "refundable",
+        "pos": "adjective",
+        "ipa": "/rɪˈfʌndəbəl/",
+        "zh": "可退款",
+        "ja": "払い戻し可能な",
+        "usage": "A refundable ticket."
+      },
+      {
+        "term": "reserve",
+        "pos": "verb",
+        "ipa": "/rɪˈzɝv/",
+        "zh": "保留",
+        "ja": "確保する",
+        "usage": "Reserve it for a customer."
+      },
+      {
+        "term": "welfare",
+        "pos": "noun",
+        "ipa": "/ˈwelfer/",
+        "zh": "福利",
+        "ja": "厚生",
+        "usage": "Welfare implications."
+      },
+      {
+        "term": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtenʃən/",
+        "zh": "留存",
+        "ja": "維持",
+        "usage": "Customer retention."
+      },
+      {
+        "term": "transparency",
+        "pos": "noun",
+        "ipa": "/trænˈsperənsi/",
+        "zh": "透明度",
+        "ja": "透明性",
+        "usage": "Questions about transparency."
+      },
+      {
+        "term": "allowance",
+        "pos": "noun",
+        "ipa": "/əˈlaʊəns/",
+        "zh": "額度",
+        "ja": "許容量",
+        "usage": "Baggage allowances."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in exchange for",
+        "explanation": "以…換取"
+      },
+      {
+        "term": "headline price",
+        "explanation": "標示價格"
+      },
+      {
+        "term": "capture value",
+        "explanation": "擷取價值"
+      }
+    ],
+    "business": [
+      {
+        "term": "Separate demand-based pricing from individualized targeting.",
+        "explanation": "區分需求定價與個人化鎖定。"
+      },
+      {
+        "term": "Evaluate effects on consumer surplus and retention.",
+        "explanation": "評估對消費者剩餘與留存的影響。"
+      },
+      {
+        "term": "Compare the total offer, including restrictions.",
+        "explanation": "比較含限制的完整方案。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "cannot be explained entirely by…",
+        "body": "被動語態加 entirely 限定成本解釋的程度。"
+      },
+      {
+        "title": "customers who would otherwise be unable…",
+        "body": "otherwise 表示若無此折扣的反事實情況。"
+      },
+      {
+        "title": "not by itself evidence of…",
+        "body": "by itself 限制證據力，避免過度推論。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is contribution under perfect individualized pricing in the example?",
+        "answer": "$280 − $80 = $200."
+      },
+      {
+        "question": "Why is dynamic pricing not necessarily individualized?",
+        "answer": "It may respond to aggregate demand, remaining capacity and time."
+      },
+      {
+        "question": "What can discounted access change?",
+        "answer": "It can expand transactions and alter the distribution of surplus."
+      }
+    ],
+    "wordCount": 713
+  }
+}
