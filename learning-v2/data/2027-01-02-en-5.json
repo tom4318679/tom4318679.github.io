@@ -1,0 +1,248 @@
+{
+  "section": "english",
+  "article": {
+    "id": "en-2027-01-02-5",
+    "date": "2027-01-02",
+    "title": "Why Causal Inference Requires More Than Big Data",
+    "why": "理解反事實、混淆、識別假設、不確定性及實務因果決策。",
+    "author": "AI 原創學習文章",
+    "sources": [
+      {
+        "label": "Hernán and Robins｜Causal Inference: What If",
+        "url": "https://miguelhernan.org/s/hernanrobins_WhatIf_2jan25.pdf",
+        "note": "潛在結果、因果識別條件及觀察資料限制；本文例子為原創。"
+      }
+    ],
+    "status": "target",
+    "minimumLineUsed": false,
+    "level": "C1/C2",
+    "contentType": "Deep Dive · AI & Data Science",
+    "readingTime": "8–12 min",
+    "paragraphs": [
+      {
+        "en": "A company has accumulated millions of observations about its customers. Its analysts discover that customers who receive a promotional message spend considerably more than customers who do not. The association is statistically precise, and a complex machine learning model confirms that message exposure is a strong predictor of subsequent spending. A management team might understandably conclude that sending more messages will generate higher revenue. Yet such a conclusion combines two distinct questions: whether exposure predicts spending and whether intervening to change exposure would itself change spending. Big data can help answer either question, but it cannot erase the logical difference between them.",
+        "zh": "一家公司累積數百萬顧客觀察資料。分析師發現收到促銷訊息的顧客消費遠高於未收到者。關聯在統計上很精確，複雜機器學習模型確認訊息曝光是後續消費強預測因子。管理團隊可能合理地認為發更多訊息將創造較高收益。但此結論混合兩個不同問題：曝光是否預測消費，以及介入改變曝光本身是否改變消費。大數據能協助回答兩者，卻不能抹除其邏輯差別。",
+        "ja": "ある企業には何百万件もの顧客観測データがあります。分析者は販促メッセージを受け取った顧客が、受け取っていない顧客より大幅に多く消費することを発見しました。関連は統計的に精密であり、複雑な機械学習モデルもメッセージへの曝露がその後の消費の強い予測因子であると確認しました。経営陣はメッセージをさらに送れば売上が増えると考えるかもしれません。しかしその結論は、曝露が消費を予測するかと、曝露を変える介入そのものが消費を変えるかという二つの問いを混同しています。ビッグデータはどちらの問いにも役立ちますが、論理的な違いを消すことはできません。"
+      },
+      {
+        "en": "Causal inference begins with the idea of a comparison between possible outcomes. For a particular customer, imagine their spending if the message is sent and their spending if it is not sent, under otherwise relevantly comparable circumstances. The individual causal effect is the difference between those two potential outcomes. Unfortunately, at the same decision point only one of them can be observed. We cannot simply inspect the database to retrieve the missing alternative history. The purpose of a causal study is to construct a defensible comparison that allows us to learn something about that unobserved counterfactual, often at the level of a population average.",
+        "zh": "因果推論始於可能結果的比較。對特定顧客而言，想像在其餘相關條件可比時，發訊息與不發訊息的消費。個體因果效果是兩個潛在結果之差。不幸的是，同一決策時點只能觀察其中一個。我們不能直接檢查資料庫取得缺失的替代歷史。因果研究目的在建立可合理辯護的比較，讓我們了解未觀察的反事實，通常是母體平均層級。",
+        "ja": "因果推論は可能な結果同士の比較から始まります。特定の顧客について、その他の関係する条件が比較可能な状況で、メッセージを送った場合と送らなかった場合の消費を想像します。個人の因果効果は二つの潜在結果の差です。しかし同じ意思決定時点に観測できるのは片方のみです。データベースを調べるだけで存在しない別の履歴を取り出すことはできません。因果研究の目的は、観測できない反事実について、多くの場合は母集団の平均レベルで学べるよう、妥当な比較を構築することです。"
+      },
+      {
+        "en": "Suppose the company deliberately sends messages to customers who have recently visited its website. These customers are more likely to make purchases regardless of whether they receive a promotion. Website activity is then a possible confounder: it helps determine exposure and is associated with the outcome through a causal pathway that is not the promotional effect itself. In a simplified fictional example, highly active customers spend one hundred dollars on average and inactive customers spend twenty. If the message has no effect but is sent exclusively to active customers, the observed difference is eighty dollars. Collecting a million additional customers under the same policy would estimate the wrong comparison with even greater precision.",
+        "zh": "假設公司刻意向近期造訪網站的顧客發訊息。這些顧客無論是否收到促銷都較可能購買。網站活動此時是可能的混淆因子：影響曝光決定，且透過非促銷效果本身的因果路徑與結果相關。在簡化虛構例中，高活躍顧客平均消費100美元，不活躍顧客20美元。若訊息無效果卻只發給活躍顧客，觀察差異80美元。依同一政策收集再多100萬顧客，會更精確估計錯誤比較。",
+        "ja": "企業が最近ウェブサイトを訪れた顧客に意図的にメッセージを送るとします。こうした顧客は販促を受けるかどうかにかかわらず購入しやすいと考えられます。ウェブサイトでの活動は交絡因子になり得ます。曝露の決定に関与し、販促効果自体とは別の因果経路で結果に関連するためです。簡略化した架空の例で、活動的な顧客は平均百ドル、活動的でない顧客は二十ドル消費するとします。メッセージに効果がなくても活動的な顧客だけに送れば、観測差は八十ドルになります。同じ方針でさらに百万人を集めれば、誤った比較を一層精密に推定することになります。"
+      },
+      {
+        "en": "Random assignment addresses an important part of this problem. By assigning eligible customers to receive or not receive the message through a genuinely random procedure, the study can make the groups comparable in expectation with respect to characteristics measured before assignment, including ones the analysts did not record. A difference in average observed outcomes can then estimate an appropriately defined effect of assignment. Randomization does not make every experiment flawless: missing outcomes, participants who do not follow their assigned condition, interference between customers and poor outcome definitions can still complicate interpretation. Nonetheless, the design establishes a powerful basis for comparison that a purely observational association lacks.",
+        "zh": "隨機分配處理問題重要部分。透過真正隨機程序將合格顧客分派為收或不收訊息，可使兩組在期望上就分配前特徵可比，包括分析師未紀錄的特徵。平均觀察結果之差便可估計適當定義的分配效果。隨機化不會讓每個實驗完美：缺失結果、不遵循分配條件者、顧客間相互影響、結果定義不良仍可能使解讀複雜。然而設計建立純觀察關聯所沒有的強大比較基礎。",
+        "ja": "無作為割付はこの問題の重要な部分に対処します。適格な顧客を本当に無作為な手続きでメッセージを受け取る群と受け取らない群に割り付ければ、記録されなかった特徴も含め、割付前の特徴について期待値の上で比較可能にできます。観測結果の平均差は適切に定義された割付の効果を推定できます。無作為化ですべての実験が完璧になるわけではありません。結果の欠測、割付に従わない参加者、顧客間の干渉、不十分な結果の定義も解釈を難しくします。それでも純粋な観察上の関連にはない強力な比較の基盤になります。"
+      },
+      {
+        "en": "When experiments are infeasible, an observational analysis requires explicit identification assumptions. Conditional exchangeability is the idea that, after accounting for suitable pre-exposure characteristics, treatment groups can be compared with respect to their potential outcomes. Positivity requires that relevant groups contain a genuine possibility of receiving each intervention being compared. Consistency links an observed outcome under the actual intervention to its corresponding potential outcome, provided the intervention is sufficiently well defined. These conditions are not merely technical details. They explain what must be true for the observed data to tell us about the causal quantity of interest.",
+        "zh": "無法實驗時，觀察分析需要明確識別假設。條件可交換性是指考慮適當曝光前特徵後，各處置組的潛在結果可比較。正值性要求相關群體確實有接受各種比較介入的可能性。一致性在介入充分定義前提下，把實際介入下觀察結果連結對應潛在結果。這些條件不只是技術細節，說明觀察資料要能告知關注因果量，必須滿足哪些條件。",
+        "ja": "実験ができない場合、観察データの分析には明示的な識別仮定が必要です。条件付き交換可能性とは、適切な曝露前の特徴を考慮した後で、処置群間の潜在結果を比較できるという考え方です。正値性は、関係する集団に比較する各介入を受ける可能性が本当に存在することを求めます。一致性は、介入が十分明確に定義されているという前提で、実際に受けた介入下の観測結果を対応する潜在結果と結び付けます。単なる技術的な詳細ではなく、観測データから関心のある因果量を知るため何が真である必要があるかを示す条件です。"
+      },
+      {
+        "en": "Consider again the company that sends promotions only to highly active customers. If there are no inactive recipients and no active customers who were left untreated, there is no direct overlap in the relevant groups. A regression model can nevertheless produce a predicted effect for any customer, because its mathematical form defines predictions even outside the observed combinations. Such extrapolation rests on additional assumptions rather than evidence supplied by the missing comparisons. Flexible algorithms cannot recover information that the design never collected. Examining overlap and clearly limiting the target population may therefore be more valuable than adding another layer of model complexity.",
+        "zh": "再考慮只向高活躍顧客促銷的公司。若沒有不活躍收件人、沒有未處置的活躍顧客，相關群體無直接重疊。迴歸模型仍能對任何顧客產生預測效果，因其數學形式在未觀察組合外也定義預測。這種外推依賴額外假設，而非缺失比較所提供的證據。彈性演算法無法復原設計從未收集的資訊。因此檢查重疊並清楚限定目標母體，可能比再加一層模型複雜度更有價值。",
+        "ja": "再び活動的な顧客だけに販促を送る企業を考えます。活動的でない受信者も、処置を受けなかった活動的な顧客もいなければ、関係する群に直接の重なりがありません。それでも回帰モデルは観測されなかった組み合わせについても数式が予測を定義するため、任意の顧客に予測効果を出せます。この外挿は欠落した比較が提供する証拠ではなく、追加の仮定に依存します。柔軟なアルゴリズムであっても設計段階で収集されなかった情報は復元できません。そのため重なりを確認し対象母集団を明確に限定する方が、モデルをさらに複雑にするより有益な場合があります。"
+      },
+      {
+        "en": "Causal diagrams offer another way to challenge the analysis before estimation. A diagram can represent assumptions about which variables influence others and clarify which pathways should be blocked when estimating a particular effect. Importantly, adjusting for every column in a database is not always appropriate. Some variables may be consequences of treatment and lie on the pathway through which the intervention works. Others may be common effects of different causes, so conditioning on them can create a spurious association. The appropriate adjustment strategy depends on the causal question and the assumed structure, not solely on predictive importance.",
+        "zh": "因果圖提供估計前檢驗分析的另一方式。圖可表示哪些變數影響其他變數的假設，釐清估計特定效果時需要阻斷哪些路徑。重要的是，控制資料庫每欄不總合適。有些變數可能是處置結果、位於介入發揮作用路徑上。其他可能是不同原因的共同結果，對它們條件化可產生虛假關聯。合適調整策略取決於因果問題與假設結構，而非僅預測重要性。",
+        "ja": "因果ダイアグラムは推定前に分析を検討する別の方法です。どの変数が他の変数に影響するかという仮定を表し、特定の効果を推定する際にどの経路を遮断すべきか明確にできます。重要なのはデータベースのすべての列を調整することが常に適切ではない点です。一部の変数は処置の結果であり介入が作用する経路上にあります。また別々の原因の共通の結果である場合、それを条件付けることで見せかけの関連を生じさせることがあります。適切な調整は予測上の重要性だけでなく因果的な問いと仮定した構造に依存します。"
+      },
+      {
+        "en": "Several statistical methods may estimate causal effects once a defensible identification strategy has been established. Researchers can model expected outcomes, weight observations by their estimated probability of receiving treatment or use approaches that combine these ideas. Machine learning can assist in estimating complex relationships within such methods. But a narrow confidence interval, high predictive accuracy or agreement among algorithms does not prove that unmeasured confounding has disappeared. Good analysis distinguishes sampling uncertainty from uncertainty about the assumptions themselves, and uses sensitivity analyses to examine how conclusions could change under plausible violations.",
+        "zh": "可合理辯護的識別策略建立後，數種統計方法可估計因果效果。研究者可建模預期結果、依估計接受處置機率加權觀察值，或使用結合這些想法的方法。機器學習能協助估計方法中的複雜關係。但狹窄信賴區間、高預測準確度或演算法一致不證明未測混淆已消失。好的分析區分抽樣不確定性與假設本身不確定性，並以敏感度分析檢驗合理違反假設下結論可能如何改變。",
+        "ja": "妥当な識別戦略を確立した後は複数の統計手法で因果効果を推定できます。期待結果をモデル化したり、処置を受ける推定確率によって観測値を重み付けしたり、両者を組み合わせたりします。機械学習はこうした方法の複雑な関係の推定に役立ちます。しかし狭い信頼区間、高い予測精度、アルゴリズム間の一致は、未測定交絡が消えたことを証明しません。良い分析は標本抽出の不確実性と仮定そのものの不確実性を区別し、感度分析で仮定からの現実的な逸脱によって結論がどう変わるか検討します。"
+      },
+      {
+        "en": "Finally, an estimated causal effect is not automatically a recommendation. Suppose a well designed experiment finds that sending a promotion increases average purchases by two dollars. The company still needs to consider the cost of sending it, the margin on incremental purchases, customer annoyance and whether the effect persists when the policy is expanded. Averages can also conceal meaningful variation across groups. The proper question for decision makers is not simply whether an effect exists, but whether a particular feasible policy improves a defined objective under realistic constraints.",
+        "zh": "最後，估計因果效果不自動等於建議。假設設計良好實驗發現發促銷訊息使平均購買增加2美元，公司仍須考慮發送成本、額外購買的毛利、顧客困擾，以及政策擴大時效果是否持續。平均值也可能掩蓋群體間重要差異。決策者適當問題不只是效果是否存在，而是某個可行政策能否在現實限制下改善明確目標。",
+        "ja": "最後に推定された因果効果はそのまま推奨策にはなりません。適切に設計された実験で販促メッセージにより平均購買額が二ドル増えると分かったとします。それでも企業は送信費用、追加購買の利益率、顧客の不快感、施策拡大時に効果が持続するかを考える必要があります。平均値は集団間の重要な差を隠すこともあります。意思決定者が問うべきは効果の有無だけでなく、特定の実行可能な施策が現実の制約下で定義された目的を改善するかです。"
+      },
+      {
+        "en": "The central lesson is that more data can reduce some kinds of uncertainty while leaving others almost untouched. Prediction asks what is likely to happen given the patterns we observe. Causal inference asks what would happen under a specified change to the world. Bridging that gap requires design, substantive knowledge, transparent assumptions and appropriate estimation. The most valuable dataset is not necessarily the largest one. It is the one that, together with a credible study design, helps distinguish the possible worlds relevant to the decision.",
+        "zh": "核心教訓是更多資料可降低某些不確定性，卻讓其他幾乎不變。預測問的是依觀察模式可能發生什麼。因果推論問的是在對世界特定改變下會發生什麼。跨越差距需要設計、領域知識、透明假設及適當估計。最有價值資料集不一定最大，而是能與可信研究設計共同協助區分決策相關可能世界的資料集。",
+        "ja": "中心的な教訓は、データを増やすことで一部の不確実性は減っても、ほとんど変わらないものもあるということです。予測は観測したパターンに基づいて何が起きそうかを問います。因果推論は世界に特定の変化を加えたら何が起きるかを問います。この隔たりを埋めるには研究設計、領域知識、透明な仮定、適切な推定が必要です。最も価値のあるデータセットは必ずしも最大ではありません。信頼できる研究設計とともに意思決定に関わる可能な世界を区別するのに役立つデータです。"
+      }
+    ],
+    "quality": "AI 原創學習文章；假設情境與算例供教學，非個別建議。",
+    "deepDive": true,
+    "translationMode": "fullTranslation",
+    "vocabulary": [
+      {
+        "term": "causal",
+        "pos": "adjective",
+        "ipa": "/ˈkɔzəl/",
+        "zh": "因果的",
+        "ja": "因果的な",
+        "usage": "Causal inference."
+      },
+      {
+        "term": "subsequent",
+        "pos": "adjective",
+        "ipa": "/ˈsʌbsəkwənt/",
+        "zh": "後續的",
+        "ja": "その後の",
+        "usage": "Subsequent spending."
+      },
+      {
+        "term": "counterfactual",
+        "pos": "noun",
+        "ipa": "/ˌkaʊntərˈfæktʃuəl/",
+        "zh": "反事實",
+        "ja": "反事実",
+        "usage": "The unobserved counterfactual."
+      },
+      {
+        "term": "confounder",
+        "pos": "noun",
+        "ipa": "/kənˈfaʊndər/",
+        "zh": "混淆因子",
+        "ja": "交絡因子",
+        "usage": "A possible confounder."
+      },
+      {
+        "term": "intervention",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˈvenʃən/",
+        "zh": "介入",
+        "ja": "介入",
+        "usage": "A specified intervention."
+      },
+      {
+        "term": "exchangeability",
+        "pos": "noun",
+        "ipa": "/ɪksˌtʃeɪndʒəˈbɪləti/",
+        "zh": "可交換性",
+        "ja": "交換可能性",
+        "usage": "Conditional exchangeability."
+      },
+      {
+        "term": "positivity",
+        "pos": "noun",
+        "ipa": "/ˌpɑzəˈtɪvəti/",
+        "zh": "正值性",
+        "ja": "正値性",
+        "usage": "Positivity requires overlap."
+      },
+      {
+        "term": "consistency",
+        "pos": "noun",
+        "ipa": "/kənˈsɪstənsi/",
+        "zh": "一致性",
+        "ja": "一致性",
+        "usage": "Consistency links outcomes."
+      },
+      {
+        "term": "extrapolation",
+        "pos": "noun",
+        "ipa": "/ɪkˌstræpəˈleɪʃən/",
+        "zh": "外推",
+        "ja": "外挿",
+        "usage": "Such extrapolation."
+      },
+      {
+        "term": "spurious",
+        "pos": "adjective",
+        "ipa": "/ˈspjʊriəs/",
+        "zh": "虛假的",
+        "ja": "見せかけの",
+        "usage": "A spurious association."
+      },
+      {
+        "term": "defensible",
+        "pos": "adjective",
+        "ipa": "/dɪˈfensəbəl/",
+        "zh": "可合理辯護的",
+        "ja": "妥当な",
+        "usage": "A defensible comparison."
+      },
+      {
+        "term": "sensitivity",
+        "pos": "noun",
+        "ipa": "/ˌsensəˈtɪvəti/",
+        "zh": "敏感度",
+        "ja": "感度",
+        "usage": "Sensitivity analyses."
+      },
+      {
+        "term": "incremental",
+        "pos": "adjective",
+        "ipa": "/ˌɪnkrəˈmentəl/",
+        "zh": "額外增量的",
+        "ja": "追加の",
+        "usage": "Incremental purchases."
+      }
+    ],
+    "phrases": [
+      {
+        "term": "in expectation",
+        "explanation": "期望值上"
+      },
+      {
+        "term": "rests on additional assumptions",
+        "explanation": "依賴額外假設"
+      },
+      {
+        "term": "condition on a variable",
+        "explanation": "對變數條件化"
+      },
+      {
+        "term": "bridge the gap",
+        "explanation": "彌合差距"
+      }
+    ],
+    "business": [
+      {
+        "term": "Specify the intervention, outcome and target population.",
+        "explanation": "明確定義介入、結果與目標母體。"
+      },
+      {
+        "term": "Assess overlap before estimating treatment effects.",
+        "explanation": "估計處置效果前檢查重疊。"
+      },
+      {
+        "term": "Distinguish identification assumptions from estimation error.",
+        "explanation": "區分識別假設和估計誤差。"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "regardless of whether…",
+        "body": "regardless of 引出不論條件成立與否均適用的結果。"
+      },
+      {
+        "title": "provided the intervention is sufficiently well defined",
+        "body": "provided 引導必要前提。"
+      },
+      {
+        "title": "not solely on predictive importance",
+        "body": "not solely 限定不能只用預測指標決定調整策略。"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why does increasing sample size not solve confounding?",
+        "answer": "It may estimate a biased comparison more precisely without establishing comparability."
+      },
+      {
+        "question": "What does positivity require?",
+        "answer": "Each intervention being compared must have a positive possibility for relevant groups."
+      },
+      {
+        "question": "Why can adjusting for every variable be harmful?",
+        "answer": "Some variables are mediators or common effects, and adjustment may remove causal pathways or introduce bias."
+      },
+      {
+        "question": "Why is an estimated effect not a recommendation?",
+        "answer": "Policy decisions additionally depend on cost, objectives, constraints and effect variation."
+      }
+    ],
+    "wordCount": 984
+  }
+}
